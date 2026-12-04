@@ -1,0 +1,506 @@
+{
+  "chapterId": "ch07",
+  "number": 7,
+  "titleEn": "Thinking and Intelligence",
+  "titleZh": "思維與智力",
+  "overview": "本章探討高層次認知歷程：從大腦如何以概念、原型與基模（角色基模 vs 事件腳本）組織知識，到語言結構（音素/語素/語意/句法）、關鍵期與語言相對論爭議，再深入解題策略（演算法 vs 捷思法）、功能固著與五大決策偏誤，最後系統對比主要智力理論（g 因子、流動/晶體智力、Sternberg 三元、Gardner 多元、CHC 階層）、IQ 常態鐘形曲線與標準化、Flynn 效應，以及「學習障礙（神經性、智商正常）」與「智能障礙（全面性）」之關鍵分野。",
+  "examWeightHint": "超高頻混肴區：(1) 自然概念（含間接經驗！）vs 人造概念；(2) Phoneme（聲音）vs Morpheme（意義）與 Semantics vs Syntax；(3) 五大決策偏誤（Anchoring / Confirmation / Hindsight / Representative / Availability）情境細辨；(4) Fluid vs Crystallized、Sternberg 三元 vs Gardner 八元（不含 Creative！）、CHC 僅「狹窄能力」可直接測量；(5) IQ 鐘形曲線 1SD=15（68% 落 85–115）與 ID 三項必備條件；(6) 學習障礙（Dyslexia/Dysgraphia/Dyscalculia）常出現於智商「正常或偏高」兒童！",
+  "coreConcepts": [
+    {
+      "id": "c07-01",
+      "section": "7.1 What Is Cognition?",
+      "termEn": "Concepts (Natural vs. Artificial), Prototypes & Schemata (Role vs. Event)",
+      "termZh": "概念（自然 vs. 人造）、原型與基模（角色基模 vs. 事件腳本）",
+      "definitionZh": "概念（Concept）是心理檔案櫃的分類單位；原型（Prototype）是該概念最具代表性的範例（如心中「狗」的典型影像為黃金獵犬）。自然概念（Natural concept）透過直接或「間接」經驗自然形成（例：加勒比海居民只看電影也認識「雪」，仍屬自然概念！）；人造概念（Artificial concept）由嚴格固定的特徵定義（例：三角形必有三邊三角、面積公式＝長×寬）。基模（Schema, Bartlett 1932）是相關概念的叢集：角色基模（Role schema）對特定職業／身分行為做預設（如消防員必勇敢）；事件基模（Event schema / Cognitive script）則是自動化行為常規（如進電梯面朝門、開車忍不住滑手機），極難打破。",
+      "definitionEn": "Natural concepts form via direct or indirect experience (e.g., snow); artificial concepts have strict defining rules (e.g., triangles, area formula). Role schemata assume role traits; event schemata (cognitive scripts) are automatic behavioral routines.",
+      "example": "開車聽到手機響不自覺伸手去抓，明知危險卻難戒掉 → 強大的 Event schema（手機腳本，Bayer & Campbell 2012）。",
+      "examTip": "超高頻陷阱：看電影學到的「雪」仍屬「自然概念（Natural concept）」，不要因為沒親身摸過就誤選 Artificial concept！",
+      "pageRef": "pp. 226–229"
+    },
+    {
+      "id": "c07-02",
+      "section": "7.2 Language",
+      "termEn": "Components of Language: Lexicon, Grammar, Phoneme, Morpheme, Semantics & Syntax",
+      "termZh": "語言核心要素：詞彙庫、語法、音素、語素、語意與句法",
+      "definitionZh": "語言（有規則系統的符號溝通，並非所有動物溝通都屬語言）包含兩大支柱：詞彙庫（Lexicon，語言中的所有字詞）與語法（Grammar，運用字詞傳達意義的規則）。音素（Phoneme）是語言最基本的「聲音」單位（如 ah vs eh）；語素（Morpheme）是帶有「意義」的最小單位（如 'I' 同時是音素與語素，'-ed' 表過去式亦是語素）。語法下分語意（Semantics，從語素與字詞推導意義的歷程）與句法（Syntax，將字詞組織成句子的規則）。",
+      "definitionEn": "Language combines a lexicon (words) and grammar (rules). Phonemes are basic sound units; morphemes are smallest meaning-bearing units. Semantics derives meaning; syntax orders words into sentences.",
+      "example": "單字 'dogs' 有 2 個語素（dog ＋ 表複數的 -s），但有 4 個音素（/d/ /ɔ/ /g/ /z/）。",
+      "examTip": "記牢四詞區隔：Sound＝Phoneme；Smallest Meaning＝Morpheme；Meaning Rules＝Semantics；Word Order＝Syntax。",
+      "pageRef": "pp. 230–233"
+    },
+    {
+      "id": "c07-03",
+      "section": "7.2 Language",
+      "termEn": "Language Acquisition (Skinner vs. Chomsky), Critical Period, Genie & Overgeneralization",
+      "termZh": "語言習得（Skinner vs. Chomsky）、關鍵期、Genie 個案與過度類化",
+      "definitionZh": "Skinner (1957) 主張語言靠後天增強習得；Chomsky (1965) 反駁並提出人類天生具生物語言習得傾向（不需正式教學、跨文化發展順序一致）。語言習得具關鍵期（Critical period）：13 歲才獲救的 Genie 雖快速累積大量詞彙，卻終生無法精通語法（Curtiss, 1981）。嬰兒早期能分辨全球所有語言音素，但約 1 歲時縮窄至只分辨母語環境音素（Werker & Tees）；手語環境的嬰兒也會用手勢「牙牙學語（babbling）」。兒童說出「two gooses / three mouses」稱為過度類化（Overgeneralization），其實正是兒童「已理解語法規則（只是還沒背例外）」的證據！",
+      "definitionEn": "Chomsky argued for biological predisposition over Skinner's reinforcement. Genie acquired vocabulary after age 13 but never mastered grammar. By age 1, infants narrow phoneme discrimination to native sounds. Overgeneralization proves rule understanding.",
+      "example": "3 歲小孩說「I goed to the park」→ 把過去式加 -ed 規則套用到不規則動詞，代表他已掌握語法規則（Overgeneralization）。",
+      "examTip": "兩大易錯考點：(1) Genie 不是完全學不會說話——她學了「大量詞彙」，失敗的是「語法（grammar）」；(2) 過度類化是「懂規則」的證據，非語言退化！",
+      "pageRef": "pp. 230–233"
+    },
+    {
+      "id": "c07-04",
+      "section": "7.2 Language",
+      "termEn": "Language and Thought: Sapir-Whorf, Boroditsky & Dani Color Study",
+      "termZh": "語言與思維：Sapir-Whorf 假說、時間隱喻與 Dani 色彩實驗",
+      "definitionZh": "Sapir 與 Whorf（1940s）提出強版「語言決定論（Linguistic determinism：語言決定思維）」，但現代研究認為該說法過於絕對且缺乏實證。Boroditsky (2001) 發現中文使用者常以「上下（垂直）」談時間（如上個月/下個月），在垂直促發後判斷月份關係比英文使用者快，支持「語言習慣影響思維習慣」。相對地，Berlin & Kay (1969) 發現巴布亞紐幾內亞的 Dani 族雖只有 2 個顏色詞（亮/暗），辨色能力卻與有 11 個顏色詞的英語人士相同；Regier & Kay (2009) 進一步指出語言對色彩知覺的影響主要出現在負責語言的「左腦」，右腦影響較小。",
+      "definitionEn": "Strong Sapir-Whorf determinism is considered too absolute. Boroditsky showed Mandarin vertical time priming speeds temporal judgments, while Berlin & Kay showed Dani speakers (2 color terms) distinguish colors as well as English speakers (11 terms).",
+      "example": "葡萄牙語 saudade 涵蓋失落、懷舊與思念，雖無單一對應英文詞，但英語者仍能理解並感受這種情緒。",
+      "examTip": "精準區分證據方向：Boroditsky (2001) 支持「語言影響思維習慣」；Berlin & Kay (1969) Dani 實驗反駁「沒詞就分不出顏色」的絕對決定論！",
+      "pageRef": "pp. 230–233"
+    },
+    {
+      "id": "c07-05",
+      "section": "7.3 Problem Solving",
+      "termEn": "Problem-Solving Strategies: Trial & Error, Algorithm & Heuristic",
+      "termZh": "解題策略：嘗試錯誤、演算法與捷思法",
+      "definitionZh": "嘗試錯誤（Trial and error）：反覆試不同方法直到解決，耗時但常見。演算法（Algorithm）：逐步明確的公式或步驟（如食譜、軟體安裝教學、搜尋引擎演算法），嚴格遵照必得相同正確結果。捷思法（Heuristic, Tversky & Kahneman 1974）：省時省力的心理捷徑或大原則（如逆向推演 Working backwards、把大作業拆成小步驟），但不保證理性最佳解；在資訊過多、時間有限、決策不重要、資訊極少或剛好想到合適捷徑時最易啟動（Pratkanis, 1989）。",
+      "definitionEn": "Trial and error tests options until one works; algorithms follow step-by-step rules guaranteeing results; heuristics are mental shortcuts (e.g., working backwards) that save time but can err.",
+      "example": "婚禮下午 4 點開始、車程 2.5 小時，從 3:30 倒推最晚 1:00 出門 → Working backwards heuristic。",
+      "examTip": "區辨核心：必須「一步不差照做且保證正確結果」＝Algorithm；「省時大原則但不保證每次最優」＝Heuristic。",
+      "pageRef": "pp. 234–239"
+    },
+    {
+      "id": "c07-06",
+      "section": "7.3 Problem Solving",
+      "termEn": "Roadblocks: Mental Set, Functional Fixedness & Five Decision Biases",
+      "termZh": "解題障礙：心向、功能固著與五大決策偏誤",
+      "definitionZh": "心向（Mental set）：固守過去有效但現在已失效的方法（如一直推鎖住的慣用門）。功能固著（Functional fixedness）是心向的一種子類：無法看出物體除原設計用途以外的新功能（Duncker 1945 蠟燭圖釘盒問題；阿波羅 13 號自製濾芯；German & Barrett 2005 厄瓜多 Shuar 族實驗證明「工業與非工業文化皆有功能固著」）。五大決策偏誤：(1) 定錨偏誤（Anchoring：死盯單一資訊點如 $1,600 租金上限）；(2) 確認偏誤（Confirmation：只注意證實原有信念的證據）；(3) 後見之明偏誤（Hindsight：事後諸葛「我早就知道會這樣」）；(4) 代表性偏誤（Representative：憑與刻板印象的相似度做判斷，如急診護士對男性較快診斷心肌梗塞）；(5) 可得性捷思（Availability：依賴腦中最近或最易回想的案例做決定）。",
+      "definitionEn": "Mental set persists with failed past methods; functional fixedness (a subtype, universal across cultures) limits objects to intended uses. Five decision biases: anchoring, confirmation, hindsight, representative, availability.",
+      "example": "剛在新聞看到空難報導，就高估搭飛機死亡機率而改開車 → Availability heuristic；認為教授週末一定只看書不打排球 → Representative bias。",
+      "examTip": "超高頻跨文化細節：Functional fixedness 並非工業化社會專利——非工業化的 Shuar 族群同樣會出現功能固著！",
+      "pageRef": "pp. 234–239"
+    },
+    {
+      "id": "c07-07",
+      "section": "7.4 What Are Intelligence and Creativity?",
+      "termEn": "Intelligence Theories: Spearman (g), Cattell (Gf/Gc), Sternberg, Gardner & CHC",
+      "termZh": "五大智力理論：Spearman、Cattell、Sternberg、Gardner 與 CHC 階層論",
+      "definitionZh": "Charles Spearman 主張單一一般智力因子 g。Raymond Cattell (1963) 分為晶體智力（Crystallized：累積的知識與提取，處理具體課業問題）與流動智力（Fluid：洞察複雜關係與解決陌生抽象問題，如遇施工繞陌生路回家）。Robert Sternberg (1988) 三元智力論：分析（Analytical，學業分析計算比較）、創造（Creative，構思新點子如沒咖啡壺自製咖啡）、實用（Practical，「街頭智慧」，獨立於傳統 IQ）。Howard Gardner 多元智力論提出 8 種智力（語文、邏輯數學、音樂、肢體動覺、空間、人際、內省、自然觀察——注意「沒有」創造力！），雖受教育界歡迎，卻被認知心理學家嚴厲批評「缺乏實證證據」。Cattell-Horn-Carroll（CHC）理論是目前「最全面」的智力理論，分三層：頂層一般智力 → 中層廣泛能力（流動推理、短期記憶、處理速度）→ 底層狹窄能力（唯獨底層「狹窄能力」可直接測量！）。",
+      "definitionEn": "Spearman (g), Cattell (fluid vs. crystallized), Sternberg (analytical/creative/practical), Gardner (8 intelligences, criticized for lacking empirical evidence), and CHC hierarchy (most comprehensive; only narrow abilities are directly measurable).",
+      "example": "情感智力（Emotional intelligence, Goleman）常結合 Gardner 的人際＋內省智力，但因定義不一致且難測量而在學界飽受爭議；文化智力（Cultural intelligence）指理解並適應異文化價值的能力。",
+      "examTip": "必背細節：(1) Gardner 八大智力「不含」Creative intelligence（Creative 是 Sternberg 的！）；(2) CHC 三層中「只有最底層 Narrow abilities 可直接測量」！",
+      "pageRef": "pp. 240–242"
+    },
+    {
+      "id": "c07-08",
+      "section": "7.4 What Are Intelligence and Creativity?",
+      "termEn": "Creativity: Divergent vs. Convergent Thinking",
+      "termZh": "創造力：擴散性思維 vs. 聚斂性思維",
+      "definitionZh": "創造力（Creativity）是產生、創造或發現新點子與解決方案的能力，不僅限於藝術，更驅動科學突破（如諾貝爾獎得主 Tom Steitz 強調同儕討論與指導激發創意）。創造力密切連結擴散性思維（Divergent thinking：跳脫框架，為同一問題產出多種獨特解法）；相反地，聚斂性思維（Convergent thinking）指找出單一既定正確答案的能力。",
+      "definitionEn": "Creativity relies heavily on divergent thinking ('outside the box', generating multiple novel solutions), contrasted with convergent thinking (finding a single established correct answer).",
+      "example": "腦力激盪「一塊磚頭有 30 種用途」＝Divergent thinking；解單選數學題找唯一正解＝Convergent thinking。",
+      "examTip": "常考方向反轉：選擇題考的是 Convergent thinking，創造力測驗核心是 Divergent thinking。",
+      "pageRef": "pp. 240–242"
+    },
+    {
+      "id": "c07-09",
+      "section": "7.5 Measures of Intelligence",
+      "termEn": "History of IQ Tests (Galton, Binet, Terman, Wechsler), Standardization, Norming & Flynn Effect",
+      "termZh": "智力測驗史、標準化、常模化與 Flynn 效應",
+      "definitionZh": "Francis Galton（19 世紀末，非心理學家）首創廣義智力測驗；Alfred Binet（20 世紀初，法國政府委託，以語文任務為主）開啟可靠智力測驗以找出學習困難學童；Louis Terman 改編並標準化／常模化為 Stanford-Binet；David Wechsler (1939) 整合「語文與非語文」分測驗，發展出現今最廣泛使用的 WAIS-IV（成人）、WISC-V（兒童，14 個分測驗構成 5 項指數：語文理解、視覺空間、流動推理、工作記憶、處理速度）與 WPPSI-IV（學前）。標準化（Standardization）指施測、計分與解讀一致；常模化（Norming）在大規模代表性樣本收集參照分數（常模顯示該群體「實際知道什麼」，而非「應該知道什麼」）。Flynn 效應指每一代人的 IQ 分數顯著高於上一代，但 Flynn 本人強調這「未必代表年輕一代本質上更聰明」。",
+      "definitionEn": "Binet created verbal school screening; Terman normed Stanford-Binet; Wechsler created the most widely used verbal+nonverbal tests (WAIS-IV, WISC-V, WPPSI-IV). Flynn effect = rising generational IQ scores (not necessarily higher innate intelligence).",
+      "example": "今日唯有具心理學進階學位的專業心理師能施測 IQ 測驗，社工師與精神科醫師（psychiatrists）皆「不得」施測！",
+      "examTip": "超冷門卻必殺的細節：(1) 精神科醫師（psychiatrists）與社工師不能施測 IQ 測驗；(2) 常模（Norms）反映「實際表現（does know）」而非「應有標準（should know）」。",
+      "pageRef": "pp. 243–248"
+    },
+    {
+      "id": "c07-10",
+      "section": "7.5 Measures of Intelligence",
+      "termEn": "The Bell Curve, Standard Deviation, Intellectual Disability & Giftedness",
+      "termZh": "常態鐘形曲線、標準差、智能障礙診斷與資優縱貫研究",
+      "definitionZh": "現代 IQ 測驗呈常態鐘形曲線：平均數（Mean）＝ 100，1 個標準差（SD）＝ 15 分。±1 SD（85–115）為平均範圍，佔總人口 68%。IQ ≥ 130（+2 SD，約佔前 2%）屬優異／資優（Mensa 門檻）；Terman (1921) 追蹤 1,500+ 名 IQ > 135 兒童，徹底「反駁」高智商者適應不良或體弱（weaklings）的迷思。IQ < 70（−2 SD，僅佔 2.2%）為門檻之一，但 DSM-5 診斷「智能障礙（Intellectual disability，Rosa's Law 2010 取代 mental retardation）」必須同時滿足三條件：(1) IQ 約低於平均 2 個標準差（~70）；(2) 嚴重適應功能缺損；(3) 發生於 18 歲之前。四亞型比例：輕度 Mild 85%、中度 Moderate 10%、重度 Severe 5%、極重度 Profound <1%。判例：Buck v. Bell（優生學強制絕育污點）、Atkins v. Virginia（2002 禁處決智能障礙者）、Hall v. Florida（2014 裁定不可單憑 IQ 分數作為死刑資格的最終依據）。",
+      "definitionEn": "IQ bell curve: Mean = 100, SD = 15 (68% score 85–115; ~2% ≥130; 2.2% <70). Intellectual disability requires IQ ~70, major adaptive deficits, AND onset before age 18. Terman disproved gifted maladjustment myths.",
+      "example": "某人 IQ 69 但生活與工作適應完全正常 → 不符合智能障礙診斷（缺 adaptive functioning deficits）！",
+      "examTip": "死刑判例對照：Atkins v. Virginia (2002) 禁止處決智能障礙者；Hall v. Florida (2014) 進一步裁定「不能只看單一 IQ 分數」做最終死刑裁決！",
+      "pageRef": "pp. 243–248"
+    },
+    {
+      "id": "c07-11",
+      "section": "7.6 The Source of Intelligence",
+      "termEn": "Nature vs. Nurture (Range of Reaction, Poverty & PFC) & Learning Disabilities",
+      "termZh": "智力來源（反應幅度、貧窮與前額葉）與特定學習障礙",
+      "definitionZh": "明尼蘇達雙胞胎研究顯示分開撫養的同卵雙胞胎 IQ 相關性仍高於同養的異卵雙胞胎／手足。反應幅度理論（Range of reaction）認為遺傳潛能是「固定範圍」，但能否充分發揮取決於童年環境刺激。貧窮帶來長期慢性壓力：Kishiyama et al. (2009) 發現貧窮兒童的「前額葉功能（prefrontal functioning）」下降程度堪比外側前額葉皮質受損！歷史爭議：Arthur Jensen (1969) 主張種族遺傳決定論（Level I 死記 vs Level II 概念分析），遭 Robert Williams 痛批種族偏誤；Larry P. v. Riles (1979) 裁定僅以白人兒童建立常模的 IQ 測驗具文化偏誤且違法。特定學習障礙（Learning disabilities）屬「特定神經性損傷（specific neurological impairments）」，絕非全面性智能障礙或發展障礙，且最常發生在「智商平均或高於平均」的兒童身上（30–70% ADHD 患者共病學習障礙）：(1) 閱讀障礙 Dyslexia（最常見，語音—字母對應處理缺陷、字母反寫）；(2) 書寫障礙 Dysgraphia（難以工整書寫、與智商不符，可用口試替代）；(3) 數學障礙 Dyscalculia（難以不數數即辨識小群物體數量、難理解算術符號）。",
+      "definitionEn": "Range of reaction pairs fixed genetic potential with environmental stimulation. Poverty impairs lateral prefrontal functioning (Kishiyama et al., 2009). Learning disabilities (dyslexia, dysgraphia, dyscalculia) are specific neurological impairments typically occurring in children with average-to-above-average IQ.",
+      "example": "IQ 118 的小學生口頭回答極流利卻極難把字工整寫在紙上 → Dysgraphia（書寫障礙，非智能障礙）。",
+      "examTip": "最高頻概念辨析：Learning disability ≠ Intellectual disability！學習障礙是「特定神經性問題」，患者通常 IQ 正常甚至偏高！",
+      "pageRef": "pp. 249–252"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair07-01",
+      "category": "7.1 概念二分法與基模類型",
+      "left": {
+        "termEn": "Natural Concept vs. Artificial Concept",
+        "termZh": "自然概念 vs. 人造概念",
+        "keyPoint": "Natural concept 靠生活直接或「間接（看書、看電影）」經驗累積（如雪、狗、鳥）；Artificial concept 靠嚴格固定條件與公式定義（如正方形＝四等邊＋四直角、面積＝長×寬）。"
+      },
+      "right": {
+        "termEn": "Role Schema vs. Event Schema (Cognitive Script)",
+        "termZh": "角色基模 vs. 事件基模（認知腳本）",
+        "keyPoint": "Role schema 是對某職業／身分的特質假設（消防員＝勇敢）；Event schema 是特定情境的自動化「行為步驟常規」（搭電梯面朝門、聽見手機響伸手去拿）。"
+      },
+      "trapWarning": "沒親眼看過雪、只靠影片認識雪 → 依然是「自然概念（Natural concept）」！"
+    },
+    {
+      "id": "pair07-02",
+      "category": "7.2 語言四大結構單元",
+      "left": {
+        "termEn": "Phoneme vs. Morpheme",
+        "termZh": "音素 vs. 語素",
+        "keyPoint": "Phoneme 是基本「發音」單位（無獨立意義，如 /s/、/sh/）；Morpheme 是最小「帶意義」單位（如字根 cat、複數 -s、過去式 -ed、代名詞 I）。"
+      },
+      "right": {
+        "termEn": "Semantics vs. Syntax",
+        "termZh": "語意 vs. 句法",
+        "keyPoint": "Semantics 是從語素與詞彙「推導意義」的規則；Syntax 是把字詞「排列成合語法句子」的詞序規則（兩者皆屬 Grammar）。"
+      },
+      "trapWarning": "記住 Lexicon（詞彙庫）與 Grammar（規則＝Semantics＋Syntax）為不同層級！"
+    },
+    {
+      "id": "pair07-03",
+      "category": "7.2 語言與思維兩組相反實證",
+      "left": {
+        "termEn": "Boroditsky (2001) — Mandarin Time Study",
+        "termZh": "中文垂直時間隱喻實驗",
+        "keyPoint": "支持「語言習慣影響思維習慣」：慣用上下描述時間的中文使用者，在垂直促發後辨識月份先後明顯快於英文使用者。"
+      },
+      "right": {
+        "termEn": "Berlin & Kay (1969) — Dani Color Study",
+        "termZh": "Dani 族色彩辨識實驗",
+        "keyPoint": "反駁「強版語言決定論」：僅有 2 個顏色詞的 Dani 族辨別色彩的能力與擁有 11 個顏色詞的英語人士完全相同。"
+      },
+      "trapWarning": "考題常張冠李戴把 Dani 實驗說成「證明語言較少色詞會讓人分不出顏色」→ 剛好相反！"
+    },
+    {
+      "id": "pair07-04",
+      "category": "7.3 解題策略與兩大思考僵化",
+      "left": {
+        "termEn": "Algorithm vs. Heuristic",
+        "termZh": "演算法 vs. 捷思法",
+        "keyPoint": "Algorithm＝逐步明確公式，嚴格照做保證得正解；Heuristic＝省時心理捷徑（逆向推演、拆步驟），效率高但可能出錯。"
+      },
+      "right": {
+        "termEn": "Mental Set vs. Functional Fixedness",
+        "termZh": "心向 vs. 功能固著",
+        "keyPoint": "Mental set 泛指「沿用過去有效但現已失效的解題方法」；Functional fixedness 是其子類，專指「看不出物體除原設計外的其他用途」（如圖釘盒當燭台）。"
+      },
+      "trapWarning": "一直用舊方法開已上鎖的門＝Mental set；想不到拿圖釘盒釘在牆上當蠟燭底座＝Functional fixedness！"
+    },
+    {
+      "id": "pair07-05",
+      "category": "7.3 決策偏誤最易混三巨頭",
+      "left": {
+        "termEn": "Representative Bias vs. Availability Heuristic",
+        "termZh": "代表性偏誤 vs. 可得性捷思",
+        "keyPoint": "Representative＝拿對象跟「刻板印象／典型原型」比對相似度（例：護士因男性較常心臟病的刻板印象漏診女性）；Availability＝拿「最近／腦中最鮮明易提取的案例」來估計機率（例：剛看空難新聞就不敢搭飛機）。"
+      },
+      "right": {
+        "termEn": "Anchoring Bias vs. Confirmation Bias vs. Hindsight Bias",
+        "termZh": "定錨 vs. 確認 vs. 後見之明偏誤",
+        "keyPoint": "Anchoring＝死抓單一初始資訊點（如預算 $1,600）；Confirmation＝只找支持原有觀點的證據；Hindsight＝事後覺得「結果本來就可預測」。"
+      },
+      "trapWarning": "區辨金律：套用刻板原型＝Representative；受最近鮮明記憶左右＝Availability；死守單一數字／條件＝Anchoring！"
+    },
+    {
+      "id": "pair07-06",
+      "category": "7.4 Cattell 雙智力 vs. Sternberg 三元智力",
+      "left": {
+        "termEn": "Crystallized vs. Fluid Intelligence (Cattell)",
+        "termZh": "晶體智力 vs. 流動智力",
+        "keyPoint": "Crystallized＝已累積的知識與提取（考課本記憶、具體問題）；Fluid＝洞察複雜關係與臨場解新問題（遇施工改道找路）。"
+      },
+      "right": {
+        "termEn": "Analytical vs. Creative vs. Practical (Sternberg)",
+        "termZh": "分析 vs. 創造 vs. 實用智力",
+        "keyPoint": "Analytical＝學業分析、比較評估、計算；Creative＝發明新穎解法（沒咖啡壺也能煮咖啡）；Practical＝日常生活「街頭智慧（street smarts）」，獨立於傳統 IQ。"
+      },
+      "trapWarning": "別把 Sternberg 的 Practical intelligence（日常實務經驗）與 Cattell 的 Fluid intelligence（抽象推理）搞混！"
+    },
+    {
+      "id": "pair07-07",
+      "category": "7.4 Gardner 多元智力 vs. CHC 階層理論",
+      "left": {
+        "termEn": "Gardner's Multiple Intelligences (8 types)",
+        "termZh": "Gardner 多元智力（8 種）",
+        "keyPoint": "含語文、邏輯數學、音樂、肢體動覺、空間、人際、內省、自然觀察（不含 Creative！）。教育界愛用但遭認知心理學界批「缺乏實證證據」。"
+      },
+      "right": {
+        "termEn": "Cattell-Horn-Carroll (CHC) Theory",
+        "termZh": "CHC 三層階層論",
+        "keyPoint": "當今「最全面」智力理論：一般（頂）→ 廣泛（中）→ 狹窄（底）。只有「最底層狹窄能力」可直接測量，但與上層整合。"
+      },
+      "trapWarning": "考題愛把「Creative intelligence」塞進 Gardner 八大智力，或宣稱 CHC 頂層的一般智力可直接測量——兩者皆錯！"
+    },
+    {
+      "id": "pair07-08",
+      "category": "7.4 創造力雙思維",
+      "left": {
+        "termEn": "Divergent Thinking",
+        "termZh": "擴散性思維",
+        "keyPoint": "跳脫框架（outside the box），針對同一問題激盪出「多個獨特新穎的解法」，為創造力核心。"
+      },
+      "right": {
+        "termEn": "Convergent Thinking",
+        "termZh": "聚斂性思維",
+        "keyPoint": "聚焦找出「單一既定正確答案」的能力（典型如標準化單選題）。"
+      },
+      "trapWarning": "兩詞長相近似（Di-＝往外擴散多種；Con-＝往內收斂成單一解），考試時千萬別看反！"
+    },
+    {
+      "id": "pair07-09",
+      "category": "7.5 測驗雙詞：標準化 vs. 常模化",
+      "left": {
+        "termEn": "Standardization",
+        "termZh": "標準化",
+        "keyPoint": "確保所有受試者的「施測流程、計分方式與分數解讀」完全一致。"
+      },
+      "right": {
+        "termEn": "Norming",
+        "termZh": "常模化",
+        "keyPoint": "對大規模「代表性樣本」施測以建立各年齡層參照基準（Norms 代表該群體「實際表現」，而非「應該知道什麼」）。"
+      },
+      "trapWarning": "Standardization 管「流程一致」；Norming 管「大樣本對照常模」——兩者合起來確保新測驗具信度（reliability）！"
+    },
+    {
+      "id": "pair07-10",
+      "category": "7.5 智力測驗三大推手",
+      "left": {
+        "termEn": "Alfred Binet vs. Louis Terman",
+        "termZh": "比奈 vs. 特曼",
+        "keyPoint": "Binet（法國，語文題為主）首創可靠智力篩檢；Terman（史丹佛）加以標準化與常模化為 Stanford-Binet，並做 1,500 名資優兒縱貫追蹤。"
+      },
+      "right": {
+        "termEn": "David Wechsler (WAIS / WISC / WPPSI)",
+        "termZh": "魏氏智力量表（當今最常用）",
+        "keyPoint": "整合「語文與非語文」多元分測驗（WISC-V 含 14 分測驗→5 項指數＋總智商），是目前全球使用最廣泛的 IQ 測驗。"
+      },
+      "trapWarning": "問「今日最廣泛使用的 IQ 測驗開發者」選 David Wechsler，不要誤選 Binet 或 Galton！"
+    },
+    {
+      "id": "pair07-11",
+      "category": "7.5–7.6 智能障礙 vs. 特定學習障礙（頭號大陷阱！）",
+      "left": {
+        "termEn": "Intellectual Disability (ID)",
+        "termZh": "智能障礙（全面性）",
+        "keyPoint": "須同時符合：IQ ≈ ≤70（−2 SD）＋ 嚴重適應功能缺損 ＋ 18 歲前發病（輕度佔 85%）。"
+      },
+      "right": {
+        "termEn": "Learning Disability (Dyslexia / Dysgraphia / Dyscalculia)",
+        "termZh": "特定學習障礙（神經性）",
+        "keyPoint": "屬「特定領域神經損傷」，非全面智能低下！最常發生於「IQ 平均或高於平均」的兒童，且與 ADHD 高度共病（30–70%）。"
+      },
+      "trapWarning": "考題若說「有閱讀障礙（Dyslexia）代表這名孩子智商低於 70」→ 大錯特錯！"
+    },
+    {
+      "id": "pair07-12",
+      "category": "7.6 三大特定學習障礙速分",
+      "left": {
+        "termEn": "Dyslexia vs. Dysgraphia",
+        "termZh": "閱讀障礙 vs. 書寫障礙",
+        "keyPoint": "Dyslexia（最常見）＝大腦語音處理缺陷導致無法對應字母與聲音（閱讀、拼字困難、字母反寫）；Dysgraphia＝難以工整手寫把想法寫到紙上（伴空間困難，可給口試替代）。"
+      },
+      "right": {
+        "termEn": "Dyscalculia",
+        "termZh": "數學障礙",
+        "keyPoint": "算術理解與學習困難：常最早顯露於「無法不逐一數數就看出小群物體有幾個」，難以記住數學事實或區分阿拉伯數字 '3' 與英文 'three'。"
+      },
+      "trapWarning": "字根速記：lex（文字閱讀）＝Dyslexia；graph（書寫描繪）＝Dysgraphia；calcul（計算）＝Dyscalculia！"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study07-01",
+      "researcher": "Fromkin et al. (1974) & Curtiss (1981)",
+      "year": "1974 / 1981",
+      "nameEn": "The Case of Genie (Critical Period for Language)",
+      "nameZh": "Genie 個案與語言關鍵期",
+      "section": "7.2",
+      "paradigm": "追蹤 13 歲前長期遭隔離虐待、完全缺乏語言互動的女孩 Genie 獲救後的語言學習進展。",
+      "keyFindings": "Genie 雖在短時間內學會了大量詞彙（vocabulary），卻終生無法精通語法（grammar），為語言習得關鍵期假說提供重要證據。",
+      "examAngle": "切勿誤選「Genie 完全學不會任何單字」——關鍵在「有詞彙、缺語法」！ ",
+      "pageRef": "pp. 230–233"
+    },
+    {
+      "id": "study07-02",
+      "researcher": "Janet Werker & Richard Tees (1984, 1988)",
+      "year": "1984 / 1988",
+      "nameEn": "Infant Universal Phoneme Discrimination Narrowing",
+      "nameZh": "嬰兒全語言音素辨識縮窄研究",
+      "section": "7.2",
+      "paradigm": "測試不同月齡嬰兒分辨母語與非母語音素差異的能力。",
+      "keyFindings": "年幼嬰兒最初能辨別全世界所有語言的音素，但大約到 1 歲時，便只保留分辨周遭環境所使用語言音素的能力。",
+      "examAngle": "搭配 Chomsky 天生語音基礎與環境塑形一起考。",
+      "pageRef": "pp. 230–233"
+    },
+    {
+      "id": "study07-03",
+      "researcher": "Lera Boroditsky (2001) vs. Berlin & Kay (1969)",
+      "year": "1969 / 2001",
+      "nameEn": "Mandarin Vertical Time Priming vs. Dani Color Perception",
+      "nameZh": "中文垂直時間實驗 vs. Dani 族色彩實驗",
+      "section": "7.2",
+      "paradigm": "Boroditsky 比較中英文使用者在垂直促發下的時間判斷速度；Berlin & Kay 比較僅有 2 個色詞的 Dani 族與英語人士辨色力。",
+      "keyFindings": "中文者在垂直促發下較快（語言習慣影響思維習慣）；Dani 族辨色力與英語者相同（反駁強版 Sapir-Whorf 決定論）；Regier & Kay (2009) 顯示語言對色彩知覺影響集中於左腦。",
+      "examAngle": "一正一反的語言相對論實證對照，極易出成 Part II！",
+      "pageRef": "pp. 230–233"
+    },
+    {
+      "id": "study07-04",
+      "researcher": "Karl Duncker (1945) & German & Barrett (2005)",
+      "year": "1945 / 2005",
+      "nameEn": "The Candle Problem & Shuar Cross-Cultural Functional Fixedness",
+      "nameZh": "蠟燭問題與厄瓜多 Shuar 族功能固著實驗",
+      "section": "7.3",
+      "paradigm": "Duncker 要求受試者用蠟燭、火柴與圖釘盒將蠟燭固定牆面不滴蠟；German & Barrett 讓非工業化 Shuar 族用湯匙當跨河橋梁。",
+      "keyFindings": "人們難把圖釘盒看成燭台；Shuar 族在湯匙以日常用法呈現時解題同樣變慢，證明功能固著存在於「工業化與非工業化文化」。",
+      "examAngle": "高頻陷阱：功能固著不是現代科技工具的副產品，而是跨文化普遍現象！",
+      "pageRef": "pp. 234–239"
+    },
+    {
+      "id": "study07-05",
+      "researcher": "Lewis Terman (1921 / 1947)",
+      "year": "1921–1947",
+      "nameEn": "Longitudinal Study of Gifted Children ('Termites')",
+      "nameZh": "Terman 資優兒童縱貫追蹤研究",
+      "section": "7.5",
+      "paradigm": "自 1921 年起長期追蹤超過 1,500 名 IQ 超過 135 的兒童至成年。",
+      "keyFindings": "這些高智商兒童長大後普遍學歷高、事業成功、心理適應良好，且體格與外貌高於平均，徹底推翻「高智商者適應不良或體弱（weaklings）」的刻板印象。",
+      "examAngle": "常在 Part II 中把 Terman 的結論反轉成「證實高智商者多半社交適應不良」！ ",
+      "pageRef": "pp. 243–248"
+    },
+    {
+      "id": "study07-06",
+      "researcher": "James Flynn (2012)",
+      "year": "2012",
+      "nameEn": "The Flynn Effect",
+      "nameZh": "佛林效應（世代 IQ 上升現象）",
+      "section": "7.5",
+      "paradigm": "分析歷次智力測驗（如 Wechsler 量表）定期重新常模化校準之跨世代分數變化。",
+      "keyFindings": "每一代人的平均 IQ 分數都顯著高於上一代；但 Flynn 本人提醒，IQ 分數升高並不必然意味年輕世代本質上更聰明（反映環境、教育與抽象測驗熟悉度變化）。",
+      "examAngle": "Part II 必防絕對化選項：「Flynn 效應證明人類基因在 50 年內大幅演化得更聰明」→ 錯！",
+      "pageRef": "pp. 243–248"
+    },
+    {
+      "id": "study07-07",
+      "researcher": "U.S. Supreme Court (1927 / 2002 / 2014)",
+      "year": "1927 / 2002 / 2014",
+      "nameEn": "Buck v. Bell, Atkins v. Virginia & Hall v. Florida",
+      "nameZh": "智力測驗相關三大美國最高法院判例",
+      "section": "7.5",
+      "paradigm": "檢視 IQ 測驗在優生學絕育與死刑量刑上的法律與倫理爭議。",
+      "keyFindings": "Buck v. Bell (1927) 合法化強制絕育約 65,000 人；Atkins v. Virginia (2002) 禁止處決智能障礙者；Hall v. Florida (2014) 裁定不可單以 IQ 分數作為死刑資格的最終判定。",
+      "examAngle": "區分 Atkins（禁處決 ID）與 Hall（不可單憑 IQ 分數定生死）的精細差別。",
+      "pageRef": "pp. 243–248"
+    },
+    {
+      "id": "study07-08",
+      "researcher": "Mark Kishiyama et al. (2009)",
+      "year": "2009",
+      "nameEn": "Poverty and Prefrontal Cortex Functioning in Children",
+      "nameZh": "貧窮與兒童前額葉皮質功能研究",
+      "section": "7.6",
+      "paradigm": "評估生活在貧窮環境中、承受長期基本生存壓力的兒童之腦功能表現。",
+      "keyFindings": "貧窮兒童表現出的前額葉腦功能下降，竟可與「外側前額葉皮質（lateral prefrontal cortex）受損」的兒童相提並論，解釋了社經地位對 IQ 分數的衝擊。",
+      "examAngle": "連結腦區（外側前額葉）與環境壓力對 IQ 的實證影響。",
+      "pageRef": "pp. 249–252"
+    },
+    {
+      "id": "study07-09",
+      "researcher": "Larry P. v. Riles (1979) & Robert Williams (1970)",
+      "year": "1970 / 1979",
+      "nameEn": "Cultural Bias in Standardized IQ Testing",
+      "nameZh": "標準化 IQ 測驗文化偏誤訴訟案（Larry P. v. Riles）",
+      "section": "7.6",
+      "paradigm": "針對加州以白人兒童常模建立的 IQ 測驗將過多非裔學生安置進特教班提起訴訟；並回應 Arthur Jensen (1969) 之種族遺傳主張。",
+      "keyFindings": "法院認定該測驗具種族與文化偏誤且未經驗證，違反多項聯邦民權與教育法案，揭示僅以單一族群建立常模的嚴重局限。",
+      "examAngle": "呼應「代表性樣本（representative sample）」在常模化中的重要性。",
+      "pageRef": "pp. 249–252"
+    },
+    {
+      "id": "study07-10",
+      "researcher": "Riccio, Gonzales, & Hynd (1994) & Berninger (2008)",
+      "year": "1994 / 2008",
+      "nameEn": "ADHD Comorbidity & Neurological Basis of Dyslexia",
+      "nameZh": "學習障礙與 ADHD 共病及閱讀障礙神經機制",
+      "section": "7.6",
+      "paradigm": "研究特定學習障礙兒童的智商分佈、ADHD 共病率與閱讀障礙的語音處理機制。",
+      "keyFindings": "30–70% ADHD 確診者同時患有學習障礙；Dyslexia（最常見）源於語音處理神經機制失調導致音—字對應困難，而非視力或整體智商低下。",
+      "examAngle": "切記 Dyslexia 的根源是「語音處理／音字對應（sound-letter correspondence）」神經問題，且患者 IQ 通常正常或偏高！",
+      "pageRef": "pp. 249–252"
+    }
+  ],
+  "pdfPages": "pp. 225–258",
+  "theoryEvidence": [
+    {
+      "id": "te07-01",
+      "section": "§7.2",
+      "theoryEn": "Linguistic Determinism (Sapir-Whorf) vs. Linguistic Influence",
+      "theoryZh": "語言決定論 vs. 弱版語言影響論",
+      "claim": "Sapir 與 Whorf 早期主張語言嚴格決定人類思維；現代認知科學改採弱版觀點，認為語言習慣能「引導」注意與思維習慣。",
+      "supportingEvidence": "Boroditsky (2001) 證實慣用垂直時間隱喻的中文者在垂直促發下判斷月份更快；Regier & Kay (2009) 發現語言影響左腦色彩區辨。",
+      "limitsChallenges": "Berlin & Kay (1969) 證明僅有 2 個顏色詞的 Dani 族辨色力與英語者相同，直接否決強版「沒詞彙就無法感知或思考」的絕對決定論。"
+    },
+    {
+      "id": "te07-02",
+      "section": "§7.3",
+      "theoryEn": "Heuristics & Biases vs. Algorithmic Rationality (Tversky & Kahneman)",
+      "theoryZh": "捷思與偏誤理論 vs. 演算法理性",
+      "claim": "人類在時間與資訊受限時大量依賴省力的心理捷徑（代表性、可得性、定錨），因而系統性偏離機率理性。",
+      "supportingEvidence": "數十年認知與行為經濟學實驗證實五大決策偏誤普遍存在於醫療診斷、法庭量刑與金融判斷。",
+      "limitsChallenges": "生態理性學者（如 Gigerenzer）反指在真實不確定環境中，簡單捷思法往往比複雜演算法更快且更準確，不能一概視為認知缺陷。"
+    },
+    {
+      "id": "te07-03",
+      "section": "§7.4",
+      "theoryEn": "Spearman's g & CHC Hierarchy vs. Gardner's Multiple Intelligences",
+      "theoryZh": "階層智力理論（g / CHC）vs. Gardner 多元智力論",
+      "claim": "CHC 理論以階層結構整合一般、廣泛與狹窄能力；Gardner 則主張彼此獨立的 8 種智力。",
+      "supportingEvidence": "因素分析跨文化一貫發現各類認知測驗呈正相關（支持 g 與 CHC，其中最底層狹窄能力可直接測量）。",
+      "limitsChallenges": "Gardner 多元智力論雖在教育界大受歡迎，但遭認知心理學界批評缺乏實證支持且混淆「智力」與「天賦／人格」；Goleman 情感智力亦因構念定義分歧而受質疑。"
+    },
+    {
+      "id": "te07-04",
+      "section": "§7.5–7.6",
+      "theoryEn": "IQ Heritability, Flynn Effect & Cultural Fairness",
+      "theoryZh": "智力遺傳度、Flynn 效應與測驗文化公平性",
+      "claim": "智力受遺傳與環境交互作用（反應幅度）；世代 IQ 持續上升（Flynn 效應），且標準化測驗必須避免單一文化常模偏誤。",
+      "supportingEvidence": "明尼蘇達雙胞胎研究證實遺傳貢獻；Kishiyama et al. (2009) 揭露貧窮壓力損及前額葉功能；Larry P. v. Riles (1979) 揭示白人常模的文化歧視風險。",
+      "limitsChallenges": "單一 IQ 數字無法概括創造力與實用街頭智慧；Flynn 本人亦提醒世代分數上升不等於基因演化變聰明；Hall v. Florida (2014) 裁定不可單憑 IQ 分數定死刑。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr07-01",
+      "section": "§7.3",
+      "authors": "Amos Tversky & Daniel Kahneman",
+      "year": "1974",
+      "title": "Judgment under uncertainty: Heuristics and biases",
+      "venue": "Science, 185(4157), 1124–1131",
+      "takeawayZh": "奠定現代決策心理學與諾貝爾經濟學獎基石的里程碑論文，系統提出代表性、可得性與定錨三大捷思偏誤。",
+      "url": "https://scholar.google.com/scholar?q=Tversky+Kahneman+1974+Judgment+under+uncertainty+Heuristics+and+biases+Science"
+    },
+    {
+      "id": "fr07-02",
+      "section": "§7.2",
+      "authors": "Lera Boroditsky",
+      "year": "2001",
+      "title": "Does language shape thought?: Mandarin and English speakers' conceptions of time",
+      "venue": "Cognitive Psychology, 43(1), 1–22",
+      "takeawayZh": "透過中英文時間隱喻實驗，為「語言習慣影響思維習慣」提供現代認知心理學經典證據。",
+      "url": "https://scholar.google.com/scholar?q=Boroditsky+2001+Does+language+shape+thought+Mandarin+and+English+time"
+    },
+    {
+      "id": "fr07-03",
+      "section": "§7.5",
+      "authors": "James R. Flynn",
+      "year": "2007",
+      "title": "What Is Intelligence?: Beyond the Flynn Effect",
+      "venue": "Cambridge University Press",
+      "takeawayZh": "Flynn 親自解析為何全球 IQ 測驗分數跨世代大幅上升，並區分抽象科學思維訓練與天生智力。",
+      "url": "https://scholar.google.com/scholar?q=James+Flynn+2007+What+Is+Intelligence+Beyond+the+Flynn+Effect"
+    }
+  ]
+}

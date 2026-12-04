@@ -1,0 +1,541 @@
+{
+  "chapterId": "ch14",
+  "number": 14,
+  "titleEn": "Stress, Lifestyle, and Health",
+  "titleZh": "壓力、生活方式與健康",
+  "overview": "本章涵蓋健康心理學與正向心理學兩大主軸：從壓力三種定義（刺激導向、反應導向、Lazarus 歷程評價觀）、良性壓力（Eustress）vs 劣性壓力（Distress）、Cannon 戰逃反應與 Selye 一般適應症候群（GAS 三階段）、HPA 軸與皮質醇正反效應，到壓力源（Holmes & Rahe SRRS 與日常煩憂比較、工作張力與職業倦怠三維度）、心理神經免疫學（Ader & Cohen 制約免疫抑制、感冒病毒實驗與端粒老化）、心血管疾病（Type A 敵意毒藥、負向情感與憂鬱）、氣喘與緊張型頭痛、壓力調節（問題／情緒導向因應、掌控感與 Seligman 習得無助、社會支持延壽 50%、運動／Benson 放鬆反應／Schwartz 生物回饋），最後剖析幸福感實證迷思（$75,000 門檻、育兒與外貌迷思、情感預測與不完全適應）、正向情緒 vs 樂觀與心流（Flow）。",
+  "examWeightHint": "超高頻考點：(1) Primary appraisal（威脅 vs 挑戰）vs Secondary appraisal（評估因應選項與有效性）；(2) GAS 三階段（Alarm → Resistance → Exhaustion）與 HPA 軸精準順序（下視丘 CRF → 腦垂腺 ACTH → 腎上腺 Cortisol，短期暫升免疫、長期抑制淋巴球）；(3) 日常煩憂（Daily hassles）比 SRRS 生活改變單位（LCU）更能預測身心健康！且 SRRS 最大批評是忽略認知評價；(4) 職業倦怠三維度＝Exhaustion、Depersonalization、Diminished personal accomplishment（不含 Hostility！）；(5) Type A 最致命成分為「憤怒／敵意（Anger/Hostility）」（整體 Type A 後續未獲複製）；氣喘發病率 2000–2010 大增 157%；(6) 不可控壓力（喪親、末期癌症）較適合 Emotion-focused coping；(7) 幸福感反直覺實證：年收入達 $75,000 後不再提升、無子女者平均比有子女者快樂、外貌與智力無顯著正相關、婚姻易適應但「失業／喪偶／重殘」難完全適應、Positive affect（感受狀態）≠ Optimism（正向預期）！",
+  "coreConcepts": [
+    {
+      "id": "c14-01",
+      "section": "14.1 What Is Stress?",
+      "termEn": "Three Definitions of Stress, Primary vs. Secondary Appraisal & Eustress vs. Distress",
+      "termZh": "壓力三定義、初級與次級認知評價，以及良性 vs. 劣性壓力",
+      "definitionZh": "壓力定義演變三取向：(1) 刺激導向（Stimulus-based）：視壓力為外在事件，缺點是忽略個體解讀差異；(2) 反應導向（Response-based，如 Hans Selye）：視壓力為身體對任何要求的生理反應，缺點是好消息（突獲加薪）也會引發心跳加速；(3) 歷程觀（Process-based, Lazarus & Folkman, 1984）：視壓力為個體覺察並回應被評價為超出負荷或具威脅事件之歷程。兩階段評價：**初級評價（Primary appraisal）**判斷事件潛在傷害（視為威脅 Threat 或成長機會 Challenge）；**次級評價（Secondary appraisal）**判斷自己擁有多少「因應選項及這些選項是否有效」（如發現乳房腫塊的 Robin 覺束手無策 vs Madhuri 覺醫療選項多，後者壓力遠低）。Selye (1974) 區分「良性壓力（Eustress）」：低至中度、激發表現與健康（Hupbach & Fieman 2012 證實輕度壓力同時提升立即與延遲記憶）；超過最適頂點則淪為「劣性壓力（Distress）」，導致倦怠、表現下滑與健康受損。健康心理學（1970s 興起）統計（Cohen & Janicki-Deverts, 2012）發現：女性壓力高於男性、失業與低學歷／低收入者高、退休者最低；但 **2006–2009 壓力增幅最大族群**卻是「男性、45–64 歲西語裔、大學畢業者與全職工作者」（2008 金融海嘯影響）。",
+      "definitionEn": "Beyond stimulus-based and response-based views, Lazarus & Folkman define stress as a process involving primary appraisal (threat vs challenge) and secondary appraisal (coping options and effectiveness). Selye distinguished motivating eustress from debilitating distress. From 2006–2009, the largest stress spikes occurred in men, Hispanic adults aged 45–64, college graduates, and full-time workers.",
+      "example": "兩人同在考前覺得這科很難（相同 Primary appraisal：威脅），但甲認為「還有時間組讀書會與找助教」（高 Secondary appraisal），壓力遠低於覺得無計可施的乙。",
+      "examTip": "必辨兩組高頻陷阱：(1) 判斷「威脅或挑戰」＝Primary appraisal；判斷「有無有效因應辦法」＝Secondary appraisal；(2) 2006–2009 壓力「增幅最大」的是大學畢業、全職、45–64 歲族群（別與總體壓力最高的失業／低學歷搞混！）。",
+      "pageRef": "pp. 496–505"
+    },
+    {
+      "id": "c14-02",
+      "section": "14.1 What Is Stress?",
+      "termEn": "Cannon's Fight-or-Flight, Selye's General Adaptation Syndrome (GAS) & The HPA Axis",
+      "termZh": "Cannon 戰逃反應、Selye 一般適應症候群（GAS）與 HPA 軸生理機制",
+      "definitionZh": "哈佛生理學家 Walter Cannon (1932) 提出「戰逃反應（Fight-or-flight response）」：遇威脅時交感神經系統與內分泌系統迅速啟動（腎上腺釋放腎上腺素與正腎上腺素，瞳孔放大、心跳呼吸加快、出汗），屬維持恆定性（Homeostasis）的適應機制。內分泌學家 Hans Selye (1936/1976) 發現大鼠不論遭受嚴寒、手術、電擊或過度運動，皆呈現相同的「非特定（nonspecific）」生理反應（腎上腺肥大、胸腺淋巴結萎縮、胃潰瘍），命名為「一般適應症候群（GAS）」三階段：(1) **警覺反應期（Alarm reaction）**：類似戰逃反應之即時警戒（如半夜發現家裡失火）；(2) **抵抗期（Stage of resistance）**：初步震驚消退，身體暫時適應但仍維持較低強度警戒（如孩子失蹤 72 小時）；(3) **衰竭期（Stage of exhaustion）**：長期壓力耗盡適應資源，極易引發嚴重疾病、永久損傷甚至死亡（如孩子失蹤三個月）。GAS 遭批評屬反應導向而忽略心理評價。壓力雙生理系統：交感神經系統反應迅速；**HPA 軸（下視丘—腦垂腺—腎上腺軸）**屬內分泌運作較慢：**下視丘釋放 CRF → 刺激腦垂腺釋放 ACTH → 激活腎上腺分泌皮質醇（Cortisol）**。短期爆發的皮質醇有益（提供能量、「暫時提升免疫功能」、降低痛覺敏感度）；但長期過高則大幅削弱免疫系統並連結憂鬱症！",
+      "definitionEn": "Cannon described the adaptive sympathetic fight-or-flight response. Selye's nonspecific GAS has three stages: alarm reaction, resistance, and exhaustion (when illness vulnerability peaks). Alongside the fast sympathetic system, the slower HPA axis flows Hypothalamus (CRF) → Pituitary (ACTH) → Adrenal glands (cortisol); brief bursts help (temporarily boosting immunity and reducing pain sensitivity), whereas chronic cortisol suppresses immunity.",
+      "example": "哪一個腺體直接分泌皮質醇（Cortisol）？答案是「腎上腺（Adrenal glands）」（受腦垂腺 ACTH 刺激，而非由下視丘或腦垂腺直接分泌！）。",
+      "examTip": "兩大必考細節：(1) GAS 是「非特定（nonspecific）」生理反應，且「衰竭期（Exhaustion）」最易生病；(2) 短暫爆發的 Cortisol 其實會「暫時改善」免疫與降低痛覺，唯有「長期慢性」過高才會抑制免疫！",
+      "pageRef": "pp. 496–505"
+    },
+    {
+      "id": "c14-03",
+      "section": "14.2 Stressors",
+      "termEn": "Chronic vs. Acute Stressors, Holmes & Rahe SRRS (LCUs) & Daily Hassles",
+      "termZh": "慢性／急性壓力源、Holmes & Rahe 社會再適應評定量表（SRRS）與日常煩憂",
+      "definitionZh": "壓力源分為慢性（Chronic，如長期照護失智父母、長期失業）與急性（Acute，如冰地跌倒摔斷腿，短暫事件但餘波可延續）。男性、非白人與低社經族群回報遭遇「較多」創傷事件（Hatch & Dohrenwend, 2007）。精神科醫師 Holmes & Rahe (1967) 編製「社會再適應評定量表（SRRS）」，含 43 項需調整常規的生活事件（11–100 生活改變單位 LCUs；涵蓋結婚 50、度假 13 等正向良性壓力事件；最高為「配偶死亡 100」、離婚 73、近親過世 63、個人傷病 53、解雇 47，最低為輕微違法 11），跨文化排序高度一致且高 LCU 與身心疾病正相關（屬相關研究無法推論因果！）。SRRS 三大批評：(1) 項目含糊（如久未聯絡的童年好友過世）；(2) 誤假設正面與負面事件同樣具壓力（實證顯示負面事件更強預測憂鬱等心理惡果）；(3) **最嚴重批評：未考量受訪者對事件的個人認知評價（appraisals）**！Kanner & Lazarus 等人（DeLongis et al., 1982 舊金山研究）更發現：**日常煩憂（Daily hassles，如塞車、掉鑰匙、同事衝突、青少年社群網路煩憂致失眠）的頻率，比 SRRS 生活改變單位「更能預測」生理與心理健康**！",
+      "definitionEn": "Stressors can be chronic or acute. Holmes & Rahe's SRRS (43 items, 11–100 LCUs; death of spouse = 100; includes positive events) correlates with illness but is criticized—most seriously for ignoring personal cognitive appraisals. Daily hassles (traffic, interpersonal conflicts, cyber hassles) actually predict BOTH physical and psychological health better than LCUs.",
+      "example": "塞車、結帳刷卡失敗、折返拿卡又遇車禍塞車 → 屬於「日常煩憂（Daily hassles）」，非慢性或重大創傷事件。",
+      "examTip": "最高頻兩題：(1) SRRS 最大缺點＝「忽略個人認知評價（appraisals）」（切勿誤選「沒有包含正向事件」——它有包含結婚與度假！）；(2) Daily hassles 預測身心健康的能力「勝過」重大生活改變（LCUs）！",
+      "pageRef": "pp. 506–511"
+    },
+    {
+      "id": "c14-04",
+      "section": "14.2 Stressors",
+      "termEn": "Job Strain (Karasek), Job Burnout (3 Dimensions) & Toxic Close Relationships",
+      "termZh": "工作張力、職業倦怠三大維度與負面親密關係",
+      "definitionZh": "工作張力（Job strain, Karasek & Theorell, 1990）指「過高工作需求與負荷 ＋ 極低決策自主權或控制力（little job control）」之結合（常見於工廠工人、收銀員、郵務員、計程車司機、速食廚師等低地位工作）；與高血壓、心臟病發作與復發、體重劇變及重度憂鬱相關（逾萬名英國公務員追蹤顯示，50 歲以下高工作張力者日後罹患心臟病機率高出 **68%**, Chandola et al., 2008）。工作張力是「職業倦怠（Job burnout, Maslach & Jackson, 1981）」的最大風險因子，高發於助人服務業（社工、教師、治療師、警察）及 55–64 歲、未婚、體力勞動者，且常源於高付出低回報（半數重度倦怠芬蘭員工共病憂鬱症）。**職業倦怠三大維度必背**：(1) **情緒耗竭（Exhaustion）**：心理資源榨乾；(2) **去個人化／冷漠疏離（Depersonalization）**：對服務對象產生冷酷、犬儒、漠不關心的疏離態度；(3) **個人成就感低落（Diminished personal accomplishment）**：負面評價自身工作價值與影響力。此外，親密關係中的高度負面互動（爭執、缺乏支持與互惠）同樣致命——逾 9,000 名英國公務員追蹤 13–15 年顯示，最親密關係負面互動最高組罹患嚴重心臟病機率高出 **34%**（De Vogli et al., 2007）。",
+      "definitionEn": "Job strain combines excessive workload with low job control (68% higher heart disease in British civil servants <50). Job burnout comprises three dimensions: exhaustion, depersonalization (cynical detachment toward clients), and diminished personal accomplishment. High negative interactions in one's closest relationship raise serious heart-problem risk by 34%.",
+      "example": "照服員 Tyre 工時長、無自主權、無休假決策權，逐漸對長輩態度冷酷敵意並覺得自己幫不了任何人 → Job strain 引發 Job burnout（全三維度！）。",
+      "examTip": "必考排除題：職業倦怠三維度是 Exhaustion、Depersonalization、Diminished personal accomplishment——「Hostility（敵意）」**不是**職業倦怠三維度之一（Hostility 是 Type A 的核心！）",
+      "pageRef": "pp. 506–511"
+    },
+    {
+      "id": "c14-05",
+      "section": "14.3 Stress and Illness",
+      "termEn": "Psychophysiological Disorders, Immune Errors, Psychoneuroimmunology (PNI) & Telomeres",
+      "termZh": "身心生理障礙、免疫失誤、心理神經免疫學（PNI）與端粒加速老化",
+      "definitionZh": "身心生理障礙（Psychophysiological disorders）是由壓力與情緒引發或惡化的「真實生理疾病」（Table 14.3：心血管〔高血壓、冠心病〕、腸胃〔大腸激躁症 IBS〕、呼吸〔氣喘、過敏〕、肌肉骨骼〔下背痛、緊張型頭痛〕、皮膚〔痤瘡、濕疹、乾癬〕）；神經質與憂鬱／憤怒／焦慮屬「易病性格特徵」。免疫系統兩類失誤：(1) 自體免疫疾病（Autoimmune disease：誤攻自身健康細胞，如類風濕性關節炎、紅斑性狼瘡 Lupus、橋本氏甲狀腺炎）；(2) 免疫抑制（Immunosuppression：免疫效能下降，如 HIV/AIDS 或慢性壓力）。「心理神經免疫學（Psychoneuroimmunology, 1981）」研究心理因素如何影響免疫：Ader & Cohen (1975) 證實免疫抑制可被「古典制約」（調味水 CS ＋ 免疫抑制劑 US → 單喝調味水即引發免疫抑制 CR！）；交感神經直接支配胸腺、骨髓、脾臟與淋巴結；HPA 皮質醇抑制白血球中的「淋巴球（Lymphocytes）」。三大實證：(1) Cohen et al. (1998) 276 名受試者滴入感冒病毒，長期工作／人際壓力逾 1 個月者感冒機率暴增；(2) 照護阿茲海默配偶者對流感疫苗抗體反應較差（Kiecolt-Glaser 1996）；(3) 高壓力者前臂水泡傷口癒合較慢（Glaser 1999）。**端粒老化（Telomeres）**：端粒保護染色體末端，縮短會阻礙細胞分裂加速老化；Epel et al. (2004) 發現照護慢性病童母親的照護年數（`r = -.40`）與主觀壓力（`r = -.31`）均與端粒長度負相關，壓力最高組端粒老化程度相當於年長 **9–17 歲**（童年暴力與產前母體壓力亦加速端粒磨損！）。",
+      "definitionEn": "Psychophysiological disorders are real physical illnesses worsened by stress. Immune errors include autoimmune diseases and immunosuppression. PNI demonstrates brain-immune links: Ader & Cohen (1975) classically conditioned immunosuppression; chronic stress suppresses lymphocytes, raises viral cold susceptibility (Cohen 1998), blunts flu vaccine response, slows wound healing, and erodes chromosomal telomeres (Epel 2004: equivalent to 9–17 years of extra aging).",
+      "example": "「壓力不是直接殺死騎士的劍，而是擊碎騎士盾牌（免疫系統）的劍。」——慢性壓力經皮質醇抑制淋巴球，使感冒病毒更易趁虛而入。",
+      "examTip": "三個必考精準名詞：(1) 攻擊外來病原體、受皮質醇抑制的白血球＝Lymphocytes；(2) 保護染色體末端、隨壓力縮短＝Telomeres（`r = -.40` 負相關！）；(3) 誤攻自身細胞＝Autoimmune disease（如 Lupus），免疫低下＝Immunosuppression！",
+      "pageRef": "pp. 512–523"
+    },
+    {
+      "id": "c14-06",
+      "section": "14.3 Stress and Illness",
+      "termEn": "Cardiovascular Disorders: Hypertension, Type A (Hostility Core), Negative Affectivity & Depression",
+      "termZh": "心血管疾病：高血壓、Type A 敵意核心、負向情感與憂鬱症",
+      "definitionZh": "心臟病為已開發國家頭號死因（美國約佔 1/3 死亡），典型症狀為心絞痛（Angina）。高血壓（Hypertension）因無明顯症狀而稱「無聲殺手（Silent killer）」，可由工作張力、天災、婚姻衝突、交通噪音、非裔所受知覺歧視及實驗室冰水壓痛測試（Cold pressor test）誘發。Friedman & Rosenman (1959, 1974) 從候診室椅子前緣磨損發想，提出「A 型行為模式（Type A：過度競爭、時間緊迫感、沒耐心、敵意）」vs 放鬆隨和的「B 型（Type B）」，早期研究發現 Type A 心臟病率高出 7 倍。**但後續研究「未能複製」整體 Type A 與心臟病的關聯**，最終鎖定最致命核心維度為**「憤怒／敵意（Anger/Hostility）」**！（Chang et al., 2002 追蹤逾千名男醫學生：高憤怒者 55 歲前心臟病發風險逾 6 倍、心臟病 3.5 倍；Vella et al., 2012 提出「敵意互動模型 Transactional model of hostility」：敵意引來他人反擊疏遠 → 加劇人際張力與更強敵意 → 惡性循環傷心！）。「負向情感（Negative affectivity：易感憤怒、輕蔑、厭惡、愧疚、恐懼、緊張）」亦使心臟病風險升 32%（Nabi 2008）。**憂鬱與心臟病**呈雙向強烈關聯（Barefoot & Schroll 1996 高憂鬱心臟病發高 71%；Wulsin & Singal 64%；AHA 2014 正式將憂鬱列為心臟病風險因子；童年憂鬱更易演變為肥胖、吸菸與久坐，Rottenberg 2014）；且多項負面心理特質合併之「綜合心理風險因子」預測力勝過任何單一特質（Boyle et al., 2006）。",
+      "definitionEn": "Hypertension is the symptomless 'silent killer.' Although Friedman & Rosenman initially linked global Type A behavior to heart disease, later studies failed to replicate overall Type A and pinpointed anger/hostility as the lethal core (Vella's transactional hostility model). Negative affectivity and depression (recognized by AHA 2014; linked to unhealthy lifestyles from childhood) also sharply elevate cardiovascular risk.",
+      "example": "Kaitlin 總是猜忌同事、口氣沖，害同事不是閃避就是回嗆，使她更憤怒猜忌 → Vella et al. (2012) 的 Transactional model of hostility。",
+      "examTip": "最高頻考點：Type A 之中「最致命」的單一維度是「Hostility / Anger」（不是時間緊迫感、競爭心或沒耐心！），且整體 Type A 模型後來未能被複製！",
+      "pageRef": "pp. 512–523"
+    },
+    {
+      "id": "c14-07",
+      "section": "14.3 Stress and Illness",
+      "termEn": "Asthma (157% Surge & Psychological Triggers) & Tension Headaches vs. Migraines",
+      "termZh": "氣喘（心理預期與衝突誘發）與三大類頭痛（緊張型 vs. 偏頭痛 vs. 鼻竇）",
+      "definitionZh": "氣喘（Asthma）為慢性呼吸道發炎腫脹與周圍肌肉收縮致氣道阻塞（哮鳴、胸悶、呼吸急促、早晚咳嗽）；美國影響 1,870 萬成人，低收入族群較常見，且 **2000–2010 年間發病率暴增 157%**（絕非下降！）。除過敏原、空汙（「氣喘巷」如加州長灘與紐約布朗克斯）、冷空氣與運動外，心理與情緒扮演重大誘因：(1) 單純「心理預期」即可誘發（受試者吸入無害惰性物質卻誤以為會阻氣道即出現氣喘症狀，Sodergren & Hyland 1999）；(2) 負面情緒與壓力直接惡化氣道功能（如 18 歲憂鬱男青年每次上 Facebook 查看前女友頁面即發作氣喘，戒用後停止，D'Amato 2010）；(3) 親子與人際衝突顯著提高發病風險（嬰兒期教養困難風險增 107%，Klinnert 2001；中年伴侶破裂風險增 124%，Loerbroks 2009）。三大頭痛區辨：(1) 鼻竇頭痛（Sinus）：鼻竇發炎，臉頰與前額痛；(2) 偏頭痛（Migraine）：「血管腫脹與血流量增加」所致，單或雙側劇痛、噁心、視覺干擾，女性較常見；(3) **緊張型頭痛（Tension headaches）**：臉部與頸部肌肉緊繃所致，**全球最常見（佔全部頭痛 42%）**；緊張型頭痛患者痛覺門檻較低，壓力正是透過「提高本已敏感之痛覺路徑的痛覺敏感度（increasing pain sensitivity）」促成發作！",
+      "definitionEn": "Asthma involves airway inflammation/constriction and surged 157% from 2000–2010. Psychological triggers include expecting inert substances to obstruct airways, emotional distress (e.g., Facebook ex-partner case), and interpersonal/parenting conflicts. Tension headaches (muscle tightening; 42% of all headaches—most common) worsen as stress heightens pain sensitivity; migraines involve blood vessel swelling/increased blood flow.",
+      "example": "哪種頭痛最常見？Tension headache（42%，肌肉緊繃＋壓力提高痛覺敏感度）；因血管腫脹與血流增加且伴隨視力干擾與噁心？Migraine！",
+      "examTip": "OpenStax 習題直接考過：聲稱「自 2000 年以來氣喘盛行率大幅下降」→ 絕對錯誤！實為大增 157%！",
+      "pageRef": "pp. 512–523"
+    },
+    {
+      "id": "c14-08",
+      "section": "14.4 Regulation of Stress",
+      "termEn": "Problem-Focused vs. Emotion-Focused Coping & Perceived Control",
+      "termZh": "問題導向 vs. 情緒導向因應，以及知覺掌控感（Perceived Control）",
+      "definitionZh": "因應（Coping）指管理壓力源及其負面情緒的心智與行為努力。Lazarus & Folkman (1984) 二分法：(1) **問題導向因應（Problem-focused coping）**：主動處理或改變壓力源本身（如統計考差後主動找教授討論、每天多讀兩小時、找家教），在面對「**可控（controllable）**」壓力源時最常使用且最有效；(2) **情緒導向因應（Emotion-focused coping）**：致力降低壓力帶來的負面情緒（治標），包括迴避、淡化、正向比較（「她比我更慘」）、看喜劇轉移注意力，以及「重新評價（Reappraisal）」（不改變客觀威脅但改換看法，如坐牢想成拓展人脈）；在面對「**不可控（uncontrollable）**」壓力源（如親人離世、末期癌症）時反而**更有效**！知覺掌控感（Perceived control, Bandura 1997）指相信自己能影響並塑形結果的信念：高掌控感降低日常壓力反應（如 34 位年長寡婦日記研究，Ong 2005）、減少心臟病發作與死亡率；英國公務員縱貫研究（Marmot et al., 1997）顯示低職位／低工作控制者心臟病遠高於高控制者；且高掌控感能保護低社經地位族群免受較差健康與憂鬱所苦（Lachman & Weaver 1998），也部分解釋高社經族群為何更常投票（較易高估影響力）。",
+      "definitionEn": "Problem-focused coping alters the stressor itself (best for controllable stressors like failing grades or job dissatisfaction); emotion-focused coping reduces distress via avoidance, distraction, or reappraisal (more effective for uncontrollable stressors like bereavement or terminal cancer). High perceived control lowers daily stress reactivity and cardiac mortality (Marmot's British civil servant studies).",
+      "example": "面對「末期癌症」或「摯愛過世」最合適的因應？Emotion-focused coping；面對「期中統計不及格」或「不滿意現職」？Problem-focused coping！",
+      "examTip": "切勿誤以為 Problem-focused 永遠比 Emotion-focused 好！考題最愛考「末期癌症（terminal cancer）」或「喪親」等不可控情境，此時 Emotion-focused coping 才更有效！",
+      "pageRef": "pp. 524–530"
+    },
+    {
+      "id": "c14-09",
+      "section": "14.4 Regulation of Stress",
+      "termEn": "Seligman's Learned Helplessness & Reformulated Attributional Model",
+      "termZh": "Seligman 習得無助感實驗與修正歸因模型（內在＋穩定＋全面）",
+      "definitionZh": "Martin Seligman (1967) 經典狗實驗：先將狗置於「無法逃脫」的電擊箱，之後即便移至跨過隔板即可輕鬆躲避電擊的新環境，多數狗卻連試都不試、被動承受電擊（對照先前曾能逃脫的狗則會立刻跳越隔板）。Seligman 將這種「學到自己無力改變刺激的信念」稱為「習得無助感（Learned helplessness）」，並推論此機制導致人類憂鬱（註：9/11 後心理師 Mitchell & Jesson 不當且不道德地挪用此理論設計美軍刑求方案，既無實證成效亦非 Seligman 本意）。Abramson, Seligman, & Teasdale (1978) 隨後提出「修正版歸因模型」：將負面事件歸因為三大維度——**內在（Internal：我就是笨）＋ 穩定（Stable：永遠改不了）＋ 全面（Global：我做什麼都糟透了）**——會引發無控感並強烈預測憂鬱症發作（Peterson & Seligman, 1984；此模型日後進一步發展為 Ch. 15 的絕望理論）；好消息是健康歸因習慣可透過練習養成，降低憂鬱脆弱性！",
+      "definitionEn": "In Seligman & Maier's (1967) classic study, dogs exposed to inescapable shocks later failed to escape avoidable shocks—demonstrating learned helplessness. The reformulated model (Abramson, Seligman, & Teasdale, 1978) showed that making internal, stable, and global attributions for negative life events promotes helplessness and depression, though healthy attribution habits can be trained.",
+      "example": "考差後歸因為「這題剛好超綱（External）＋我昨晚沒睡飽（Unstable）＋只是這章不熟（Specific）」＝健康歸因；歸因為「我天生蠢（Internal）＋一輩子都這樣（Stable）＋做什麼都注定失敗（Global）」＝憂鬱高危歸因！",
+      "examTip": "必背三大致鬱歸因維度：Internal + Stable + Global（三者任一反轉成 External / Unstable / Specific 皆變健康歸因！）",
+      "pageRef": "pp. 524–530"
+    },
+    {
+      "id": "c14-10",
+      "section": "14.4 Regulation of Stress",
+      "termEn": "Social Support (Longevity, Immunity, Discrimination Buffer) & Stress-Reduction Techniques",
+      "termZh": "社會支持（延壽 50%、免疫與緩衝歧視）與三大減壓技術（運動、放鬆反應、生物回饋）",
+      "definitionZh": "社會支持（建議、鼓勵、接納、情緒撫慰、實質金錢協助；連大象都會用象鼻輕觸安慰同伴！）具驚人延壽力：Berkman & Syme (1979) 追蹤加州 Alameda 郡近 7,000 人 9 年，孤立男女死亡率分別高出 2.3 與 2.8 倍（控制菸酒運動後仍成立）；**Holt-Lunstad et al. (2010) 統合 148 篇逾 30 萬人研究**：強社會關係者存活率高出 **50%**，效應量媲美「戒菸」且「超越肥胖與缺乏運動」！機制兼具直接生理（增強免疫力如癌症配偶研究、線性降低感冒病毒發病率 Cohen 2003、壓力任務降血壓——註：Phillips 2009 發現女性心算時獲「男性友人」支持降壓，女性友人則否，或因感同性評價）與間接促進健康行為。社會支持亦可「緩衝（buffer）」歧視壓力（Ajrouch 2010，歧視被視為慢性不可控壓力，依 GAS 演進至衰竭），但無法完全消除歧視傷害。三大減壓技術：(1) **運動（有氧與無氧皆有益）**：降低大鼠 HPA 反應性、「防止高壓力人類端粒縮短（Puterman 2010）」、保護老年海馬迴記憶（Head 2012）、降癌症倖存者焦慮憂鬱；(2) **放鬆反應技術（Relaxation response technique, 心臟科醫師 Herbert Benson, 1970s）**：結合放鬆與超覺靜坐 4 步驟（坐直、安靜閉眼、默念咒語 mantra、被動專注愉悅想法），降低交感喚起並有效降血壓；(3) **生物回饋（Biofeedback, 哈佛 Gary Schwartz, 1970s）**：用電子儀器量測神經肌肉與自律活動並轉成「視覺或聽覺訊號」，助人對原本非自主的生理歷程取得「自主控制」，成功用於緊張型頭痛、高血壓、氣喘與畏懼症！",
+      "definitionEn": "Strong social support increases survival likelihood by 50% (Holt-Lunstad 2010, matching smoking cessation and exceeding obesity/inactivity), boosts immunity, lowers cold risk and blood pressure, promotes healthy behaviors, and buffers (without erasing) discrimination stress. Stress reduction includes exercise (prevents telomere shortening, protects aging hippocampus), Benson's 4-step relaxation response technique, and Schwartz's electronic biofeedback for gaining voluntary control over involuntary bodily processes.",
+      "example": "透過貼片電子螢幕即時看到自己的前額肌緊繃度與皮膚溫度變化，藉以學習主動放鬆肌肉改善緊張型頭痛 → Biofeedback（Gary Schwartz）。",
+      "examTip": "創始人與技術必配：Herbert Benson＝Relaxation response（4 步驟＋咒語 mantra）；Gary Schwartz＝Biofeedback（電子儀器視聽訊號→自主控非自主生理）！另記 Holt-Lunstad 存活率「+50%」、媲美戒菸！",
+      "pageRef": "pp. 524–530"
+    },
+    {
+      "id": "c14-11",
+      "section": "14.5 The Pursuit of Happiness",
+      "termEn": "Elements of Happiness (Seligman), Correlates/Myths ($75k, Parenthood, Attractiveness) & Adaptation",
+      "termZh": "幸福三要素、幸福實證相關與反直覺迷思，以及情感預測與不完全適應",
+      "definitionZh": "幸福感（Happiness / Subjective well-being）為持久心理狀態（非短暫好心情）。Seligman (2002/2005) 歸納三要素：(1) **愉悅人生（Pleasant life）**：日常樂趣；(2) **美好人生（Good life）**：辨識並發揮獨特天賦技能充實自己；(3) **意義人生（Meaningful life）**：運用天賦服務「更大的善（greater good）」造福他人（三者兼具＝Full life）。全球 150+ 國平均 5.2/10（前五：丹麥、挪威、瑞士、荷蘭、瑞典；美國第 17）。**必背幸福實證與反直覺迷思**：(1) 年齡愈大生活滿意度通常「愈高」，「無」性別差異；(2) 已婚比單身／離異／喪偶快樂，婚姻家庭滿意度為最強預測因子；(3) 金錢：Kahneman & Deaton (2010) 調查逾 45 萬美國人，年收入僅在 **$75,000 以下**提升幸福感，**超過 $75,000 增幅歸零**（高收入甚至可能削弱品嚐小確幸能力，如潛意識財富提示減少品嚐巧克力的愉悅，Quoidbach 2010）；(4) 學歷呈弱正相關，**智力與幸福感無顯著關聯**；(5) 宗教信仰僅在「生活條件艱困國家」與較高幸福感相關，富裕有利國家信徒與非信徒幸福感相近（Diener 2011）；(6) **無正相關／反直覺**：跨國數據顯示「**沒有子女者整體比有子女者更快樂**」（Hansen 2012），且「客觀外貌吸引力」僅呈微弱相關！情感預測（Affective forecasting）常失準（如新婚夫妻預測滿意度上升實則 4 年內下滑；中樂透／奪冠引發快樂適應回歸基準）；**但 Diener et al. (2006) 追蹤逾 3,000 名德國人證實**：人們很快適應「結婚」，卻**無法完全適應「失業、喪偶或嚴重殘疾」**（近 1/4 人長期幸福基準確實改變，且 Seligman「每天寫三件好事」介入效果可維持逾 6 個月！）。",
+      "definitionEn": "Seligman's happiness comprises the pleasant life, good life (engaging talents), and meaningful life (serving the greater good). Correlates include age (increases), marriage/friends, income ONLY up to $75,000 (Kahneman & Deaton 2010), cultural fit, and religiosity mainly in difficult nations—NOT intelligence, objective physical attractiveness, or parenthood (non-parents are generally happier). People adapt quickly to marriage but often NOT fully to unemployment, widowhood, or severe disability (Diener 2006).",
+      "example": "在富裕國家比較宗教人士與無宗教人士的幸福感 → 兩者水準相近（僅在生活艱困國家宗教信仰顯著關聯較高幸福感，Diener et al., 2011）。",
+      "examTip": "幸福迷思五大 Part II 殺手：(1) 收入門檻 $75,000（超過無效）；(2) 無子女比有子女快樂；(3) 客觀外貌與智力皆非顯著強預測因子；(4) 無性別差異、隨年齡上升；(5) 適應並非萬能——失業／喪偶／重殘往往造成長期幸福下降！",
+      "pageRef": "pp. 531–538"
+    },
+    {
+      "id": "c14-12",
+      "section": "14.5 The Pursuit of Happiness",
+      "termEn": "Positive Psychology, Positive Affect vs. Optimism & Flow (Csikszentmihalyi)",
+      "termZh": "正向心理學、正向情感 vs. 樂觀，以及心流體驗（Flow）",
+      "definitionZh": "1998 年 Martin Seligman 就任 APA 主席時倡導「正向心理學（Positive psychology）」——從聚焦心理病態轉向研究人類優勢、美德與幸福（涵蓋利他、同理、寬恕、品嚐當下及正向和平心理學；Richard Davidson 受達賴喇嘛啟發於 2008 年在威斯康辛大學創立健康心智研究中心）。**正向情感（Positive affect）與樂觀（Optimism）的本質區分**：(1) **正向情感**指與環境愉悅互動的「**感受狀態（feeling states）**」（快樂、熱情、警覺、興奮），加拿大新斯科細亞省 10 年追蹤發現正向情感每增 1 分（1–5 分制），心臟病發率下降 **22%**（Davidson et al., 2010）；(2) **樂觀**指廣泛認為好事會發生的「**預期傾向（expectations）**」（或視壓力為暫時且外在），與長壽、較少術後併發症、攝護腺癌男性更佳免疫力及心臟術後較低再住院率相關。「心流（Flow, Mihaly Csikszentmihalyi, 1997/1999）」指極度投入且為活動本身而做（內在酬賞）的忘我經驗：毫不費力維持專注、感到完全掌控行動、感覺時間飛逝；通常發生於「**具備相應技能去面對具挑戰性的活動**」（故工作與嗜好比單純吃東西更容易體驗心流！），約 20% 歐美人士經常體驗心流。",
+      "definitionEn": "Launched by Seligman (1998), positive psychology studies human strengths and well-being. Positive affect refers to pleasurable feeling states (22% lower heart disease per 1-point increase, Davidson 2010), whereas optimism refers to generalized positive expectations (better surgical/immune outcomes). Flow (Csikszentmihalyi) is effortless, intrinsically rewarding absorption where time flies during challenging activities matching one's skills (~20% report regularly).",
+      "example": "作家寫推理小說極度專注、渾然忘我、感覺一眨眼已凌晨三點 → Flow（Csikszentmihalyi）；覺得「這次危機只是暫時的、未來一定會好轉」→ Optimism（預期），而非單純 Positive affect（感受）。",
+      "examTip": "OpenStax 課後習題直接考過兩題：(1) Positive affect＝「感受狀態（feeling states）」，Optimism＝「正向預期（expectations）」；(2) 心流（Flow）需要「挑戰＋相配技能」，故寫作／工作／嗜好比吃飯更易進入心流！",
+      "pageRef": "pp. 531–538"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair14-01",
+      "category": "14.1 壓力雙階段認知評價（Lazarus & Folkman）",
+      "left": {
+        "termEn": "Primary Appraisal",
+        "termZh": "初級評價（判斷事件性質）",
+        "keyPoint": "評估壓力源對自身福祉的潛在傷害程度：判定為可能造成損失傷害的「威脅（Threat）」，或帶來收穫成長的「挑戰（Challenge）」。"
+      },
+      "right": {
+        "termEn": "Secondary Appraisal",
+        "termZh": "次級評價（評估因應資源）",
+        "keyPoint": "被初級評價為威脅後啟動，評估「目前有哪些因應選項可用」以及「這些選項有多有效」（如 Robin 絕望無助 vs Madhuri 覺醫療選項多）。"
+      },
+      "trapWarning": "看到「把升遷看成學習機會而非重擔」＝Primary appraisal；看到「雖覺腫塊有威脅，但相信有先進醫療選項能處理」＝Secondary appraisal！"
+    },
+    {
+      "id": "pair14-02",
+      "category": "14.1 壓力生理系統對照：SNS vs. HPA 軸 & Cortisol 短期 vs. 長期",
+      "left": {
+        "termEn": "Sympathetic Nervous System & Acute Cortisol",
+        "termZh": "交感神經系統（快）與短期皮質醇",
+        "keyPoint": "SNS 瞬間釋放腎上腺素／正腎上腺素（Cannon 戰逃反應）；HPA 軸短期爆發的皮質醇有益——提供能量、「暫時提升免疫功能」、降低痛覺敏感度。"
+      },
+      "right": {
+        "termEn": "HPA Axis (Slow) & Chronic Cortisol",
+        "termZh": "HPA 軸（慢，內分泌）與長期慢性皮質醇",
+        "keyPoint": "順序：下視丘 CRF → 腦垂腺 ACTH → 腎上腺 Cortisol。長期過高皮質醇會抑制淋巴球（Lymphocytes）、大幅削弱免疫系統並連結憂鬱症。"
+      },
+      "trapWarning": "兩大暗箭：(1) 直接分泌 Cortisol 的是「腎上腺（Adrenal glands）」而非下視丘或腦垂腺；(2) 短期爆發的 Cortisol 會「暫時改善」免疫，長期才削弱！"
+    },
+    {
+      "id": "pair14-03",
+      "category": "14.1–14.2 壓力源評估：SRRS (LCUs) vs. Daily Hassles",
+      "left": {
+        "termEn": "Social Readjustment Rating Scale (Holmes & Rahe, 1967)",
+        "termZh": "社會再適應評定量表（43 項生活改變）",
+        "keyPoint": "計量重大生活常規改變（含結婚、度假等正向事件；配偶死亡 100 最高）；與疾病正相關（非因果），最大批評為「未考量個人認知評價」。"
+      },
+      "right": {
+        "termEn": "Daily Hassles (Kanner / DeLongis et al., 1982)",
+        "termZh": "日常煩憂（塞車、掉鑰匙、衝突、網路煩憂）",
+        "keyPoint": "日常微小惱人瑣事的累積頻率，實證上比 SRRS 生活改變單位「更能預測」生理與心理健康（人際衝突尤其引發負面情緒）。"
+      },
+      "trapWarning": "千萬別直覺選「重大生活事件（LCUs）比日常煩憂更能預測健康」——舊金山研究證實「日常煩憂（Daily hassles）」預測力更強！"
+    },
+    {
+      "id": "pair14-04",
+      "category": "14.2 職場壓力雙詞：Job Strain vs. Job Burnout",
+      "left": {
+        "termEn": "Job Strain (Karasek & Theorell, 1990)",
+        "termZh": "工作張力（高負荷＋低控制）",
+        "keyPoint": "工作條件特徵：「過高工作要求／負荷」加上「極低決策自主與控制權」（常見於收銀員、工廠工人、計程車司機；50 歲以下心臟病風險 +68%）。"
+      },
+      "right": {
+        "termEn": "Job Burnout (Maslach & Jackson, 1981)",
+        "termZh": "職業倦怠（三大心理狀態維度）",
+        "keyPoint": "長期職場壓力導致之情緒耗竭與犬儒感，三大維度：Exhaustion（耗竭）、Depersonalization（冷漠疏離服務對象）、Diminished personal accomplishment（成就感低落）——不含 Hostility！"
+      },
+      "trapWarning": "注意 Job burnout 中的「Depersonalization」是對案主冷漠犬儒的疏離態度，**不同於** Ch. 15 解離症中「靈魂出竅像機器人」的 Depersonalization！"
+    },
+    {
+      "id": "pair14-05",
+      "category": "14.3 免疫失誤雙極：Autoimmune Disease vs. Immunosuppression",
+      "left": {
+        "termEn": "Autoimmune Disease",
+        "termZh": "自體免疫疾病（誤攻自己）",
+        "keyPoint": "免疫系統把身體自己的健康細胞誤認成外來入侵者而反覆攻擊（例：類風濕性關節炎、紅斑性狼瘡 Lupus、橋本氏甲狀腺炎）。"
+      },
+      "right": {
+        "termEn": "Immunosuppression",
+        "termZh": "免疫抑制（防禦失靈低下）",
+        "keyPoint": "免疫系統效能下降無法抵禦外敵，易受感染（例：HIV/AIDS、慢性壓力抑制淋巴球、Ader & Cohen 1975 條件制約免疫抑制）。"
+      },
+      "trapWarning": "慢性壓力造成的是「免疫抑制（Immunosuppression，抑制淋巴球）」，不是自體免疫攻擊自身細胞！"
+    },
+    {
+      "id": "pair14-06",
+      "category": "14.3 Type A 整體模型 vs. 敵意／憤怒核心",
+      "left": {
+        "termEn": "Global Type A Behavior Pattern (Friedman & Rosenman)",
+        "termZh": "早期整體 A 型行為模式",
+        "keyPoint": "包含競爭心、時間緊迫感、沒耐心與敵意；早期雖稱心臟病高 7 倍，但「後續研究未能複製」整體 Type A 與心臟病的關聯！"
+      },
+      "right": {
+        "termEn": "Anger / Hostility Core & Negative Affectivity / Depression",
+        "termZh": "憤怒敵意核心、負向情感與憂鬱",
+        "keyPoint": "實證確認「憤怒／敵意（Anger/Hostility）」是 Type A 最致命成分（高怒醫學生心臟病發風險逾 6 倍；Vella 互動模型製造人際張力），而憂鬱已被 AHA (2014) 列為正式心臟病風險因子。"
+      },
+      "trapWarning": "看到「競爭心（competitive drive）或時間緊迫感（time urgency）是 Type A 最傷心的因素」→ 錯！最致命的是「敵意／憤怒（Hostility/Anger）」！"
+    },
+    {
+      "id": "pair14-07",
+      "category": "14.3 三大頭痛機制與盛行率對照",
+      "left": {
+        "termEn": "Tension Headaches (Most Common: 42%)",
+        "termZh": "緊張型頭痛（最常見）",
+        "keyPoint": "成因＝臉部與頸部「肌肉緊繃（tightening muscles）」；壓力透過提高本已敏感之痛覺路徑的「痛覺敏感度（pain sensitivity）」誘發或惡化。"
+      },
+      "right": {
+        "termEn": "Migraine vs. Sinus Headaches",
+        "termZh": "偏頭痛 vs. 鼻竇頭痛",
+        "keyPoint": "Migraine＝「血管腫脹與血流量增加」，伴單/雙側劇痛、噁心與視覺干擾（女性較常見）；Sinus＝感染或過敏致「鼻竇發炎」，痛在臉頰與前額。"
+      },
+      "trapWarning": "別把偏頭痛（血管腫脹＋血流量增）跟緊張型頭痛（臉頸肌肉緊繃＋佔全球 42% 最常見）的生理成因互換！"
+    },
+    {
+      "id": "pair14-08",
+      "category": "14.4 因應策略適用情境：Problem-Focused vs. Emotion-Focused",
+      "left": {
+        "termEn": "Problem-Focused Coping (Controllable Stressors)",
+        "termZh": "問題導向因應（治本，適用可控壓力）",
+        "keyPoint": "直接處理或改變壓力源（如找教授、補習、換工作）；面對「可控」壓力源（考差、失業、不滿工作）最常使用且最有效。"
+      },
+      "right": {
+        "termEn": "Emotion-Focused Coping (Uncontrollable Stressors)",
+        "termZh": "情緒導向因應（治標，適用不可控壓力）",
+        "keyPoint": "降低負面情緒（迴避、分心、正向比較、重新評價 Reappraisal）；面對「不可控」壓力源（摯愛過世、末期癌症）時反而**更有效**！"
+      },
+      "trapWarning": "核心判準在於壓力源是否「可控（controllable）」：不可控（喪親／末期癌）選 Emotion-focused；可控（成績差／工作不順）選 Problem-focused！"
+    },
+    {
+      "id": "pair14-09",
+      "category": "14.4 兩大臨床減壓技術：Relaxation Response vs. Biofeedback",
+      "left": {
+        "termEn": "Relaxation Response Technique (Herbert Benson, 1970s)",
+        "termZh": "放鬆反應技術（班森）",
+        "keyPoint": "結合放鬆與超覺靜坐四步驟：坐直、安靜閉眼、默念咒語（mantra）、被動專注愉悅想法；降低交感喚起，有效降血壓。"
+      },
+      "right": {
+        "termEn": "Biofeedback (Gary Schwartz, Harvard 1970s)",
+        "termZh": "生物回饋（施瓦茲）",
+        "keyPoint": "以「電子儀器」量測神經肌肉與自律活動並轉化為「視覺或聽覺訊號」，助個體學習對原本非自主生理歷程取得「自主控制」（治緊張頭痛、高血壓、氣喘、畏懼症）。"
+      },
+      "trapWarning": "看到「電子儀器＋視聽訊號＋自主控制非自主反應」＝Biofeedback（Schwartz）；看到「四步驟＋默念咒語 mantra＋靜坐」＝Relaxation response（Benson）！"
+    },
+    {
+      "id": "pair14-10",
+      "category": "14.5 幸福感三要素精辨：Pleasant vs. Good vs. Meaningful Life",
+      "left": {
+        "termEn": "Pleasant Life vs. Good Life",
+        "termZh": "愉悅人生 vs. 美好人生",
+        "keyPoint": "Pleasant life＝獲得日常感官樂趣與歡愉（散步、美食）；Good life＝辨識並運用「自身獨特天賦技能」來充實「自己的」工作或休閒生活。"
+      },
+      "right": {
+        "termEn": "Meaningful Life (Service of Greater Good)",
+        "termZh": "意義人生（造福他人）",
+        "keyPoint": "將自身天賦技能運用在「服務更大的善（service of the greater good）」，造福他人生命或讓世界更美好（三者皆具＝Full life）。"
+      },
+      "trapWarning": "區分 Good life vs Meaningful life：兩者都用天賦技能，但 Good life 是「充實自己（enrich our lives）」，Meaningful life 是「造福他人與更大的善（benefit others）」！"
+    },
+    {
+      "id": "pair14-11",
+      "category": "14.5 幸福適應的邊界：Marriage vs. Unemployment / Widowhood / Disability",
+      "left": {
+        "termEn": "Quick Hedonic Adaptation (Marriage / Lottery)",
+        "termZh": "快速快樂適應（結婚、中樂透）",
+        "keyPoint": "最初出現情緒高峰，但隨時間回到基準線（如德國 3,000 人縱貫研究中，結婚僅帶來短暫幸福上升，隨後迅速適應回歸原點）。"
+      },
+      "right": {
+        "termEn": "Incomplete Adaptation (Unemployment / Widowhood / Severe Disability)",
+        "termZh": "不完全適應（失業、喪偶、重殘）",
+        "keyPoint": "Diener et al. (2006) 證實幸福基準線並非鐵板一塊：失業、喪偶與嚴重殘疾往往造成「長期且難以完全回復」的生活滿意度下降（近 1/4 受訪者長期基準發生顯著變化）。"
+      },
+      "trapWarning": "別把快樂適應過度絕對化成「人們終將完全適應任何重大人生打擊」——失業、喪偶與重殘往往無法完全適應！"
+    },
+    {
+      "id": "pair14-12",
+      "category": "14.5 正向心理核心辨析：Positive Affect vs. Optimism vs. Flow",
+      "left": {
+        "termEn": "Positive Affect vs. Optimism",
+        "termZh": "正向情感（感受） vs. 樂觀（預期）",
+        "keyPoint": "Positive affect 關乎當下或特質性的「愉悅感受狀態（feeling states：快樂、熱情、興奮）」（每升 1 分心臟病風險 -22%）；Optimism 關乎「相信好事會發生之普遍預期（expectations）」（視壓力為暫時外在）。"
+      },
+      "right": {
+        "termEn": "Flow (Mihaly Csikszentmihalyi)",
+        "termZh": "心流（挑戰與技能匹配之忘我投入）",
+        "keyPoint": "投入「需要自身技能去應對的挑戰性活動」中，體驗到毫不費力的專注、掌控感、時間飛逝與活動本身即為獎賞（工作／嗜好比吃東西更易產生心流）。"
+      },
+      "trapWarning": "OpenStax 必考辨析：Positive affect＝Feeling states；Optimism＝Expectations；Flow＝高專注忘我、時間飛逝且須「挑戰＋相配技能」！"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study14-01",
+      "researcher": "Walter Cannon (1932) & Hans Selye (1936, 1976)",
+      "year": "1932–1976",
+      "nameEn": "Fight-or-Flight Response & General Adaptation Syndrome (GAS)",
+      "nameZh": "戰逃反應與一般適應症候群（GAS 三階段）",
+      "section": "14.1",
+      "paradigm": "Cannon 探討威脅下交感與內分泌急速喚起；Selye 在麥吉爾大學將大鼠暴露於嚴寒、手術、電擊等各種長期壓力源下觀察器官變化。",
+      "keyFindings": "Cannon 提出維持恆定的適應性戰逃反應；Selye 發現大鼠出現相同的非特定反應（腎上腺肥大、胸腺淋巴結萎縮、胃潰瘍），歸納為 Alarm → Resistance → Exhaustion 三階段，並區分 Eustress 與 Distress。",
+      "examAngle": "必分 Cannon（即時戰逃）vs Selye（三階段非特定 GAS、忽視認知評價）。",
+      "pageRef": "pp. 496–505"
+    },
+    {
+      "id": "study14-02",
+      "researcher": "Thomas Holmes & Richard Rahe (1967) / DeLongis et al. (1982)",
+      "year": "1967 / 1982",
+      "nameEn": "Social Readjustment Rating Scale (SRRS) vs. Daily Hassles Study",
+      "nameZh": "生活改變量表（SRRS）與舊金山日常煩憂預測力對決",
+      "section": "14.2",
+      "paradigm": "Holmes & Rahe 請 394 人為 43 項生活事件評定 11–100 LCUs（含美挪海軍 6 個月航行追蹤）；DeLongis 比較舊金山居民日常煩憂頻率與生活改變單位對健康之預測力。",
+      "keyFindings": "高 LCU 與後續疾病正相關（非因果、忽略個人認知評價）；但 DeLongis 證實「日常煩憂頻率」比 LCU 更能準確預測生理與心理健康！",
+      "examAngle": "經典比較考題：SRRS 評分最高＝配偶死亡（100）、含正向事件、忽略評價；日常煩憂預測力＞LCU。",
+      "pageRef": "pp. 506–511"
+    },
+    {
+      "id": "study14-03",
+      "researcher": "Robert Ader & Nicholas Cohen (1975) / Sheldon Cohen et al. (1998)",
+      "year": "1975 / 1998",
+      "nameEn": "Classically Conditioned Immunosuppression & Nasal Cold Virus Experiment",
+      "nameZh": "免疫抑制古典制約實驗與 276 人感冒病毒滴鼻實驗",
+      "section": "14.3",
+      "paradigm": "Ader & Cohen 將調味水（CS）配免疫抑制藥（US）給大鼠；Cohen 訪談 276 名健康受試者壓力史後，直接給予含普通感冒病毒的鼻滴劑（報酬 $800）。",
+      "keyFindings": "大鼠單喝調味水即產生條件性免疫抑制（催生 PNI 心理神經免疫學）；暴露於工作／人際慢性壓力逾 1 個月之受試者感冒機率顯著飆升。",
+      "examAngle": "PNI 兩大鎮館實驗，常考實驗設計（CS/US/CR）與壓力持續時間（≥1 個月）對感染率影響。",
+      "pageRef": "pp. 512–523"
+    },
+    {
+      "id": "study14-04",
+      "researcher": "Elissa Epel, Elizabeth Blackburn et al.",
+      "year": "2004",
+      "nameEn": "Chronic Caregiving Stress and Accelerated Telomere Shortening",
+      "nameZh": "慢性病童母親照護壓力與端粒縮短加速老化研究",
+      "section": "14.3",
+      "paradigm": "比較照護慢性病童之母親與健康兒童母親的白血球染色體末端端粒（Telomeres）長度。",
+      "keyFindings": "照護年數（r = -.40）與主觀壓力（r = -.31）皆與端粒長度呈顯著負相關；壓力最高組母親端粒縮短程度相當於細胞老化「多出 9–17 年」（後續研究顯示童年逆境與產前壓力亦侵蝕端粒，而運動可預防縮短）。",
+      "examAngle": "極適合搭配相關係數負值（r = -.40）與運動保護端粒（Puterman 2010）出跨小節整合題！",
+      "pageRef": "pp. 512–523"
+    },
+    {
+      "id": "study14-05",
+      "researcher": "Meyer Friedman & Ray Rosenman (1959, 1974) / Chang et al. (2002) / Vella et al. (2012)",
+      "year": "1959–2012",
+      "nameEn": "Type A Behavior Pattern, Hostility Core & Transactional Hostility Model",
+      "nameZh": "A 型行為模式演變、醫學生憤怒追蹤與敵意互動循環模型",
+      "section": "14.3",
+      "paradigm": "從候診椅磨損提出 Type A/B；Chang 追蹤逾千名男醫學生 32–48 年；Vella 剖析敵意者與他人的日常衝突循環。",
+      "keyFindings": "整體 Type A 模型未能被後續複製，但「憤怒／敵意」獲確認為最致命核心（高怒者 55 歲前心臟病發風險逾 6 倍、心臟病 3.5 倍）；敵意透過製造對立社會張力反覆強化敵意並傷害心血管。",
+      "examAngle": "必考「早期整體 Type A vs 現代精準鎖定 Hostility/Anger」的科學修正脈絡。",
+      "pageRef": "pp. 512–523"
+    },
+    {
+      "id": "study14-06",
+      "researcher": "Barefoot & Schroll (1996) / Wulsin & Singal (2003) / Rottenberg et al. (2014)",
+      "year": "1996–2014",
+      "nameEn": "Depression as a Cardiovascular Risk Factor Across the Lifespan",
+      "nameZh": "憂鬱症與心臟病風險（丹麥追蹤、統合分析與童年憂鬱生活型態）",
+      "section": "14.3",
+      "paradigm": "長期追蹤丹麥居民、美國護理師與童年確診憂鬱之青少年，檢視憂鬱與心臟病發作、死亡率及健康行為之關聯。",
+      "keyFindings": "最高憂鬱組心臟病發風險高 71%（統合分析平均 +64%）；AHA (2014) 正式納入心臟病風險因子；童年憂鬱者青少年期更易肥胖、吸菸與久坐，形成長期心血管危險輪廓。",
+      "examAngle": "呈現心理疾病（憂鬱）如何透過直接生理與間接不健康生活型態雙途徑傷害心臟。",
+      "pageRef": "pp. 512–523"
+    },
+    {
+      "id": "study14-07",
+      "researcher": "Martin Seligman & Steven Maier (1967) / Abramson, Seligman, & Teasdale (1978)",
+      "year": "1967 / 1978",
+      "nameEn": "Learned Helplessness Experiments & Reformulated Attributional Theory",
+      "nameZh": "狗電擊習得無助實驗與修正歸因憂鬱理論",
+      "section": "14.4",
+      "paradigm": "比較曾遭「無法逃脫」電擊與曾能逃脫電擊之犬隻，在日後可輕鬆跨欄逃避電擊時的行為差異；後以歸因風格修正為人類憂鬱模型。",
+      "keyFindings": "曾遭不可控電擊的狗在可逃避時放棄嘗試、被動承受；人類將負面事件做「內在（Internal）＋穩定（Stable）＋全面（Global）」歸因時極易產生無助與憂鬱（惟歸因習慣可透過訓練改變）。",
+      "examAngle": "連結 Ch. 14 掌控感、倫理警示（9/11 刑求不當挪用）與 Ch. 15 絕望理論！",
+      "pageRef": "pp. 524–530"
+    },
+    {
+      "id": "study14-08",
+      "researcher": "Michael Marmot et al. (1997) / Chandola et al. (2008) / De Vogli et al. (2007)",
+      "year": "1997–2008",
+      "nameEn": "British Civil Servants Longitudinal Studies (Control, Job Strain & Relationships)",
+      "nameZh": "英國公務員三大縱貫研究（工作掌控感、工作張力與負面關係）",
+      "section": "14.2 & 14.4",
+      "paradigm": "長期追蹤逾萬名英國各職階公務員的工作地位／自主權、工作張力及最親密關係負面互動與心臟病發病率。",
+      "keyFindings": "低職階低控制員工心臟病率顯著高於高控制者；50 歲以下高工作張力者心臟病風險高 68%；最親密關係負面互動最高組 13–15 年內嚴重心臟病風險高 34%。",
+      "examAngle": "一組數據同時印證工作張力、掌控感與負面人際關係對心臟的長期殺傷力。",
+      "pageRef": "pp. 506–530"
+    },
+    {
+      "id": "study14-09",
+      "researcher": "Lisa Berkman & Leonard Syme (1979) / Julianne Holt-Lunstad et al. (2010)",
+      "year": "1979 / 2010",
+      "nameEn": "Alameda County Mortality Study & 148-Study Social Support Meta-Analysis",
+      "nameZh": "加州 Alameda 郡追蹤與 30 萬人社會支持延壽統合分析",
+      "section": "14.4",
+      "paradigm": "Berkman 追蹤近 7,000 名居民 9 年；Holt-Lunstad 統合分析 148 篇研究、逾 300,000 名受試者的社會關係強度與存活率。",
+      "keyFindings": "孤立男女死亡率分別高 2.3 與 2.8 倍（控制菸酒運動）；強社會支持者存活機率高出「50%」，效應量媲美戒菸且超越肥胖與缺乏運動（另有 Cohen 2003 證實高社交性線性降低感冒發病）。",
+      "examAngle": "必考數據對比：社會支持對存活的影響「媲美戒菸、超越肥胖與久坐」！",
+      "pageRef": "pp. 524–530"
+    },
+    {
+      "id": "study14-10",
+      "researcher": "Daniel Kahneman & Angus Deaton (2010) / Quoidbach et al. (2010)",
+      "year": "2010",
+      "nameEn": "The $75,000 Income Threshold for Well-Being & Wealth-Savoring Study",
+      "nameZh": "45 萬人年薪 $75,000 幸福門檻與潛意識財富削弱品嚐實驗",
+      "section": "14.5",
+      "paradigm": "Kahneman & Deaton 分析逾 450,000 名美國蓋洛普受訪者之年收入與主觀幸福感；Quoidbach 對受試者給予潛意識財富提示後請其品嚐巧克力。",
+      "keyFindings": "幸福感僅在年收入「$75,000 以下」隨收入上升，超過 $75,000 後平均增幅為零；潛意識想到財富者花更少時間品嚐巧克力且愉悅感較低，顯示高財富可能削弱品味小確幸的能力。",
+      "examAngle": "反直覺金錢幸福論，絕佳 Part I 數據判讀與 Part II 陷阱素材！",
+      "pageRef": "pp. 531–538"
+    },
+    {
+      "id": "study14-11",
+      "researcher": "Ed Diener, Richard Lucas, & Christie Scollon (2006) / Hansen (2012)",
+      "year": "2006 / 2012",
+      "nameEn": "German Longitudinal Life-Event Adaptation Study & Parenthood Happiness Meta-Review",
+      "nameZh": "德國 3,000 人重大事件幸福適應追蹤與育兒幸福感跨國研究",
+      "section": "14.5",
+      "paradigm": "追蹤逾 3,000 名德國受訪者在結婚、喪偶、失業前後數年的生活滿意度曲線；Hansen 跨國統合比較有子女與無子女者之幸福感。",
+      "keyFindings": "人們對「結婚」很快適應回歸原點，但對「失業、喪偶與嚴重殘疾」往往無法完全適應（近 1/4 人長期基準顯著改變）；且跨國整體數據顯示「無子女者普遍比有子女者更快樂」。",
+      "examAngle": "徹底打破「任何事件都會完全適應」與「生小孩一定更快樂」兩大迷思！",
+      "pageRef": "pp. 531–538"
+    },
+    {
+      "id": "study14-12",
+      "researcher": "Karina Davidson et al. (2010) & Mihaly Csikszentmihalyi (1997, 1999)",
+      "year": "1997–2010",
+      "nameEn": "Nova Scotia Positive Affect Heart Study & Flow Research",
+      "nameZh": "新斯科細亞省正向情感護心 10 年研究與心流（Flow）研究",
+      "section": "14.5",
+      "paradigm": "Davidson 追蹤新斯科細亞居民 10 年量測正向情感（1–5 分）與心臟病發病率；Csikszentmihalyi 調查歐美受訪者投入忘我活動的條件與頻率。",
+      "keyFindings": "正向情感每提升 1 分，心臟病發病率降低 22%；心流發生於挑戰與技能匹配的投入活動中（約 20% 歐美民眾常體驗，工作／嗜好遠高於單純進食），證實財富非充實人生的必要前提。",
+      "examAngle": "連結正向心理學與身體健康（心臟保護）及心流核心條件（挑戰＋相配技能）。",
+      "pageRef": "pp. 531–538"
+    }
+  ],
+  "pdfPages": "pp. 495–546",
+  "theoryEvidence": [
+    {
+      "id": "te14-01",
+      "section": "§14.1",
+      "theoryEn": "Selye's General Adaptation Syndrome (GAS) vs. Lazarus Cognitive Appraisal",
+      "theoryZh": "Selye 一般適應症候群（非特異性生理反應）vs. Lazarus 認知評估模式",
+      "claim": "Selye 主張任何壓力源皆引發相同三階段生理反應（警報→抵抗→衰竭）；Lazarus 則強調壓力取決於「初級評估（威脅／挑戰）」與「次級評估（因應資源）」。",
+      "supportingEvidence": "HPA 軸與皮質醇長期升高導致免疫抑制高度符合 Selye 衰竭期；相同考題有人崩潰有人興奮（良性壓力 eustress）則驗證 Lazarus 認知評估的關鍵調節作用。",
+      "limitsChallenges": "Selye 的「非特異性」假設忽略了不同心理壓力源與個人主觀解讀會激發不同荷爾蒙與情緒反應；現代健康心理學整合兩者（神經內分泌＋認知評估）。"
+    },
+    {
+      "id": "te14-02",
+      "section": "§14.2",
+      "theoryEn": "Life Changes (SRRS) vs. Daily Hassles",
+      "theoryZh": "重大生活事件量表（Holmes & Rahe）vs. 日常煩心事",
+      "claim": "Holmes & Rahe 認為累積重大生活變動（即使正向如結婚）是致病主因；後續研究則主張日常小煩惱（daily hassles）才是更強的健康預測指標。",
+      "supportingEvidence": "SRRS 高分確與較高生病風險相關；但 DeLongis 等人發現日常微壓力（塞車、丟東西、人際摩擦）比重大生活事件更能準確預測身心症狀。",
+      "limitsChallenges": "SRRS 給每個人套用固定「生活改變單位（LCU）」分數，忽略了同事件（如離婚、搬家）對不同人而言可能是災難也可能是解脫。"
+    },
+    {
+      "id": "te14-03",
+      "section": "§14.3",
+      "theoryEn": "Type A Personality & Heart Disease: The Hostility / Anger Core",
+      "theoryZh": "A 型人格與心臟病：從整體 A 型修正為「敵意與憤怒」核心",
+      "claim": "Friedman & Rosenman (1959) 原指具競爭性、急躁與敵意的整體 A 型人格導致高冠心病風險。",
+      "supportingEvidence": "後續數十年追蹤研究精準鎖定：真正致命的毒性成分是「憤怒／敵意（anger and hostility）」與負向情緒（含憂鬱），而非單純工作勤奮或有野心。",
+      "limitsChallenges": "早期將「忙碌有企圖心」全歸為心臟病高危族群的說法已被修正；今日心臟心理學聚焦敵意、慢性憂鬱與缺乏社會支持對發炎反應的直接衝擊。"
+    },
+    {
+      "id": "te14-04",
+      "section": "§14.4–14.5",
+      "theoryEn": "Coping Styles, Perceived Control & Positive Psychology (Happiness)",
+      "theoryZh": "因應策略、控制感與正向心理學（幸福感迷思）",
+      "claim": "問題焦點因應適合「可控」壓力、情緒焦點因應適合「不可控」壓力；金錢對幸福感具邊際遞減，社會連結與心流（Flow）更關鍵。",
+      "supportingEvidence": "Seligman 習得無助與控制感實驗證實掌控感降壓；Kahneman & Deaton (2010) 發現日常情緒幸福感在年收達一定門檻後趨平；社會支持對壽命的保護效果堪比戒菸。",
+      "limitsChallenges": "過度強調「正向思考」有時會演變成有毒正能量（toxic positivity）或讓病患自責「不夠樂觀」；此外近期 Killingsworth (2021) 等研究顯示對多數人而言高收入仍持續微幅提升幸福感，學界仍在細化門檻爭議。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr14-01",
+      "section": "§14.1 & §14.4",
+      "authors": "Richard S. Lazarus & Susan Folkman",
+      "year": "1984",
+      "title": "Stress, Appraisal, and Coping",
+      "venue": "Springer Publishing",
+      "takeawayZh": "健康心理學聖經級專著，提出初級／次級認知評估與問題焦點／情緒焦點雙軌因應理論。",
+      "url": "https://scholar.google.com/scholar?q=Lazarus+Folkman+1984+Stress+Appraisal+and+Coping"
+    },
+    {
+      "id": "fr14-02",
+      "section": "§14.3",
+      "authors": "Sheldon Cohen, William J. Doyle, David P. Skoner, Bruce S. Rabin, & Jack M. Gwaltney",
+      "year": "1997",
+      "title": "Social ties and susceptibility to the common cold",
+      "venue": "JAMA, 277(24), 1940–1944",
+      "takeawayZh": "心理神經免疫學經典實證：給志願者滴入感冒病毒，證實壓力越大、社會連結越少者真的越容易發病感冒！",
+      "url": "https://scholar.google.com/scholar?q=Sheldon+Cohen+1997+Social+ties+and+susceptibility+to+the+common+cold+JAMA"
+    },
+    {
+      "id": "fr14-03",
+      "section": "§14.5",
+      "authors": "Martin E. P. Seligman & Mihaly Csikszentmihalyi",
+      "year": "2000",
+      "title": "Positive psychology: An introduction",
+      "venue": "American Psychologist, 55(1), 5–14",
+      "takeawayZh": "正向心理學創始宣言，倡議心理學不應只修補病痛，更應科學研究幸福、韌性、品格優勢與心流（Flow）。",
+      "url": "https://scholar.google.com/scholar?q=Seligman+Csikszentmihalyi+2000+Positive+psychology+An+introduction+American+Psychologist"
+    }
+  ]
+}

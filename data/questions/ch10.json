@@ -1,0 +1,953 @@
+{
+  "chapterId": "ch10",
+  "titleEn": "Emotion and Motivation",
+  "titleZh": "情緒與動機",
+  "styleGuideVersion": "CUHK-Midterm-Aligned-v2-Expanded21",
+  "questions": [
+    {
+      "id": "ch10-p1-01",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.1 Motivation (Overjustification & Classroom Motivation)",
+      "trapTypes": ["concept_swap", "direction_reversal", "one_word_poison"],
+      "difficulty": "medium",
+      "stem": "Melody used to bake elaborate pastries every weekend purely for personal joy. After accepting a paid hourly position in a supermarket bakery where she expects a paycheck for every cake she decorates, she loses all desire to bake in her free time. Meanwhile, her brother Hakim feels highly intrinsically motivated in his Criminal Law seminar—where the professor fosters respectful small-group debates and lets students design their own research projects—but unmotivated in his Family Law class, which relies exclusively on intimidating cold-calling and public exam rankings. Which psychological analysis best accounts for BOTH scenarios?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Melody illustrates drive reduction because baking restores homeostasis; Hakim's Family Law class boosts intrinsic motivation through strict public evaluation.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重錯誤！Melody 因獲得外在薪水導致內在樂趣消退，屬「過度合理化效應（overjustification effect）」而非生理恆定驅力；且 Niemiec & Ryan (2009) 指出威嚇氛圍與公開考試排名會「削弱」而非提升內在動機。"
+        },
+        {
+          "id": "B",
+          "text": "Melody illustrates the overjustification effect—proving that even verbal praise or unexpected surprise bonuses inevitably destroy intrinsic motivation in every setting.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "前半句對、後半句混毒！Deci et al. (1999) 與 Cameron & Pierce (1994) 指出實體且可預期的報酬（金錢）才最易損及內在動機；口頭稱讚（verbal praise）反而可能提升內在動機，而意外驚喜（surprise）獎賞通常不會削弱內在動機。"
+        },
+        {
+          "id": "C",
+          "text": "Melody illustrates the overjustification effect from tangible, expected extrinsic rewards; Hakim's Criminal Law class enhances intrinsic motivation via belonging, respect, autonomy, and de-emphasized evaluation.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Melody 對應課本 10.1 Odessa 烘焙實例——可預期的實體酬賞（薪資）引發「過度合理化效應（overjustification effect）」；Hakim 則完全符合 Niemiec & Ryan (2009) 課堂研究：歸屬感、尊重、學生掌控權與淡化分數評量能顯著促進學習內在動機。"
+        },
+        {
+          "id": "D",
+          "text": "Melody illustrates Maslow's self-transcendence because she bakes for customers; Hakim illustrates William James's instinct theory because law students possess an unlearned debating instinct.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "理論全數錯配！把嗜好變付薪工作致熱情消退是 Overjustification effect；課堂討論氛圍影響學習興趣屬內在動機情境因素，與未經學習的生物本能（Instinct）無關。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "過度合理化效應必記兩道防火牆：最傷內在動機的是「實體（金錢）＋可預期（expected）」外在報酬；反之，口頭稱讚與意外驚喜獎賞通常不會破壞內在動機！"
+    },
+    {
+      "id": "ch10-p1-02",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.1 Motivation (Arousal Theory & Yerkes-Dodson Law)",
+      "trapTypes": ["direction_reversal", "concept_swap"],
+      "difficulty": "medium",
+      "stem": "In a CUHK cognitive ergonomics lab, participants perform two tasks under three levels of physiological arousal (Low, Moderate, High), yielding the accuracy scores shown below. Which motivational principle best explains the contrasting performance peaks for Task X versus Task Y?",
+      "table": {
+        "headers": ["Task Type", "Low Arousal", "Moderate Arousal", "High Arousal"],
+        "rows": [
+          ["Task X: Simple repetitive card sorting", "62%", "81%", "94%"],
+          ["Task Y: Complex multi-step logic proofs", "91%", "76%", "48%"]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The Yerkes-Dodson law, which holds that simple tasks are performed best under relatively higher arousal whereas complex tasks are performed best under lower arousal.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！表格完美呈現 Yerkes & Dodson (1908) 定律：雖然整體而言中等喚起常較佳，但最適喚起點隨任務難度偏移——簡單任務（Task X）在「較高喚起（94%）」表現最好，複雜困難任務（Task Y）則在「較低喚起（91%）」表現最好！"
+        },
+        {
+          "id": "B",
+          "text": "The Yerkes-Dodson law, which holds that complex tasks always peak under high arousal whereas simple tasks peak exclusively under low arousal.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "難度與喚起方向完全寫反！表格數據與 Yerkes-Dodson 定律都清楚顯示：簡單任務配「高喚起」，困難複雜任務配「低喚起」。"
+        },
+        {
+          "id": "C",
+          "text": "Drive-reduction theory, which predicts that performance increases linearly whenever physiological needs deviate further from biological homeostasis.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "理論錯置且曲線錯誤！驅力理論談的是偏離恆定引發需求與驅力恢復平衡，無法解釋 Task Y 在高喚起時正確率從 91% 暴跌至 48%。"
+        },
+        {
+          "id": "D",
+          "text": "The overjustification effect, which shows that extrinsic stress eliminates intrinsic interest in simple tasks while improving performance on complex proofs.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "概念錯置且與表格矛盾！過度合理化效應探討外在報酬如何削弱內在動機，且表格顯示高喚起反而使複雜證明表現大幅惡化（48%）。"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "Yerkes-Dodson 定律口訣：「簡高繁低」——簡單任務最適喚起偏「高」、複雜困難任務最適喚起偏「低」，絕非所有任務都死守正中間！"
+    },
+    {
+      "id": "ch10-p1-03",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.1 Motivation (Self-Efficacy, Social Motives & Maslow)",
+      "trapTypes": ["concept_swap"],
+      "difficulty": "medium",
+      "stem": "Match four individuals to their primary motivational construct in Section 10.1: (1) Having aced two prior coding labs, Wing Yan tackles an intimidating honors thesis convinced she has the capability to finish; (2) Marcus joins three campus clubs purely to enjoy lively, friendly interactions with many peers; (3) Clara prefers spending quiet evenings building a deep, trusting bond with one close confidant; (4) Echoing Mohandas Gandhi's nonviolent hunger strikes, an activist risks his own health and food security to advocate for oppressed refugees. Which sequence is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Need for achievement; (2) Need for intimacy; (3) Need for affiliation; (4) Physiological needs",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "四項全錯！(1) 基於過往成功經驗相信自身完成任務的能力是 Bandura 的「自我效能（self-efficacy）」；(2) 與 (3) 剛好互換（廣泛正向互動＝Affiliation；深層有意義關係＝Intimacy）；(4) 為超越個人利益的目標犧牲飲食安全屬 Maslow 晚年提出的「自我超越（self-transcendence）」。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Self-efficacy (Bandura); (2) Need for affiliation; (3) Need for intimacy; (4) Self-transcendence (Maslow's late-life tier above self-actualization)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 對自身完成特定任務能力的信心（含先前的成功經驗）＝Bandura 的 Self-efficacy；(2) 鼓勵與他人正向互動＝Need for affiliation；(3) 尋求深層且有意義的親密關係＝Need for intimacy；(4) 超越私利、甚至犧牲基本生理需求以追求更高意義（如甘地絕食）＝Maslow 晚年置於自我實現之上的 Self-transcendence。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Self-efficacy (Maslow); (2) Need for power; (3) Need for affiliation; (4) Self-actualization (below esteem needs)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "理論家與層級皆錯！Self-efficacy 是 Albert Bandura（非 Maslow）提出；(2) 追求友善互動屬 Affiliation 非權力支配；(3) 深層親密連結是 Intimacy；且 Self-actualization 位於尊嚴需求「之上」而非之下。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Instinctual drive; (2) Need for affiliation; (3) Need for achievement; (4) Homeostatic drive reduction",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1)、(3)、(4) 錯置！絕食抗議恰恰「違背」生理恆定驅力（這正是批評早期 Maslow 金字塔無法解釋之處，促使其晚年增設 Self-transcendence 層級）。"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "社會與人本動機四分法：能力信心＝Self-efficacy（Bandura）；廣泛正向社交＝Affiliation；深層意義連結＝Intimacy；超越私利犧牲生理需求＝Self-transcendence（位於 Maslow 自我實現之上）。"
+    },
+    {
+      "id": "ch10-p1-04",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.2 Hunger and Eating (Physiology & Set-Point Theory)",
+      "trapTypes": ["direction_reversal", "concept_swap", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "During a biopsychology tutorial on hunger and body weight regulation, a student reviews how eating starts, stops, and stabilizes over time. Which statement is most consistent with Section 10.2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When blood glucose rises after a meal, fat cells stop releasing leptin while the pancreas and liver trigger stomach contractions to sustain eating.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "生理方向完全反轉！血糖「下降」才由胰臟與肝臟發出飢餓訊號；血糖「上升」時胰臟與肝臟會發出關閉進食訊號，且脂肪細胞分泌的瘦素（leptin）是「飽足荷爾蒙（satiety hormone）」，促進停止進食。"
+        },
+        {
+          "id": "B",
+          "text": "Hunger and satiety signals are integrated primarily in the occipital lobe and cerebellum, independent of the hypothalamus or hindbrain.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "腦區完全錯置！10.2 明確指出整合飢餓與飽足訊號的關鍵中樞為「下視丘與後腦（hypothalamus and hindbrain）」，與視覺枕葉無關。"
+        },
+        {
+          "id": "C",
+          "text": "Empirical research by Weinsier et al. (2000) strongly confirmed set-point theory by demonstrating sharp metabolic rate drops in people who recently lost weight.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "實證結果完全寫反！Weinsier et al. (2000) 發現剛大幅減重者與對照組之間「並無代謝率差異（no changes in metabolic rate）」，成為質疑設定點理論（set-point theory）的主要反證之一！"
+        },
+        {
+          "id": "D",
+          "text": "Low glucose triggers pancreas/liver hunger signals, while rising glucose, GI passage, and fat-cell leptin signal satiation to the hypothalamus/hindbrain—and set-point theory lacks full empirical support.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完整還原 10.2 生理機制與理論評價：(1) 血糖下降→胰臟／肝臟發飢餓訊號；(2) 血糖上升＋腸胃道食物通過＋脂肪細胞分泌瘦素（leptin）→下視丘與後腦整合產生飽足（satiation）；(3) 設定點理論因缺乏代謝下降實證（Weinsier 2000）且忽略社會環境因素而未獲充分支持。"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "飢餓飽足速記：胰臟／肝臟監測血糖升降、脂肪細胞分泌「瘦素 Leptin（飽足）」、匯聚於「下視丘＋後腦」；設定點理論雖直覺但「未獲」Weinsier (2000) 代謝變化實證支持！"
+    },
+    {
+      "id": "ch10-p1-05",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.2 Hunger and Eating (BMI, Bariatric Surgery & Prader-Willi Syndrome)",
+      "trapTypes": ["one_word_poison", "direction_reversal", "concept_swap"],
+      "difficulty": "hard",
+      "stem": "Consider three clinical cases discussed in a nutrition seminar: (1) A heavily muscled university rower with low body fat has a BMI of 31; (2) A 42-year-old adult with a BMI of 44 who failed repeated diet/exercise attempts undergoes bariatric surgery; (3) An 8-year-old child who had poor sucking and low muscle tone in infancy now experiences relentless intense hunger, reduced metabolic rate, severe obesity, cognitive deficits, and delayed sexual maturation. Which statement best evaluates all three cases according to Section 10.2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Reflects why AMA (2023) advised dropping BMI as a standard health tool; (2) severe obesity (> 40), where bariatric surgery works at 2 years without long-term trials; (3) Prader-Willi syndrome (hypothalamic).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) BMI 無法區分肌肉與脂肪（且忽略族裔體組成），故 AMA (2023) 建議移除作為健康標準指標；(2) BMI ＞40 為重度肥胖，Gloy et al. (2013) 顯示減重手術於術後 2 年優於非手術療法但尚欠長期追蹤研究；(3) 嬰兒期低肌張力與吸吮不良＋持續劇烈飢餓、低代謝、認知缺損與無法達性成熟（因下視丘異常）正是普瑞德威利症候群（Prader-Willi Syndrome）！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Proves the rower is medically unhealthy because BMI accurately separates muscle from body fat; (2) meets overweight only (BMI 25–29.9); (3) matches bulimia nervosa caused by thin-ideal media exposure.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "三項全錯！BMI 恰恰「無法」區分肌肉與脂肪；BMI 44 遠超過 40 屬「重度肥胖（severe obesity）」；(3) 屬基因致下視丘異常的 Prader-Willi Syndrome，非暴食症。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Shows BMI is designed strictly for individual diagnostics rather than populations; (2) shows bariatric surgery has 20-year long-term trials proving permanent cure; (3) matches Prader-Willi syndrome caused by amygdala lesions.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "三處混毒！BMI 較適用於「族群研究（populations）」而非個人健康評估；減重手術目前「尚無長期研究（no long-term studies yet exist）」；PWS 牽涉的是同時調控飢餓與性發育的「下視丘（hypothalamus）」異常，非杏仁核病灶。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Shows the rower falls in the severe obesity range (> 40); (2) shows bariatric surgery increases nutrient absorption; (3) matches anorexia nervosa with amenorrhea.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "三項全反！BMI 31 屬肥胖（≥30）而非重度肥胖（＞40）；減重手術是「減少」胃容積與「限制」營養吸收；(3) 兒童強烈飢餓與重度肥胖屬 PWS 而非厭食症。"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "BMI 門檻（過重 25–29.9、肥胖 ≥30、重度肥胖 ＞40；AMA 2023 建議不再作為標準健康指標）、減重手術（2 年有效但缺長期追蹤）、PWS（兒童重度肥胖首要遺傳因＋下視丘異常致飢餓與無法性成熟）。"
+    },
+    {
+      "id": "ch10-p1-06",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.2 Hunger and Eating (Eating Disorders)",
+      "trapTypes": ["concept_swap"],
+      "difficulty": "medium",
+      "stem": "Match three clinical profiles to their exact DSM-5 eating disorder diagnosis: (1) Seventeen-year-old Chloe maintains a dangerously low body weight through extreme starvation and compulsive running, insists she looks overweight in mirrors, and has developed bone loss and amenorrhea; (2) Nineteen-year-old Emily repeatedly consumes enormous amounts of food in secret and then induces vomiting or takes laxatives, resulting in severe tooth decay and heart risk; (3) Twenty-four-year-old Sam repeatedly experiences uncontrolled eating binges with NO purging or compensatory exercise afterward, yet suffers intense guilt, embarrassment, and psychological distress after each episode.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Bulimia nervosa; (2) Anorexia nervosa; (3) Ordinary overeating (not a DSM-5 disorder)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三項全錯！(1) 與 (2) 剛好互換；且 (3) 伴隨強烈罪惡感、羞愧與心理痛苦，正是 DSM-5 (2013) 將「嗜食症（binge eating disorder）」與普通吃太多（overeating）區分開來的關鍵標準！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Anorexia nervosa; (2) Bulimia nervosa; (3) Binge eating disorder",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 極端節食／過度運動致體重遠低標準、身體意象扭曲（body dysmorphia）、骨質流失與停經（amenorrhea）＝Anorexia nervosa；(2) 暴食＋催吐／瀉藥補償＋牙齒蛀蝕與心腎風險＝Bulimia nervosa；(3) 暴食＋無補償行為＋強烈羞愧罪惡與心理痛苦＝DSM-5 新增的 Binge eating disorder！"
+        },
+        {
+          "id": "C",
+          "text": "(1) Anorexia nervosa; (2) Binge eating disorder; (3) Bulimia nervosa",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2) 與 (3) 互換！關鍵分界線是有無「不當補償行為（催吐、瀉藥、過度運動）」——有補償＝Bulimia nervosa，無補償但伴強烈心理痛苦＝Binge eating disorder。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Prader-Willi syndrome; (2) Bulimia nervosa; (3) Binge eating disorder",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1) 錯置！PWS 是基因引發持續飢餓與兒童重度肥胖；Chloe 刻意節食維持極低體重並自認過胖屬 Anorexia nervosa。"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "三大飲食障礙一刀切：極瘦＋身體意象扭曲＋停經＝Anorexia；暴食＋催吐／瀉藥／狂運動（蛀牙）＝Bulimia；暴食＋無補償＋強烈愧疚痛苦＝Binge eating disorder（DSM-5 承認）。"
+    },
+    {
+      "id": "ch10-p1-07",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.3 Sexual Behavior, Sexuality, and Gender Identity (Neural Mechanisms)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "In a behavioral neuroscience experiment modeled on Everitt (1990) and Becker et al. (2001), rats receive selective brain lesions at either Region 1 or Region 2 and are tested on (a) physical ability to engage in mating behavior and (b) willingness to work hard to reach a sexually receptive partner, producing the dissociation below. Which pairing of Region 1 and Region 2 is most accurate?",
+      "table": {
+        "headers": ["Lesion Group", "Ability to Engage in Sexual Behavior", "Motivation (Effort to Access Partner)"],
+        "rows": [
+          ["Region 1 Lesion", "Completely disrupted", "Intact (unchanged)"],
+          ["Region 2 Lesion", "Intact (unchanged)", "Sharply decreased"]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Region 1: Amygdala and nucleus accumbens; Region 2: Medial preoptic area of the hypothalamus (observed only in male rats)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "腦區完全對調，且括號性別限定錯誤！破壞性行為「能力」但保留動機的是下視丘內側視前區（MPOA）；降低「動機」但保留能力的是杏仁核與伏隔核；且兩者在「公鼠與母鼠」皆觀察到此分離現象！"
+        },
+        {
+          "id": "B",
+          "text": "Region 1: Hippocampus; Region 2: Thalamus (showing sexual ability and motivation share a single inseparable neural circuit)",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "腦區與結論皆反！此雙重分離實驗恰恰證明性能力與性動機由「彼此獨立的不同神經系統（distinct neural systems）」掌管，分別位於下視丘內側視前區與邊緣系統（杏仁核／伏隔核）。"
+        },
+        {
+          "id": "C",
+          "text": "Region 1: Medial preoptic area of the hypothalamus; Region 2: Limbic structures (amygdala and nucleus accumbens), with this dissociation observed in both male and female rats",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！10.3 Figure 10.15 清楚總結：下視丘的「內側視前區（medial preoptic area）」掌管性行為「能力（ability）」而不影響動機；邊緣系統的「杏仁核（amygdala）與伏隔核（nucleus accumbens）」掌管「性動機（motivation）」而不影響能力，且公鼠與母鼠皆出現相同分離（Becker et al., 2001）！"
+        },
+        {
+          "id": "D",
+          "text": "Region 1: Medial preoptic area of the hypothalamus; Region 2: Pituitary gland (proving testosterone affects sexual motivation exclusively in males)",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "Region 2 與荷爾蒙陳述均錯！掌管性動機的是邊緣系統之「杏仁核與伏隔核」；且 10.3 明確指出人類「所有性別（for all genders）」的性動機皆會隨循環睪固酮（testosterone）濃度變化！"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "必背性行為神經分離表：下視丘內側視前區（MPOA）＝性「能力」；杏仁核＋伏隔核（邊緣系統）＝性「動機」（公母鼠皆然！人類所有性別性動機亦受睪固酮調節）。"
+    },
+    {
+      "id": "ch10-p1-08",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.3 Sexual Behavior, Sexuality, and Gender Identity (Kinsey & Masters and Johnson)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "medium",
+      "stem": "A human sexuality instructor compares the landmark studies of Alfred Kinsey (1948, 1953) and William Masters & Virginia Johnson (1966). Which comparison of their research methods, findings, and physiological concepts is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kinsey directly observed 10,000 sexual acts in a laboratory to map the four-phase sexual response cycle, whereas Masters and Johnson relied strictly on self-report interviews.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "研究方法完全對調！採個人訪談與問卷調查的是 Alfred Kinsey（1948/1953）；在實驗室直接觀察近 700 人、近 10,000 次性行為並記錄生理數據、歸納四階段週期的才是 Masters & Johnson (1966)！"
+        },
+        {
+          "id": "B",
+          "text": "Masters and Johnson ordered the sexual response cycle as plateau → excitement → resolution → orgasm, and reported that refractory periods grow shorter with age.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "階段順序與老化方向雙錯！正確順序為「Excitement（興奮）→ Plateau（高原）→ Orgasm（高潮）→ Resolution（消退）」；且隨年齡增長，不應期（refractory period）往往變「更長（longer）」而非更短！"
+        },
+        {
+          "id": "C",
+          "text": "Kinsey's survey proved that sexual desire and physical sexual ability are governed by separate brain regions, and Masters and Johnson confirmed that larger penis size significantly increases partner pleasure.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "雙重錯誤！性慾與性能力腦區分離是動物病灶實驗發現（非 Kinsey 問卷發現）；且 Masters & Johnson 恰恰「破除（dispelled）」了勃起陰莖大小與帶給伴侶性快感有關的迷思（陰道具高度彈性）。"
+        },
+        {
+          "id": "D",
+          "text": "Kinsey used large-scale surveys (creating the Kinsey scale, though criticized for sampling/statistical errors), whereas Masters and Johnson directly measured physiological arousal across excitement, plateau, orgasm, and resolution (noting lengthening refractory periods with age).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！10.3 精準對照：Kinsey 採大規模訪談問卷（提金賽量表、揭示女性性興趣與自慰無害，但遭批抽樣與統計誤差並失洛克菲勒資助）；Masters & Johnson 採實驗室生理實測建立四階段性反應週期（興奮→高原→高潮→消退＋隨年齡拉長的不應期）。"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "性學雙星速記：Kinsey＝訪談問卷＋金賽光譜（抽樣受批）；Masters & Johnson＝實驗室生理實測＋Excitement → Plateau → Orgasm → Resolution（不應期隨年齡「拉長」、陰莖大小與伴侶快感無關）。"
+    },
+    {
+      "id": "ch10-p1-09",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.3 Sexual Behavior, Sexuality, and Gender Identity (Gender Identity & David Reimer)",
+      "trapTypes": ["direction_reversal", "concept_swap", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "In 1965, following a botched circumcision in infancy, twin boy Bruce Reimer was surgically altered and raised secretly as a girl ('Brenda') under Dr. John Money's supervision at Johns Hopkins University. Despite being socialized as female from early childhood, Brenda struggled deeply with a female identity and transitioned back to living as male (David Reimer) in adolescence. What theoretical lesson did the David Reimer case provide, and how do contemporary frameworks distinguish gender identity terms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The case undermined Money's theory of psychosexual neutrality (socialization overriding biology), prompted caution toward intersex surgery (e.g., Germany's 2013 indeterminate-gender law), and highlights that gender identity is distinct from sexual orientation, cross-dressing, and intersex traits.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！David Reimer 悲劇直接反駁了 John Money「出生性別中立、社會化勝過生物」之假說，促使醫界對雙性（intersex）兒童處置更謹慎（如德國 2013 年允許登記未定性別待其長大自決）；同時 10.3 強調性別認同不同於性傾向、變裝（cross-dressing）與雙性特徵（intersex）。"
+        },
+        {
+          "id": "B",
+          "text": "The case validated Money's theory of psychosexual neutrality, proving that any infant raised as another gender prior to language acquisition will permanently adopt that assigned gender identity.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "結果完全寫反！雖然 Money (1975) 早期隱匿不利資訊而宣稱成功，但真相是 Brenda 始終無法認同女性並在青少年期選擇改回男性 David，徹底推翻了純社會化決定論。"
+        },
+        {
+          "id": "C",
+          "text": "The case established that intersex and transgender are clinically identical conditions and that the WHO (2019) added 'gender incongruence' as a severe psychiatric disorder alongside DSM-5's 1-month gender dysphoria rule.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "三重錯誤！(1) Intersex 與 transgender 不可互換；(2) WHO (2019) 是將其更名為「gender incongruence」並「移出」精神障礙、改列性健康；(3) DSM-5 性別不安（gender dysphoria）須持續至少「6 個月」而非 1 個月！"
+        },
+        {
+          "id": "D",
+          "text": "The case demonstrated that non-binary gender identities are purely a modern Western invention absent from traditional non-Western cultures such as the Bugis of Indonesia.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "跨文化史實寫反！10.3 明確指出印尼 Bugis 族數百年來即承認至少「5 種」性別認同（含重要靈性領袖 bissu），許多非二元性別認同遠早於當代西方定義。"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "David Reimer 個案反駁 John Money「心理性別中立說」並促成德國 2013 立法；牢記 Gender dysphoria（DSM-5 ≥6 個月）vs Gender incongruence（WHO 2019 性健康，非精神障礙），且 Intersex ≠ Transgender ≠ Cross-dressing！"
+    },
+    {
+      "id": "ch10-p1-10",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.4 Emotion (Emotion vs. Mood, James-Lange, Cannon-Bard & Polygraph)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "Imagine a hiker volunteers for a medical trial and receives a temporary drug that completely blocks sympathetic nervous system arousal (preventing heart-rate spikes, sweating, or trembling). Moments later, a venomous snake slithers across her boot. Comparing the James-Lange and Cannon-Bard theories of emotion—and considering which theory would theoretically expect polygraphs to differentiate specific emotions accurately—which prediction is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "James-Lange predicts she will still feel intense fear immediately despite zero bodily arousal, while Cannon-Bard predicts she will feel no fear; Cannon-Bard best supports polygraph accuracy.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "兩大家預測完全對調！主張「沒有生理喚起就不會體驗到恐懼」且假設各情緒有獨特生理模式（最支持測謊）的是 James-Lange；主張情緒可獨立於生理喚起同時發生的才是 Cannon-Bard！"
+        },
+        {
+          "id": "B",
+          "text": "James-Lange predicts NO fear without bodily arousal (and theoretically expects polygraphs to work via distinct arousal patterns), whereas Cannon-Bard predicts she will still feel fear independently of arousal.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全扣合 10.4 核心邏輯與課後思考題：(1) James-Lange 主張「先有獨特生理喚起→才產生情緒」，若交感喚起被完全阻斷便不會感到恐懼，且因其假設每種情緒有獨特生理模式，最支持測謊應能辨別情緒（雖實證上測謊效度存疑）；(2) Cannon-Bard 主張生理喚起與情緒體驗「同時且獨立」發生，故即便阻斷生理喚起仍會體驗恐懼！"
+        },
+        {
+          "id": "C",
+          "text": "Both James-Lange and Cannon-Bard predict identical fearlessness without sympathetic arousal, and both agree that empirical research proves polygraphs accurately detect deception.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重錯誤！Cannon-Bard 認為情緒與生理喚起彼此獨立，並不同意無喚起即無情緒；且 Saxe & Ben-Shakhar (1999) 明確指出「沒有證據顯示說謊對應任何特定生理模式」，測謊效度高度存疑。"
+        },
+        {
+          "id": "D",
+          "text": "Her sudden fear of the snake is classified as a 'mood' rather than an 'emotion,' because moods are brief, intense, conscious reactions triggered by specific external events.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "Emotion 與 Mood 定義徹底互換！強烈、因特定事件觸發、具意識與意向性的是「Emotion」；持續較久、較溫和、無特定事件觸發、不具意向性的才是「Mood」！ "
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "阻斷交感神經遇毒蛇思維實驗：James-Lange＝無恐懼（且最支持測謊理論前提）；Cannon-Bard＝照常恐懼（同時且獨立）；Emotion（強烈／有特定對象）≠ Mood（持久／溫和／無特定觸發）。"
+    },
+    {
+      "id": "ch10-p1-11",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.4 Emotion (Schachter-Singer Two-Factor Theory)",
+      "trapTypes": ["direction_reversal", "concept_swap"],
+      "difficulty": "hard",
+      "stem": "In Schachter and Singer's (1962) classic experiment, male participants received epinephrine injections producing identical sympathetic nervous system arousal before waiting with a confederate acting either euphoric or angry. The pattern of self-reported emotional change is summarized below. What core mechanism explains the sharp contrast between Group 1 and Group 2?",
+      "table": {
+        "headers": ["Injection Information Condition", "With Euphoric Confederate", "With Angry Confederate"],
+        "rows": [
+          ["Group 1: Accurately told to expect sympathetic side effects", "No emotional change", "No emotional change"],
+          ["Group 2: Told no side effects (or unrelated itching/headache)", "Reported feeling euphoric", "Reported feeling angry"]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "James-Lange specificity: epinephrine produced two chemically distinct arousal patterns depending on whether the confederate acted happy or angry.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "剛好違背實驗核心！全體注射的是「相同」的腎上腺素並產生相同的交感神經喚起，Schachter & Singer 主張生理喚起在不同情緒間極為相似，決定情緒差異的是「情境認知標籤」。"
+        },
+        {
+          "id": "B",
+          "text": "Cannon-Bard independence: Group 1 felt no emotion because being informed chemically blocked the epinephrine from raising heart rate or respiration.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤解釋！告知副作用並未化學阻斷腎上腺素（兩組產生相同的生理喚起），Group 1 只是將心跳加速正確歸因於針劑，因此不再借用情境去標記為情緒。"
+        },
+        {
+          "id": "C",
+          "text": "Schachter-Singer two-factor theory: lacking a medical explanation for their identical arousal, Group 2 used social context to cognitively label it as euphoria or anger.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！10.4 詳述 Schachter & Singer (1962) 實驗（前驅為西班牙醫師 G. Marañon Posadillo）：兩組皆有相同生理喚起，但唯有「未預期」針劑副作用的 Group 2 會在情境中尋找線索，將喚起「錯誤歸因（misattribute）」並給予狂喜或憤怒的認知標籤！"
+        },
+        {
+          "id": "D",
+          "text": "Facial feedback hypothesis: Group 2 experienced euphoria or anger solely because their facial muscles were paralyzed from copying the confederate's expressions.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "理論與實驗操作皆錯！麻痺臉部肌肉是 Havas et al. (2010) 測試臉部回饋假說的 Botox 實驗，本題操弄的是「是否告知腎上腺素生理副作用」與「情境助手情緒」。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "Schachter-Singer (1962) 2×2 黃金結論：告知副作用組→歸因於針劑→無情緒改變；未告知／誤導組→錯誤歸因於助手情境→感受狂喜或憤怒（生理喚起＋情境認知標籤＝情緒）！"
+    },
+    {
+      "id": "ch10-p1-12",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.4 Emotion (Facial Feedback, Lazarus, Barrett & Zajonc/LeDoux)",
+      "trapTypes": ["concept_swap"],
+      "difficulty": "hard",
+      "stem": "Match four empirical examples to the exact emotion theory or model in Section 10.4: (1) Depressed patients report lower depression after Botox injections paralyze their frowning muscles; (2) An immediate, often unconscious appraisal of a stimulus mediates directly between the stimulus and the emotional response, preceding any cognitive label; (3) The exact same churning stomach is experienced as 'hunger' inside a bakery but as 'worry' while awaiting medical test results because emotions are learned predictions rather than innate circuits; (4) Startled by an unexpected loud bang, a fear response fires instantly without cognitive interpretation via a direct thalamus-to-amygdala pathway.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Schachter-Singer two-factor; (2) Zajonc/LeDoux; (3) Lazarus cognitive-mediational; (4) Barrett constructivist",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "四項全錯！Botox 麻痺皺眉肌減輕憂鬱是臉部回饋假說（Havas 2010）；即時無意識評價先於標籤是 Lazarus；同一胃翻攪依預測建構不同情緒是 Barrett；無需認知、丘腦直通杏仁核是 Zajonc & LeDoux！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Facial feedback hypothesis; (2) Barrett constructivist theory; (3) Lazarus cognitive-mediational theory; (4) Automatic emotion regulation (Mauss)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2)、(3)、(4) 錯配！Lazarus 主張對刺激的即時無意識評價中介情緒（先於標籤）；Barrett 主張情緒非天生而是依經驗建構的概念預測（麵包店 vs 體檢報告原例）；不經皮質認知的丘腦→杏仁核快路徑屬 LeDoux（搭配 Zajonc 認知前情緒）。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Facial feedback hypothesis; (2) Lazarus cognitive-mediational theory; (3) Automatic emotion regulation (Mauss); (4) Cannon-Bard theory",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(3) 與 (4) 錯置！麵包店胃翻攪＝飢餓 vs 體檢胃翻攪＝擔憂，是 Lisa Feldman Barrett (2017) 情緒建構論的教科書原例；丘腦→杏仁核繞過皮質的雙路徑模型屬 Joseph LeDoux。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Facial feedback hypothesis; (2) Lazarus cognitive-mediational theory; (3) Barrett constructivist theory; (4) Zajonc & LeDoux (direct thalamus-amygdala path)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) Botox 麻痺皺眉肌減輕憂鬱＝Facial feedback hypothesis（Havas et al., 2010）；(2) 即時常無意識的評價中介刺激與情緒且先於認知標籤＝Lazarus (1991) 認知中介論；(3) 情緒非天生而是經驗預測概念（胃翻攪建構飢餓或擔憂）＝Barrett (2017) 建構論；(4) 巨響引發無認知恐懼、丘腦直達杏仁核＝Zajonc & LeDoux！"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "四家現代理論精準對照：Botox 減鬱＝Facial feedback；即時無意識評價先於標籤＝Lazarus；胃翻攪依情境預測建構＝Barrett；巨響直覺／丘腦→杏仁核快路徑＝Zajonc & LeDoux！"
+    },
+    {
+      "id": "ch10-p1-13",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.4 Emotion (Limbic System, Amygdala Subnuclei & Hippocampus)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "In a neurobiology seminar on emotional circuits, a student maps three limbic structures to their specialized functions and clinical correlates: (1) an amygdala subnucleus densely connected to sensory areas that is critical for classical conditioning and attaching emotional value to memory; (2) an amygdala subnucleus involved in attention that connects to the hypothalamus and brainstem to regulate autonomic and endocrine activity; (3) a limbic structure integrating emotion with cognition whose volume is markedly reduced in PTSD (due to reduced neurogenesis and dendritic branching) yet increases following effective therapy. Which sequence accurately identifies (1), (2), and (3), respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Basolateral complex; (2) Central nucleus; (3) Hippocampus",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 杏仁核「基底外側核複合體（basolateral complex）」密集連結感覺區，負責古典制約與賦予記憶情緒價值；(2) 杏仁核「中央核（central nucleus）」參與注意力並連結下視丘與腦幹調控自律與內分泌系統（Pessoa, 2010）；(3) 「海馬迴（hippocampus）」整合情緒與認知，在 PTSD 患者中體積顯著縮減，經藥物或 CBT 治療後可回升！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Central nucleus; (2) Basolateral complex; (3) Hippocampus",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1) 與 (2) 杏仁核兩大次核團剛好對調！接感覺區、管古典制約與情緒記憶價值的是「Basolateral complex」；管注意力並接下視丘／腦幹調控自律與內分泌的才是「Central nucleus」！ "
+        },
+        {
+          "id": "C",
+          "text": "(1) Basolateral complex; (2) Thalamus; (3) Hypothalamus",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2) 與 (3) 錯置！丘腦（thalamus）是感覺中繼站（投射到杏仁核與皮質），下視丘（hypothalamus）啟動交感反應；在 PTSD 中體積縮減且治療後可回升的是「海馬迴（hippocampus）」。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Medial preoptic area; (2) Central nucleus; (3) Amygdala",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1) 內側視前區位於下視丘且掌管性行為能力（非杏仁核次核團）；(3) PTSD 出現神經新生與樹突分支減少所致之體積縮減是「海馬迴（hippocampus）」（而非杏仁核，杏仁核在憂鬱／焦慮中多呈現過度活躍）。"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "邊緣系統精準定位：杏仁核 Basolateral＝感覺連結＋古典制約記憶價值；杏仁核 Central nucleus＝注意力＋連結下視丘／腦幹調控自律內分泌；Hippocampus＝整合情緒認知，PTSD 體積縮減、治療後可回升！"
+    },
+    {
+      "id": "ch10-p1-14",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.4 Emotion (Display Rules, Universal Expressions & Emotion Regulation)",
+      "trapTypes": ["direction_reversal", "concept_swap"],
+      "difficulty": "medium",
+      "stem": "In a cross-cultural psychology study, U.S. participants express fear, anger, and disgust both when alone and in front of peers, whereas Japanese participants display those negative emotions primarily when alone. In a separate study of 218 undergraduates (Aldao & Dixon-Gordon, 2014), researchers compare internal cognitive coping strategies against external action/interpersonal strategies (such as seeking advice or drinking alcohol) as predictors of mental disorder symptoms. Which combination of findings is most consistent with Section 10.4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The U.S.–Japan difference proves basic facial expressions are entirely learned from culture rather than universal; covert (internal) regulation strategies predicted psychopathology better than overt strategies.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重反轉！美日差異反映的是「文化表達規則（cultural display rules）」，不否定 Ekman 跨文化（及先天盲人）七大基本表情的普世性；且 Aldao & Dixon-Gordon (2014) 發現是「外顯（overt）」策略比內隱策略更能預測心理病理！"
+        },
+        {
+          "id": "B",
+          "text": "The U.S.–Japan difference reflects cultural display rules (while basic facial expressions remain universal, even in congenitally blind people); overt emotion regulation strategies predicted psychopathology better than covert strategies.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) Matsumoto (1990) 證實美國人獨處與眾人前皆表達負面情緒、日本人多僅於獨處時表露，屬「文化表達規則（cultural display rules）」，但基本臉部表情之產生與辨識仍具普世性（連先天失明者亦然）；(2) Aldao & Dixon-Gordon (2014) 發現「外顯情緒調節策略（overt strategies）」比內隱策略（covert）更能有效預測心理病理症狀！"
+        },
+        {
+          "id": "C",
+          "text": "The U.S.–Japan difference demonstrates that Japanese individuals cannot recognize anger or disgust in photos; body language conveys emotional cues only when consciously analyzed.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重錯誤！文化表達規則只規範「何時適合公開展現」，不影響跨文化「辨識」七大基本表情的能力；且 de Gelder (2006) 與 Tamietto et al. (2009) 指出我們甚至在「無意識覺察」狀態下即可接收肢體語言傳遞的情緒！"
+        },
+        {
+          "id": "D",
+          "text": "The U.S.–Japan difference proves social-cohesion cultures never experience negative emotions; children with ASD excel at reading subtle facial expressions despite speech delays.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重反轉！重視社會凝聚力的文化是「抑制外顯情緒反應」以評估合適回應，絕非沒有負面情緒；且 Hobson (1986) 與 Macdonald et al. (1989) 證實 ASD 兒童在「辨識」與「表達」臉部及語調情緒兩方面皆有困難。"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "10.4 文化與調節三關鍵：(1) 基本表情普世（先天盲人亦同）vs 公開表達受 Cultural display rules 規範（美日差異）；(2) 肢體語言情緒可無意識接收；(3) Overt（外顯）比 Covert（內隱）策略更能預測心理病理！"
+    },
+    {
+      "id": "ch10-p1-15",
+      "chapterId": "ch10",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "10.3–10.4 Comprehensive Research Check",
+      "trapTypes": ["double_negative", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about sexuality, neuroscience of emotion, or universal facial expressions is NOT supported by the research reviewed in Chapter 10?",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Moriceau and Sullivan's (2006) rat-pup study, pairing an odor with electric shock in the mother's absence activated the amygdala and caused odor aversion, whereas the same pairing with the mother present produced no amygdala increase and actually created an odor preference.",
+          "isCorrect": false,
+          "trapType": null,
+          "explanationZh": "此項「獲得支持」（不符合 NOT 要求）！10.4 詳述 Moriceau & Sullivan (2006) 此項驚人發現：母鼠在場與否決定幼鼠杏仁核是否激活，進而逆轉氣味厭惡為氣味偏好。"
+        },
+        {
+          "id": "B",
+          "text": "Dr. Robert Spitzer, author of a widely cited study claiming conversion therapy worked, publicly recanted his paper in 2012 and apologized to both the scientific and LGBTQ communities for making unproven claims.",
+          "isCorrect": false,
+          "trapType": null,
+          "explanationZh": "此項「獲得支持」（不符合 NOT 要求）！10.3 詳載 Spitzer 於 2012 年春公開致信《Archives of Sexual Behavior》撤回該論文並公開致歉。"
+        },
+        {
+          "id": "C",
+          "text": "Paul Ekman's research identified seven universal facial expressions of emotion—happiness, surprise, sadness, fright, disgust, anger, and melancholy—while finding that contempt is culture-specific rather than universal.",
+          "isCorrect": true,
+          "trapType": "double_negative",
+          "explanationZh": "正確（本題要求選出「未獲支持 / NOT supported」之敘述）！10.4（Ekman & Keltner, 1997; Figure 10.24）列明的七大普世表情是：快樂、驚訝、悲傷、恐懼、厭惡、憤怒，以及「輕蔑（Contempt）」！Melancholy（憂鬱／鬱結）不在七大之中（OpenStax 課後習題 Q15 亦直接考過此選項）！"
+        },
+        {
+          "id": "D",
+          "text": "Automatic emotion regulation (AER, studied by Mauss and colleagues) operates non-deliberately like riding a bicycle and can be either adaptive (promoting health) or maladaptive (helping maintain psychological disorders).",
+          "isCorrect": false,
+          "trapType": null,
+          "explanationZh": "此項「獲得支持」（不符合 NOT 要求）！10.4 引用 Mauss 與 Hopp et al. (2011) 明確說明 AER 運作如騎腳踏車般不需刻意思考，且分適應性（利於健康）與不良適應性（維持心理障礙）。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "遇 NOT 否定題幹先逐項標 T/F！死背 Ekman 七大普世表情：Happiness, Surprise, Sadness, Fright, Disgust, Anger, **Contempt**（有 Contempt，沒有 Melancholy 或 Guilt！）。"
+    },
+    {
+      "id": "ch10-p2-01",
+      "chapterId": "ch10",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "10.1 Motivation",
+      "trapTypes": ["direction_reversal", "one_word_poison"],
+      "difficulty": "medium",
+      "stem": "Which of the following statements accurately reflect the theories and research on motivation in Section 10.1? (Select all that apply; there may be more than one or no correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tangible, expected extrinsic rewards (such as money) are more likely to diminish intrinsic motivation via the overjustification effect than are intangible verbal praise or unexpected surprise rewards.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Deci et al. (1999) 與 Cameron & Pierce (1994) 指出實體（金錢）且可預期的報酬最易削弱內在動機，而口頭稱讚與驚喜獎賞則可能維持甚至提升內在動機。"
+        },
+        {
+          "id": "B",
+          "text": "William James's instinct theory of motivation faced criticism because learning—such as Watson's associative conditioning of fear in 'Little Albert'—clearly shapes human behaviors once labeled as unlearned instincts.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！10.1 明確指出 James 的本能論因忽略學習扮演的關鍵角色（引 Faris 1921 與 Watson 小艾伯特恐懼制約為例）而飽受批評。"
+        },
+        {
+          "id": "C",
+          "text": "According to the Yerkes-Dodson law, complex and difficult tasks are performed best under high arousal, whereas simple routine tasks are performed best under low arousal.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（難度與喚起方向完全反轉）！Yerkes-Dodson 定律規定「簡單任務」配較高喚起、「複雜困難任務」配較低喚起。"
+        },
+        {
+          "id": "D",
+          "text": "In classroom settings, maximizing public exam rankings, intimidating questioning, and strict instructor control is the most effective way to foster students' intrinsic motivation to learn.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（與實證完全相反）！Niemiec & Ryan (2009) 與課本 Hakim 法學院實例明確指出，歸屬感、尊重、淡化評量與賦予學生掌控權才能提升學習內在動機；威嚇提問與公開分數反而削弱內在動機。"
+        },
+        {
+          "id": "E",
+          "text": "Late in life, Abraham Maslow proposed a self-transcendence level above self-actualization to account for striving toward meaning and purpose beyond oneself, such as Mohandas Gandhi's hunger strikes.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Koltko-Rivera (2006) 指出 Maslow 晚年在自我實現之上新增「自我超越（self-transcendence）」，正可用以解釋甘地絕食抗議等超越個人私利的崇高動機。"
+        }
+      ],
+      "correctAnswers": ["A", "B", "E"],
+      "takeawayZh": "第 10.1 節核心防錯：實體預期獎賞才易過度合理化；Yerkes-Dodson「簡高繁低」；Maslow 晚年頂層＝自我超越（Self-transcendence）。"
+    },
+    {
+      "id": "ch10-p2-02",
+      "chapterId": "ch10",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "10.2 Hunger and Eating",
+      "trapTypes": ["direction_reversal"],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about hunger regulation, obesity, BMI, and eating disorders are supported by Section 10.2? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "As blood glucose rises after eating, the pancreas and liver send signals to shut off hunger while fat cells release the satiety hormone leptin, with hunger and satiety signals integrated in the hypothalamus and hindbrain.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準還原 10.2 飽足生理機制：血糖上升→胰臟與肝臟關閉飢餓、腸胃道通過與脂肪細胞分泌瘦素（leptin）共同傳訊至下視丘與後腦。"
+        },
+        {
+          "id": "B",
+          "text": "Empirical studies testing set-point theory (Weinsier et al., 2000) confirmed that individuals who recently lost substantial weight exhibit sharply reduced metabolic rates compared to control groups.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（研究結果寫反）！Weinsier et al. (2000) 發現剛大幅減重者與對照組之間「沒有代謝率變化（no changes in metabolic rate）」，並未支持設定點理論此項預測！"
+        },
+        {
+          "id": "C",
+          "text": "Although the CDC classifies adult BMI of 25–29.9 as overweight, ≥ 30 as obese, and > 40 as severely obese, the AMA (2023) recommended removing BMI as a standard health measure because it ignores muscle-to-fat ratio and racial/ethnic body composition differences.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完整核對 CDC 三段門檻及 2023 年美國醫學會（AMA）對 BMI 局限性（運動員肌肉量、族裔差異）之最新建議。"
+        },
+        {
+          "id": "D",
+          "text": "Recognized in DSM-5, binge eating disorder lacks the compensatory purging seen in bulimia nervosa and is distinguished from ordinary overeating by intense psychological distress, guilt, and embarrassment.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準區隔嗜食症（DSM-5 新增）與暴食症（無催吐補償）及普通吃太多（具強烈罪惡羞愧與心理痛苦）。"
+        },
+        {
+          "id": "E",
+          "text": "Prader-Willi syndrome is the leading genetic cause of severe childhood obesity and is linked to hypothalamic abnormalities that produce persistent intense hunger, reduced metabolism, and failure to reach sexual maturity.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！10.2 Dig Deeper 詳述 PWS 因下視丘異常同時影響食慾代謝與性發育（0–2 歲早期徵兆為肌張力不足與吸吮不良）。"
+        }
+      ],
+      "correctAnswers": ["A", "C", "D", "E"],
+      "takeawayZh": "本題為 4 項正確題型！唯一錯誤項 B 將 Weinsier et al. (2000) 質疑設定點理論的結果（無代謝率差異）反轉成支持。"
+    },
+    {
+      "id": "ch10-p2-03",
+      "chapterId": "ch10",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "10.3 Sexual Behavior, Sexuality, and Gender Identity",
+      "trapTypes": ["concept_swap", "one_word_poison", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "Evaluate the following statements about sexual neuroscience, sexual orientation, and gender identity in Section 10.3. Which statement(s) is accurate? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Animal lesion studies show that damaging the hypothalamic medial preoptic area reduces sexual motivation while leaving mating ability intact, whereas damaging the amygdala and nucleus accumbens abolishes mating ability while sparing motivation.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩大腦區功能徹底對調）！下視丘內側視前區（MPOA）掌管的是「能力（ability）」；邊緣系統的杏仁核與伏隔核掌管的才是「動機（motivation）」！"
+        },
+        {
+          "id": "B",
+          "text": "Research shows that family backgrounds are very similar among straight and LGBTQ individuals, genetic and biological factors contribute substantially to sexual orientation, and no credible scientific evidence supports conversion therapy.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Bell et al. (1981) 發現直人與同志家庭背景高度相似；Pillard & Bailey (1998) 估計基因佔至少一半變異；且無可信科學證據顯示扭轉治療有效（Spitzer 亦於 2012 撤稿致歉）。"
+        },
+        {
+          "id": "C",
+          "text": "Asexuality and aromanticism are identical terms referring to people who cross-dress, and every transgender individual experiences DSM-5 gender dysphoria requiring medical transition.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（多重概念混毒）！Asexual（無性吸引）≠ Aromantic（無浪漫吸引）；Cross-dressing 是衣著風格表達不等於跨性別；且 10.3 明言「並非所有跨性別者都經歷性別不安（not all transgender people experience gender dysphoria）」，亦非所有人都進行醫療轉變。"
+        },
+        {
+          "id": "D",
+          "text": "In 2019, the World Health Organization reclassified 'gender identity disorder' as 'gender incongruence' under sexual health rather than a mental disorder, while DSM-5 requires gender dysphoria to persist for at least six months with significant distress or dysfunction.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！10.3 精準並列 WHO (2019) 去精神疾病化為性健康類別下的「gender incongruence」與 DSM-5「gender dysphoria（須持續 ≥6 個月＋顯著痛苦或失能）」。"
+        },
+        {
+          "id": "E",
+          "text": "The case of David Reimer confirmed Dr. John Money's theory of psychosexual neutrality by proving that early childhood socialization reliably overrides biology in shaping gender identity.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（結論完全反轉）！David Reimer 個案是「反駁」而非證實 John Money 的心理性別中立論——即便從小隱瞞真相以女孩方式撫養，Brenda 仍深刻抗拒女性認同並於青春期改回男性身分。"
+        }
+      ],
+      "correctAnswers": ["B", "D"],
+      "takeawayZh": "10.3 三道防線：MPOA＝能力 vs 杏仁核/伏隔核＝動機；Asexual ≠ Aromantic、Intersex ≠ Transgender ≠ Cross-dressing；David Reimer 推翻 John Money 社會化決定論！"
+    },
+    {
+      "id": "ch10-p2-04",
+      "chapterId": "ch10",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "10.4 Emotion (Theories of Emotion & Polygraph)",
+      "trapTypes": ["concept_swap", "direction_reversal", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Carefully evaluate the five statements below regarding emotion versus mood and theories of emotion. Which statement(s) is completely accurate according to Section 10.4? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Psychologists define 'mood' as an intense, brief, conscious state triggered by a specific event and carrying intentionality, whereas 'emotion' is prolonged, milder, and occurs without a specific trigger.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（Emotion 與 Mood 定義徹底互換）！強烈、因特定事件觸發、具意識與意向性的是「Emotion」；持續較久、較溫和、非因特定事件觸發且不具意向性的才是「Mood」！ "
+        },
+        {
+          "id": "B",
+          "text": "According to the Cannon-Bard theory, emotional experience arises strictly AFTER physiological arousal takes place, and empirical reviews confirm polygraphs accurately detect lies via unique arousal signatures.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（理論混淆＋測謊真相寫反）！主張情緒發生於生理喚起「之後」的是 James-Lange（Cannon-Bard 主張同時且獨立）；且測謊器效度高度存疑，並無任何說謊專屬的生理喚起模式（Saxe & Ben-Shakhar, 1999）。"
+        },
+        {
+          "id": "C",
+          "text": "In Schachter and Singer's (1962) epinephrine study, participants who were accurately warned to expect physiological arousal as a drug side effect showed the strongest shifts toward euphoria or anger.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（實驗組別結果完全反轉）！被正確告知副作用的受試者把心跳歸因於針劑而「無情緒改變（reported none）」；反而是「未預期」生理喚起（未告知或誤導）的組別才隨助手表現感到狂喜或憤怒！"
+        },
+        {
+          "id": "D",
+          "text": "Lisa Feldman Barrett's constructivist theory proposes that distinct emotions are biologically built into fixed brain circuits at birth and cannot be shaped by past experiences or predictions.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（立場完全相反）！Barrett (2017) 建構論的核心正是主張情緒「並非天生內建於大腦（not built into your brain at birth）」，而是大腦依過往經驗建構出的預測概念，且個體可影響並控制自身情緒。"
+        },
+        {
+          "id": "E",
+          "text": "Lazarus's cognitive-mediational theory asserts that immediate, often unconscious appraisal precedes a cognitive label, whereas Zajonc and LeDoux argue some emotions bypass cortical cognition via a direct thalamus-to-amygdala pathway.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準區分兩大當代觀點：Lazarus (1991) 認為刺激評價即時、常無意識且「先於」認知標籤；Zajonc 與 LeDoux 則指出部分恐懼與直覺好惡無須皮質認知，直接經「丘腦→杏仁核」快速路徑觸發！"
+        }
+      ],
+      "correctAnswers": ["E"],
+      "takeawayZh": "⚠️ 高精準「僅 1 項正確」陷阱題！A 互換 Emotion/Mood、B 混淆 Cannon-Bard 與 James-Lange 並誤捧測謊、C 反轉 Schachter-Singer 告知組結果、D 把 Barrett 建構論反寫成天生論，唯有 E 全句無毒！"
+    },
+    {
+      "id": "ch10-p2-05",
+      "chapterId": "ch10",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "10.4 Emotion (Limbic Biology, Expressions & Regulation)",
+      "trapTypes": ["direction_reversal"],
+      "difficulty": "medium",
+      "stem": "Which of the following statements accurately describe the biology of emotion, facial expressions, and emotion regulation in Section 10.4? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Within the amygdala, the basolateral complex has dense sensory connections critical for classical conditioning and emotional memory, whereas the central nucleus mediates attention and links to the hypothalamus and brainstem to regulate autonomic and endocrine activity.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完整還原 10.4（Pessoa, 2010; Figure 10.23）杏仁核基底外側核與中央核的精準分工。"
+        },
+        {
+          "id": "B",
+          "text": "In Moriceau and Sullivan's (2006) rat-pup study, pairing an odor with electric shock while the mother was present produced maximal amygdala activation and strong avoidance of the odor.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（母鼠在場效應完全寫反）！母鼠「不在場」時才出現杏仁核升高與氣味厭惡；母鼠「在場」時杏仁核反而沒有升高，且幼鼠竟對該氣味展現「偏好（preference）」！"
+        },
+        {
+          "id": "C",
+          "text": "Individuals with PTSD show reduced volume in parts of the hippocampus—potentially linked to decreased neurogenesis and dendritic branching—and hippocampal volume increases following effective pharmacological or cognitive-behavioral therapy.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！10.4 引用 Wang et al. (2010)、Bremner & Vermetten (2004) 與 Levy-Gigi et al. (2013) 詳述 PTSD 海馬迴體積縮減與治療後體積回升（亦提醒相關設計不可直接斷定因果）。"
+        },
+        {
+          "id": "D",
+          "text": "Congenitally blind individuals produce the same basic facial expressions of emotion as sighted people despite never observing others, supporting Darwin's and Ekman's universality evidence—even though cultural display rules still shape public expression.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！先天失明者與紐幾內亞前文字部落研究共同證實七大基本臉部表情之跨文化普世性，與文化表達規則並行不悖。"
+        },
+        {
+          "id": "E",
+          "text": "In Aldao and Dixon-Gordon's (2014) study of 218 undergraduates, covert (internal) emotion regulation strategies predicted psychopathology significantly better than overt strategies involving others or external actions.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（預測力方向寫反）！Aldao & Dixon-Gordon (2014) 實測結果剛好相反：「外顯情緒調節策略（overt strategies）」比內隱策略更能有效預測心理病理症狀！"
+        }
+      ],
+      "correctAnswers": ["A", "C", "D"],
+      "takeawayZh": "必防兩大實驗反轉：Moriceau (2006) 母鼠在場＝不激活杏仁核＋偏好氣味；Aldao & Dixon-Gordon (2014) Overt（外顯）比 Covert（內隱）更能預測心理病理！"
+    },
+    {
+      "id": "ch10-p2-06",
+      "chapterId": "ch10",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "10.1–10.4 Cross-Section High-Precision Review",
+      "trapTypes": ["none_true_trap", "absolute_wording", "concept_swap", "one_word_poison", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "Which of the following statement(s) is true across the topics of motivation, eating, sexuality, and emotion in Chapter 10? (Note: There may be more than one correct answer, or NO correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giving any form of extrinsic reinforcement—including spontaneous verbal praise or unexpected surprise rewards—inevitably extinguishes intrinsic motivation through the overjustification effect.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（過度絕對化 any / inevitably）！Deci et al. (1999) 與 Cameron & Pierce (1994) 明確指出口頭稱讚（intangible praise）反而可能提升內在動機，而意外驚喜（surprise）獎賞通常不會削弱內在動機。"
+        },
+        {
+          "id": "B",
+          "text": "Leptin is a hunger-triggering hormone secreted by an empty stomach, whereas anorexia nervosa is defined primarily by binge eating without compensatory purging.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（雙重概念調包）！(1) 瘦素（Leptin）是由「脂肪細胞（fat cells）」分泌的「飽足（satiety）」荷爾蒙；(2) 無催吐補償的暴食屬於「嗜食症（binge eating disorder）」，厭食症則是極端節食／過度運動維持過低體重與身體意象扭曲！"
+        },
+        {
+          "id": "C",
+          "text": "Alfred Kinsey directly observed nearly 10,000 sexual acts in a laboratory to discover the four-phase sexual response cycle, and Masters and Johnson found that refractory periods become shorter as individuals age.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（人物與老化方向雙錯）！在實驗室觀察近 10,000 次性行為並歸納四階段性反應週期的是 Masters & Johnson（非採訪談問卷的 Kinsey）；且隨年齡增長，不應期（refractory period）往往變「更長（longer）」而非更短！"
+        },
+        {
+          "id": "D",
+          "text": "In Havas et al.'s (2010) Botox study of facial feedback, paralyzing frown muscles intensified depression, while Raineki et al. (2012) found early rat-pup abuse decreased amygdala activation during adolescence.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（兩項實驗結果方向全反）！(1) Havas et al. (2010) 發現以 Botox 麻痺皺眉肌後，憂鬱受試者回報的憂鬱程度「減輕（less depression）」；(2) Raineki et al. (2012) 發現早期受虐幼鼠青少年期出現類憂鬱行為，伴隨的是杏仁核活性「升高（increased activation）」！"
+        },
+        {
+          "id": "E",
+          "text": "Intersex and transgender are clinically interchangeable terms, and Paul Ekman's seven universal facial expressions include happiness, surprise, sadness, fright, disgust, anger, and guilt—while excluding contempt.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（定義與七大清單雙錯）！10.3 明言「Intersex and transgender are not interchangeable terms」；且 Ekman 的七大普世表情「包含輕蔑（contempt）」，「不包含」內疚（guilt）！"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "⚠️ 高戒心「全不選（None are true）」陷阱題（仿 Midterm Q30）！A 過度絕對化外在獎賞、B 把瘦素與厭食症定義雙雙調包、C 混淆 Kinsey 與 Masters & Johnson 並反轉不應期老化趨勢、D 反轉 Botox 與 Raineki 杏仁核實驗結果、E 混淆 Intersex/Transgender 並篡改 Ekman 七大表情清單，五項皆錯！"
+    }
+  ]
+}

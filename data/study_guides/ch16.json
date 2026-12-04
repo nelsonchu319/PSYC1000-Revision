@@ -1,0 +1,517 @@
+{
+  "chapterId": "ch16",
+  "number": 16,
+  "titleEn": "Therapy and Treatment",
+  "titleZh": "心理治療與處遇",
+  "overview": "本章系統梳理心理健康處遇的歷史與現代全貌：從中世紀驅魔、鑽顱術、瘋人院改革（Pinel、Dix）與 1960 年代去機構化運動，到六大心理治療學派（精神分析／動力、遊戲治療、行為治療之古典與操作制約技術、認知與認知行為治療 CBT/RET、人本案主中心治療）、療效實證與實證實務（EBPP）、六大類精神科藥物（Table 16.2）與 ECT／TMS 生物處遇、四大治療模式（個別、團體、伴侶、結構／策略家族治療）、物質成癮特殊處遇（前額葉神經改寫、3 個月門檻、MICA 共病）及社會文化能力與少數族群就醫障礙。各學派技術配對、藥物副作用與反直覺療效結論是 Final 最高頻陷阱！",
+  "examWeightHint": "超高頻考點：(1) 行為治療內部分類：古典制約反制約（厭惡治療 Antabuse、暴露治療 Mary Cover Jones 1924、系統減敏 Wolpe 1958、VRET）vs 操作制約（代幣制度 Token economy）；(2) CBT 三大認知扭曲（全有全無、過度類化、驟下結論）與 ABC 模型；(3) 反直覺療效實證：沒有任何單一心理治療學派優於他派、治療師年資／訓練程度與療效無顯著關聯、「治療關係（Therapeutic relationship）」才是決定成敗的關鍵；(4) 典型抗精神病藥（阻斷多巴胺→治正性症狀→遲發性運動障礙 Tardive dyskinesia）vs 非典型抗精神病藥（多巴胺＋血清素→治負性與正性→肥胖／糖尿病／高膽固醇）；(5) 結構式 vs 策略式家族治療；(6) 成癮治療至少需「3 個月」、復發率 40%–60%、團體與個別成癮治療療效相當、MICA 共病須「同時治療」；(7) 即使控制收入與保險，少數族群就醫率仍顯著偏低。",
+  "coreConcepts": [
+    {
+      "id": "c16-01",
+      "section": "16.1 Mental Health Treatment: Past and Present",
+      "termEn": "Historical Treatment & Moral Reform: Exorcism, Trephining, Asylums, Pinel & Dix",
+      "termZh": "心理治療史與人道改革：驅魔、鑽顱、瘋人院、Pinel 與 Dix",
+      "definitionZh": "美國 2017 年約 18.9% 成人經歷精神疾病（14.8% 接受治療；8–15 歲約 13%，50.6% 獲治療——其中「行為相關障礙如 ADHD／品行障礙」最常獲治，「焦慮症」兒童最少獲治！）。古代視精神病為惡魔附身或巫術，採驅魔（Exorcism，最常見）、鑽顱術（Trephining，在頭骨鑿孔釋放惡靈，多數患者死亡）、監禁或以女巫處決（15–17 世紀數萬人遇害）。18 世紀出現瘋人院（Asylums），目的在將病患排斥於社會外而非治療（關地牢、鐵鍊鎖床）。法國醫師 Philippe Pinel 於 1795 年在巴黎 Salpêtrière 醫院主張人道對待，解除病患鐵鍊並與其交談，許多人得以康復出院。19 世紀美國社會改革者 Dorothea Dix 揭發貧困病患遭虐待，積極遊說各州議會與美國國會，促成美國首批精神病院的建立與經費撥款（但至 20 世紀多數機構仍髒亂酷寒，如紐約 Willard 醫院直至 1995 年才關閉，曾用冷水浴與無麻醉電擊致背脊斷裂）。",
+      "definitionEn": "Historically, mental illness was attributed to demonic possession (treated via exorcism or lethal trephining) and ostracized in brutal asylums. Philippe Pinel (1795, Paris) unchained patients for humane care; Dorothea Dix (19th c.) lobbied U.S. legislatures to establish the first American mental asylums.",
+      "example": "8–15 歲兒童中，為何 ADHD 比焦慮症更容易獲得治療？因為外顯行為干擾課堂與家庭較易被師長察覺，內隱焦慮則常被忽略。",
+      "examTip": "人名地區配對切勿混淆：Pinel＝1795 法國巴黎（解除鐵鍊）；Dorothea Dix＝19 世紀美國（遊說國會建立美國首批精神病院）！",
+      "pageRef": "pp. 610–614"
+    },
+    {
+      "id": "c16-02",
+      "section": "16.1 Mental Health Treatment: Past and Present",
+      "termEn": "Deinstitutionalization (1963), Modern Hospitalization, Voluntary vs. Involuntary & Parity Act",
+      "termZh": "去機構化運動、現代短期住院、自願 vs. 非自願治療與心理健康平權法",
+      "definitionZh": "1954 年抗精神病藥物問世（1960 年代普及）有效控制精神病症狀（幻覺、妄想）；1963 年甘迺迪簽署法案資助社區心理健康中心，開啟「去機構化（Deinstitutionalization）」——關閉大型瘋人院，讓病患回歸社區在地治療（住院人口比率於 1955–1994 年銳減 92%）。但因社區中心經費不足、人員缺乏重疾訓練與職業倦怠，且欠缺住房、食物與職訓配套，大批患者流落街頭（美國收容所無家者約 26% 患精神疾病）或進入矯正監獄系統（緩刑／假釋族群中精神疾病比例為一般人口 2–4 倍，且監禁創傷會惡化病情）。現代精神科住院強調「短期」（平均不足 2 週、常僅數日，因每晚費用高達 $800–$1,000），通常僅在個體對「自己或他人構成迫近威脅（imminent threat）」時才住院。依選擇權區分：自願治療（Voluntary，主動求助緩解症狀）vs 非自願治療（Involuntary，由法院假釋條件、兒福機構或強制令要求）。2008 年《心理健康平權與成癮公平法》（Mental Health Parity and Addiction Equity Act）規定保險對心理／成癮治療之自付額、次數上限與自負額須與生理疾病平等。但全美逾 85% 心理專業短缺區在鄉村（基層醫師與執法人員被迫充當第一線），約 2/3 有症狀者完全未獲照護。",
+      "definitionEn": "Antipsychotics (1954) and the 1963 Community Mental Health Centers Act drove deinstitutionalization (92% drop in hospitalization by 1994), but underfunding contributed to homelessness (26% of shelter adults) and incarceration (2–4x overrepresentation). Today hospitalization is short-term (<2 weeks) and mainly for imminent threat to self/others. Voluntary treatment is chosen; involuntary is mandated. The 2008 Parity Act equalized mental and physical insurance coverage.",
+      "example": "因家暴遭法官判令參加情緒管理諮商，或因吸毒假釋條件要求每週報到心理治療 → Involuntary treatment。",
+      "examTip": "住院條件陷阱：現代並非「只要確診思覺失調症就需要長期住院」，通常唯有構成「對自己或他人的迫近威脅（imminent threat）」才會短期住院！",
+      "pageRef": "pp. 610–614"
+    },
+    {
+      "id": "c16-03",
+      "section": "16.2 Types of Treatment",
+      "termEn": "Psychoanalysis, Psychodynamic Psychotherapy & Play Therapy",
+      "termZh": "精神分析、精神動力心理治療與遊戲治療",
+      "definitionZh": "治療分為心理治療（Psychotherapy）與生物醫學治療（Biomedical therapy）。Sigmund Freud 創立史上第一種心理治療「精神分析（Psychoanalysis）」，主張心理困擾源於童年壓抑的衝動與創傷，常耗時數年。四大核心技術與概念：(1) 自由聯想（Free association）：案主放鬆說出腦中閃現的任何念頭；(2) 阻抗（Resistance）：自我（Ego）在自由聯想中阻擋令人痛苦或不可接受的記憶浮現；(3) 夢的分析（Dream analysis）：詮釋夢境潛藏意義；(4) 移情（Transference）：案主將過去對重要他人（如父親）的正負情緒轉移投射到分析師身上。現代衍生的「精神動力治療（Psychodynamic psychotherapy）」仍重視內在驅力與過去經驗，但療程較不密集、案主多面對治療師坐談而非躺沙發。兒童因難以進行傳統談話治療，改採源於精神分析的「遊戲治療（Play therapy）」（含沙遊治療 Sandplay），透過玩偶、絨毛動物演繹希望與創傷並協助診斷；分為「非指導式（Nondirective，讓兒童自由玩耍、治療師觀察）」與「指導式（Directive，治療師提供結構、提問並共同遊玩）」。",
+      "definitionEn": "Freud's psychoanalysis uncovers repressed childhood conflicts using free association, resistance, dream analysis, and transference; modern psychodynamic therapy is less intensive and typically face-to-face. Play therapy (nondirective or directive; including sandplay) uses toys for children to express conflicts and aid diagnosis.",
+      "example": "女案主長期接受分析後，開始將對冷漠父親渴望關愛的情緒全數投射到男治療師身上 → Transference；兒童用沙盤和人偶重演家中爭吵 → Play therapy。",
+      "examTip": "區分兩大遊戲治療：讓孩子自由玩、治療師只觀察＝Nondirective；治療師主動建議主題、發問甚至一起玩＝Directive！",
+      "pageRef": "pp. 615–627"
+    },
+    {
+      "id": "c16-04",
+      "section": "16.2 Types of Treatment",
+      "termEn": "Behavior Therapy: Classical Conditioning (Counterconditioning/Exposure/SD/VRET) & Operant Conditioning (Token Economy)",
+      "termZh": "行為治療：古典制約技術（厭惡／暴露／系統減敏／VRET）與操作制約（代幣制度）",
+      "definitionZh": "行為治療不挖掘潛意識，而是直接運用「學習原理」改變不良行為：(一) 古典制約技術：(1) 尿床警報墊（Bedwetting pad）：潮濕觸發鬧鐘喚醒，讓膀胱放鬆連結醒來以戒除尿床；(2) 反制約（Counterconditioning）：對原先引發不良反應的刺激學習全新反應，含兩大分支——「厭惡制約（Aversive conditioning）」將不良行為（咬指甲、酗酒）與厭惡刺激（微弱電擊、苦味，或戒酒藥 Antabuse 配酒引發劇烈噁心嘔吐）配對；「暴露治療（Exposure therapy）」由「行為治療之母」Mary Cover Jones (1924) 創始（將兔籠逐步靠近吃點心放鬆的男童 Peter），Joseph Wolpe (1958) 精進為「系統減敏法（Systematic desensitization）」（建立焦慮階層 Hierarchy ＋ 漸進肌肉放鬆 Progressive relaxation，利用「人無法同時放鬆又焦慮」逐步脫敏），另有「虛擬實境暴露治療（VRET）」（如 Virtual Iraq 模擬中東戰場，約 80% 完成治療的退伍軍人 PTSD／焦慮／憂鬱顯著改善）。(二) 操作制約技術（Skinner）：如精神病院廣泛採用的「代幣制度（Token economy）」，以代幣（如籌碼）正增強整理床鋪、刷牙、準時用餐等正向行為，再讓病患兌換看電視、單人房或福利社特權。",
+      "definitionEn": "Behavior therapy applies learning principles: classical conditioning (bedwetting alarm; counterconditioning via aversive conditioning like Antabuse or exposure therapy—Mary Cover Jones 1924, Wolpe's 1958 systematic desensitization with anxiety hierarchy + relaxation, and VRET like Virtual Iraq with ~80% improvement) and operant conditioning (token economies reinforcing adaptive behaviors with exchangeable tokens).",
+      "example": "先學漸進式肌肉放鬆，再從「想像按電梯鈕」逐步進階到「實際搭電梯上 29 樓」＝Systematic desensitization；吃 Antabuse 後喝酒劇烈嘔吐＝Aversive conditioning。",
+      "examTip": "兩大必考歸類陷阱：(1) 厭惡制約與暴露／系統減敏都屬於「古典制約的反制約（Counterconditioning）」，代幣制度才屬於「操作制約（Operant）」；(2) Mary Cover Jones (1924) 是「行為治療之母（首創暴露治療）」、Wolpe (1958) 才定名系統減敏法！",
+      "pageRef": "pp. 615–627"
+    },
+    {
+      "id": "c16-05",
+      "section": "16.2 Types of Treatment",
+      "termEn": "Cognitive Therapy (Beck) & Cognitive-Behavioral Therapy (Ellis RET, ABC Model & Distortions)",
+      "termZh": "認知治療（Beck）與認知行為治療（Ellis RET、ABC 模型與三大認知扭曲）",
+      "definitionZh": "認知治療（Cognitive therapy）由精神科醫師 Aaron Beck (1960s) 創立（最初針對憂鬱症），核心信念為「你的想法決定你的感受與行為（how you think determines how you feel and act）」，透過提問協助案主察覺並以理性思維取代災難化與失能想法。認知行為治療（CBT）聚焦「當下問題」而非童年過去，同時改變「認知扭曲（Cognitive distortions）」與「自我挫敗行為（Self-defeating behaviors）」。最早的 CBT 形式之一是 Albert Ellis 因不滿佛洛伊德精神分析、並受 Wolpe 影響而創立的「理性情緒治療（Rational Emotive Therapy, RET）」。核心技術含 ABC 模型：A（Action / Activating event 觸發事件）→ B（Belief 對事件的信念詮釋）→ C（Consequences 情緒與行為後果）——同樣被拒絕交換電話，內化歸因（「我是魯蛇」）導致憂鬱退縮，外化歸因（「可能我口氣不好，換牙刷再去」）則不致憂鬱。課本詳述三大認知扭曲：(1) 過度類化（Overgeneralization）：把單一小挫折放大成全面否定（「這個人拒絕我＝我又醜又沒用，沒人會喜歡我」）；(2) 全有或全無思考（All-or-nothing thinking）：非黑即白的極端思維（「這次約會被拒＝我這輩子註定孤老終生」）；(3) 驟下結論（Jumping to conclusions）：毫無證據卻臆測別人對自己有負面看法（朋友沒回電話就斷定對方討厭自己）。",
+      "definitionEn": "Aaron Beck's cognitive therapy changes distress-producing thoughts. CBT (including Albert Ellis's early Rational Emotive Therapy, RET) focuses on present issues to alter both cognitive distortions and self-defeating behaviors using the ABC model (Activating event → Belief → Consequences) and targeting overgeneralization, all-or-nothing thinking, and jumping to conclusions.",
+      "example": "留語音邀請新朋友喝咖啡幾天沒回音，完全沒想到對方可能遺失手機或太忙，直接認定「她一定討厭我不想當朋友」→ Jumping to conclusions。",
+      "examTip": "人物與流派必分：Beck＝Cognitive therapy；Ellis＝RET（Rational Emotive Therapy，受 Wolpe 行為主義影響且反感 Freud）；且 CBT 聚焦「現在」而非童年過去！",
+      "pageRef": "pp. 615–627"
+    },
+    {
+      "id": "c16-06",
+      "section": "16.2 Types of Treatment",
+      "termEn": "Humanistic Therapy: Carl Rogers' Client-Centered (Rogerian) Therapy",
+      "termZh": "人本治療：Carl Rogers 的案主中心（羅傑斯式）治療",
+      "definitionZh": "人本治療旨在協助人們發揮潛能、提升自我覺察與自我接納。與精神分析截然不同，人本治療聚焦「意識想法（Conscious thoughts）」而非潛意識，強調「現在與未來（Present and future）」而非童年過去。Carl Rogers (1951) 創立「案主中心治療（Client-centered / Rogerian therapy）」，刻意將「病患（Patient）」改稱為「案主（Client）」，以免暗示求助者「生病了需要醫生治癒」。本法屬於「非指導式治療（Nondirective therapy）」——治療師不給建議、不做分析詮釋，而是相信案主有能力主導自身人生。核心技術與態度包括：(1) 積極傾聽（Active listening）：治療師接納、重述（restate）並釐清（clarify）案主所表達的感受；(2) 無條件正向關懷（Unconditional positive regard）：不評斷案主，全然接納其本來面貌；(3) 真誠（Genuineness）、同理心（Empathy）與接納，藉此促成案主自我接納與個人成長。",
+      "definitionEn": "Humanistic therapy focuses on conscious thoughts and the present/future to foster self-awareness and growth. Carl Rogers' nondirective client-centered therapy avoids giving advice or interpretations, replacing 'patient' with 'client' and relying on active listening, unconditional positive regard, genuineness, and empathy.",
+      "example": "案主猶豫是否轉系時，治療師不直接建議該選哪一科，而是溫和重述並釐清：「聽起來你對父母的期待感到壓力，同時又渴望追隨自己的興趣」→ Active listening（Nondirective）。",
+      "examTip": "看到「治療師給予直接建議（gives advice）」或「詮釋潛意識（provides interpretations）」→ 立刻排除 Client-centered therapy！Rogers 主張徹底的 Nondirective。",
+      "pageRef": "pp. 615–627"
+    },
+    {
+      "id": "c16-07",
+      "section": "16.2 Types of Treatment",
+      "termEn": "Psychotherapy Effectiveness, Common Factors & Evidence-Based Practice (EBPP)",
+      "termZh": "心理治療療效評估、關鍵共通因子與實證實務（EBPP）",
+      "definitionZh": "APA 指出促成治療成功的三大要素：(1) 適合該問題的實證治療（Evidence-based treatment）；(2) 治療師的臨床專業（Clinical expertise）；(3) 案主自身特質、價值觀、偏好與文化。實證療效研究出現兩大極具考點的關鍵結論：雖然 CBT（DeRubeis et al., 2005：憂鬱症成功率 43%，近似藥物 50%，顯著優於安慰劑 25%）與精神動力治療（Shedler, 2010）皆被證實有效，但**(1) 並無研究發現某一種心理治療學派普遍優於另一種學派**（Abbass et al., 2006; Chorpita et al., 2011）；**(2) 也未發現案主療效與臨床人員的訓練程度或經驗年資有顯著關聯**（Wampold, 2007）；真正決定任何心理治療成敗的核心因素是**「案主與治療師之間的關係（therapeutic relationship）」**！實證實務（EBPP, APA 2005）將隨機對照試驗（RCT）驗證有效的療法標準化為「治療手冊（Treatment manuals）」，好處是減少治療師間差異、確保介入完整性；批評者則認為群體 RCT 結果不能直接套用單一個案，應仰賴治療師臨床判斷（Mullen & Streiner, 2004）。",
+      "definitionEn": "APA identifies 3 factors in successful therapy: evidence-based treatment, clinical expertise, and client characteristics/culture. Meta-analyses show CBT (43% vs 50% meds vs 25% placebo) and psychodynamic therapy are effective, yet NO single psychotherapy orientation outperforms another, nor does clinician experience/training predict outcome—the client-therapist relationship is the critical determinant. EBPP manualizes RCT-supported treatments to reduce therapist variability, though critics question applying group RCTs to individuals.",
+      "example": "某研究發現菜鳥治療師與資深治療師的整體療效無統計差異，且 CBT 與精神動力療效旗鼓相當 → 完全吻合 Wampold (2007) 與 Shedler (2010) 結論！",
+      "examTip": "全章最反直覺的 Part II 殺手級考點：(1) 沒有單一學派壓倒性勝出；(2) 治療師年資／訓練程度與療效無顯著關聯；(3) 治療師與案主的關係（relationship）才是關鍵！",
+      "pageRef": "pp. 615–627"
+    },
+    {
+      "id": "c16-08",
+      "section": "16.2 Types of Treatment",
+      "termEn": "Biomedical Therapies I: Six Classes of Psychotropic Medications (Table 16.2)",
+      "termZh": "生物醫學治療（一）：六大類精神科藥物作用機制與副作用",
+      "definitionZh": "精神科藥物（Psychotropic medications）由醫師（含精神科醫師 Psychiatrists）開立——美國僅「路易斯安那州（Louisiana）與新墨西哥州（New Mexico）」允許心理師開立部分精神科藥物！藥物藉由改變神經傳導物質濃度或作用來「緩解症狀」以利日常運作，但**不能根治（do not cure）障礙**；研究顯示藥物「與心理治療合併使用（combined with psychotherapy）」最有效（尤其憂鬱與焦慮症，Cuijpers et al., 2014）。Table 16.2 六大類藥物必背：(1) 典型抗精神病藥（1950s：Haldol、Thorazine、Mellaril、Prolixin）：阻斷「多巴胺」，治思覺失調症「正性症狀」，長期服用恐致不可逆之「遲發性運動障礙（Tardive dyskinesia，四肢、舌頭與臉部不自主抽動如巴金森氏震顫）」；(2) 非典型抗精神病藥（1980s 末：Abilify、Risperdal、Clozaril）：同時作用於「多巴胺與血清素受體」，治「負性症狀」（新款可兼治正負性），副作用為「肥胖、糖尿病、高膽固醇」與便祕口乾嗜睡；(3) 抗憂鬱劑（亦愈常治焦慮）：SSRIs（Prozac、Zoloft、Paxil，增血清素；頭痛噁心體重增、性慾減退）、SNRIs（增血清素＋正腎上腺素）、三環類 Tricyclics（Tofranil、Elavil；口乾便祕視力模糊、性慾減退，且有「增加自殺風險」副作用！）；(4) 抗焦慮劑（治 OCD、PTSD、恐慌、社交畏懼之焦慮激動）：苯二氮平類 Benzodiazepines（Xanax、Valium、Ativan）與非苯二氮平類 Buspar，藉由「抑制中樞神經系統活性」發揮作用；(5) 情緒穩定劑（治雙相症躁期與鬱期）：Lithium、Depakote、Lamictal、Tegretol（副作用：劇渴、心律不整、皮疹、水腫）；(6) 中樞興奮劑（治 ADHD）：Adderall、Ritalin（增專注；副作用：食慾減退、失眠、腹痛頭痛）。",
+      "definitionEn": "Psychotropic medications (prescribed by MDs/psychiatrists, and psychologists in Louisiana & New Mexico) alter neurotransmitters to manage symptoms—not cure disorders—and work best combined with psychotherapy. Key classes: Typical antipsychotics (block DA; positive symptoms; tardive dyskinesia), Atypical antipsychotics (DA + serotonin; negative/positive; obesity/diabetes), Antidepressants (SSRIs, SNRIs, Tricyclics [suicide risk]), Anti-anxiety (benzos/Buspar; depress CNS), Mood stabilizers (Lithium/Depakote), Stimulants (Adderall/Ritalin).",
+      "example": "長期服用 1950 年代傳統抗精神病藥 Haldol 後出現舌頭與臉部肌肉不自主抽動、類似巴金森氏症震顫 → Tardive dyskinesia。",
+      "examTip": "Table 16.2 四大黃金對照：(1) 典型（純阻 DA、治正性、Tardive dyskinesia）vs 非典型（DA+血清素、治負性/正性、肥胖糖尿病）；(2) Buspar 是「非苯二氮平（non-Benzodiazepine）」抗焦慮藥；(3) 三環抗憂鬱劑（Tofranil/Elavil）特別標註「increased risk of suicide」；(4) 僅 Louisiana 與 New Mexico 允許心理師開藥！",
+      "pageRef": "pp. 615–627"
+    },
+    {
+      "id": "c16-09",
+      "section": "16.2 Types of Treatment",
+      "termEn": "Biomedical Therapies II: Electroconvulsive Therapy (ECT) & Transcranial Magnetic Stimulation (TMS)",
+      "termZh": "生物醫學治療（二）：電痙攣治療（ECT）與經顱磁刺激（TMS）",
+      "definitionZh": "電痙攣治療（ECT，舊稱不科學的電擊休克療法 electroshock therapy）雖已不常使用，但現今會在「全身麻醉與安全防護（safeguards and under anesthesia）」下以短暫電流誘發全身性癲癇發作（generalized seizure），用以治療對傳統藥物無效的「重度憂鬱症（severe depression）」。儘管確切機制仍不明，但高達約「85%」接受 ECT 的重度憂鬱患者獲得改善！然而因反覆施作容易導致「記憶喪失（memory loss）」，故僅作為最後手段（last resort）。較新替代療法為「經顱磁刺激（Transcranial Magnetic Stimulation, TMS）」，2008 年獲美國 FDA 核准，利用「磁場（magnetic fields）」刺激大腦神經細胞以改善憂鬱症狀，同樣用於其他療法無效時。",
+      "definitionEn": "Modern ECT (under anesthesia) induces a brief seizure via electrical current for drug-resistant severe depression; ~85% improve despite an unknown mechanism, but repeated memory loss makes it a last resort. TMS (FDA-approved 2008) uses magnetic fields to stimulate brain nerve cells when other depression treatments fail.",
+      "example": "重度憂鬱症患者嘗試多種 SSRI 與心理治療均無效，醫師建議改採無需麻醉抽搐、以磁場刺激大腦神經細胞的療法 → TMS；若採麻醉下電流誘發癲癇（85% 改善但恐致記憶力喪失）→ ECT。",
+      "examTip": "必記細節：現代 ECT 是在「麻醉與防護」下進行（不是 1940s Willard 醫院會打斷脊椎的野蠻做法），改善率達 85% 但因「記憶喪失」列為 last resort；TMS 是 2008 年 FDA 核准，用「磁場」非電流誘發癲癇！",
+      "pageRef": "pp. 615–627"
+    },
+    {
+      "id": "c16-10",
+      "section": "16.3 Treatment Modalities",
+      "termEn": "Intake, Confidentiality & Four Treatment Modalities (Individual, Group, Couples, Family)",
+      "termZh": "初談評估、保密原則與四大治療模式（個別、團體、伴侶、家族）",
+      "definitionZh": "不論自願或非自願，治療第一步皆為「初談評估（Intake）」：治療師蒐集主訴問題、支持系統與保險狀況，說明保密原則（Confidentiality：依法強制通報或法律許可外，不得向第三方洩露）、費用與療程預期，並共同制定可測量的治療計畫與目標。四大模式：(1) 個別治療（Individual）：一對一約 45–60 分鐘，每週或隔週一次；(2) 團體治療（Group）：通常 5–10 位具相似困擾者共同參與（兒童團體特別須配對年齡與問題），優點為減少羞恥與孤立感、較經濟、同儕彼此面對質詢（Confrontation）且更願接受同儕回饋（為性侵害加害者之推薦療法！），缺點為怕在陌生人面前發言、個性衝突與「成員外洩秘密的保密風險」；細分心理教育團體（Psycho-educational，如父母罹癌兒童了解化療掉髮）、開放/封閉式、結構/非結構式；(3) 伴侶治療（Couples）：親密伴侶（交往、訂婚或已婚）為主，最核心治療取向為「CBT」，目標可能是修復關係或確認彼此不合而和平分開（Pearson & Bader 喻為「在颶風中駕駛直升機」）；(4) 家族治療（Family）：特殊形式的團體治療，主流採「系統觀（Systems approach, Minuchin）」視家庭為彼此牽動的有機系統，分為「結構式家族治療（Structural family therapy：檢視家庭界線、誰訂規則、誰跟誰睡、如何決策）」與「策略式家族治療（Strategic family therapy, Madanes：短期針對特定問題，治療師主動引導並為個別成員設計詳盡解決方案）」。",
+      "definitionEn": "Treatment begins with an intake (assessing needs/support/insurance, explaining confidentiality and fees, setting measurable goals). Modalities: Individual (45–60 min 1-on-1), Group (5–10 peers; economical, lowers shame, ideal for sexual offenders, but risks member confidentiality breaches/clashes; includes psycho-educational and structured/unstructured formats), Couples (primarily CBT; may resolve conflict or aid separation), and Family (systems approach: Structural examines boundaries/rules; Strategic targets specific short-term problems with therapist-designed plans).",
+      "example": "治療師與父母討論「為什麼爸爸總是推翻媽媽訂的門禁規則，且小孩總跑來跟媽媽同睡」→ Structural family therapy；治療師在短期內針對青少年逃學設計一套明確步驟指派全家執行 → Strategic family therapy。",
+      "examTip": "四大細部陷阱：(1) 伴侶治療最主要取向是「CBT」（非精神分析！）；(2) 保密原則有「法律強制或許可」的例外（非絕對零例外）；(3) 團體治療是「性侵害加害者」的推薦療法；(4) 結構式看「界線與規則」、策略式看「短期特定問題與治療師設計方案」！",
+      "pageRef": "pp. 628–631"
+    },
+    {
+      "id": "c16-11",
+      "section": "16.4 Substance-Related Disorders",
+      "termEn": "Substance Addiction Treatment: Brain Rewiring, 3-Month Rule, Modalities & MICA Comorbidity",
+      "termZh": "物質成癮處遇：前額葉神經改寫、3 個月門檻、治療模式與 MICA 共病",
+      "definitionZh": "成癮被視為一種慢性疾病（如高血壓、糖尿病）：最初用藥雖屬自願，但長期濫用會「永久改寫前額葉皮質（Prefrontal cortex，掌管決策與判斷）的神經結構」，驅使患者產生強迫性覓藥行為，解釋為何復發率（Relapse）高達「40%–60%」。治療目標是停止強迫性覓藥行為（聚焦戒斷或顯著減量），且成癮治療遠比「監禁或不治療」更具成本效益（美國每年成癮成本逾 6,000 億美元）。有效治療關鍵：(1) 時間門檻：一般至少須接受「3 個月（at least three months）」治療才能獲致正向成效；(2) 全方位整合（Holistic）：不只戒毒，更須處理溝通、壓力管理、人際、教養、職業與法律需求；(3) 模式比較：「團體治療」是成癮處遇「最普及」的模式（提供支持、認同與面質），但實證顯示「個別治療與團體治療療效並無孰優孰劣（neither is more effective, Weiss et al., 2004）」！對青少年吸毒者而言「全家參與」至關重要（父母參與愈高、減量愈大，參與治療的母親心理健康與對孩子溫暖度亦上升）；(4) 戒毒藥物（Detox）具危險性且部分替代藥本身亦具成癮性。共病障礙（Comorbid disorders）稱 MICA（Mentally Ill and Chemically Addicted，濫用藥物者罹患情感或焦慮障礙機率為一般人 2 倍）：最佳處遇原則是**「同時治療（simultaneously）」**成癮與精神疾病，例如抗憂鬱暨戒菸藥 Bupropion（Wellbutrin / Zyban）亦有證據顯示能降低甲基安非他命（methamphetamine）渴求！",
+      "definitionEn": "Addiction is a chronic disease that permanently alters prefrontal cortex decision-making circuits, explaining 40%–60% relapse rates. Effective treatment requires ≥3 months, holistic life-skill support, and behavioral therapy plus detox/medication (more cost-effective than incarceration). Group therapy is most widespread, though neither individual nor group is proven more effective; family involvement is vital for teens. Comorbid MICA patients (2x mood/anxiety risk) are best treated simultaneously (e.g., bupropion).",
+      "example": "某戒酒計畫僅提供 4 週單純生理排毒，完全未處理壓力因應與職業法律問題 → 違反「≥3 個月」與「Holistic」兩大有效治療原則！",
+      "examTip": "三大必考陷阱：(1) 成癮最普及是團體治療，但實證上「團體與個別療效相同」（不可說團體療效大勝個別！）；(2) 有效最低療程＝「3 個月」；(3) MICA 共病最佳做法是「同時（simultaneously）」處理兩者，而非先完全治好一種再治另一種！",
+      "pageRef": "pp. 632–633"
+    },
+    {
+      "id": "c16-12",
+      "section": "16.5 Sociocultural Model",
+      "termEn": "Sociocultural Model, Cultural Competence & Ethnic Minority Barriers to Mental Health Care",
+      "termZh": "社會文化模型、文化能力與少數族裔就醫障礙",
+      "definitionZh": "社會文化觀點在案主的文化、宗教與背景脈絡中理解症狀（例：傳統西語裔家庭的 18 歲同志青年 José 的憂鬱與出櫃宗教衝突）。心理專業人員須具備「文化能力（Cultural competence, Sue）」，意識到以歐美個人主義為核心的療法對集體主義文化（如華人案主）適用性有限，多元文化諮商（Multicultural counseling）致力平衡個人主義與集體主義並整合文化專屬策略。統計顯示少數族裔就醫率顯著低於白人中產階級——**即使控制「收入水準與保險」變項，甚至在就醫管道相當時，少數族裔就醫率依然遠低於白人！**（Richman et al., 2007）。實證障礙包含：(1) 資源與轉介落差：Marques et al. (2011) 發現厭食症各族裔盛行率相近、暴食症（Bulimia nervosa）在西語裔與非裔女性中反而「更高」，但兩族群就醫率卻遠低於白人女性；(2) 汙名與自給自足：倫敦國王學院研究指出自給自足、不信療效、隱私顧慮與汙名羞恥；非裔族群憂鬱時常因害怕「遭精神科住院」與害怕治療本身，傾向自立或依賴靈性與「黑人教會（Black church）」預防介入；(3) 雙重汙名與語言障礙：針對 462 名 60 歲以上韓裔美國人的研究（Jang et al., 2009）顯示 71% 視憂鬱為「個人軟弱」、14% 認為家人患病會「令家族蒙羞」，且當地（佛州奧蘭多與坦帕）「沒有任何會說韓語的心理健康專業人員」！此外，Pescosolido 等人訪談逾 1,300 名美國成人發現大眾誤以為憂鬱兒童易暴力且就醫會遭同儕排擠——此類汙名正是超過半數患病者未求助的主因（NAMI 倡導開放傾聽、避免假設評斷、慎選去汙名語言、視心理與生理疾病同等重要）。",
+      "definitionEn": "The sociocultural model situates symptoms within cultural/religious context and demands cultural competence (balancing individualism and collectivism rather than imposing Eurocentric models). Ethnic minorities underutilize mental health services EVEN AFTER controlling for income, insurance, and comparable access, due to stigma (e.g., 71% of older Korean Americans viewed depression as personal weakness; 14% family shame), language shortages, fear of hospitalization/treatment, preference for self-reliance or the Black church, and public misconceptions (Pescosolido).",
+      "example": "一位只強調「個人獨立自主做決定、別管家人意見」的歐美取向諮商師，在協助重視集體和諧的華人案主時往往成效不彰 → 缺乏 Cultural competence（Sue, 2004）。",
+      "examTip": "最高頻 Part II 陷阱：聲稱「少數族裔就醫率偏低完全是由於低收入與缺乏保險，只要收入保險相同就無差異」→ 錯！Richman et al. (2007) 明確指出「即使控制收入與保險、就醫管道相當，族裔就醫差異依然存在」！",
+      "pageRef": "pp. 634–637"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair16-01",
+      "category": "16.1 歷史改革雙巨頭：Pinel vs. Dix",
+      "left": {
+        "termEn": "Philippe Pinel (1795, France)",
+        "termZh": "皮內爾（法國醫師）",
+        "keyPoint": "18 世紀末（1795）在巴黎 Salpêtrière 瘋人院主張人道治療，下令「解除病患鐵鍊（unchained）」並與病患交談，讓許多人康復出院。"
+      },
+      "right": {
+        "termEn": "Dorothea Dix (19th Century, USA)",
+        "termZh": "桃樂絲·迪克斯（美國社會改革家）",
+        "keyPoint": "19 世紀調查貧困精神病患受虐狀況，不懈遊說美國各州議會與國會撥款，促成「美國首批精神病院（first American mental asylums）」的建立。"
+      },
+      "trapWarning": "考題常把兩人國籍、世紀與事蹟互換（說 Dix 在巴黎解開鐵鍊，或 Pinel 遊說美國國會建院）！"
+    },
+    {
+      "id": "pair16-02",
+      "category": "16.1 去機構化與就醫類型辨析",
+      "left": {
+        "termEn": "Voluntary vs. Involuntary Treatment",
+        "termZh": "自願治療 vs. 非自願治療",
+        "keyPoint": "Voluntary＝個體主動選擇求助以緩解症狀；Involuntary＝非本人自願選擇，如法院假釋條件（家暴怒氣管理）、兒福單位或強制令所要求。"
+      },
+      "right": {
+        "termEn": "Deinstitutionalization Goals vs. Unintended Reality",
+        "termZh": "去機構化初衷 vs. 現實後果",
+        "keyPoint": "1963 法案旨在關閉大型瘋人院並轉由社區中心照護（住院率降 92%）；現實卻因經費人員不足與缺乏住房職訓，導致 26% 收容所無家者患精神病、監獄緩刑假釋人口精神病比例高出 2–4 倍。"
+      },
+      "trapWarning": "記住現代住院門檻不是「確診重病」或「有保險」，而是「對自己或他人構成迫近威脅（imminent threat）」，平均住院不足 2 週！"
+    },
+    {
+      "id": "pair16-03",
+      "category": "16.2 兩大談話學派根本對立：Psychoanalysis vs. Humanistic",
+      "left": {
+        "termEn": "Psychoanalysis / Psychodynamic (Freud)",
+        "termZh": "精神分析／精神動力治療",
+        "keyPoint": "聚焦「潛意識」與「童年過去創傷」；稱求助者為 Patient；採自由聯想、夢的分析、詮釋阻抗與移情（Transference）；治療師主動詮釋潛在意義。"
+      },
+      "right": {
+        "termEn": "Client-Centered / Humanistic (Carl Rogers)",
+        "termZh": "案主中心／人本治療",
+        "keyPoint": "聚焦「意識想法」與「現在與未來」；刻意改稱 Client（不把人當病人）；採「非指導式（Nondirective）」，不給建議不詮釋，運用積極傾聽、無條件正向關懷、真誠與同理心。"
+      },
+      "trapWarning": "只要選項說 Rogerian 治療師會「挖掘潛意識童年衝突」或「給予明確人生建議與詮釋」→ 絕對是錯的！"
+    },
+    {
+      "id": "pair16-04",
+      "category": "16.2 行為治療兩大機制：古典制約 vs. 操作制約",
+      "left": {
+        "termEn": "Classical Conditioning Techniques (Counterconditioning)",
+        "termZh": "古典制約技術（反制約）",
+        "keyPoint": "改變對刺激的條件反應：(1) 尿床警報墊；(2) 厭惡制約（Antabuse 配酒、電擊戒咬指甲）；(3) 暴露治療（Jones 1924 小彼得與兔子）、系統減敏法（Wolpe 1958 焦慮階層＋肌肉放鬆）、虛擬實境 VRET。"
+      },
+      "right": {
+        "termEn": "Operant Conditioning Technique (Token Economy)",
+        "termZh": "操作制約技術（代幣制度）",
+        "keyPoint": "Skinner 強化與消弱原則：在精神病院等受控環境中，病患表現正向行為（鋪床、刷牙、社交）即發給代幣（籌碼），可兌換看電視、單人房或福利社特權。"
+      },
+      "trapWarning": "高頻對調：Token economy 屬「操作制約」，Aversive conditioning 與 Systematic desensitization 屬「古典制約反制約」——兩者常被刻意張冠李戴！"
+    },
+    {
+      "id": "pair16-05",
+      "category": "16.2 認知系雙傑：Beck Cognitive Therapy vs. Ellis RET / CBT",
+      "left": {
+        "termEn": "Cognitive Therapy (Aaron Beck, 1960s)",
+        "termZh": "認知治療（貝克）",
+        "keyPoint": "核心前提「想法決定感受與行為」；最初聚焦憂鬱症，透過提問協助案主辨識並挑戰失能想法與災難化思維，改採合乎邏輯的詮釋。"
+      },
+      "right": {
+        "termEn": "CBT & Rational Emotive Therapy (Albert Ellis)",
+        "termZh": "認知行為治療與理性情緒治療（艾利斯）",
+        "keyPoint": "聚焦「當下問題」而非童年，同時改變「認知扭曲」與「自我挫敗行為」；RET 為最早 CBT 之一（Ellis 不滿 Freud 並受 Wolpe 影響）；善用 ABC 模型（Activating event → Belief → Consequences）。"
+      },
+      "trapWarning": "小心創始人對調：Cognitive therapy＝Aaron Beck；RET（Rational Emotive Therapy）＝Albert Ellis！"
+    },
+    {
+      "id": "pair16-06",
+      "category": "16.2 CBT 三大認知扭曲情境精辨",
+      "left": {
+        "termEn": "Overgeneralization vs. All-or-Nothing Thinking",
+        "termZh": "過度類化 vs. 全有或全無思考",
+        "keyPoint": "Overgeneralization＝把單一小挫折無限放大（「這個人拒絕我＝我又醜又是魯蛇，從此沒人會喜歡我」）；All-or-nothing＝非黑即白極端二分（「被拒一次＝我註定永遠孤單」）。"
+      },
+      "right": {
+        "termEn": "Jumping to Conclusions",
+        "termZh": "驟下結論",
+        "keyPoint": "在「毫無證據」下擅自認定別人對自己抱持負面想法或評價（例：新朋友幾天沒回語音訊息，未考慮對方可能忙或掉手機，直接認定對方討厭自己）。"
+      },
+      "trapWarning": "看到「沒證據卻猜對方心裡討厭自己」→ 立刻鎖定 Jumping to conclusions；看到「小事件放大推論」→ Overgeneralization；看到「非黑即白極端」→ All-or-nothing！"
+    },
+    {
+      "id": "pair16-07",
+      "category": "16.2 抗精神病藥物世代對照（Table 16.2 必考！）",
+      "left": {
+        "termEn": "Typical Antipsychotics (1950s: Haldol, Thorazine)",
+        "termZh": "典型（傳統）抗精神病藥",
+        "keyPoint": "作用＝「阻斷多巴胺」；療效＝治療幻覺、妄想、多疑等「正性症狀」；致命長期副作用＝「遲發性運動障礙（Tardive dyskinesia）」（四肢、舌頭、臉部不自主運動與巴金森氏震顫）。"
+      },
+      "right": {
+        "termEn": "Atypical Antipsychotics (Late 1980s: Abilify, Risperdal, Clozaril)",
+        "termZh": "非典型（新型）抗精神病藥",
+        "keyPoint": "作用＝同時靶向「多巴胺與血清素受體」；療效＝治「負性症狀（退縮冷漠）」，新款兼治正負性症狀；主要副作用＝「肥胖、糖尿病、高膽固醇」與便祕口乾嗜睡。"
+      },
+      "trapWarning": "超愛考副作用對調：Tardive dyskinesia 配「1950s 典型藥（Haldol/Thorazine）」；肥胖／糖尿病／高膽固醇配「非典型藥（Abilify/Risperdal/Clozaril）」！"
+    },
+    {
+      "id": "pair16-08",
+      "category": "16.2 抗憂鬱劑 vs. 抗焦慮劑 vs. 情緒穩定劑（Table 16.2）",
+      "left": {
+        "termEn": "SSRIs / SNRIs vs. Tricyclics (Antidepressants)",
+        "termZh": "抗憂鬱劑內部比較",
+        "keyPoint": "SSRIs（Prozac、Zoloft、Paxil）增血清素；SNRIs 增血清素＋正腎上腺素；三環類 Tricyclics（Tofranil、Elavil）除口乾便祕外，Table 16.2 特別警示有「增加自殺風險」副作用（抗憂鬱劑亦愈常用於焦慮症！）。"
+      },
+      "right": {
+        "termEn": "Anti-Anxiety Agents (Benzos vs. Buspar) & Mood Stabilizers",
+        "termZh": "抗焦慮劑與情緒穩定劑",
+        "keyPoint": "抗焦慮劑藉「抑制中樞神經系統活性」減緩焦慮激動，含苯二氮平類（Xanax、Valium、Ativan）與「非苯二氮平類 Buspar」；情緒穩定劑（Lithium、Depakote、Lamictal、Tegretol）治雙相症躁期與鬱期。"
+      },
+      "trapWarning": "兩大暗箭：(1) 抗憂鬱劑「不只」治憂鬱，也愈常處方於「焦慮症」；(2) Buspar 是「非苯二氮平（non-Benzodiazepine）」抗焦慮藥，切勿與 Xanax/Valium 混為一談！"
+    },
+    {
+      "id": "pair16-09",
+      "category": "16.2 腦刺激生物療法：ECT vs. TMS",
+      "left": {
+        "termEn": "Electroconvulsive Therapy (ECT)",
+        "termZh": "電痙攣治療",
+        "keyPoint": "於麻醉與防護下以「電流」誘發全身性癲癇，治藥物無效之重度憂鬱症；約「85%」患者改善（機制仍不明），但因反覆使用導致「記憶喪失（memory loss）」而列為最後手段。"
+      },
+      "right": {
+        "termEn": "Transcranial Magnetic Stimulation (TMS)",
+        "termZh": "經顱磁刺激",
+        "keyPoint": "2008 年獲 FDA 核准之較新替代療法，以「磁場（magnetic fields）」刺激大腦神經細胞以改善藥物無效之憂鬱症狀，無需誘發全身性癲癇。"
+      },
+      "trapWarning": "區分物理媒介與副作用：電流誘發癲癇＋記憶喪失風險＝ECT；磁場刺激神經細胞（FDA 2008）＝TMS！"
+    },
+    {
+      "id": "pair16-10",
+      "category": "16.3 家族治療兩大流派：Structural vs. Strategic",
+      "left": {
+        "termEn": "Structural Family Therapy (Minuchin)",
+        "termZh": "結構式家族治療",
+        "keyPoint": "檢視並調整家庭的「界線（boundaries）與結構」：誰訂規則、誰跟誰同床睡、如何做決定、父母是否互相拆台破壞權威界線。"
+      },
+      "right": {
+        "termEn": "Strategic Family Therapy (Madanes)",
+        "termZh": "策略式家族治療",
+        "keyPoint": "針對能在「較短時間內解決的特定問題（specific problems）」，治療師高度引導會談並為每位成員設計詳盡的解題策略。"
+      },
+      "trapWarning": "這對在 OpenStax 課後習題直接考過！看到「boundaries / who makes the rules / who sleeps with whom」＝Structural；看到「short amount of time / therapist designs detailed approach for specific problem」＝Strategic！"
+    },
+    {
+      "id": "pair16-11",
+      "category": "16.3–16.4 團體治療 vs. 個別治療（普及度 vs. 實證療效）",
+      "left": {
+        "termEn": "Group Therapy Strengths & Prevalence in Addiction",
+        "termZh": "團體治療優勢與成癮領域普及度",
+        "keyPoint": "5–10 人較經濟、降低羞恥孤立、同儕支持認同與面質（性侵害加害者推薦療法）；亦是物質成癮治療「最廣泛使用（most widespread）」的模式。"
+      },
+      "right": {
+        "termEn": "Group Limitations & Equal Efficacy Finding",
+        "termZh": "團體限制與實證療效真相",
+        "keyPoint": "限制包括怕在人前發言、性格衝突與「其他成員洩露秘密的保密風險」；且 Weiss et al. (2004) 指出在成癮治療中，「個別與團體療效並無顯著差異（neither has been found more effective）」！"
+      },
+      "trapWarning": "千萬別因為團體治療「最普及（most widespread）」就誤選「研究證實團體治療成癮的療效顯著高於個別治療」——兩者實證療效相當！"
+    },
+    {
+      "id": "pair16-12",
+      "category": "16.5 就醫障礙：結構經濟因素 vs. 社會文化心理因素",
+      "left": {
+        "termEn": "Structural / Economic Barriers",
+        "termZh": "結構與經濟障礙",
+        "keyPoint": "缺乏醫療保險、交通不便、請假時間不足、鄉村專業人員短缺（逾 85% 短缺區在鄉村）、雙語／母語治療師匱乏（如佛州研究零韓語心理專業人員）。"
+      },
+      "right": {
+        "termEn": "Cultural / Attitudinal Barriers (Persist Regardless of Income!)",
+        "termZh": "文化與態度障礙（控制收入保險後仍存在）",
+        "keyPoint": "Richman et al. (2007) 證實「即使控制收入與保險、管道相等」，少數族裔就醫率依然偏低：源於汙名（71% 韓裔長輩視憂鬱為軟弱、14% 家族蒙羞）、怕住院與治療本身、偏好自立或黑人教會支持。"
+      },
+      "trapWarning": "Part II 最愛把少數族裔低就醫率簡化為「純粹沒錢沒保險（entirely due to income/insurance）」——直接違反 Richman et al. (2007) 實證結論！"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study16-01",
+      "researcher": "Philippe Pinel (1795) & Dorothea Dix (19th Century)",
+      "year": "1795–1891",
+      "nameEn": "Humane Treatment Movement & American Asylum Reform",
+      "nameZh": "巴黎解鍊人道改革與美國精神病院遊說運動",
+      "section": "16.1",
+      "paradigm": "Pinel 於巴黎 Salpêtrière 醫院解除精神病患鐵鍊改採談話照護；Dix 實地調查貧困精神病患受虐現況並向各州與國會請願。",
+      "keyFindings": "Pinel 證明人道對待使大量病患顯著改善並得以出院；Dix 促成美國首批精神病院設立與公共經費挹注，奠定現代精神醫療機構前身。",
+      "examAngle": "必辨兩人貢獻差異，並連結 1963 年去機構化法案（住院率下降 92%）之歷史脈絡。",
+      "pageRef": "pp. 610–614"
+    },
+    {
+      "id": "study16-02",
+      "researcher": "Mary Cover Jones (1924) & Joseph Wolpe (1958)",
+      "year": "1924 / 1958",
+      "nameEn": "Little Peter Counterconditioning & Systematic Desensitization",
+      "nameZh": "「小彼得與兔子」反制約實驗與系統減敏法",
+      "section": "16.2",
+      "paradigm": "Jones 在怕兔子的男童 Peter 吃點心放鬆時，逐日將兔籠一步步移近；Wolpe 30 餘年後結合「焦慮階層」與「漸進肌肉放鬆」系統化為系統減敏法。",
+      "keyFindings": "兩個月後 Peter 可一邊吃點心一邊抱著撫摸兔子，證實以「與恐懼不相容的放鬆反應」進行反制約（暴露治療）可徹底消除畏懼症。",
+      "examAngle": "Jones 被譽為「行為治療之母」，須與「小艾伯特（Little Albert，Watson 製造恐懼）」及 Wolpe（系統減敏法）精準區分！",
+      "pageRef": "pp. 615–627"
+    },
+    {
+      "id": "study16-03",
+      "researcher": "Albert Rizzo et al.",
+      "year": "2010",
+      "nameEn": "Virtual Iraq: Virtual Reality Exposure Therapy for Combat PTSD",
+      "nameZh": "「虛擬伊拉克」虛擬實境暴露治療（VRET）研究",
+      "section": "16.2",
+      "paradigm": "以高度擬真的中東城市與沙漠道路虛擬實境模擬戰場情境，對退伍軍人進行受控漸進暴露治療。",
+      "keyFindings": "約「80%」完成 VRET 療程的退伍軍人在 PTSD、焦慮與憂鬱症狀上出現具臨床意義的顯著減輕。",
+      "examAngle": "示範當真實情境昂貴、危險或難以重現時，VRET 如何將古典制約暴露原理應用於 PTSD、恐飛與幽閉恐懼。",
+      "pageRef": "pp. 615–627"
+    },
+    {
+      "id": "study16-04",
+      "researcher": "DeRubeis et al. (2005) / Shedler (2010) / Wampold (2007)",
+      "year": "2005–2010",
+      "nameEn": "Psychotherapy Outcome & Common Factors Meta-Analyses",
+      "nameZh": "心理治療療效比較與「共通因子（治療關係）」統合研究",
+      "section": "16.2",
+      "paradigm": "比較 CBT、精神動力治療、抗憂鬱藥物與安慰劑對憂鬱症之療效，並檢視治療師年資訓練與治療關係對結果的影響。",
+      "keyFindings": "憂鬱症成功率：CBT（43%）與處方藥物（50%）相當且皆遠優於安慰劑（25%）；精神動力治療與 CBT 療效相當；並無任何單一學派勝過他派，臨床人員訓練與經驗亦未顯著預測療效，真正關鍵在於「案主與治療師的關係」。",
+      "examAngle": "極易改編為數據表格題或 Part II 反直覺是非題（別踩「資深治療師必然較有效」或「CBT 完勝精神動力」陷阱！）。",
+      "pageRef": "pp. 615–627"
+    },
+    {
+      "id": "study16-05",
+      "researcher": "Pim Cuijpers et al. / Pagnin et al.",
+      "year": "2004 / 2014",
+      "nameEn": "Combined Pharmacotherapy + Psychotherapy & ECT Meta-Analysis",
+      "nameZh": "藥物合併心理治療統合分析與 ECT 重度憂鬱療效",
+      "section": "16.2",
+      "paradigm": "檢視精神科藥物單用 vs 合併心理治療對憂鬱與焦慮症的效果，以及 ECT 對難治型重度憂鬱症的改善率。",
+      "keyFindings": "精神科藥物「與心理治療併用」對憂鬱與焦慮症最為有效（單靠藥物僅控症狀無法根治）；ECT 雖機制不明且有記憶喪失副作用，但可令約 85% 難治型重度憂鬱患者改善。",
+      "examAngle": "強調「合併治療最佳」與「藥物不治本（do not cure）」兩大原則。",
+      "pageRef": "pp. 615–627"
+    },
+    {
+      "id": "study16-06",
+      "researcher": "Robert McGrath et al. (2009) & Zipora Shechtman (2002)",
+      "year": "2002 / 2009",
+      "nameEn": "Group Therapy for Sexual Offenders & School-Based Child Groups",
+      "nameZh": "性侵害加害者團體治療優勢與校園兒童團體療效",
+      "section": "16.3",
+      "paradigm": "評估團體模式在性侵害加害者處遇與校園兒童（考試焦慮、社交孤立、霸凌、學業挫敗）中的運作機制與效果。",
+      "keyFindings": "團體模式對性侵害加害者具四大優勢：更經濟、同儕示範開放使當事人更願坦承犯行、比對治療師更願接受同儕回饋、且可練習社交技巧；校園或診所兒童團體亦廣證有效（須注意年齡與問題配對）。",
+      "examAngle": "說明為何特定族群（如性侵害加害者）特別推薦團體治療而非僅做個別諮商。",
+      "pageRef": "pp. 628–631"
+    },
+    {
+      "id": "study16-07",
+      "researcher": "Muñoz-Cuevas et al. (2013) / Simpson (1981) / Weiss et al. (2004)",
+      "year": "1981–2013",
+      "nameEn": "Prefrontal Brain Rewiring, 3-Month Minimum & Group vs. Individual Addiction Efficacy",
+      "nameZh": "成癮前額葉神經改寫、3 個月療程門檻與團體／個別療效比較",
+      "section": "16.4",
+      "paradigm": "探討長期用藥對前額葉皮質結構之影響，並追蹤戒癮療程長度與個別／團體模式之成效差異。",
+      "keyFindings": "長期用藥會永久改變掌管決策判斷的「前額葉皮質」神經結構（復發率達 40%–60%）；治療一般至少須「3 個月」並兼顧全方位生活需求才有效；團體雖最普及，但實證上與個別治療「療效無差異」。",
+      "examAngle": "結合腦區（Prefrontal cortex）、數字（40–60%、≥3 個月）與「普及度 ≠ 療效更高」的絕佳考點！",
+      "pageRef": "pp. 632–633"
+    },
+    {
+      "id": "study16-08",
+      "researcher": "Karine Bertrand et al. (2013) & NIDA (2011, 2012)",
+      "year": "2011–2013",
+      "nameEn": "Parental Involvement in Teen Addiction & Simultaneous MICA Treatment",
+      "nameZh": "青少年戒癮之家庭參與研究與 MICA 共病同步治療",
+      "section": "16.4",
+      "paradigm": "檢視父母參與對青少年戒毒減量及母親心理健康的關聯，並評估 MICA 患者同步處遇與 Bupropion 跨適應症潛力。",
+      "keyFindings": "父母參與度愈高，青少年藥物使用減幅愈大，且參與治療的母親展現較佳心理健康與更高親子溫暖度；MICA 共病者（情感／焦慮風險 2 倍）應「同時治療」兩症，且抗憂鬱／戒菸藥 Bupropion（Wellbutrin/Zyban）亦有助減少甲基安非他命渴求。",
+      "examAngle": "青少年成癮必聯想「家庭參與」；共病 MICA 必聯想「同時治療（simultaneously）」。",
+      "pageRef": "pp. 632–633"
+    },
+    {
+      "id": "study16-09",
+      "researcher": "Luana Marques et al. (2011) & Yuri Jang, Chiriboga, & Okazaki (2009)",
+      "year": "2009 / 2011",
+      "nameEn": "Racial Disparities in Eating Disorders & Older Korean Americans Mental Health Attitudes",
+      "nameZh": "飲食障礙跨族裔就醫落差與韓裔長者心理健康汙名／語言障礙研究",
+      "section": "16.5",
+      "paradigm": "Marques 調查數千名跨族裔女性飲食障礙盛行率與就醫率；Jang 調查佛州奧蘭多與坦帕 462 名 60 歲以上韓裔美國人對憂鬱的態度與語言資源。",
+      "keyFindings": "厭食症各族裔盛行率相當、暴食症（Bulimia）在西語裔與非裔女性中反而「更高」，但兩族群就醫率卻遠低於白人女性；韓裔長者中 71% 視憂鬱為「個人軟弱」、14% 認為家人患病「令家族蒙羞」，且當地「零位」會說韓語的心理專業人員。",
+      "examAngle": "絕佳數據與跨文化考點：高盛行率卻低就醫率（暴食症）＋ 71% 軟弱 / 14% 蒙羞 / 語言斷層！",
+      "pageRef": "pp. 634–637"
+    },
+    {
+      "id": "study16-10",
+      "researcher": "Bernice Pescosolido et al. & Sarah Clement et al. (2014)",
+      "year": "2014",
+      "nameEn": "Public Stigma Survey (>1,300 U.S. Adults) & King's College Barriers Review",
+      "nameZh": "美國大眾心理疾病汙名調查與倫敦國王學院求助障礙研究",
+      "section": "16.5",
+      "paradigm": "訪談逾 1,300 名美國成人對患病兒童的刻板印象，並系統回顧民眾拒絕求助的心理態度因素。",
+      "keyFindings": "大眾錯誤認定憂鬱兒童易有暴力傾向、接受治療會遭同儕排擠；Clement 指出自給自足、不覺需要幫助、懷疑療效、擔心保密與汙名羞恥為核心障礙，導致美國逾半數患病成人與兒童未獲專業支持。",
+      "examAngle": "說明為何即便專業資源增加，汙名與錯誤認知仍使過半患者卻步，並對應 NAMI 去汙名行動準則。",
+      "pageRef": "pp. 634–637"
+    }
+  ],
+  "pdfPages": "pp. 609–644",
+  "theoryEvidence": [
+    {
+      "id": "te16-01",
+      "section": "§16.2",
+      "theoryEn": "Psychotherapy Efficacy: Specific Techniques (CBT/Exposure) vs. Common Factors",
+      "theoryZh": "心理治療療效機制：特定技術（CBT／暴露法）vs. 共通因素（治療同盟）",
+      "claim": "認知行為療法主張靠修正認知扭曲與暴露消弱治本；人本與共通因素派則強調「治療關係／同盟（therapeutic alliance）」才是跨療法最核心的療癒關鍵。",
+      "supportingEvidence": "大量隨機對照試驗（RCT）證實 CBT、暴露與反應預防（ERP）對恐慌、OCD、PTSD 與憂鬱具一線療效；同時統合分析亦顯示治療同盟品質是跨所有學派最強的療效預測因子之一。",
+      "limitsChallenges": "長期爭論的「渡渡鳥裁決（Dodo bird verdict）」顯示對一般困擾多數主流療法效果相近，但針對特定焦慮／恐懼／OCD 仍以行為暴露與 CBT 具顯著優勢。"
+    },
+    {
+      "id": "te16-02",
+      "section": "§16.2",
+      "theoryEn": "Biomedical Therapy (Psychotropics & ECT/TMS) vs. Psychotherapy Alone",
+      "theoryZh": "生物醫學治療（精神藥物／電痙攣）vs. 純心理治療",
+      "claim": "精神藥物直接調節神經傳導系統（SSRI、鋰鹽、抗精神病藥），ECT 與 TMS 則用於難治型重度憂鬱。",
+      "supportingEvidence": "針對思覺失調症與雙相情緒障礙，藥物為不可取代之核心治療；重度憂鬱與焦慮採「藥物＋CBT 合併治療」長期復發率常低於單用藥物。",
+      "limitsChallenges": "精神藥物僅控制症狀而非根治、停藥復發率高且伴隨副作用（如典型抗精神病藥致遲發性運動障礙 tardive dyskinesia；ECT 伴短暫記憶缺失）。"
+    },
+    {
+      "id": "te16-03",
+      "section": "§16.1 & §16.4",
+      "theoryEn": "Deinstitutionalization & Addiction as a Chronic Brain Disease",
+      "theoryZh": "去機構化運動成效 ＆ 成癮的「慢性腦病」模型",
+      "claim": "1960s 去機構化旨在關閉大型收容所改由社區中心照護；現代成癮學將物質使用障礙視為類似高血壓、糖尿病的慢性復發性腦病。",
+      "supportingEvidence": "抗精神病藥問世確實讓大量患者得以離開收容院回歸生活；將成癮視為慢性病有助降低污名並納入至少 3 個月以上的長期整合治療與合併症（comorbidity）照護。",
+      "limitsChallenges": "社區心理衛生中心經費嚴重不足，導致去機構化的悲劇副作用——大量重度精神病患流落街頭或被關進監獄（刑事化）；成癮復發率高達 40–60% 亦考驗醫療資源持續性。"
+    },
+    {
+      "id": "te16-04",
+      "section": "§16.5",
+      "theoryEn": "Sociocultural Model & Multicultural Competence in Therapy",
+      "theoryZh": "社會文化模型與多元文化治療能力",
+      "claim": "西方個人主義導向的標準心理治療模式未必適合少數族裔與集體主義文化求助者，治療師須具備文化敏感度與結構障礙意識。",
+      "supportingEvidence": "實證顯示亞裔美國人與非裔／西語裔族群使用心理醫療比例顯著偏低，主因包括污名、語言障礙、缺乏雙語治療師、經濟保險限制以及偏好家族／宗教求助管道。",
+      "limitsChallenges": "文化適配不能流於對族群的刻板假設（必須兼顧族群內部差異），且消除就醫障礙除治療師訓練外，仍需體制層面的保險與社區去污名改革。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr16-01",
+      "section": "§16.2",
+      "authors": "Carl R. Rogers",
+      "year": "1957",
+      "title": "The necessary and sufficient conditions of therapeutic personality change",
+      "venue": "Journal of Consulting Psychology, 21(2), 95–103",
+      "takeawayZh": "人本案主中心療法經典宣言，闡明「真誠一致、無條件正向關懷、精準同理」如何構成所有心理治療的核心基底。",
+      "url": "https://scholar.google.com/scholar?q=Carl+Rogers+1957+The+necessary+and+sufficient+conditions+of+therapeutic+personality+change"
+    },
+    {
+      "id": "fr16-02",
+      "section": "§16.2",
+      "authors": "Stefan G. Hofmann, Anu Asnaani, Imke J. J. Vonk, Alice T. Sawyer, & Angela Fang",
+      "year": "2012",
+      "title": "The efficacy of cognitive behavioral therapy: A review of meta-analyses",
+      "venue": "Cognitive Therapy and Research, 36(5), 427–440",
+      "takeawayZh": "綜覽 269 篇統合分析，全面評估 CBT 在焦慮、憂鬱、物質濫用、失眠與壓力管理中的一線實證效力。",
+      "url": "https://scholar.google.com/scholar?q=Hofmann+Asnaani+2012+The+efficacy+of+cognitive+behavioral+therapy+A+review+of+meta-analyses"
+    },
+    {
+      "id": "fr16-03",
+      "section": "§16.5",
+      "authors": "Stanley Sue, Nolan Zane, Gordon C. Nagayama Hall, & Lauren K. Berger",
+      "year": "2009",
+      "title": "The case for cultural competency in psychotherapeutic interventions",
+      "venue": "Annual Review of Psychology, 60, 525–548",
+      "takeawayZh": "系統論證文化勝任力與在地調適如何顯著降低少數族裔與亞裔個案的治療中斷率並提升療效。",
+      "url": "https://scholar.google.com/scholar?q=Stanley+Sue+2009+The+case+for+cultural+competency+in+psychotherapeutic+interventions"
+    }
+  ]
+}

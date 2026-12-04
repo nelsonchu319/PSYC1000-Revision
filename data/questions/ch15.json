@@ -1,0 +1,955 @@
+{
+  "chapterId": "ch15",
+  "titleEn": "Psychological Disorders",
+  "titleZh": "心理障礙",
+  "styleGuideVersion": "CUHK-Midterm-Aligned-v2-Expanded21",
+  "questions": [
+    {
+      "id": "ch15-p1-01",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.1 What Are Psychological Disorders?",
+      "trapTypes": ["concept_swap", "one_word_poison"],
+      "difficulty": "medium",
+      "stem": "A clinical psychology panel evaluates four individuals to determine who best meets Jerome Wakefield's 'harmful dysfunction' model and the APA formal criteria for a psychological disorder: (1) Kenji, raised in Japan, avoids smiling back at strangers on the MTR and avoids prolonged direct eye contact with professors; (2) Mei Ling has felt profound grief, cried daily, and preferred being alone for two weeks following the sudden death of her grandmother; (3) Liam has natural red hair, a trait shared by only about 4% of the U.S. population; (4) Rachel experiences intense terror whenever she suspects a spider might be nearby, refuses to enter friends' apartments, and recently quit her job after spotting a spider in the office restroom. Who best satisfies the formal criteria for a psychological disorder, and why?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kenji, because violating widely shared Western social expectations for friendliness and eye contact is sufficient evidence of psychopathology.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "違反文化期待陷阱！OpenStax 15.1 明確指出：在日本不對陌生人回笑、在許多亞洲／拉丁美洲／非洲文化避免直視長輩眼神皆屬正常文化規範；單純「違反特定文化期待（violating cultural expectations）」不足以構成心理障礙。"
+        },
+        {
+          "id": "B",
+          "text": "Mei Ling, because any intense sadness or social withdrawal lasting more than a few days automatically reflects an internal biological dysfunction.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "忽略 APA 第四要件！APA 正式定義明確排除「特定生活事件下文化可預期或認可的正常反應（culturally expected responses）」，親人離世後的哀傷與獨處屬於正常喪親反應。"
+        },
+        {
+          "id": "C",
+          "text": "Rachel, because her fear reflects both a breakdown in an internal learning mechanism and significant functional impairment in her daily and occupational life.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Rachel 完全符合 Wakefield (1992) 的「有害功能失調（harmful dysfunction）」與 APA 四大要件：(a) 內在恐懼學習機制失調（將微弱威脅連結成極端恐懼），且 (b) 造成顯著生活與職業功能損害（辭職失業、全面迴避社交場所）。"
+        },
+        {
+          "id": "D",
+          "text": "Liam and Rachel, because statistical rarity (atypicality) is both a necessary and sufficient criterion for diagnosing psychological disorders.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "混淆「罕見（atypical）」與「病態（disordered）」！紅髮雖在美國僅佔 4%（蘇格蘭約 13%）屬統計罕見，但毫無功能失調或痛苦損害；單靠 atypical 既非充分亦非必要條件。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "判別真正心理障礙的雙重核心＝「內在機制失調（Dysfunction）＋顯著痛苦或功能損害（Harm/Disability）」，同時排除正常文化規範與合理喪親反應；單純罕見（Atypical）或違背他國禮儀皆不算障礙！"
+    },
+    {
+      "id": "ch15-p1-02",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.2 Diagnosing and Classifying Psychological Disorders",
+      "trapTypes": ["direction_reversal", "one_word_poison", "concept_swap"],
+      "difficulty": "hard",
+      "stem": "A CUHK research team is designing an international cross-site study on patients who exhibit both severe depressive symptoms and heavy alcohol misuse. Which statement best aligns with Section 15.2 regarding psychiatric classification systems, DSM-5 revisions, and comorbidity assessment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The team should adopt the DSM-5 for explicit research criteria, recognize that DSM-5 actually lists fewer disorders (237) than DSM-IV (297), and assess the patient's primary mental illness after drug cessation and withdrawal have passed.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！15.2 三項精準事實完全吻合：(1) 全球臨床更常用 ICD，但「研究領域（research）」更推崇標準最明確的 DSM；(2) DSM-5 雖頁數較多但診斷總數反從 DSM-IV 的 297 項「減少」為 237 項；(3) NIDA (2018) 建議在停用物質且不再處於戒斷期（withdrawal）時觀察行為，以做出最精準的共病診斷。"
+        },
+        {
+          "id": "B",
+          "text": "The team should adopt the ICD because it is valued more highly than the DSM for psychological research, whereas the DSM is used more frequently worldwide for routine clinical diagnosis.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "兩大手冊定位完全反轉！Mezzich (2002) 指出全球「臨床診斷（clinical diagnosis）」更常使用 WHO 的 ICD，而「研究領域（research）」則更倚重標準明確、解說詳盡的 DSM。"
+        },
+        {
+          "id": "C",
+          "text": "The team must exclude any grieving participant from a DSM-5 major depressive disorder diagnosis because DSM-5 introduced a strict bereavement exclusion that did not exist in DSM-IV.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "修訂方向完全寫反！原本設有「喪親排除條款（bereavement exclusion）」的是 DSM-IV；DSM-5 反而「移除（removed）」了該排除條款，因而遭 Allen Frances 等人批評可能引發「診斷惡性通膨（diagnostic hyperinflation）」。"
+        },
+        {
+          "id": "D",
+          "text": "Because comorbid substance use affects fewer than 10% of people with severe mental illness, clinicians should diagnose both disorders immediately during acute alcohol withdrawal.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "數字對調＋處置錯誤！15.2 指出約「四分之一（25%）」重度精神疾病患者共病物質使用障礙（且 6/10 物質使用障礙者共病其他精神疾病；10% 是尋求戒癮治療者中有嚴重精神疾病的比例），並建議「待停藥且戒斷期結束後」再確診。"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "DSM-5 vs ICD 必背四條：(1) 全球臨床＝ICD、研究＝DSM；(2) DSM-5 診斷數 237 ＜ DSM-IV 297；(3) DSM-5 移除了 bereavement exclusion；(4) 物質共病須於停藥且過戒斷期後診斷最準確。"
+    },
+    {
+      "id": "ch15-p1-03",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.3 & 15.7 Diathesis-Stress Model (5-HTTLPR Interaction)",
+      "trapTypes": ["direction_reversal", "absolute_wording", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "A longitudinal study modeled on Caspi et al. (2003) and Brown & Harris (2013) tracked chronic adult depression (episodes lasting ≥12 months) across two variants of the serotonin-regulating 5-HTTLPR gene and childhood maltreatment history before age 9, yielding the pattern below. Which theoretical conclusion is best supported by this data pattern and the diathesis-stress model?",
+      "table": {
+        "headers": ["5-HTTLPR Genotype", "No Childhood Maltreatment", "Childhood Maltreatment (< Age 9)"],
+        "rows": [
+          ["Two Long Alleles (LL)", "Low risk (~10%)", "Low risk (~11%)"],
+          ["One or Two Short Alleles (LS / SS)", "Low risk (~11%)", "Sharply Elevated Risk (~38%)"]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Possessing a short 5-HTTLPR allele is sufficient by itself to trigger chronic adult depression even in the absence of early environmental adversity.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "過度生物決定論！表格中「LS/SS ＋ 無童年受虐」組的風險仍極低（~11%，與 LL 組無異），顯示單靠短對偶基因（Diathesis）並不足以發病。"
+        },
+        {
+          "id": "B",
+          "text": "Childhood maltreatment uniformly triples chronic adult depression risk across every 5-HTTLPR genotype, disproving any role for inherited genetic vulnerability.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "與表格數據矛盾！在雙長基因（LL）組中，即便遭遇 9 歲前童年受虐，慢性憂鬱風險幾乎毫無上升（~10% vs ~11%），證實環境壓力並非在所有基因型上均勻作用。"
+        },
+        {
+          "id": "C",
+          "text": "Under the diathesis-stress model, the higher a person's genetic diathesis, the greater the level of environmental stress required to precipitate a disorder.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "比例關係寫反！15.3 明文指出：引發障礙所需的壓力程度與素質高低呈「反比（inversely proportional）」——素質（脆弱性）愈高，觸發發病所需的壓力門檻反而愈「低」！"
+        },
+        {
+          "id": "D",
+          "text": "Genetic predisposition (LS/SS) and maltreatment interact to elevate risk under the diathesis-stress model, though a diathesis can also be psychological rather than biological.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！唯有「LS/SS 短基因（素質）＋童年受虐（壓力）」同時存在時，慢性成人憂鬱才顯著暴增，完美印證 Zuckerman (1999) 素質—壓力模型；且 15.3 特別強調 Diathesis 不必永遠是生物基因，也可以是心理脆弱性（如悲觀思維傾向）。"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "判讀 2×2 素質—壓力表格金律：單看基因或單看壓力風險都不高，兩者「同時存在」風險才飆升；且切記 Diathesis 可以是心理脆弱性，所需壓力與素質呈「反比」。"
+    },
+    {
+      "id": "ch15-p1-04",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.4 Anxiety Disorders",
+      "trapTypes": ["concept_swap"],
+      "difficulty": "medium",
+      "stem": "Three university students visit the CUHK Wellness and Counselling Centre with severe avoidance behaviors: (1) Siu Ming refuses to ride the MTR, enter crowded shopping malls, or leave Shatin alone because he is terrified that if panic-like symptoms strike, he will be unable to escape or get help; (2) Vivian dreads being judged foolish in tutorials, so whenever attendance is mandatory she sits in the back row, wears plain clothes, rehearses every sentence, and drinks alcohol before hall mixers to calm her nerves; (3) Derek has refused a high-paying consulting job because his intense fear of flying makes boarding an airplane unbearable. Which diagnostic classification best matches (1), (2), and (3), respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Agoraphobia; (2) Social anxiety disorder (safety behaviors + negative reinforcement); (3) Specific phobia (aerophobia)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 害怕在大眾運輸、人潮商場或獨自外出時「若恐慌發作難以逃離或求助」＝ Agoraphobia（DSM-5 獨立焦慮障礙）；(2) 害怕被負面評價、採坐後排／穿素衣／背講稿等 Safety behaviors，並以喝酒消除焦慮（負增強）＝ Social anxiety disorder；(3) 對搭飛機產生干擾職涯的極端恐懼＝ Specific phobia（Aerophobia）。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Claustrophobia; (2) Generalized anxiety disorder (safety behaviors + negative reinforcement); (3) Agoraphobia (fear of heights)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三項皆混淆！(1) 跨越多種情境（捷運、商場、獨自離家）且核心為「怕恐慌時無法逃脫／求助」屬 Agoraphobia 而非單純幽閉恐懼；(2) 核心是「社交負評恐懼」屬社交焦慮非 GAD；(3) 單純怕搭飛機屬 Specific phobia（Aerophobia），且怕高是 Acrophobia。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Social anxiety disorder; (2) Agoraphobia (safety behaviors + positive reinforcement); (3) Specific phobia (acrophobia)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1) 與 (2) 對調，且另有兩處錯誤：飲酒緩解社交焦慮是移除厭惡刺激的「負增強（negative reinforcement）」而非正增強；Acrophobia 是恐高症（heights），恐懼搭飛機是 Aerophobia！"
+        },
+        {
+          "id": "D",
+          "text": "(1) Agoraphobia; (2) Avoidant personality disorder (compulsions + positive reinforcement); (3) Panic disorder (expected attacks)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2) 坐後排、穿素衣、背稿與飲酒自我療癒為課本 15.4 社交焦慮症（Social anxiety disorder）之典型 Safety behaviors（非 OCD 強迫行為，且飲酒為負增強）；(3) Derek 僅對「搭飛機」單一刺激恐懼，屬 Specific phobia 而非恐慌症。"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "焦慮症迴避動機速分：怕「發作時逃不出／無人救」（捷運、商場、獨自外出）＝Agoraphobia；怕「出糗被負評」＋Safety behaviors＝Social anxiety disorder；單一恐懼對象（搭機＝Aerophobia、恐高＝Acrophobia）＝Specific phobia。"
+    },
+    {
+      "id": "ch15-p1-05",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.4 Anxiety Disorders (Panic Disorder vs. GAD)",
+      "trapTypes": ["concept_swap", "direction_reversal", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Twice in the past two months—once while peacefully reading in the library and once while watching TV at home—Daniel experienced abrupt episodes peaking within 10 minutes of pounding heart, sweating, choking sensations, and terror that he was dying. For the past six weeks, he has lived in constant dread of another episode and quit drinking coffee or climbing stairs because any slight heart-rate increase convinces him he is about to suffer a fatal heart attack. Which combination of diagnosis, neurobiological mechanism, and cognitive theory best accounts for Daniel's condition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Generalized anxiety disorder; hypoactivity in the orbitofrontal cortex; worrying as a mental distraction from painful childhood memories.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "診斷與腦區全數錯置！GAD 是持續 ≥6 個月對日常瑣事的漫無目的擔憂（free-floating anxiety），而非 10 分鐘達峰的突發恐慌；且眼眶額葉皮質（OFC）是「過度活躍」於 OCD。"
+        },
+        {
+          "id": "B",
+          "text": "Isolated panic attacks (no disorder), because panic attacks occur in ~23% of adults and only qualify as panic disorder when triggered by a specific feared cue such as a tunnel.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "半對半錯＋條件反轉！約 23% 成人曾有孤立恐慌發作確實不算障礙，但 DSM-5 規定恐慌症恰恰必須是「非預期（unexpected）」發作（如放鬆讀書時突發）並伴隨 ≥1 個月擔憂，而非由特定隧道線索誘發的 expected attacks！"
+        },
+        {
+          "id": "C",
+          "text": "Panic disorder; abnormal norepinephrine activity in the brainstem's locus coeruleus; Clark's cognitive theory of catastrophic misinterpretation of ordinary bodily sensations.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Daniel 出現反覆「非預期（unexpected）」恐慌發作（10 分鐘內達峰）＋超過 1 個月（6 週）持續恐懼再發並迴避咖啡與爬樓梯，完全符合 Panic disorder；神經機制為腦幹「藍斑核（locus coeruleus）」之正腎上腺素（NE）異常；認知機制為 Clark (1996) 對正常心跳加速的「災難化誤解（catastrophic misinterpretation）」。"
+        },
+        {
+          "id": "D",
+          "text": "Panic disorder; abnormal serotonin depletion in the hippocampus; Rachman's verbal transmission pathway combined with prepared learning.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "機制張冠李戴！恐慌症對應的腦區與傳導物質是腦幹「藍斑核（locus coeruleus）＋正腎上腺素（norepinephrine）」；Rachman 口語傳遞與演化預備學習則是用來解釋「特定畏懼症（Specific phobia）」。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "恐慌症（Panic disorder）三大關鍵密碼：(1) 反覆「非預期（Unexpected）」發作＋≥1 個月擔憂；(2) 腦幹藍斑核（Locus coeruleus）正腎上腺素（NE）；(3) Clark 災難化誤解普通身體感覺（外加古典制約：氣喘患者風險近 3 倍）。"
+    },
+    {
+      "id": "ch15-p1-06",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.5 Obsessive-Compulsive and Related Disorders",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "Whenever Kevin touches a public doorknob, he is flooded by intrusive, distressing mental images of fatal bacterial contamination. Although he realizes the fear is irrational, he cannot suppress it and immediately begins silently counting backward from 1,000 by sevens until his anxiety briefly subsides—making him chronically late for lectures. Applying Mowrer's (1960) two-factor learning model and neurobiological findings in Section 15.5, which analysis is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both the contamination images and the silent backward counting are obsessions (because both occur inside the mind), and the counting persists via positive reinforcement.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "雙重經典陷阱！課本 15.5 明確規定強迫行為（Compulsions）不只含外顯洗手檢查，也包括為了降低焦慮而執行的「內隱心智儀式（mental acts，如默數、祈禱、默唸）」！且緩解厭惡焦慮屬於「負增強」，非正增強。"
+        },
+        {
+          "id": "B",
+          "text": "The contamination images are obsessions initially acquired through classical conditioning, whereas the silent counting is a mental compulsion maintained through operant negative reinforcement—and neuroimaging links OCD to hyperactivity in the orbitofrontal cortex.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完美整合 15.5 兩大核心：(1) 侵入性污染畫面＝Obsession（由古典制約使門把連結焦慮習得）；(2) 默數倒數以暫時消除焦慮＝Mental compulsion（因移除厭惡焦慮而受「操作制約負增強 negative reinforcement」維持）；(3) 腦造影顯示 OCD 患者在誘發情境下「眼眶額葉皮質（OFC）」及 OCD 迴路顯著過度活躍。"
+        },
+        {
+          "id": "C",
+          "text": "The contamination images are compulsions maintained by operant negative punishment, while the silent counting reflects underactivity (hypoactivity) in the orbitofrontal cortex.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "概念與腦區活性全部反轉！污染畫面是 Obsession、默數是 Compulsion；維持機制是負增強（增加強迫行為頻率）而非負懲罰；且 OCD 的眼眶額葉皮質（OFC）是「過度活躍（hyperactive）」而非低下。"
+        },
+        {
+          "id": "D",
+          "text": "Because neuroimaging demonstrates higher connectivity in the orbitofrontal cortex among OCD patients, researchers have proved that brain abnormalities directly cause obsessions rather than learning.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "過度推論因果！15.5 結尾明確列出腦造影研究的兩大限制：(1) 無法解釋強迫意念與強迫行為的差異，(2) 影像顯示的是「相關性關係，無法推論因果（correlational relationship cannot imply causation）」。"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "OCD 必考黃金鏈：侵入痛苦念頭＝Obsession（古典制約習得）→ 外顯行為或「默數祈禱等心智儀式」＝Compulsion（移除焦慮＝負增強維持）→ 眼眶額葉皮質（OFC）過度活躍（僅相關，非因果證明）。"
+    },
+    {
+      "id": "ch15-p1-07",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.5 & 15.11 OCD, BDD, Hoarding Disorder & OCPD",
+      "trapTypes": ["concept_swap"],
+      "difficulty": "medium",
+      "stem": "Match three distinct clinical presentations to their most accurate DSM-5 diagnosis: (1) Natalie spends four hours daily scrutinizing a tiny, virtually invisible blemish on her nose in the mirror, comparing herself to strangers and seeking repeated cosmetic surgeries; (2) Mr. Chan's apartment is piled floor-to-ceiling with expired newspapers and broken umbrellas so he can no longer use his kitchen or bed, because he feels intense distress discarding items he believes might be useful later; (3) Raymond is rigidly obsessed with schedules, lists, and perfectionistic rules at work to the point of sacrificing all leisure and friendships and refusing to delegate tasks unless coworkers follow his exact method, yet he reports no intrusive anxiety-provoking obsessions or relief rituals.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Somatic delusion (Schizophrenia); (2) Obsessive-compulsive disorder (hoarding subtype); (3) Obsessive-compulsive disorder",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三項全數混淆！(1) 過度專注微不足道外貌瑕疵＋照鏡整容是 Body dysmorphic disorder，非精神病性身體妄想；(2) DSM-5 已將囤積列為獨立的 Hoarding disorder 而非 OCD 症狀；(3) 缺乏侵入意念與減焦慮儀式的僵化完美主義控制狂是 OCPD 而非 OCD。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Body dysmorphic disorder; (2) Hoarding disorder; (3) Obsessive-compulsive personality disorder (Cluster C)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 執著於他人幾乎看不見的外貌瑕疵（常見皮膚、臉部、頭髮）並反覆照鏡或整型 ＝ Body dysmorphic disorder（§15.5）；(2) 因覺日後有用或情感依附而無法丟棄無用物品致起居癱瘓 ＝ 獨立診斷 Hoarding disorder（§15.5）；(3) 僵化完美主義、規則至上、犧牲休閒友誼、無侵入性強迫意念 ＝ OCPD（§15.11 Cluster C）。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Social anxiety disorder; (2) Obsessive-compulsive personality disorder; (3) Obsessive-compulsive disorder",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "全面錯配！Natalie 聚焦的是「想像或微小的身體外貌缺陷（BDD）」，非泛化社交場合負評；Mr. Chan 屬無法丟棄物品之 Hoarding disorder；Raymond 才是 OCPD。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Body dysmorphic disorder; (2) Hoarding disorder; (3) Narcissistic personality disorder (Cluster B)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(3) 錯置！自戀型人格（Narcissistic PD）核心是誇大自我重要性、特權感、利用他人與缺乏同理心；Raymond 的完美主義、清單規則執著、工作狂與固執不肯放手則完全符合 Cluster C 之 OCPD（Table 15.2）。"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "強迫家族四胞胎精準拆解：侵入痛苦念頭＋減焦慮儀式＝OCD；想像外貌瑕疵＋照鏡整容＝BDD；無法丟棄雜物致生活癱瘓＝Hoarding disorder；僵化完美主義工作狂＋無侵入儀式＝OCPD（Cluster C）！"
+    },
+    {
+      "id": "ch15-p1-08",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.6 Posttraumatic Stress Disorder",
+      "trapTypes": ["one_word_poison", "direction_reversal", "concept_swap"],
+      "difficulty": "hard",
+      "stem": "Six weeks after surviving a violent armed robbery, Carmen still cannot recall the event as a coherent sequence; instead, isolated sensory fragments involuntarily intrude as vivid flashbacks when she hears sirens, accompanied by an exaggerated startle response, emotional detachment, and persistent thoughts that 'I deserved it because I was stupid.' Which statement about Carmen's condition and PTSD research is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Carmen does not yet meet the duration criterion for PTSD because DSM-5 requires trauma symptoms to persist for at least six months, and PTSD remains classified under Anxiety Disorders.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "雙重錯誤！PTSD 診斷僅須症狀持續「至少 1 個月（at least one month）」（6 個月是 GAD 的標準！），且 DSM-5 已將 PTSD 自焦慮症移至「Trauma-and-Stressor-Related Disorders」。"
+        },
+        {
+          "id": "B",
+          "text": "Traumas caused by natural disasters carry a substantially higher risk of triggering PTSD than interpersonal traumas such as violent assault or sexual violence.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "風險方向完全反轉！Kessler et al. (1995) 指出涉及「他人蓄意傷害（harm by others，如戰鬥、強暴、性虐待）」的創傷事件，誘發 PTSD 的風險顯著「高於」天災等其他創傷。"
+        },
+        {
+          "id": "C",
+          "text": "Conditioning studies show that individuals with PTSD exhibit slower acquisition and accelerated extinction of conditioned fear responses compared to trauma-exposed controls.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "制約特徵完全寫反！Orr et al. (2000) 發現 PTSD 患者呈現的是「加速習得（facilitated acquisition）」與「延遲消弱（delayed extinction）」恐懼制約反應，故警笛等創傷線索極難消退。"
+        },
+        {
+          "id": "D",
+          "text": "Carmen's fragmented trauma memory and negative self-appraisals exemplify Ehlers and Clark's (2000) cognitive model of PTSD maintenance, and PTSD is unique in the DSM-5 for explicitly specifying an external cause.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Carmen 症狀已持續 6 週（達 ≥1 個月標準），其「記憶編碼破碎不連貫（fragmented memory）」與「負面創傷評價（I deserved it because I'm stupid）」正是 Ehlers & Clark (2000) 認知維持模型兩大核心；且 15.6 明確指出 PTSD 是 DSM 中「唯一明確規定病因（極端創傷）」的障礙！"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "PTSD 五大必考檢核：(1) DSM-5 歸於 Trauma-and-Stressor-Related Disorders；(2) 唯一明訂病因；(3) ≥1 個月；(4) 人為傷害風險＞天災；(5) 古典制約加速習得＋延遲消弱 ＋ Ehlers & Clark 破碎記憶與負面評價（外加社會支持為強保護因子）。"
+    },
+    {
+      "id": "ch15-p1-09",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.7 Mood and Related Disorders",
+      "trapTypes": ["concept_swap", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Review four clinical vignettes from a mood disorders clinic: (1) For the past 3 weeks, Leo has felt empty nearly every day, quit his beloved badminton team, lost 5 kg, moves noticeably slowly, and struggles to concentrate; (2) For the past 3 years, Grace has experienced a chronic low-grade sadness most days along with fatigue and low self-esteem, never fully meeting criteria for a severe major depressive episode; (3) For 10 days, Owen slept only 2 hours nightly, spoke rapidly jumping from topic to topic, insisted he was destined to become a billionaire, and spent $40,000 on risky stocks—yet he has NEVER experienced a major depressive episode; (4) Three weeks after giving birth, Sofia feels overwhelmed, teary, panicked, and guilty that she cannot bond with her baby. Which diagnostic sequence best matches (1), (2), (3), and (4), respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Persistent depressive disorder; (2) Major depressive disorder; (3) Not bipolar disorder (requires prior depression); (4) Seasonal pattern depression",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "四項全錯！(1) 與 (2) 剛好互換（3 週重度發作＝MDD；3 年慢性輕鬱＝PDD）；(3) 踩了最大陷阱——DSM-5 診斷雙相症「不要求」曾有憂鬱發作，只要 ≥1 次持續 ≥1 週的躁期即可；(4) 產後 3 週（在 4 週內）是 Peripartum onset 而非季節性。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Major depressive disorder; (2) Persistent depressive disorder; (3) Bipolar disorder; (4) Major depressive disorder with peripartum onset",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 達 ≥2 週、情緒低落＋喪失原有嗜好樂趣＋體重減輕＋精神運動遲滯＝Major depressive disorder；(2) 慢性低落達 ≥2 年＋≥2 項症狀＝Persistent depressive disorder（舊稱 dysthymia）；(3) 達 ≥1 週的躁期發作（flight of ideas、grandiosity、少眠、魯莽花費），即便從未憂鬱仍構成 Bipolar disorder；(4) 懷孕期間或產後 4 週內發作＝Peripartum onset（產後憂鬱標註）。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Major depressive disorder; (2) Persistent depressive disorder; (3) Rapid-cycling bipolar disorder; (4) Persistent depressive disorder",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "(3) 與 (4) 混毒錯誤！Rapid-cycling（快速循環亞型）要求「一年內至少 4 次躁期（或躁鬱組合）發作」，Owen 僅描述單次 10 天躁期；Sofia 產後 3 週屬 Peripartum onset 而非持續 2 年的 PDD。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Major depressive disorder; (2) Seasonal pattern depression; (3) Schizophrenia (grandiose delusions); (4) Generalized anxiety disorder",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2)、(3)、(4) 錯置：Grace 是持續 3 年的 PDD 非僅限秋冬的季節性；Owen 合併少眠、意念飛躍與魯莽消費屬典型「躁期發作（Manic episode）」，非思覺失調症；Sofia 產後 3 週強烈悲傷內疚與恐慌屬 Peripartum onset depression。"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "情感障礙四大黃金門檻：MDD ≥2 週；PDD（Dysthymia）≥2 年；Bipolar 只要 ≥1 次躁期（≥1 週，不要求憂鬱發作！）；Peripartum onset＝孕期或產後「4 週內」。"
+    },
+    {
+      "id": "ch15-p1-10",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.7 Mood and Related Disorders (Cognitive Theories)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "medium",
+      "stem": "Three students perform poorly on a midterm exam and react in distinct cognitive ways: (1) Eric thinks, 'I failed because I am inherently stupid—that will never change and it is going to ruin my entire future career'; (2) Hannah sits alone for hours passively replaying the thoughts, 'Why do I feel so unmotivated and sad? I just can't get going; I'll never get work done feeling like this,' instead of problem-solving or distracting herself; (3) After a minor criticism, Victor's dormant mental framework of 'I am unlovable' activates, causing him to hyper-focus on a classmate's frown, interpret it as total rejection, and block out positive memories. Which trio of cognitive theories best explains (1), (2), and (3), respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Beck's depressive schema theory; (2) Hopelessness theory (unstable, specific attributions); (3) Nolen-Hoeksema's rumination theory",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三家理論全數錯位，且 (2) 連絕望論的歸因維度也寫反（絕望論是 stable + global，而非 unstable + specific）！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Hopelessness theory (stable and global attributions); (2) Rumination theory; (3) Beck's cognitive theory (depressive schemas and cognitive biases)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 將負面事件歸因為「穩定（never change）＋全面（ruin my entire future）」以致絕望＝Abramson 等人的 Hopelessness theory；(2) 被動反覆咀嚼自身憂鬱症狀而非解決問題＝Nolen-Hoeksema 的 Rumination theory（亦用以解釋女性憂鬱率較高）；(3) 潛伏的憂鬱基模遇壓力被激活、聚焦負面線索並封鎖正向記憶＝Aaron Beck 的認知理論。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Hopelessness theory (unstable and specific attributions); (2) Rumination theory; (3) Beck's cognitive theory",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "(1) 括號內的歸因維度剛好寫反！「不穩定（那天剛好生病）＋特定（只影響這科）」是健康的非憂鬱歸因；絕望論的致鬱歸因是「穩定（stable）＋全面（global）」。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Rumination theory; (2) Beck's cognitive theory; (3) Hopelessness theory (stable and global attributions)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "順序完全錯置：Eric 展現的是穩定全面歸因（絕望論）；Hannah 展現的是對憂鬱情緒本身反覆被動聚焦（反芻論）；Victor 展現的是潛伏基模與資訊處理偏誤（Beck 理論）。"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "憂鬱三大認知理論一秒速辨：Stable + Global 歸因 → Hopelessness theory；反覆被動想「為何我這麼憂鬱無動力」→ Rumination（解釋性別差異）；潛伏負面基模＋選擇性聚焦負面線索與阻斷正向記憶 → Beck！"
+    },
+    {
+      "id": "ch15-p1-11",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.8 Schizophrenia (Adoption Study)",
+      "trapTypes": ["direction_reversal", "concept_swap", "absolute_wording"],
+      "difficulty": "medium",
+      "stem": "In a landmark Finnish adoption study of 303 adoptees (Tienari et al., 2004), researchers classified adoptees by genetic risk (whether their biological mother had schizophrenia) and adoptive family environment (healthy vs. disturbed—marked by criticism, conflict, and poor problem solving). Rates of schizophrenia or related psychotic disorders are shown below. Why did researchers use an adoption design rather than relying solely on twin studies, and what do the results demonstrate?",
+      "table": {
+        "headers": ["Genetic Risk (Biological Mother)", "Healthy Adoptive Family", "Disturbed Adoptive Family"],
+        "rows": [
+          ["Low Genetic Risk (n = 158)", "4.8%", "5.3%"],
+          ["High Genetic Risk (n = 145)", "5.8%", "36.8%"]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Adoption studies separate shared family environments from biological relatedness; the data support a diathesis-stress model in which both genetic vulnerability and family stress are needed to markedly elevate risk.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！15.8 指出家庭與雙胞胎研究難以排除「血緣愈近共享環境愈相似（且同卵雙胞胎更常被相同對待）」的混淆，而領養研究可將基因與養育環境分離；表格中唯有高遺傳＋失調家庭發病率躍升至 36.8%（高遺傳＋健康家庭僅 5.8%），強有力支持素質—壓力模型。"
+        },
+        {
+          "id": "B",
+          "text": "Adoption studies eliminate the need to measure environment; the 36.8% rate proves that genes alone determine schizophrenia regardless of adoptive upbringing.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "與數據完全相反！同屬高遺傳風險組，但在「健康領養家庭」長大者發病率僅 5.8%（幾乎與低遺傳組 4.8%–5.3% 相同），反證單靠基因絕不足以完全決定發病。"
+        },
+        {
+          "id": "C",
+          "text": "Adoption studies show that a disturbed family environment by itself causes schizophrenia in over a third of children even without any genetic predisposition.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "看錯表格欄位！低遺傳風險卻在失調家庭長大者的發病率僅 5.3%（與健康家庭 4.8% 幾乎相同），證明單純失調家庭環境本身並未導致逾三分之一發病。"
+        },
+        {
+          "id": "D",
+          "text": "Because identical twins are always treated differently by parents than fraternal twins, twin studies underestimate genetic effects while adoption studies prove schizophrenia is purely environmental.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "雙重錯誤！同卵雙胞胎是更可能被「相同對待（treated similarly）」而非不同對待，且該領養研究證明的是基因與環境互動，絕非「純粹環境論」。"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "Tienari et al. (2004) 領養研究雙重點：(1) 方法論上克服家庭／雙胞胎研究「共享環境混淆」；(2) 結果上 36.8% vs 5.8% / 5.3% / 4.8% 證明思覺失調症需要基因素質與環境壓力交互作用！"
+    },
+    {
+      "id": "ch15-p1-12",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.8 Schizophrenia (Symptoms & Dopamine Hypothesis)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "During a psychiatric intake, a 23-year-old patient with schizophrenia exhibits four distinct clinical features: (1) he hears two unfamiliar voices giving a running commentary on his behavior; (2) he firmly insists that cockroaches inside his abdomen are eating his kidneys despite normal CT scans; (3) when asked whether he would like vocational training, he replies, 'I rode on a train in Guangzhou once'; (4) over the past six months he has lost all motivation to bathe, dress, or initiate any basic daily task. Which classification of symptoms (1)–(4) AND contemporary neurochemical explanation is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Paranoid delusion; (2) Olfactory hallucination; (3) Flight of ideas; (4) Alogia — all driven uniformly by excess dopamine across every brain region.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "五處全錯！聽見聲音評論是聽幻覺非妄想；堅信蟑螂吃腎臟是身體妄想非嗅幻覺；問訓練答火車是離題（tangentiality）非躁期意念飛躍；無動機洗澡是 Avolition 非少語（alogia）；且現代多巴胺假說並非全腦過高！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Thought insertion; (2) Grandiose delusion; (3) Catatonic stupor; (4) Asociality — driven exclusively by excess serotonin in the ventricles.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "症狀與神經機制皆錯置：聽到聲音評論自己不是思想插入；蟑螂吃腎是身體妄想非誇大妄想；答非所問是離題而非動作木僵；無動機洗澡是 Avolition 非單純社交退縮（Asociality）；腦室是充滿腦脊髓液的空腔（患者呈現腦室擴大）而非分泌過量血清素。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Auditory hallucination; (2) Somatic delusion; (3) Tangentiality; (4) Anhedonia — with low limbic dopamine causing (1)–(2) and excess prefrontal dopamine causing (4).",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "兩處致命錯誤！(4) 失去展開基本日常活動（洗澡穿衣）的動機是「Avolition」，Anhedonia 是無法感受快樂；且多巴胺腦區高低剛好完全寫反（邊緣系統是過高、前額葉是過低）！"
+        },
+        {
+          "id": "D",
+          "text": "(1) Auditory hallucination; (2) Somatic delusion; (3) Tangentiality; (4) Avolition — with excess limbic dopamine linked to (1)–(2) and low prefrontal dopamine linked to (4).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 聽幻覺（佔患者 2/3 最常見）；(2) 身體妄想（課本 15.8 原文實例：腎臟被蟑螂吃）；(3) 離題 Tangentiality（課本原文實例：問 job training 回搭火車）；(4) 動機缺失 Avolition（連洗澡梳洗都缺乏動力）。且 Davis et al. (1991) 修正多巴胺假說指出：邊緣系統（limbic system）多巴胺「過量」導致幻覺妄想，前額葉皮質（PFC）多巴胺「偏低」主要導致負性症狀！"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "思覺失調症必背精配：聽幻覺（2/3）vs 身體妄想（蟑螂吃腎）vs 離題（Tangentiality）vs 負性五詞（Avolition 缺動機／Alogia 少語／Asociality 退縮／Anhedonia 無快感／Diminished expression）；多巴胺＝邊緣系統高（正性）＋前額葉低（負性）！"
+    },
+    {
+      "id": "ch15-p1-13",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.9 Dissociative Disorders",
+      "trapTypes": ["concept_swap", "one_word_poison"],
+      "difficulty": "medium",
+      "stem": "Evaluate four patients presenting with altered memory or sense of reality: (1) After surviving a severe typhoon landslide with no head injury, Mark suddenly boards a ferry to Macau, cannot recall his name or address, and begins living under a new identity; (2) During high stress, Wendy repeatedly feels as though her body is robotic and she is watching herself speak from outside her own body; (3) Jason repeatedly experiences episodes in which familiar campus buildings and classmates appear foggy, dreamlike, and artificial; (4) After suffering a concussion in a rugby tackle, Ben cannot remember the two hours preceding the collision. Which classification is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Dissociative amnesia with fugue; (2) Derealization; (3) Depersonalization; (4) Dissociative amnesia (trauma-induced)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三處錯誤！(2) 與 (3) 剛好對調（脫離自己像機器人／靈魂出竅＝Depersonalization；覺得周遭世界像夢境佈景＝Derealization）；且 (4) 是腦震盪導致的「生理／器質性失憶」，非心理成因的 Dissociative amnesia！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Dissociative identity disorder; (2) Depersonalization; (3) Derealization; (4) Dissociative fugue (sports-induced)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1) 創傷後突發離家出走、身分混淆並改採新身分，屬解離性失憶症中的「解離性漫遊（Dissociative fugue）」，而非同時存在多個切換人格狀態的 DID；(4) 腦震盪失憶非解離性漫遊。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Dissociative amnesia with fugue; (2) Depersonalization; (3) Derealization; (4) Not dissociative (physical head trauma)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 心理創傷後遺忘個人資訊＋突發遠走他鄉與身分混淆＝Dissociative amnesia 伴隨 Dissociative fugue；(2) 感到自己像機器人或靈魂出竅旁觀自己＝Depersonalization；(3) 感到周遭世界如霧如夢、人工不真實＝Derealization；(4) 15.9 明確強調解離障礙之記憶與身分干擾源自「心理而非生理原因（psychological rather than physical cause）」，故腦震盪失憶不屬解離障礙！"
+        },
+        {
+          "id": "D",
+          "text": "(1) Schizophrenia; (2) Depersonalization; (3) Paranoid delusion; (4) Dissociative amnesia (organic subtype)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1)、(3)、(4) 皆錯：Mark 無幻覺妄想，屬創傷後解離性失憶與漫遊；Jason 感覺世界在霧中不真實屬 Derealization 而非被害妄想；Ben 的腦震盪失憶屬物理性腦傷（解離性失憶並無所謂「器質亞型」）。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "解離症三大鐵律：(1) 必為「心理成因」（撞到頭腦震盪失憶不算！）；(2) 離家出走＋身分混淆＝Dissociative fugue；(3) 自己不真實＝De-PERSONAL-ization，世界不真實＝De-REAL-ization！"
+    },
+    {
+      "id": "ch15-p1-14",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.10 Disorders in Childhood (ADHD & ASD)",
+      "trapTypes": ["double_negative", "direction_reversal", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about childhood neurodevelopmental disorders (ADHD and autism spectrum disorder) is NOT supported by the research reviewed in Chapter 15?",
+      "options": [
+        {
+          "id": "A",
+          "text": "People with ADHD exhibit reduced dopamine activity in brain regions linked to motivation and reward as well as smaller frontal lobe volume, which helps explain why stimulant medications that elevate dopamine are used in treatment.",
+          "isCorrect": false,
+          "trapType": null,
+          "explanationZh": "此項「獲得支持」（不符合 NOT 要求）！Volkow et al. (2009) 證實 ADHD 患者獎賞／動機區多巴胺活性偏低且額葉體積較小、抑制功能弱，因此 Ritalin／Adderall 等中樞興奮劑藉提升多巴胺發揮療效。"
+        },
+        {
+          "id": "B",
+          "text": "Although DSM-IV included Asperger's disorder as a milder separate diagnosis, DSM-5 dropped Asperger's because research failed to show that it differs qualitatively from autistic disorder.",
+          "isCorrect": false,
+          "trapType": null,
+          "explanationZh": "此項「獲得支持」（不符合 NOT 要求）！15.10 明確指出因研究未證實亞斯伯格症與自閉症存在質的差異（qualitatively different），DSM-5 已不再獨立收錄 Asperger's disorder。"
+        },
+        {
+          "id": "C",
+          "text": "Controlled statistical reviews have confirmed that high dietary sugar consumption is a primary cause of ADHD hyperactivity, whereas maternal smoking during pregnancy shows no reliable link to ADHD severity.",
+          "isCorrect": true,
+          "trapType": "double_negative",
+          "explanationZh": "正確（本題要求選出「未獲支持 / NOT supported」之敘述）！此句完全寫反：Wolraich et al. (1995) 統合分析 16 篇研究證實「糖分攝取對兒童行為與認知表現完全無影響（no effect at all）」；相反地，產前母親吸菸（尼古丁暴露）與 ADHD 及更嚴重的症狀呈現顯著關聯（Linnet 2003; Thakur 2013）！"
+        },
+        {
+          "id": "D",
+          "text": "A large case-control comparison of 256 children with autism spectrum disorder and 752 controls (DeStefano et al., 2013) found no relationship between the quantity of vaccine immunogens received in the first two years of life and developing ASD.",
+          "isCorrect": false,
+          "trapType": null,
+          "explanationZh": "此項「獲得支持」（不符合 NOT 要求）！DeStefano et al. (2013) 正是 15.10 Figure 15.19 引用的關鍵研究，徹底否定疫苗免疫原與 ASD 之間的關聯（原 1990s 論文早已因造假撤稿）。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "遇 NOT 否定題幹務必逐項先標 T/F 再選唯一 F！ADHD 迷思必背：糖分無效、不良教養非主因、產前尼古丁暴露才顯著相關；ASD 必背：疫苗無關、DSM-5 取消 Asperger's 獨立診斷。"
+    },
+    {
+      "id": "ch15-p1-15",
+      "chapterId": "ch15",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "15.11 Personality Disorders",
+      "trapTypes": ["concept_swap"],
+      "difficulty": "hard",
+      "stem": "A diagnostic team reviews four adult personality profiles summarized in the table below. According to DSM-5 Table 15.2 and Section 15.11, which mapping of Profiles 1–4 to their specific personality disorder AND cluster is most accurate?",
+      "table": {
+        "headers": ["Profile", "Interpersonal Pattern", "Core Emotional / Behavioral Signature"],
+        "rows": [
+          ["Profile 1", "No close friends; zero desire for relationships", "Emotionally cold, aloof; indifferent to praise or criticism"],
+          ["Profile 2", "Avoids work/dating unless guaranteed unconditional acceptance", "Feels socially inept; hypersensitive to criticism and rejection"],
+          ["Profile 3", "Stormy relationships; idealizes then vilifies partners", "Frantic efforts to avoid abandonment; unstable self-image; self-harm"],
+          ["Profile 4", "Superficially charming yet exploits and cons coworkers", "Conduct problems since age 13; no remorse; low skin conductance to shock"]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Profile 1: Schizoid (Cluster A); Profile 2: Avoidant (Cluster C); Profile 3: Borderline (Cluster B); Profile 4: Antisocial (Cluster B)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Profile 1＝Schizoid（Cluster A，對人際毫無欲望、對讚美批評冷漠）；Profile 2＝Avoidant（Cluster C，怕負評拒絕、除非保證無條件接納否則迴避）；Profile 3＝Borderline（Cluster B，人際與自我不穩、極度怕被拋棄與自殘）；Profile 4＝Antisocial（Cluster B，15 歲前已有傾向、表面魅力卻詐欺無悔意、預期電擊低皮膚導電度）。"
+        },
+        {
+          "id": "B",
+          "text": "Profile 1: Schizotypal (Cluster A); Profile 2: Dependent (Cluster C); Profile 3: Borderline (Cluster B); Profile 4: Antisocial (Cluster B)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "Profile 1 與 2 錯置：Schizotypal 必有怪異思考、異常知覺或獨特言談，而非單純冷漠無社交興趣（Schizoid）；Dependent 是順從黏人、讓別人替自己作決定，而非因怕批評而迴避關係（Avoidant）。"
+        },
+        {
+          "id": "C",
+          "text": "Profile 1: Avoidant (Cluster C); Profile 2: Schizoid (Cluster A); Profile 3: Histrionic (Cluster B); Profile 4: Narcissistic (Cluster B)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "四項全錯！Profile 1 與 2 剛好互換（對人際毫無興趣且冷漠＝Schizoid；怕批評拒絕才迴避＝Avoidant）；Profile 3 害怕被遺棄、自我形象不穩與自殘屬 Borderline 而非單純追求焦點的 Histrionic；Profile 4 15 歲前即有反社會史、詐欺無悔意與低皮膚導電度屬 Antisocial 而非單純自大之 Narcissistic。"
+        },
+        {
+          "id": "D",
+          "text": "Profile 1: Schizoid (Cluster C); Profile 2: Avoidant (Cluster A); Profile 3: Borderline (Cluster A); Profile 4: Antisocial (Cluster B)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "群集標籤大錯亂！Cluster A（古怪）＝Paranoid, Schizoid, Schizotypal；Cluster B（戲劇不穩）＝Antisocial, Histrionic, Narcissistic, Borderline；Cluster C（焦慮恐懼）＝Avoidant, Dependent, OCPD。"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "表格精辨絕招：沒朋友又「不在乎」＝Schizoid (A)；沒朋友但「怕被批評拒絕」＝Avoidant (C)；衝動＋「怕被遺棄」＝Borderline (B)；衝動＋「15歲前起侵犯他人無悔意」＝Antisocial (B)！"
+    },
+    {
+      "id": "ch15-p2-01",
+      "chapterId": "ch15",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "15.1–15.3 Foundations, Classification & Etiology",
+      "trapTypes": ["one_word_poison", "direction_reversal", "concept_swap"],
+      "difficulty": "medium",
+      "stem": "Which of the following statements accurately reflect Sections 15.1–15.3 on defining, classifying, and explaining psychological disorders? (Select all that apply; there may be more than one or no correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thomas Szasz argued that 'mental illness' is a myth used to stigmatize socially disapproved behavior and preferred characterizing such difficulties as 'problems in living,' while also becoming one of the first psychiatrists to challenge classifying same-sex attraction as a disorder.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！15.1 Dig Deeper 明確肯定 Szasz (1960/1961/1965) 稱精神疾病為迷思與「生活問題（problems in living）」，並率先公開挑戰將同性吸引視為疾病，推動民權與精神機構病患權益改革。"
+        },
+        {
+          "id": "B",
+          "text": "Because the DSM-5 is physically longer than the DSM-IV, it also expanded the total number of diagnosable disorders from 237 in DSM-IV to 297 in DSM-5.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（數字方向完全反轉）！15.2 明確指出 DSM-5 雖比 DSM-IV 厚，但收錄的障礙總數反而「減少」——從 DSM-IV 的 297 項降為 DSM-5 的 237 項！"
+        },
+        {
+          "id": "C",
+          "text": "Although the APA voted to remove homosexuality as a disorder in 1973, DSM-III introduced a compromise diagnosis called 'ego-dystonic homosexuality,' which was not removed until 1986 in the DSM-III-R.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！15.2 精準還原這段歷史：1973 年移除同性戀診斷後，DSM-III 曾增設「自我不協調同性戀（ego-dystonic homosexuality）」作為妥協，直至 1986 年 DSM-III-R 才正式移除。"
+        },
+        {
+          "id": "D",
+          "text": "In the diathesis-stress model, a diathesis refers exclusively to an inherited genetic mutation, meaning purely psychological traits such as chronic pessimism cannot serve as a diathesis.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（exclusively 混毒陷阱）！15.3 明確寫道：「A diathesis is not always a biological vulnerability to an illness; some diatheses may be psychological (e.g., a tendency to think about life events in a pessimistic, self-defeating way).」"
+        },
+        {
+          "id": "E",
+          "text": "Historian John Waller explained medieval European 'dancing mania' as the interaction of extreme psychological distress, social contagion, and cultural beliefs in supernatural curses triggering an involuntary trance state.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！15.3 Dig Deeper 歸納 Waller (2009a, 2009b) 對舞蹈狂熱的三因子解釋：心理痛苦（饑荒瘟疫）、社會傳染與超自然信念共同促成非自主恍惚狀態。"
+        }
+      ],
+      "correctAnswers": ["A", "C", "E"],
+      "takeawayZh": "基礎三節必防兩箭：(1) DSM-5 頁數變厚但診斷數「變少」（297→237）；(2) Diathesis 可為生物亦可為「心理脆弱性」，絕非僅限於基因突變！"
+    },
+    {
+      "id": "ch15-p2-02",
+      "chapterId": "ch15",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "15.4–15.6 Anxiety Disorders, OCD & PTSD",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "A clinical seminar compares anxiety disorders, obsessive-compulsive and related disorders, and PTSD. Which of the following statements are consistent with Chapter 15? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Cook and Mineka's (1989) experiment supporting evolutionary prepared learning, observer monkeys readily acquired fear after watching model monkeys react fearfully to toy snakes or crocodiles, but not to flowers or a toy rabbit.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Cook & Mineka (1989) 以實驗室猴子觀看示範影片，完美證明替代學習（vicarious learning）受到 Seligman (1971) 演化預備學習（prepared learning）的調控。"
+        },
+        {
+          "id": "B",
+          "text": "Behavioral inhibition—an inherited tendency to show fear and restraint in unfamiliar situations—is a major risk factor that increases the likelihood of developing social anxiety disorder more than sevenfold.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Clauss & Blackford (2012) 的統計回顧證實，幼年展現行為抑制（behavioral inhibition）者罹患社交焦慮症的風險高出「7 倍以上（more than sevenfold）」。"
+        },
+        {
+          "id": "C",
+          "text": "To qualify for a DSM-5 diagnosis of panic disorder, a person's panic attacks must occur exclusively in response to predictable environmental triggers such as elevators, and GAD requires worry lasting at least one month.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（雙重條件反轉）！(1) DSM-5 規定恐慌症必須有「非預期（unexpected）」恐慌發作，而非只出現在電梯等可預期線索；(2) GAD 的擔憂持續時間標準是「至少 6 個月（at least six months）」，1 個月是恐慌症與 PTSD 的門檻！"
+        },
+        {
+          "id": "D",
+          "text": "Twin studies of OCD show a substantially higher concordance rate in identical twins (~57%) than in fraternal twins (~22%), and first-degree relatives face five times the usual risk.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！15.5 引用 Bolton et al. (2007) 與 Nestadt et al. (2000)：OCD 同卵一致率約 57%、異卵 22%，一等親風險高出 5 倍。"
+        },
+        {
+          "id": "E",
+          "text": "In a 14-year longitudinal study of 1,377 Vietnam War veterans, higher perceived social support upon returning home and greater community involvement were associated with both lower PTSD risk and higher likelihood of remission.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Koenen et al. (2003) 追蹤 1,377 名越戰退伍軍人長達 14 年，證實返鄉社會支持與社區參與能顯著降低 PTSD 風險並提升緩解（remission）機率。"
+        }
+      ],
+      "correctAnswers": ["A", "B", "D", "E"],
+      "takeawayZh": "本題為 4 項正確的高覆蓋題型！唯一錯誤項 C 把恐慌症必要條件（unexpected）與 GAD 時間門檻（≥6 個月）雙雙反轉。"
+    },
+    {
+      "id": "ch15-p2-03",
+      "chapterId": "ch15",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "15.7 Mood Disorders & Suicide",
+      "trapTypes": ["direction_reversal", "absolute_wording", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about mood disorders, their neurobiology, and suicide are supported by empirical findings in Section 15.7? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Twin concordance data indicate that genetic factors play a stronger role in major depressive disorder than in bipolar disorder, and lithium treats bipolar disorder by boosting synaptic norepinephrine activity.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（雙重方向反轉）！(1) 遺傳力是「雙相障礙＞重度憂鬱症」（雙相同卵 67% vs 異卵 16%、親屬 9 倍；MDD 同卵 50% vs 異卵 38%、親屬 2 倍）；(2) 鋰鹽（Lithium）是「阻斷（blocks）」而非提升突觸正腎上腺素活性！"
+        },
+        {
+          "id": "B",
+          "text": "People with depression show elevated amygdala reactivity to negative emotional stimuli—even when presented outside conscious awareness—alongside reduced left prefrontal cortex activation and elevated cortisol levels.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！15.7 精準記載三項神經特徵：杏仁核對悲傷臉孔等負面刺激過度反應（甚至在無意識呈現下亦然且刺激結束後持續）、左側 PFC 活性降低無法抑制負面情緒、以及皮質醇升高（皮質醇更會活化杏仁核並抑制 PFC）。"
+        },
+        {
+          "id": "C",
+          "text": "Because bipolar disorder involves vacillating between two emotional poles, DSM-5 strictly requires a documented history of at least one major depressive episode before bipolar disorder can be diagnosed.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（經典字面誤導陷阱）！雖然多數雙相患者會經歷憂鬱期，但 DSM-5 明確規定只需「至少一次躁期發作（manic episode）」即可診斷雙相障礙，重度憂鬱發作「並非」診斷必要條件！"
+        },
+        {
+          "id": "D",
+          "text": "U.S. epidemiological data confirm the popular belief that suicide rates peak during the winter holiday season, and televised reports of celebrity suicides trigger far more copycat suicides than newspaper stories.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（雙重迷思反轉）！(1) 自殺率高峰在「春季（4–5 月）」，冬季反而最低（Postolache et al., 2010）；(2) Stack (2000) 統合 42 篇研究發現，名人報導確易引發模仿（逾 14 倍），但「電視報導比報紙報導顯著較不易（considerably less likely）」引發自殺潮！"
+        },
+        {
+          "id": "E",
+          "text": "Suicide accounts for a 4-times higher death rate among males than females (with firearms most common for males and poisoning for females), and low serotonin levels are linked to depression, impulsivity, aggression, and violent suicide attempts.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！CDC (2012) 指出男性自殺死亡率為女性 4 倍（佔 79%，最常用槍械；女性最常用毒藥）；且 Asberg et al. (1976) 與 Mann (2003) 證實低血清素同時與憂鬱、衝動、攻擊性及更頻繁暴力的自殺企圖相關。"
+        }
+      ],
+      "correctAnswers": ["B", "E"],
+      "takeawayZh": "第 15.7 節根本是反直覺考題寶庫：記住雙相遺傳度＞MDD、鋰鹽「阻斷」NE、雙相「不需」憂鬱史、自殺高峰在「春季」且「報紙＞電視」、低血清素連暴力自殺！"
+    },
+    {
+      "id": "ch15-p2-04",
+      "chapterId": "ch15",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "15.8 Schizophrenia & Forensic Psychology",
+      "trapTypes": ["one_word_poison", "concept_swap", "absolute_wording", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "Carefully evaluate the following five statements regarding schizophrenia and forensic psychology. Which statement(s) is completely accurate according to Section 15.8? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Contemporary dopamine research concludes that an overabundance of dopamine in the prefrontal cortex is the primary cause of negative symptoms such as avolition, alogia, and anhedonia.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（多巴胺方向反轉）！Davis et al. (1991) 指出前額葉皮質（PFC）多巴胺「過低（low levels）」才主要負責負性症狀；「過量（overabundance）」是發生在邊緣系統（limbic system）並導致幻覺與妄想！"
+        },
+        {
+          "id": "B",
+          "text": "Because Eugen Bleuler coined the term 'schizophrenia' from Greek roots meaning 'splitting of psychic functions,' the disorder is clinically synonymous with split personality (multiple personality disorder).",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（經典字源混淆陷阱）！Bleuler (1911) 雖取希臘文「心智功能分裂」，但課本 15.8 開宗明義糾正：思覺失調症是精神病性障礙，與俗稱多重人格的解離性身分障礙（DID）「絕非」同一疾病。"
+        },
+        {
+          "id": "C",
+          "text": "Because the 15-year Swedish conscript study found a 6-times higher schizophrenia risk among heavy users (50+ times), researchers concluded that adolescent marijuana use is both an essential and a sufficient cause of schizophrenia.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（後半句混毒陷阱）！前半句數據（45,000 名瑞典新兵、≥50 次風險 6 倍）完全正確，但課本明確警告：大麻雖具因果風險作用，但「既非必要也非充分（not an essential or sufficient risk factor）」，因非所有患者皆吸過大麻，且多數吸食者不會發病！"
+        },
+        {
+          "id": "D",
+          "text": "Brain imaging reveals enlarged ventricles and reduced frontal lobe gray matter in schizophrenia; prenatal risks include maternal influenza or bereavement stress during the first trimester; and tracking prodromal symptoms aims to identify high-risk individuals for early intervention.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！三個子句全數精準無誤：(1) 腦室擴大（腦組織流失）與額葉灰質減少；(2) 母親於「第一孕期（first trimester）」感染流感（Brown et al., 2004）或痛失親人（Khashan et al., 2008）顯著提高子代風險；(3) 追蹤前驅症狀（prodromal symptoms）旨在預測精神病發作並及早介入。"
+        },
+        {
+          "id": "E",
+          "text": "Individuals with severe mental illness commit the majority of violent crimes in society, and defendants found 'not guilty by reason of insanity' typically spend far less time confined than they would have in prison.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（雙重社會汙名反轉）！15.8 Dig Deeper 明確指出：嚴重精神疾病患者僅佔所有暴力行為「3%–5%」，卻有「超過 10 倍」機率成為犯罪受害者；且因精神異常無罪（NGRI）者在精神醫療院所被收容的時間，往往「一樣長甚至更長（as long or longer）」於監獄刑期！"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "⚠️ 高精準度「僅 1 項正確」陷阱題！A 反轉前額葉多巴胺方向、B 混淆字源與 DID、C 在真實 6 倍數據後偷塞「essential and sufficient」、E 反轉暴力比例與 NGRI 收容時間，唯獨 D 全句無毒！"
+    },
+    {
+      "id": "ch15-p2-05",
+      "chapterId": "ch15",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "15.9–15.10 Dissociative & Childhood Neurodevelopmental Disorders",
+      "trapTypes": ["direction_reversal", "concept_swap", "one_word_poison"],
+      "difficulty": "medium",
+      "stem": "Which of the following statements accurately describe research on dissociative disorders, ADHD, and autism spectrum disorder? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Although diagnostic rates of dissociative identity disorder surged in the 1980s following popularization by the book Sybil and some psychologists still view DID as iatrogenic, fMRI research (Reinders et al., 2019) found significant brain-scan differences between diagnosed DID patients and controls instructed to fake DID.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完整呈現 15.9 對 DID 爭議的平衡論述：既點出 1970s《Sybil》與 iatrogenic（治療師誘導）質疑，亦指出 Reinders et al. (2019) fMRI 掃描證實真實患者與偽裝者腦活動具顯著差異。"
+        },
+        {
+          "id": "B",
+          "text": "Twin and adoption studies show that ADHD is triggered primarily by poor parenting and high sugar intake rather than genetic or neurological factors.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（病因完全反轉）！15.10 明確否決「不良教養」與「糖分」致病說（同卵一致率 .66 vs 異卵 .20 vs 領養手足 .09；不專注／過動遺傳度 71%／73%；糖分對行為認知完全無效），指出 ADHD 主要由遺傳與神經因素驅動。"
+        },
+        {
+          "id": "C",
+          "text": "ADHD affects roughly 8% of children, persists into adulthood for about 60% of diagnosed individuals, and adults with persistent ADHD exhibit very high comorbidity (~81% experiencing at least one other disorder).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！三項數據完全符合 15.10（Danielson et al., 2016: 8%；Sibley et al., 2016: 60% 持續至成年；Barbaresi et al., 2013: 持續組 81% 共病 vs 未持續組 47%）。"
+        },
+        {
+          "id": "D",
+          "text": "Autism spectrum disorder is strongly influenced by genetics (60%–90% concordance in identical twins vs. 5%–10% in fraternal twins/siblings), is four times more common in boys than girls, and is NOT the same condition as intellectual disability.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！15.10 明確載明 ASD 同卵一致率 60%–90% vs 異卵／手足 5%–10%、男女比 4:1（男 1/38、女 1/152，總計 1/59），且雖常共病但「不等於」智能障礙（DSM-5 明訂症狀非由智能障礙解釋）。"
+        },
+        {
+          "id": "E",
+          "text": "Scientific publications on dissociative amnesia have climbed steadily since 1800, and dissociative amnesia is typically diagnosed following traumatic brain injury rather than psychological stress.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重史實與定義錯誤）！15.9 指出 1800 年前無任何創傷後解離性失憶記載，文獻於 1990 年代中期達峰後驟降（2003 年全球僅 13 例）；且解離性失憶必為「心理壓力／創傷」所致，絕非創傷性腦傷！"
+        }
+      ],
+      "correctAnswers": ["A", "C", "D"],
+      "takeawayZh": "快速覆核 15.9–15.10 關鍵數字：ADHD（兒童 8%、60% 延續、81% 共病、同卵 .66）；ASD（1/59、男 4 倍、同卵 60–90%、非智能障礙）；DID（Reinders 2019 fMRI 區分真偽）。"
+    },
+    {
+      "id": "ch15-p2-06",
+      "chapterId": "ch15",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "15.11 Personality Disorders",
+      "trapTypes": ["none_true_trap", "direction_reversal", "concept_swap", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Which of the following statement(s) is true regarding DSM-5 personality disorders? (Note: There may be more than one correct answer, or NO correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Epidemiological surveys show that borderline personality disorder and antisocial personality disorder are the two most prevalent personality disorders in the general U.S. adult population.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（盛行率張冠李戴）！雖然 BPD（1.4%）與 ASPD（3.6%）最受臨床關注、問題最棘手，但 15.11 明確指出美國一般人口中「最常見（the most frequent）」的人格障礙其實是「迴避型（Avoidant）」與「孤立型（Schizoid）」人格障礙！"
+        },
+        {
+          "id": "B",
+          "text": "Obsessive-compulsive personality disorder (OCPD) is classified in Cluster B alongside borderline personality disorder and is clinically identical to OCD because both require intrusive obsessions and anxiety-relieving compulsions.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（雙重分類與定義錯置）！OCPD 屬於「Cluster C（焦慮／恐懼群集）」，且課本 15.11 特地括號強調「which is not the same thing as obsessive-compulsive disorder」——OCPD 是僵化完美主義與規則執著，不同於 OCD 的侵入意念與減焦慮儀式。"
+        },
+        {
+          "id": "C",
+          "text": "Because signs of antisocial behavior typically emerge prior to age 15, a 16-year-old adolescent who repeatedly lies, fights, and feels no remorse meets full DSM-5 criteria for antisocial personality disorder.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（年齡門檻一字毒藥）！15.11 明訂：雖然反社會傾向常在「15 歲前」即出現（亦為診斷必備病史），但患者必須「年滿 18 歲（at least 18 years old）」才能正式診斷為反社會型人格障礙（ASPD）！"
+        },
+        {
+          "id": "D",
+          "text": "Individuals with antisocial personality disorder display abnormally elevated sympathetic skin conductance when anticipating electric shock and show improved executive function when offered high-magnitude monetary rewards.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（兩項實驗結果方向全反）！(1) Hare (1965) 發現反社會傾向者預期電擊時呈現「更低（less）」的皮膚導電度（交感神經反應低落、缺乏恐懼）；(2) Stuppy-Sullivan & Baskin-Sommers (2019) 發現高額獎賞反而「惡化（worsened）」ASPD 受試者的知覺、執行功能與抑制控制！"
+        },
+        {
+          "id": "E",
+          "text": "People with schizoid personality disorder (Cluster C) avoid social relationships primarily because they crave unconditional acceptance yet are terrified of being criticized or embarrassed.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（經典 Schizoid vs Avoidant 對調）！Schizoid 屬於「Cluster A」，其核心是「根本對人際關係毫無興趣、對讚美批評冷漠」；內心渴望無條件接納卻因極度害怕批評與丟臉而迴避的是「Cluster C 的 Avoidant personality disorder」！"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "⚠️ 高戒心「全不選（None are true）」陷阱題（仿 Midterm Q30）！A 把最棘手誤當最常見（實為 Avoidant & Schizoid）；B 混淆 OCPD 與 OCD 及群集；C 踩了 ASPD「須 ≥18 歲」門檻；D 把 Hare (1965) 低皮膚導電度與 2019 高額獎賞認知惡化雙雙寫反；E 把 Avoidant 描述硬套到 Schizoid，五項全錯！"
+    }
+  ]
+}

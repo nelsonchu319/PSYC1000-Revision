@@ -1,0 +1,1324 @@
+{
+  "chapterId": "capstone",
+  "titleEn": "Cross-Chapter Capstone Scenarios",
+  "titleZh": "跨章節綜合情境大魔王題包",
+  "styleGuideVersion": "CUHK-Midterm-Aligned-v3-Capstone24",
+  "questions": [
+    {
+      "id": "cap-p1-01",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch03",
+        "ch15",
+        "ch16"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.3 §3.2 × Ch.15 §15.8 × Ch.16 §16.2",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "A 24-year-old patient diagnosed with schizophrenia presents with both vivid auditory hallucinations and severe avolition (lack of motivation to bathe or speak). After starting a first-generation (typical) antipsychotic that blocks dopamine receptors, his hallucinations subside, yet his avolition persists and he later develops involuntary tongue and facial movements. Which integrated biopsychological and clinical explanation is MOST accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Excess dopamine in the prefrontal cortex caused the hallucinations, while excess dopamine in the limbic system caused avolition; blocking dopamine therefore worsens hallucinations.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "腦區與多巴胺方向完全顛倒！現代多巴胺假說指出「邊緣系統（limbic system）多巴胺過量」引發幻覺妄想等正性症狀，而「前額葉皮質（PFC）多巴胺不足」則與動機缺失等負性症狀相關。"
+        },
+        {
+          "id": "B",
+          "text": "Overactive dopamine in the limbic system underlies the positive symptoms (hallucinations), whereas underactive dopamine in the prefrontal cortex relates to negative symptoms (avolition); long-term dopamine blockade can trigger tardive dyskinesia.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！串聯三章核心：(1) Ch.15 現代多巴胺假說——邊緣系統高 DA 致正性症狀（幻覺）、前額葉低 DA 致負性症狀（avolition）；(2) Ch.3/16 傳統抗精神病藥阻斷 DA 受體，對正性症狀有效但長期阻斷可能引發遲發性運動障礙（tardive dyskinesia）。"
+        },
+        {
+          "id": "C",
+          "text": "Both positive and negative symptoms result from global serotonin deficiency, and the involuntary facial movements represent dissociative catatonia rather than a medication side effect.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "概念錯置！思覺失調症核心神經遞質假說為多巴胺（及麩胺酸）而非全面血清素缺乏；長期服典型抗精神病藥出現的非自主口臉抽動是「遲發性運動障礙（tardive dyskinesia）」，不是解離僵直。"
+        },
+        {
+          "id": "D",
+          "text": "First-generation antipsychotics act as dopamine agonists in the substantia nigra, which directly cures negative symptoms while inducing Parkinson-like delusions.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "藥理方向相反！抗精神病藥是多巴胺「拮抗劑（antagonists）」，阻斷而非促進（agonists）多巴胺受體，且帕金森氏症是黑質多巴胺「不足」而非過高。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "高頻跨章一條龍：Ch.3 DA 受體拮抗劑 × Ch.15 邊緣系統高 DA（正性）vs 前額葉低 DA（負性）× Ch.16 典型抗精神病藥副作用 Tardive dyskinesia！"
+    },
+    {
+      "id": "cap-p1-02",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch06",
+        "ch15",
+        "ch16"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.6 §6.2–6.3 × Ch.15 §15.4–15.5 × Ch.16 §16.2",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "After suffering a frightening panic attack inside a crowded elevator, Mei begins taking the stairs 12 flights up every day; immediately feeling her anxiety drop whenever she avoids the elevator. Later, a behavior therapist trains Mei in progressive muscle relaxation and gradually guides her up an anxiety hierarchy from looking at elevator photos to riding one calmly. Which sequence of learning principles best accounts for (1) why Mei's avoidance persists and (2) the therapeutic technique used?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Positive reinforcement; (2) Aversive conditioning",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "雙重錯置！迴避電梯是「移除厭惡刺激（焦慮）」而強化行為，屬負增強（negative reinforcement）非正增強；且治療是配對放鬆以消除恐懼，並非用來建立厭惡反應的嫌惡制約（aversive conditioning）。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Negative punishment; (2) Token economy",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "概念混淆！負懲罰會「降低」行為頻率，但 Mei 走樓梯迴避的行為是被「強化（增加）」的；治療法是系統減敏法而非代幣制度（token economy）。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Negative reinforcement; (2) Systematic desensitization (counterconditioning)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！(1) Ch.6/15 Mowrer 二因子模型：迴避電梯立即移除了令人痛苦的焦慮，屬於「負增強（negative reinforcement）」，因此鎖死恐懼迴避；(2) Ch.16 漸進放鬆＋焦慮階層暴露＝Wolpe 的「系統減敏法（systematic desensitization）」，本質屬反向制約（counterconditioning）。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Classical extinction; (2) Flooding via operant shaping",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "混入異類詞！迴避反而「阻止」了古典消弱（extinction），且階梯式漸進放鬆是 systematic desensitization，而不是直接丟進最高恐懼情境的洪水法（flooding）。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "看到「迴避／洗手／喝酒 → 焦慮下降 → 行為更頻繁」必選 Negative reinforcement（負增強）；看到「放鬆訓練＋焦慮階層」必選 Systematic desensitization（反制約）。"
+    },
+    {
+      "id": "cap-p1-03",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch03",
+        "ch04",
+        "ch16"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.3 §3.2 × Ch.4 §4.5 × Ch.16 §16.2",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "A patient prescribed a benzodiazepine for acute panic symptoms asks why his psychiatrist strictly warned him NEVER to mix the pill with alcohol, and why cocaine or heroin work differently on the nervous system. Which neuropharmacological pairing across Chapters 3, 4, and 16 is ACCURATE?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both alcohol and benzodiazepines act as GABA agonists (CNS depressants) whose combined inhibitory effect can dangerously suppress breathing, whereas cocaine blocks dopamine reuptake and opioids mimic endogenous endorphins.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "精準命中三章跨考！(1) 酒精與苯二氮平類（如 Xanax/Valium）同屬中樞抑制劑（depressants）與 GABA 促進劑，合用會過度抑制腦幹呼吸中樞致死；(2) 古柯鹼阻斷多巴胺再回收（excitatory stimulant）；(3) 鴉片類（海洛因／嗎啡）模仿內源性腦內啡（endorphins）。"
+        },
+        {
+          "id": "B",
+          "text": "Alcohol is a GABA antagonist that excites the cortex, whereas benzodiazepines are serotonin reuptake inhibitors that take 4 weeks to work.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重反轉！酒精是 GABA「促進劑（agonist）」而非拮抗劑；需數週起效的是 SSRI 抗憂鬱劑，苯二氮平類是速效抗焦慮劑（幾分鐘內起效，但有依賴風險）。"
+        },
+        {
+          "id": "C",
+          "text": "Benzodiazepines and cocaine both enhance acetylcholine release at neuromuscular junctions, while opioids act primarily as glutamate agonists.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "神經傳導物質完全錯配！乙醯膽鹼負責肌肉收縮與記憶，並非這兩類藥物主靶點；鴉片類作用於內源性腦內啡（endorphin）受體而非麩胺酸受體。"
+        },
+        {
+          "id": "D",
+          "text": "Alcohol is a stimulant at low doses because it increases GABA inhibition, and naloxone is used to reverse benzodiazepine overdoses by blocking norepinephrine.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "混入雙重陷阱！(1) 酒精即使在低劑量下在藥理上仍屬 CNS depressant（只是先抑制了負責克制的前額葉）；(2) Naloxone 是「鴉片類（opioid）」過量解毒劑，不是苯二氮平類解毒劑！"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "藥物×神經遞質黃金速記：酒精＋鎮靜劑＝GABA agonist（中樞抑制）；古柯鹼/安非他命＝阻斷 DA 再回收；鴉片類＝模仿 Endorphins（解毒用 Naloxone）；SSRI＝阻斷 5-HT 再回收。"
+    },
+    {
+      "id": "cap-p1-04",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch03",
+        "ch14",
+        "ch15"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.3 §3.5 × Ch.14 §14.1–14.3 × Ch.15 §15.7",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "After months of unrelenting financial ruin and caregiving burnout, Daniel develops persistent depressed mood, frequent colds, and heightened emotional reactivity to sad faces. Integrating the endocrine system (Ch. 3), stress physiology (Ch. 14), and depression neurobiology (Ch. 15), which chain of mechanisms BEST describes what is happening in Daniel's body and brain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chronic stress activates the HPA axis (hypothalamus → pituitary → adrenal cortex) to release cortisol, which suppresses lymphocyte immune function, activates the amygdala, and dampens left prefrontal cortex regulation.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完美串聯三章機制！Ch.3/14：下視丘→腦下垂體（ACTH）→腎上腺皮質釋放皮質醇（cortisol），長期偏高會抑制淋巴球免疫功能（psychoneuroimmunology，故易感冒）；Ch.15：高皮質醇同時活化「過度活躍的杏仁核」並抑制「活性低下的左側前額葉」，加劇憂鬱！"
+        },
+        {
+          "id": "B",
+          "text": "Chronic stress triggers the parasympathetic nervous system to flood the bloodstream with melatonin, which hyperactivates the left prefrontal cortex and strengthens immune lymphocytes.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "全盤反轉！壓力啟動的是交感神經＋HPA 軸（皮質醇）而非副交感＋褪黑激素；憂鬱時左前額葉是「活性低下（hypoactive）」、長期壓力則是「抑制」免疫系統。"
+        },
+        {
+          "id": "C",
+          "text": "The thyroid gland secretes cortisol during Selye's alarm stage, permanently enlarging the hippocampus and suppressing amygdala responses to negative stimuli.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "腺體與腦區皆錯！皮質醇由「腎上腺皮質（adrenal cortex）」分泌（非甲狀腺）；且長期高皮質醇會「傷害／萎縮」海馬迴並「活化」杏仁核，而非保護海馬迴或壓低杏仁核。"
+        },
+        {
+          "id": "D",
+          "text": "According to Selye's General Adaptation Syndrome, immune suppression occurs exclusively during the initial alarm reaction and completely resolves once the exhaustion stage begins.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "階段順序反轉＋絕對字眼陷阱！在 Selye 三階段（Alarm → Resistance → Exhaustion）中，進入衰竭期（exhaustion stage）才是身體資源耗竭、免疫崩潰與生病的最高風險期！"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "HPA 軸（下視丘→腦下垂體→腎上腺皮質→Cortisol）橫跨 Ch.3、Ch.14、Ch.15：短期抗壓，長期＝免疫下降＋杏仁核過旺＋左前額葉抑制＋海馬迴受損！"
+    },
+    {
+      "id": "cap-p1-05",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch02",
+        "ch12",
+        "ch15"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.2 §2.3–2.4 × Ch.12 §12.4 × Ch.15 §15.10",
+      "trapTypes": [
+        "one_word_poison",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A psychology seminar compares three landmark episodes in psychological science: (1) Andrew Wakefield's 1998 MMR-vaccine paper, (2) Stanley Milgram's 1963 obedience study, and (3) Philip Zimbardo's 1971 Stanford Prison Experiment. Which methodological or ethical critique accurately matches the respective case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wakefield's paper was retracted due to fabricated data and undisclosed financial conflicts of interest (large-scale studies show zero vaccine–autism link), while Milgram's study catalyzed strict IRB oversight regarding deception, informed consent, and debriefing.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！結合 Ch.2（研究倫理與 IRB）、Ch.12（Milgram 欺騙與心理壓力爭議）、Ch.15（Wakefield 1998 論文因造假與利益衝突被《Lancet》撤稿，百萬兒童研究證實疫苗與自閉症無關）。"
+        },
+        {
+          "id": "B",
+          "text": "Milgram's obedience study proved causal harm solely because he used a double-blind longitudinal design, whereas Zimbardo's experiment met all modern IRB standards because prisoners were never deceived.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "混入錯誤細節！Milgram 既非雙盲也非縱貫研究；Zimbardo 的史丹佛監獄實驗亦因嚴重倫理問題（失控羞辱、研究者角色混淆、未及時中止）而無法通過現代 IRB 審查。"
+        },
+        {
+          "id": "C",
+          "text": "Wakefield's findings failed to replicate only because correlation coefficients cannot be negative, whereas Milgram violated ethics mainly by paying participants with course credit.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "胡亂拼湊！相關係數範圍為 -1.00 至 +1.00（當然可為負）；Wakefield 論文是直接造假遭撤稿；Milgram 的倫理核心在於極端心理壓力與欺騙，而非報酬形式。"
+        },
+        {
+          "id": "D",
+          "text": "Because Zimbardo randomly assigned students to guards or prisoners, experimenter bias was completely eliminated and no later researchers have questioned the validity of his conclusions.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "絕對化錯誤！雖然有隨機分派，但 Zimbardo 親自扮演典獄長並指導獄卒施壓，後續研究（如 Bartels 2019、Reicher & Haslam 2006）嚴厲批評其需求特徵與研究者偏誤。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "研究方法與倫理（Ch.2）經常借殼 Ch.12（Milgram/Zimbardo）與 Ch.15（Wakefield 疫苗造假）跨章出題，留心「撤稿原因」、「IRB 保護」、「研究者偏誤」。"
+    },
+    {
+      "id": "cap-p1-06",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch03",
+        "ch08",
+        "ch15"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.3 §3.4 × Ch.8 §8.2–8.3 × Ch.15 §15.9",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Patient X underwent bilateral surgical removal of the hippocampus (like H.M.) and can no longer form new explicit memories of people he meets, though he steadily improves at tracing a star in a mirror. Patient Y, who has completely normal brain scans, suddenly cannot recall her own name or past after surviving a violent home invasion and is found wandering in another city. How should these two cases be classified?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Patient X shows retrograde amnesia with impaired procedural memory; Patient Y shows organic anterograde amnesia.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "方向全反！H.M. 核心是「無法形成新記憶（anterograde amnesia）」且「程序性／內隱記憶（鏡中描星）完好」；Patient Y 無腦傷且因創傷離家失憶，屬心理性的解離性漫遊（dissociative fugue）。"
+        },
+        {
+          "id": "B",
+          "text": "Patient X shows anterograde amnesia affecting explicit (declarative) memory while sparing implicit procedural memory (cerebellum/basal ganglia); Patient Y shows dissociative amnesia with dissociative fugue.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "精準命中三章關鍵！(1) Ch.3/8：海馬迴負責新「外顯／陳述性記憶」鞏固，受損致順行性失憶（anterograde），但依賴小腦與基底核的「內隱程序性記憶」（鏡中描星）完好；(2) Ch.15：無器質性腦傷、創傷後遺忘個人身分並離家出走＝解離性失憶併解離性漫遊（dissociative fugue）。"
+        },
+        {
+          "id": "C",
+          "text": "Both patients demonstrate dissociative amnesia because memory loss involving personal identity or new events always requires psychological trauma rather than brain injury.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "絕對化錯誤！Patient X 是明確的器質性海馬迴切除所致失憶；DSM-5 明確規定「解離性失憶（dissociative amnesia）」必須排除腦傷／藥物等生理器質成因！"
+        },
+        {
+          "id": "D",
+          "text": "Patient X has impaired implicit emotional memory due to amygdala damage, whereas Patient Y meets criteria for schizophrenia with somatic delusions.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "腦區與診斷全錯！H.M. 核心受損是海馬迴（外顯記憶）而非杏仁核；Patient Y 的核心表現是創傷後個人記憶斷層＋漫遊，屬解離障礙而非思覺失調症。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "失憶大對比必考：腦傷／海馬迴（H.M.）＝器質性順行失憶（外顯壞、程序好）；無腦傷＋創傷遺忘個人史＋離家＝解離性失憶／漫遊（Ch.15 §15.9）！"
+    },
+    {
+      "id": "cap-p1-07",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch09",
+        "ch11",
+        "ch15"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.9 §9.3 × Ch.11 §11.6 × Ch.15 §15.4 & §15.11",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Longitudinal developmental studies track infants who show extreme physiological distress, shyness, and withdrawal when exposed to unfamiliar toys or strangers (an innate temperament called behavioral inhibition). Combining insights from Lifespan Development (Ch. 9), Biological Personality (Ch. 11), and Psychological Disorders (Ch. 15), which conclusion is BEST supported?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Early temperament has a biological basis yet interacts with parenting and peer experiences; high behavioral inhibition elevates risk for later social anxiety disorder more than sevenfold, illustrating a diathesis-stress pathway.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！跨章串聯：(1) Ch.9/11 氣質（temperament）具先天生物與遺傳基礎，但非命定，仍受依附與環境塑形；(2) Ch.15 §15.4 明載「行為抑制（behavioral inhibition）」使社交焦慮症風險激增逾 7 倍，若再遭遇同儕嘲弄等環境壓力，正是素質—壓力模型（diathesis-stress）的典型例證。"
+        },
+        {
+          "id": "B",
+          "text": "Behavioral inhibition is strictly learned during Erikson's 'Industry vs. Inferiority' stage and guarantees that the child will later develop antisocial personality disorder.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "三連錯！行為抑制早在嬰兒期即顯現（具先天生物基礎），既非學齡期才習得，也絕非「保證」發病，且它關聯的是社交焦慮而非反社會人格（ASPD 反而是恐懼喚起過低！）。"
+        },
+        {
+          "id": "C",
+          "text": "Because Ainsworth's Strange Situation proved that infant attachment depends solely on feeding (Harlow's cupboard theory), biological temperament plays no role in later emotional outcomes.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "完全推翻課本結論！Harlow 恆河猴實驗正是「推翻」了餵食決定依附的觀點，證明「接觸舒適（contact comfort）」比食物更關鍵；且氣質與依附互動共同影響發展。"
+        },
+        {
+          "id": "D",
+          "text": "Children with high behavioral inhibition exhibit abnormally low sympathetic arousal when anticipating threats, identical to the autonomic profile seen in antisocial personality disorder.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "生理反應完全相反！行為抑制兒童對新奇／威脅呈現「高度焦慮與警覺」，而反社會人格（Hare 1965）則是預期電擊時交感皮膚導電度「異常偏低（恐懼遲鈍）」。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "氣質 × 障礙對照：高行為抑制（高敏感畏縮）→ 社交焦慮風險 >7 倍；極低自主神經恐懼喚起（皮膚導電度低）→ 反社會型人格障礙（ASPD）！"
+    },
+    {
+      "id": "cap-p1-08",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch05",
+        "ch07",
+        "ch08"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.5 §5.1 × Ch.7 §7.1 & §7.3 × Ch.8 §8.3",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "After witnessing a brief traffic collision, a bystander who already holds a strong schema that sports-car drivers are reckless is asked by a reporter, 'How fast was the red coupe going when it SMASHED into the van?' A week later, the bystander vividly remembers seeing broken glass that was never actually present. Which trio of cognitive processes across Chapters 5, 7, and 8 best accounts for this false memory?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bottom-up sensory transduction, functional fixedness, and proactive interference",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三個概念全錯！由既往預期主導詮釋是「由上而下（top-down）」非 bottom-up；固著於物體傳統用途的功能固著（functional fixedness）與舊記憶干擾新記憶（proactive interference）皆非本情境機制。"
+        },
+        {
+          "id": "B",
+          "text": "Top-down processing, confirmation bias / schema-driven inference, and the misinformation effect",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "精準三章串聯！(1) Ch.5：先入為主的預期影響知覺與解讀＝由上而下處理（top-down processing）；(2) Ch.7：以既有「跑車魯莽」基模選擇性佐證信念＝確認偏誤（confirmation bias）；(3) Ch.8：事後引導字眼「SMASHED」植入碎玻璃虛假記憶＝Loftus 誤導資訊效應（misinformation effect）。"
+        },
+        {
+          "id": "C",
+          "text": "Absolute threshold decay, representativeness heuristic, and transience due to sensory adaptation",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "概念拼湊錯置！絕對閾限與感覺適應（sensory adaptation）屬於低階感覺受器現象，無法解釋語言誘導「無中生有」植入碎玻璃記憶。"
+        },
+        {
+          "id": "D",
+          "text": "Signal detection bias, algorithmic problem solving, and anterograde blocking",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "演算法（algorithm）是逐步保證得出正解的規則，與偏誤記憶毫無關聯；事後誤導竄改記憶是 misinformation effect（建構性記憶扭曲），不是順行阻斷。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "「預期扭曲看與記」三章鐵三角：Top-down processing（Ch.5）＋ Schema / Confirmation bias（Ch.7）＋ Misinformation effect（Ch.8 Loftus）！"
+    },
+    {
+      "id": "cap-p1-09",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch06",
+        "ch10",
+        "ch13"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.6 §6.3 × Ch.10 §10.1 × Ch.13 §13.3",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A software designer genuinely loves coding open-source tools on weekends. Her new manager, who embraces McGregor's Theory X mindset, begins micro-monitoring her hours and paying a small predictable cash bonus for every line of code written. When the cash bonus is later discontinued, her willingness to code drops far below her original baseline. Which combination of concepts BEST explains this outcome?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The overjustification effect (expected tangible extrinsic rewards undermined her intrinsic motivation) compounded by Theory X micromanagement",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！(1) Ch.10/6 過度合理化效應（overjustification effect）：對原本充滿內在動機的活動給予「可預期且物質性」的外在獎賞，會削弱內在動機，一旦撤除獎金表現反而低於基準線；(2) Ch.13 Theory X 假設員工懶惰須嚴密監控與外在獎懲驅動，進一步扼殺自主性。"
+        },
+        {
+          "id": "B",
+          "text": "Latent learning combined with Theory Y transformational leadership",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "完全相反！監控＋論件計酬屬於 Theory X（非強調信任授權的 Theory Y 或轉型領導）；動機下滑也不是潛在學習（latent learning）。"
+        },
+        {
+          "id": "C",
+          "text": "The partial reinforcement extinction effect, proving that continuous tangible rewards permanently strengthen intrinsic motivation",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "機制反轉！部分增強抗消弱（PREE）指「間歇增強」較難消弱；且可預期的物質獎賞反而可能「削弱」而非永久強化內在動機（口頭意外讚美才較不會削弱內在動機）。"
+        },
+        {
+          "id": "D",
+          "text": "The Yerkes-Dodson law, because complex creative tasks require maximum physiological arousal and strict external punishment",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "Yerkes-Dodson 定律反轉！複雜任務的最佳喚起水準是「較低／適中」而非極高，過高喚起與壓力只會讓複雜表現惡化。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "動機跨章辨析：預期物質獎賞削弱原本熱愛＝Overjustification effect（Ch.10）；監控獎懲＝Theory X vs 自主內在滿足＝Theory Y（Ch.13）；複雜任務要較低喚起＝Yerkes-Dodson（Ch.10）。"
+    },
+    {
+      "id": "cap-p1-10",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch03",
+        "ch10",
+        "ch14"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.3 §3.3–3.4 × Ch.10 §10.4 × Ch.14 §14.1",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Hiking alone at dusk, Leo spots a coiled shape on the trail. Within milliseconds—before his visual cortex finishes identifying whether it is a snake or a tree branch—his sympathetic nervous system surges and he leaps backward. Seconds later, realizing it is only a harmless root, he laughs at his pounding heart. Which pair of models best explains (1) the split-second jump and (2) why his subsequent label of the arousal shifted from terror to amusement?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) LeDoux's fast pathway (thalamus → amygdala); (2) Schachter-Singer two-factor / Lazarus cognitive appraisal",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！(1) Ch.10/3 LeDoux 雙路徑模型：視丘→杏仁核的「快路徑（low road）」繞過大腦皮質精細辨識，毫秒間觸發交感戰逃反應；(2) 隨後皮質慢路徑完成辨識，透過認知評估／標籤（Lazarus 認知中介論與 Schachter-Singer 二因子論）將同樣的生理心跳重新解讀為虛驚大笑！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Cannon-Bard hypothalamic inhibition; (2) James-Lange pure peripheral feedback without any cognitive processing",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "概念錯配！瞬間跳開是由「視丘→杏仁核」快路徑驅動而非下視丘抑制；之後因「認出是樹根」而從恐懼轉大笑，明顯依賴認知重新評估（cognitive appraisal），非純周邊生理回饋。"
+        },
+        {
+          "id": "C",
+          "text": "(1) LeDoux's slow pathway (amygdala → thalamus → visual cortex); (2) Facial feedback hypothesis",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "神經流向反轉！感覺訊號是先到「視丘（thalamus）」，再分流至快路徑（→杏仁核）與慢路徑（→視覺皮質→杏仁核），不會從杏仁核倒流回視丘！"
+        },
+        {
+          "id": "D",
+          "text": "(1) Parasympathetic rebound via the cerebellum; (2) Primary appraisal of challenge without physiological arousal",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "戰逃反應屬「交感神經（sympathetic）」非副交感神經，且題幹明確描寫心跳狂飆（明顯有強烈生理喚起）。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "情緒腦路徑速記：視丘（感官中繼站）→ 杏仁核＝快路徑（未經皮質先驚跳）；視丘→皮質→杏仁核＝慢路徑（確認是樹根後認知重評，平息恐懼）！"
+    },
+    {
+      "id": "cap-p1-11",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch03",
+        "ch04",
+        "ch08"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.3 §3.5 × Ch.4 §4.2–4.3 × Ch.8 §8.1–8.4",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Before a General Psychology Final, Kelvin pulls an all-nighter in a brightly lit room, drinking espresso at 2:00 a.m. Which integrated explanation across Chapters 3, 4, and 8 accurately predicts how bright light and sleep deprivation impair his physiology and exam recall?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bright light stimulates the suprachiasmatic nucleus (SCN) to suppress pineal melatonin secretion, while losing N3 slow-wave (delta) sleep and REM sleep disrupts memory consolidation and emotional/procedural integration.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "精準整合三章！(1) Ch.3/4：強光刺激下視丘的視交叉上核（SCN），抑制松果體分泌褪黑激素（melatonin），打亂晝夜節律；(2) Ch.4/8：深睡期（N3，慢波 delta 波）對陳述性記憶鞏固至關重要，REM 睡眠（腦波如清醒但肌肉張力喪失）則助情緒處理與程序整合，熬夜直接重創記憶鞏固！"
+        },
+        {
+          "id": "B",
+          "text": "Bright light causes the pineal gland to overproduce melatonin, pushing Kelvin prematurely into delta-wave REM sleep where muscle movement increases.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "三連反轉！強光是「抑制」而非促進褪黑激素；delta 慢波屬於 N3 非 REM 睡眠；REM 睡眠特徵是肌肉麻痺（muscle atonia），不是肌肉動作增加！"
+        },
+        {
+          "id": "C",
+          "text": "Caffeine acts as an adenosine agonist that induces sleep spindles (N2), preventing the hippocampus from encoding short-term memories.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "藥理反轉！咖啡因是腺苷（adenosine）「拮抗劑（antagonist）」，阻斷嗜睡訊號以維持清醒，而非促進睡眠紡錘波。"
+        },
+        {
+          "id": "D",
+          "text": "Sleep deprivation harms only implicit procedural memory because declarative facts are consolidated instantaneously inside sensory memory without requiring sleep.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "絕對化錯誤！感覺記憶只維持不到幾秒，陳述性記憶的長期鞏固高度依賴睡眠（特別是 N3 慢波睡眠與海馬迴重播）。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "睡眠×記憶核心：強光→SCN→抑制松果體 Melatonin；咖啡因＝Adenosine 拮抗劑；N3（Delta 慢波）＝深睡修復與陳述性記憶鞏固；REM＝類清醒腦波＋肌肉麻痺！"
+    },
+    {
+      "id": "cap-p1-12",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch07",
+        "ch09",
+        "ch12"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.7 §7.4–7.6 × Ch.9 §9.3 × Ch.12 §12.5",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A 72-year-old retired history professor outperforms a 22-year-old undergraduate on a vocabulary and historical-knowledge quiz, yet takes noticeably longer on a timed abstract pattern-matching speed test. Meanwhile, when told beforehand that 'older adults typically score poorly on memory speed tasks,' the professor's speed drops even further. Which combination of concepts BEST explains both findings?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fluid intelligence increases throughout late adulthood while crystallized intelligence declines; the extra drop reflects social facilitation.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重反轉！隨年齡穩定甚至微升的是「晶體智力（crystallized）」，而隨老年下降的是「流體智力（fluid）」；被提醒負面刻板印象導致表現惡化是「刻板印象威脅（stereotype threat）」，非社會助長！"
+        },
+        {
+          "id": "B",
+          "text": "Crystallized intelligence remains stable or improves with age whereas fluid intelligence (processing speed) tends to decline; the additional drop illustrates stereotype threat (a form of self-fulfilling prophecy).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！(1) Ch.7/9：累積知識與詞彙＝晶體智力（crystallized intelligence，老年仍穩健或上升）；新奇抽象解題與反應速度＝流體智力（fluid intelligence，老年趨降）；(2) Ch.7/12：被啟動「老人記憶差」的負面刻板印象而焦慮分心導致分數再降＝刻板印象威脅（stereotype threat），與自我實現預言呼應！"
+        },
+        {
+          "id": "C",
+          "text": "The Flynn effect explains why 72-year-olds outperform 22-year-olds in fluid reasoning, while confirmation bias prevented the professor from hearing the instructions.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "概念錯置！Flynn 效應指「每一世代整體智商平均分數隨年代上升」（新一代往往高於舊世代），並非用來解釋老年人在單一知識測驗的優勢。"
+        },
+        {
+          "id": "D",
+          "text": "High heritability of intelligence (within groups) proves that environmental cues like negative age stereotypes cannot alter test performance.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "高頻陷阱！遺傳度（heritability）反映群體內變異的遺傳比例，絕不代表個體表現不受環境、教育或刻板印象威脅等情境因素影響！"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "必背對照：Crystallized（知識詞彙，老年穩健）vs Fluid（速度抽象，老年下降）；負面標籤引發焦慮拉低表現＝Stereotype threat（Ch.7/12）！"
+    },
+    {
+      "id": "cap-p1-13",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch11",
+        "ch14",
+        "ch15"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.11 §11.4 × Ch.14 §14.3–14.4 × Ch.15 §15.7",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Two executives face sudden corporate downsizing. Executive A believes 'no matter what I do, bad luck always ruins my entire career' and reacts with chronic anger and cynical hostility toward everyone. Executive B believes her actions shape her recovery, updates her résumé, and joins a networking group. Integrating Personality (Ch. 11), Health Psychology (Ch. 14), and Mood Disorders (Ch. 15), which statement is MOST accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Executive A shows an external locus of control, stable+global hopelessness attributions, and the anger/hostility core of Type A linked to cardiovascular disease; Executive B demonstrates internal locus of control and problem-focused coping.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "三章滿分整合！(1) Ch.11 Rotter：認為結果操之於運氣＝外控（external locus），操之於己＝內控（internal locus）；(2) Ch.15 Abramson 絕望論：「always（穩定）＋ entire career（全面）」歸因大幅提高憂鬱風險；(3) Ch.14：Type A 中真正傷心臟的致命核心是「憤怒／敵意（anger/hostility）」，而針對可控壓力擬定計畫屬「問題導向因應（problem-focused coping）」。"
+        },
+        {
+          "id": "B",
+          "text": "Executive A's hostility actually protects against heart disease by venting cortisol (catharsis), whereas Executive B's use of emotion-focused coping is maladaptive for job hunting.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重反轉！(1) Ch.12/14 實證已推翻宣洩（catharsis）減怒，且長期憤怒敵意是心臟病最強心理危險因子；(2) Executive B 改履歷拓人脈是「問題導向（problem-focused）」而非情緒導向因應。"
+        },
+        {
+          "id": "C",
+          "text": "Executive A demonstrates an internal locus of control with unstable+specific attributions, while Executive B relies on Freud's defense mechanism of reaction formation.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "完全對調！把一切推給壞運氣是外控（external），且「always + entire career」是穩定＋全面（stable + global）；Executive B 是理性問題因應，不是反向作用（reaction formation）。"
+        },
+        {
+          "id": "D",
+          "text": "Research shows that time urgency and competitive ambition—not hostility—are the sole Type A components predicting coronary heart disease.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "Ch.14 超級高頻反轉考點！後續大型追蹤發現，單純有野心或趕時間並不致心臟病，真正具心血管毒性的 Type A 核心成分正是「憤怒與敵意（anger/hostility）」！"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "考場必背三合一：內／外控（Ch.11）× 絕望歸因 Stable+Global（Ch.15）× Type A 真正殺手＝Anger/Hostility ＋ 可控用 Problem-focused coping（Ch.14）！"
+    },
+    {
+      "id": "cap-p1-14",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch02",
+        "ch12",
+        "ch13"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.2 §2.2 × Ch.12 §12.4 & §12.7 × Ch.13 §13.3",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "An HR consulting team evaluates a company's new product committee and discovers three phenomena: (1) individual contributions dropped when everyone shared a single ungraded group score; (2) during strategy meetings, members concealed serious doubts to preserve unanimity around the CEO's favored idea; and (3) factory output temporarily spiked simply because workers knew researchers were watching them. Which set of terms matches (1), (2), and (3), respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Social facilitation; (2) Group polarization; (3) Placebo effect",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三個全錯！集體責任分散導致個人偷懶是「社會懈怠（social loafing）」而非社會助長；為求表面和諧壓抑異議是「團體迷思（groupthink）」；因知悉被觀察而表現提升是「霍桑效應（Hawthorne effect）」。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Social loafing; (2) Groupthink; (3) Hawthorne effect",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！(1) Ch.12：個人表現不被單獨評量時減少努力＝社會懈怠（social loafing）；(2) Ch.12：高凝聚力團體為維持共識而壓抑異見＝團體迷思（groupthink）；(3) Ch.13/2：受試者／員工僅因意識到自己正被觀察而提升表現＝霍桑效應（Hawthorne effect）。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Bystander effect; (2) Social loafing; (3) Observer bias",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "概念錯置！旁觀者效應專指「緊急求助情境中人越多越少人伸援」；觀察者偏誤（observer bias）是指研究者主觀扭曲紀錄，而受試者因被看而改變行為才是 Hawthorne effect。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Diffusion of responsibility in emergencies; (2) Informational social influence; (3) Double-blind effect",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "雖同涉責任分散，但工作團體裡個人出力下降的專有名詞為 social loafing；且為維持和諧壓抑反對意見屬於規範壓力驅動的 groupthink，與雙盲設計無關。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "團體與職場三寶必辨：不被個別計分偷懶＝Social loafing；壓抑異見求共識＝Groupthink；知道被觀察就更賣力＝Hawthorne effect！"
+    },
+    {
+      "id": "cap-p1-15",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch11",
+        "ch15",
+        "ch16"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.11 §11.2 & §11.5 × Ch.15 §15.7 × Ch.16 §16.2",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Three therapists treat clients struggling with depression and low self-worth. Therapist 1 provides unconditional positive regard, empathy, and genuineness so the client closes the gap between her real self and ideal self. Therapist 2 helps the client identify all-or-nothing cognitive distortions and test catastrophic predictions with behavioral experiments. Therapist 3 interprets the client's dream symbols and explores feelings of transference toward the therapist. Which theoretical approaches correspond to Therapists 1, 2, and 3, respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Humanistic (Rogers's client-centered); Cognitive-behavioral (Beck's CBT); Psychodynamic / Psychoanalytic (Freud)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完美對應三大學派！(1) Ch.11/16 人本取向 Rogers 案主中心治療：無條件正向關懷、同理心、真誠，縮小真實我與理想我落差（congruence）；(2) Ch.15/16 Beck 認知行為治療（CBT）：揪出非黑即白等認知扭曲並做行為檢驗；(3) Ch.11/16 精神分析：解夢與移情（transference）。"
+        },
+        {
+          "id": "B",
+          "text": "Behaviorist (Skinner); Humanistic (Maslow); Cognitive (Ellis)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三個學派全錯位！無條件正向關懷是人本 Rogers（非 Skinner 行為主義）；挑戰認知扭曲是 CBT（非人本）；解夢與移情是精神分析（非認知）。"
+        },
+        {
+          "id": "C",
+          "text": "Psychodynamic (Adler); Biomedical; Humanistic (Rogers)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "順序與內容皆錯！題中完全沒有藥物或腦刺激等生物醫學治療（biomedical），且 Rogers 對應的是 Therapist 1 而非 Therapist 3。"
+        },
+        {
+          "id": "D",
+          "text": "Humanistic (Rogers); Psychodynamic (Freud); Cognitive-behavioral (Beck)",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "第 2 與第 3 個順序對調！請看清楚題幹：Therapist 2 處理「全有或全無認知扭曲」＝CBT；Therapist 3 處理「夢境與移情」＝精神分析。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "四大治療關鍵詞一秒辨識：移情/自由聯想/解夢＝精神分析；無條件正向關懷/真實我理想我＝人本 Rogers；非黑即白/認知扭曲＝CBT；暴露/系統減敏/代幣＝行為治療！"
+    },
+    {
+      "id": "cap-p1-16",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch03",
+        "ch15",
+        "ch16"
+      ],
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Ch.3 §3.2 × Ch.15 §15.7 × Ch.16 §16.2",
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "A 26-year-old client has NEVER experienced a major depressive episode, yet over the past 10 days has slept only 2 hours per night, talked nonstop with racing ideas, and drained his savings on an impulsive business scheme. Which diagnostic and biomedical-treatment conclusion aligns with OpenStax Psychology 2e?",
+      "options": [
+        {
+          "id": "A",
+          "text": "He cannot be diagnosed with bipolar disorder because DSM-5 strictly requires at least one past major depressive episode; SSRIs alone are therefore the first-line treatment.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "超級高頻大陷阱！DSM-5 診斷雙相情緒障礙（Bipolar Disorder）只需「一生至少一次躁期發作（≥1 週）」，**並不強制要求曾有重度憂鬱發作**！"
+        },
+        {
+          "id": "B",
+          "text": "He meets criteria for a manic episode (≥1 week) sufficient for bipolar disorder even without prior depression; lithium—which blocks norepinephrine activity at synapses—is a classic mood stabilizer for bipolar disorder.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "滿分命中！(1) Ch.15 §15.7：躁期持續 ≥1 週（本例 10 天）即可診斷雙相症，不強制曾有憂鬱發作；(2) Ch.15/16：鋰鹽（Lithium）是雙相症經典情緒穩定劑，課本特別點出其機制為「阻斷突觸正腎上腺素（norepinephrine）活性」（與抗憂鬱劑提升 NE/5-HT 相反！）。"
+        },
+        {
+          "id": "C",
+          "text": "He has persistent depressive disorder (dysthymia), which is typically treated with lithium because lithium elevates synaptic norepinephrine and dopamine.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重反轉！持續性憂鬱症（PDD）是慢性低落情緒持續「≥2 年」，絕非 10 天躁期；且鋰鹽是「阻斷」而非提升正腎上腺素！"
+        },
+        {
+          "id": "D",
+          "text": "Electroconvulsive therapy (ECT) is the mandatory first-line therapy for a first manic episode because ECT carries zero risk of memory loss.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "絕對化錯誤！ECT 通常保留給嚴重且對藥物無效之難治型憂鬱（約 85% 改善），並非首次躁期一線療法，且 ECT 常見副作用正是「短期記憶喪失（memory loss）」。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "雙相症兩大反直覺必背：(1) 只需 ≥1 週躁期即可診斷，「不需要」曾有憂鬱發作；(2) 鋰鹽（Lithium）是「阻斷」正腎上腺素（NE）活性！"
+    },
+    {
+      "id": "cap-p2-01",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch03",
+        "ch04",
+        "ch15",
+        "ch16"
+      ],
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Ch.3 §3.2 × Ch.4 §4.5 × Ch.15 §15.7–15.8 × Ch.16 §16.2",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements linking neurotransmitters, psychoactive drugs, and clinical disorders/treatments across Chapters 3, 4, 15, and 16 are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selective serotonin reuptake inhibitors (SSRIs) increase the availability of serotonin in the synaptic cleft by blocking its reabsorption into the presynaptic neuron.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.3/16：SSRI（如 Prozac/Zoloft）透過阻斷突觸前神經元對血清素的再回收（reuptake），讓更多血清素留在突觸間隙作用。"
+        },
+        {
+          "id": "B",
+          "text": "Parkinson's disease is treated with L-DOPA (a dopamine agonist), whereas positive symptoms of schizophrenia are treated with antipsychotics that act as dopamine antagonists.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.3/15/16 經典對比：帕金森氏症是黑質多巴胺「不足」→ 用 DA 促進劑 L-DOPA；思覺失調症正性症狀與邊緣多巴胺「過高」相關 → 用 DA 拮抗劑（抗精神病藥）。"
+        },
+        {
+          "id": "C",
+          "text": "Panic disorder is linked to hyperactive norepinephrine neurons in the locus coeruleus, whereas violent, impulsive suicide is associated with abnormally low levels of serotonin.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.15 精準神經化學配對：恐慌症→腦幹藍斑核（locus coeruleus）正腎上腺素（NE）過旺；暴力衝動自殺→極低血清素（serotonin）。"
+        },
+        {
+          "id": "D",
+          "text": "Benzodiazepines and alcohol are classified as CNS stimulants because they block GABA receptors to produce immediate euphoria.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "完全反轉！兩者皆屬中樞神經「抑制劑（depressants）」，且是「促進（agonists）」而非阻斷 GABA 抑制功能。"
+        },
+        {
+          "id": "E",
+          "text": "ADHD is caused by excessive dopamine in the prefrontal cortex, which is why stimulant medications are strictly contraindicated for children with ADHD.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "方向反轉！Ch.15/16 明言 ADHD 與動機／額葉區「多巴胺不足」有關，因此臨床常用 Ritalin/Adderall 等中樞興奮劑來「提升」多巴胺活性以改善專注力！"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "takeawayZh": "跨章神經遞質地圖：SSRI 阻斷 5-HT 再回收；帕金森低 DA vs 思覺失調正性高 DA；ADHD 前額葉低 DA 故用興奮劑；酒精/鎮靜劑＝GABA agonist（抑制劑）。"
+    },
+    {
+      "id": "cap-p2-02",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch06",
+        "ch15",
+        "ch16"
+      ],
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Ch.6 §6.2–6.4 × Ch.15 §15.4–15.6 × Ch.16 §16.2",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements integrating Learning principles (Ch. 6) with Psychological Disorders (Ch. 15) and Psychotherapy (Ch. 16) are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Cook and Mineka's monkey experiments, laboratory monkeys rapidly learned fear of toy snakes—but not flowers—by watching videotaped models, illustrating both observational learning and Seligman's evolutionary prepared learning.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！結合 Ch.6（觀察學習／替代制約）與 Ch.15 §15.4（Seligman 演化預備學習：對蛇與鱷魚遠比對花朵／兔子容易習得畏懼）。"
+        },
+        {
+          "id": "B",
+          "text": "In OCD and social anxiety disorder, compulsive checking or drinking alcohol at parties is maintained primarily through negative reinforcement because these behaviors temporarily reduce distressing anxiety.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Mowrer 二因子理論與 Ch.15 實證皆指出，強迫儀式與社交焦慮借酒澆愁均因「移除不適焦慮」而受負增強（negative reinforcement）強化維持。"
+        },
+        {
+          "id": "C",
+          "text": "Aversive conditioning (e.g., pairing alcohol with a nausea-inducing drug like Antabuse) applies classical conditioning to replace a pleasurable association with an unpleasant one.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.6/16：嫌惡制約（aversive conditioning）屬反制約的一種，以古典制約將成癮物（CS）與噁心嘔吐（UCS/UCR）配對以建立嫌惡反應。"
+        },
+        {
+          "id": "D",
+          "text": "Token economies used in psychiatric hospitals rely on classical conditioning by pairing neutral bells with unconditioned food stimuli to cure schizophrenia.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "制約類型錯置！代幣制度（token economy）是「操作制約（operant conditioning）」（以次級增強物代幣正向強化適應行為），而非古典制約，亦無法「治癒」思覺失調症。"
+        },
+        {
+          "id": "E",
+          "text": "Individuals with PTSD show slower classical conditioning acquisition and abnormally rapid extinction of conditioned fear responses compared to non-PTSD controls.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "完全反轉！Ch.15 §15.6 明確指出 PTSD 患者對創傷線索展現的是「加速習得（faster acquisition）＋延遲消弱（delayed extinction）」！"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "takeawayZh": "學習論×臨床應用三大地雷：(1) 代幣制度＝操作制約（非古典）；(2) 嫌惡制約／系統減敏＝古典反制約；(3) PTSD＝快速習得＋延遲消弱（非快速消弱）！"
+    },
+    {
+      "id": "cap-p2-03",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch02",
+        "ch08",
+        "ch12"
+      ],
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Ch.2 §2.2–2.4 × Ch.8 §8.3 × Ch.12 §12.1–12.4",
+      "trapTypes": [
+        "none_true_trap",
+        "absolute_wording",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Carefully evaluate every detail in the following statements spanning Research Methods (Ch. 2), Memory (Ch. 8), and Social Psychology (Ch. 12). Which statements are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "A strong negative correlation of r = -0.85 between daily social media hours and sleep duration proves that social media directly causes insomnia, and is weaker in magnitude than a positive correlation of r = +0.40.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重錯誤！(1) 相關不等於因果（correlation ≠ causation）；(2) 相關強度看絕對值，|-0.85| 遠「強於」|+0.40|！"
+        },
+        {
+          "id": "B",
+          "text": "Because flashbulb memories of dramatic public events feel extraordinarily vivid and confident, longitudinal studies confirm that they remain 100% accurate over decades without distortion.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "經典迷思！Ch.8 實證（如 9/11 追蹤研究）發現閃光燈記憶（flashbulb memories）雖然主觀信心極高，但隨時間仍會出現大量細節遺忘與錯誤建構，絕非 100% 準確！"
+        },
+        {
+          "id": "C",
+          "text": "In a single-blind experiment, neither the participants nor the researchers administering the treatment know who received the active drug versus the placebo.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "定義對調！受試者與施測研究者「雙方皆不知情」才叫做「雙盲實驗（double-blind）」；單盲（single-blind）僅受試者不知情。"
+        },
+        {
+          "id": "D",
+          "text": "In Solomon Asch's line-judgment conformity experiments, conformity increased sharply whenever a single confederate dissented and gave the correct answer alongside the participant.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "方向反轉！Ch.12 Asch 實驗經典發現：只要有「哪怕一位」同盟者打破一致（dissent），從眾率就會「大幅暴跌（plummet）」而非上升！"
+        },
+        {
+          "id": "E",
+          "text": "Collectivistic cultures exhibit a stronger fundamental attribution error than individualistic cultures because collectivistic thinkers rely exclusively on dispositional explanations and ignore situational context.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "文化對調！集體主義文化重視情境與整體思維（holistic），較「不易」犯基本歸因謬誤；個人主義文化才較偏特質歸因與分析思維。"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "【全不選（None are true）大魔王陷阱！】五個選項各藏致命反轉：|-0.85| 更強且無因果、閃光燈記憶也會錯、雙盲才雙方不知、Asch 有一異議者從眾暴跌、集體主義較少 FAE——全部皆錯！"
+    },
+    {
+      "id": "cap-p2-04",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch09",
+        "ch11",
+        "ch15"
+      ],
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Ch.9 §9.2–9.3 × Ch.11 §11.2–11.7 × Ch.15 §15.10–15.11",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements connecting Lifespan Development (Ch. 9), Personality (Ch. 11), and Psychopathology (Ch. 15) are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unlike Freud's psychosexual stages—which end in adolescence and emphasize sexual drives—Erikson's psychosocial theory spans the entire lifespan across 8 stages centered on social conflicts.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.9 & Ch.11 經典對比：Freud 強調性心理驅力並止於生殖期；Erikson 延伸至終生 8 階段，聚焦社會互動任務與認同發展。"
+        },
+        {
+          "id": "B",
+          "text": "In Baumrind's parenting taxonomy, authoritative parents combine warm responsiveness with consistent, reasonable limits, which is generally linked to higher self-esteem and social competence than authoritarian or uninvolved parenting.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.9 高頻字眼對比：Authoritative（權威開明型：高溫暖＋合理規範）結果普遍最佳，切勿與冷酷高壓的 Authoritarian（威權專制型）混淆！"
+        },
+        {
+          "id": "C",
+          "text": "The Minnesota Study of Twins Reared Apart found that identical twins raised separately still showed substantial similarity across Big Five personality traits, indicating meaningful genetic heritability (~40–50%) alongside environmental influence.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.11 §11.6–11.7：明尼蘇達分開撫養雙胞胎研究顯示人格特質具顯著遺傳度（如 Big Five 多約 40–50%），同時非共享環境同樣關鍵。"
+        },
+        {
+          "id": "D",
+          "text": "Piaget's theory states that object permanence is achieved only during the formal operational stage (after age 12), while conservation is mastered in infancy.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "發展階段完全顛倒！物體恆存（object permanence）在嬰兒期「感覺動作期（sensorimotor, 0–2 歲）」即發展出來；守恆概念（conservation）則到「具體運思期（concrete operational, 7–11 歲）」才掌握！"
+        },
+        {
+          "id": "E",
+          "text": "Both schizoid and avoidant personality disorders involve social isolation because individuals with schizoid personality disorder desperately crave close friendships yet fear harsh rejection.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "Ch.15 §15.11 經典對調！渴望接納卻極度怕拒絕才躲開的是「迴避型（Avoidant, Cluster C）」；孤立型（Schizoid, Cluster A）則是真心對人際關係毫無興趣與情感冷漠。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "takeawayZh": "發展×人格×障礙必分：Authoritative（開明最佳）vs Authoritarian（專制）；物體恆存（感覺動作）vs 守恆（具體運思）；Schizoid（不想交）vs Avoidant（想交卻怕被拒）。"
+    },
+    {
+      "id": "cap-p2-05",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch05",
+        "ch07",
+        "ch08"
+      ],
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Ch.5 §5.3–5.6 × Ch.7 §7.3 × Ch.8 §8.1–8.4",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements linking Sensation & Perception (Ch. 5), Cognition (Ch. 7), and Memory (Ch. 8) are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chunking overcomes the limited capacity of short-term/working memory by grouping bits of information into meaningful units, often drawing on schemas stored in long-term memory.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.7/8：組塊法（chunking）運用長期記憶中的既有基模與意義單位（如把 19452026 拆成兩個年份），有效擴增工作記憶的實質處理量。"
+        },
+        {
+          "id": "B",
+          "text": "The availability heuristic causes people to overestimate the probability of rare events (such as plane crashes) after seeing vivid news reports, because easily retrieved memories feel more frequent.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.7/8 串聯：鮮明記憶越容易提取（retrieval ease），人們就越容易透過「可得性捷思（availability heuristic）」高估該事件的發生機率。"
+        },
+        {
+          "id": "C",
+          "text": "Rods in the fovea are responsible for sharp color vision in bright daylight, whereas cones in the peripheral retina specialize in dim-light vision.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "Ch.5 經典受器對調！中央窩（fovea）密集分布的是負責亮光銳利彩視的「錐狀細胞（Cones）」；周邊視網膜才富含負責暗視力的「桿狀細胞（Rods）」！"
+        },
+        {
+          "id": "D",
+          "text": "Massed practice (cramming all night before an exam) consistently produces stronger long-term retention than distributed practice (spacing study sessions) and the testing effect.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "學習科學大反轉！Ch.8 實證明確指出「分散練習（distributed/spaced practice）」與「自我提取測試（testing effect / Active Recall）」的長期保留遠勝於臨時抱佛腳（massed practice）！"
+        },
+        {
+          "id": "E",
+          "text": "Inattentional blindness demonstrates that people notice every unexpected object entering their visual field as long as their eyes are physically open.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "完全相反！Simons & Chabris 大猩猩實驗的「不注意盲視（inattentional blindness）」正是證明：當注意力集中在別處時，就算正眼看著明顯意外物體（大猩猩）也完全沒看見！"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B"
+      ],
+      "takeawayZh": "感官×認知×記憶速記：Cones＝中央窩彩色亮光、Rods＝周邊暗視力；Chunking＋Distributed practice＋Testing effect 最護記憶；大猩猩＝Inattentional blindness。"
+    },
+    {
+      "id": "cap-p2-06",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch10",
+        "ch13",
+        "ch14"
+      ],
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Ch.10 §10.1 & §10.4 × Ch.13 §13.3 × Ch.14 §14.2–14.5",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements spanning Motivation & Emotion (Ch. 10), I-O Psychology (Ch. 13), and Stress & Health (Ch. 14) are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "According to the Yerkes-Dodson law, simple or well-learned tasks are performed best at higher levels of arousal, whereas complex or difficult tasks are performed best at lower to moderate arousal levels.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.10 耶克斯—多德森定律核心：簡單任務適合較高喚起，複雜困難任務則適合較低至中等喚起（焦慮過高反而表現崩潰）。"
+        },
+        {
+          "id": "B",
+          "text": "In Lazarus and Folkman's appraisal model, primary appraisal evaluates whether an event is a threat or a challenge, while secondary appraisal evaluates the coping resources and options available to handle it.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.14 壓力認知評估：初級評估（primary）判斷危害／威脅／挑戰；次級評估（secondary）盤點自身資源與因應選項。"
+        },
+        {
+          "id": "C",
+          "text": "Job burnout—consisting of exhaustion, depersonalization (cynical detachment), and diminished personal accomplishment—is heightened by chronic work overload and low perceived control.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.13/14 職業倦怠三大向度：情緒耗竭、去人性化（對服務對象冷漠疏離）、低個人成就感，高度受工作超負荷與缺乏掌控感影響。"
+        },
+        {
+          "id": "D",
+          "text": "Research on subjective well-being (Ch. 14) confirms that winning a major lottery permanently doubles long-term happiness and that money buys linearly increasing happiness regardless of income level.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "享樂適應反證！Ch.14 幸福感研究指出中樂透只帶來短暫快樂（hedonic adaptation 會回落基線），且收入超過基本溫飽門檻後對幸福感的邊際效應大幅遞減，絕非無限線性倍增。"
+        },
+        {
+          "id": "E",
+          "text": "According to the Cannon-Bard theory of emotion, we feel afraid ONLY AFTER our brain detects peripheral bodily changes like trembling and a racing heart.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "情緒理論對調！「先有身體反應、再感覺恐懼」是「James-Lange 理論」；Cannon-Bard 主張生理反應與主觀情緒是「同時獨立發生（simultaneous）」！"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ],
+      "takeawayZh": "動機×壓力×職場必辨：James-Lange（先身後心）vs Cannon-Bard（身心同時）；Primary（判威脅挑戰）vs Secondary（評資源）；享樂適應讓樂透快樂回落！"
+    },
+    {
+      "id": "cap-p2-07",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch03",
+        "ch15",
+        "ch16"
+      ],
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Ch.3 §3.4 × Ch.15 §15.2–15.11 × Ch.16 §16.1–16.5",
+      "trapTypes": [
+        "none_true_trap",
+        "direction_reversal",
+        "absolute_wording"
+      ],
+      "difficulty": "hard",
+      "stem": "Inspect every clinical, neuroanatomical, and epidemiological claim below across Chapters 3, 15, and 16. Which of the following statements are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Damage to Broca's area in the temporal lobe impairs language comprehension while leaving speech production fluent and effortless.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "雙重對調！位於顳葉且掌管「語言理解（受損則流利但語無倫次）」的是 Wernicke's area；位於額葉、受損導致「說話困難費力但理解大致完好」的才是 Broca's area！"
+        },
+        {
+          "id": "B",
+          "text": "DSM-5 contains more total disorders than DSM-IV, and is used more frequently worldwide for routine clinical diagnosis than the WHO's ICD.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "Ch.15 §15.2 雙重反轉！(1) DSM-5 診斷數比 DSM-IV「減少」（297 → 237）；(2) 全球日常臨床診斷更常用 WHO 的「ICD」，DSM 則在「研究領域」較受青睞！"
+        },
+        {
+          "id": "C",
+          "text": "Suicide rates peak sharply in the middle of winter (December–January), are four times higher in women than in men, and television reports trigger stronger contagion than newspaper reports.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "Ch.15 §15.7 三連反轉！自殺高峰在「春季（4–5 月）」、冬季最低；「男性」自殺死亡率為女性 4 倍；「報紙」報導的模仿效應高於電視！"
+        },
+        {
+          "id": "D",
+          "text": "Deinstitutionalization in the 1960s succeeded completely because community mental health centers were immediately overfunded, eliminating homelessness among people with severe mental illness.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "Ch.16 §16.1 史實反轉！去機構化後社區心理衛生中心長期嚴重經費不足、人手短缺，反而導致大量重症患者流落街頭或進入監獄系統。"
+        },
+        {
+          "id": "E",
+          "text": "Schizophrenia and dissociative identity disorder (DID) refer to the exact same condition, characterized by two or more distinct personalities switching control.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "世紀大迷思！思覺失調症是與現實脫節的精神病性障礙（幻覺、妄想、解組、負性症狀），絕非擁有多重人格的解離性身分障礙（DID）！"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "【全不選（None are true）終極防雷！】Broca/Wernicke 對調、DSM-5 減為 237 且全球臨床用 ICD、自殺春季高＋男 4 倍＋報紙＞電視、去機構化資金不足、思覺失調≠DID——五項全錯！"
+    },
+    {
+      "id": "cap-p2-08",
+      "chapterId": "capstone",
+      "crossChapters": [
+        "ch01",
+        "ch11",
+        "ch12",
+        "ch16"
+      ],
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Ch.1 §1.2–1.3 × Ch.11 §11.8 × Ch.12 §12.5 × Ch.16 §16.3–16.5",
+      "trapTypes": [
+        "one_word_poison",
+        "absolute_wording"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements integrating Psychological Perspectives (Ch. 1), Cultural Psychology (Ch. 11–12), and Treatment Modalities (Ch. 16) are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wundt's structuralism used introspection to break conscious experience into basic elements, whereas James's functionalism drew on Darwin's evolution to ask how mental activities help organisms adapt to their environment.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.1 開篇經典比較：Wundt 結構論（內省拆解意識元素）vs William James 功能論（演化適應功能）。"
+        },
+        {
+          "id": "B",
+          "text": "Cultural competence in therapy (sociocultural model) requires clinicians to understand a client's cultural background, values, and barriers such as stigma, language, and fear of discrimination.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.16 §16.5 社會文化取向核心：文化勝任力與考量少數族裔面臨之污名化、語言、保險與對體制不信任等就醫障礙。"
+        },
+        {
+          "id": "C",
+          "text": "In family therapy adopting a systems approach, an individual's symptoms are viewed within the broader network of family roles, boundaries, and communication patterns rather than in isolation.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.16 §16.3 系統取向家族治療把家庭視為有機互動系統，處理角色界線與溝通循環而非只怪單一成員。"
+        },
+        {
+          "id": "D",
+          "text": "Outcome research shows that while no single psychotherapy is universally superior for every disorder, a strong therapeutic alliance (trust and collaboration between client and therapist) is a key predictor of positive outcomes.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ch.16 §16.2 實證結論：心理治療整體顯著有效，雖特定障礙（如 OCD/畏懼症用暴露與 CBT）具實證優勢，但「治療同盟（therapeutic alliance）」是跨學派最核心的共通療效因子。"
+        },
+        {
+          "id": "E",
+          "text": "Personality tests standardized exclusively on Western individualistic samples always yield unbiased, culturally equivalent diagnoses when translated literally for Asian collectivistic populations.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "Ch.11 §11.8 文化測驗大陷阱！直接直譯西方量表常出現文化偏差（例如把集體主義的謙遜或尊重長輩誤判為低自信或依賴），因此才須發展本土化（indigenous）或文化常模測驗。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "takeawayZh": "遇到 4 項皆正確的多選題也要有信心全選！只有 E 犯了「always 無文化偏差」的絕對化陷阱（Ch.11 文化人格測驗必考）。"
+    }
+  ]
+}

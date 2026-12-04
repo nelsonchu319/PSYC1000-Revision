@@ -1,0 +1,541 @@
+{
+  "chapterId": "ch02",
+  "number": 2,
+  "titleEn": "Psychological Research",
+  "titleZh": "心理學研究方法",
+  "overview": "本章系統性解析心理學如何以科學方法區分「事實（facts）」與「意見（opinions）」，涵蓋演繹與歸納推理、可證偽性（falsifiability）、各式描述與相關研究法（個案研究、自然／結構觀察、問卷調查、檔案研究、縱貫與橫斷設計）、相關係數 r 與混淆變項、錯覺相關與確認偏誤、真實驗與準實驗設計（IV/DV、操作性定義、單／雙盲與安慰劑、隨機抽樣 vs. 隨機分派、統計顯著性 p < 0.05）、同儕審查與再現危機、信度與效度，以及 IRB 與 IACUC 研究倫理規範。",
+  "examWeightHint": "超高頻核心必考：Deductive vs. Inductive Reasoning、Falsifiability（Freud 不可證偽 vs. James–Lange 脊髓損傷檢驗）、個案研究深度 vs. 推論限制（Krista & Tatiana Hogan）、自然觀察生態效度與觀察者偏誤（Inter-rater reliability）、縱貫研究流失率（Attrition）vs. 橫斷研究世代效應（Cohort effects）、r 的強度（看絕對值，-0.90 強於 +0.80）與相關不等於因果（Confounding variable）、Illusory correlation 與 Confirmation bias、IV vs. DV、Random sampling vs. Random assignment、Single-blind vs. Double-blind、Valid 必 Reliable 但 Reliable 未必 Valid、IRB（人類）vs. IACUC（動物，半年檢查）與 Tuskegee 梅毒研究。",
+  "coreConcepts": [
+    {
+      "id": "c02-01",
+      "section": "2.1",
+      "termEn": "Empirical Knowledge, Facts vs. Opinions & Scientific Reasoning (Deductive vs. Inductive)",
+      "termZh": "實證知識、事實與意見及演繹／歸納推理",
+      "definitionZh": "科學知識具實證性（empirical），立基於無論觀察者是誰皆可反覆觀察的客觀有形證據；事實（facts）是可觀察的客觀現實，意見（opinions）則為可能正確或錯誤的個人判斷。科學歷程是循環的，結合兩種推理：(1) 演繹推理（Deductive reasoning）從一般理論／假設出發推演具體預測並到現實世界驗證（如實驗研究著重演繹；若前提假設為真則邏輯結論必為真）；(2) 歸納推理（Inductive reasoning）從大量實證觀察出發歸納出廣泛理論與新點子（如個案研究著重歸納；但即便觀察為真，歸納結論仍可能出錯，例如由蘋果、香蕉、橘子推論所有水果都長在樹上卻忽略草莓）。",
+      "definitionEn": "Empirical scientific knowledge distinguishes verifiable facts from personal opinions. Science cycles between deductive reasoning (testing specific predictions derived from general theories/hypotheses, emphasized in experiments) and inductive reasoning (building broad generalizations/theories from real-world observations, emphasized in case studies, whose conclusions may still be wrong even when premises are true).",
+      "example": "觀察多種常見水果長在樹上而推論「所有水果都長在樹上」屬歸納推理（可能因草莓而錯）；從「所有生物需能量」推論「鴨子需能量」並設計檢驗屬演繹推理。",
+      "examTip": "方法論配對必記：Case studies（大量觀察找規律）偏重 Inductive reasoning；Experiments（從理論推演假設來檢驗）偏重 Deductive reasoning！",
+      "pageRef": "pp. 48–52"
+    },
+    {
+      "id": "c02-02",
+      "section": "2.1",
+      "termEn": "Theory, Hypothesis & Falsifiability",
+      "termZh": "理論、假設與可證偽性",
+      "definitionZh": "理論（Theory）是一套發展完善、用於解釋觀察現象的系統性理念，通常過於龐大無法一次檢驗；研究者遂由理論衍生出具體、可檢驗的預測（Hypothesis，常採「若……則……」句型）連結抽象理論與真實世界。科學假設的關鍵標準是「可證偽性（falsifiable）」——即能想像出某種實證觀察證明它為錯。佛洛伊德的本我／自我／超我理論遭批缺乏可證偽性，相反地，James–Lange 情緒理論則可衍生可證偽假設（例如脊髓受損無法感知身體喚起者是否仍能感受情緒；Chwalisz, Diener, & Gallagher, 1988 發現其情緒雖較不強烈但依然存在）。",
+      "definitionEn": "A theory is a well-developed set of explanatory ideas, from which researchers derive specific, testable, and falsifiable hypotheses (often as if-then statements). Unlike Freud's unfalsifiable id/ego/superego constructs, the James–Lange theory generates falsifiable predictions tested in spinal-cord injury patients (Chwalisz et al., 1988).",
+      "example": "「若睡眠不足 5 小時，則隔日反應時間會變慢」具可證偽性；「潛意識裡的本我支配著你的選擇，就算你否認也是本我在壓抑」則無法證偽。",
+      "examTip": "考題問為何 Freud 早期人格結構論常遭科學界批評，標準答案就是「not testable / not falsifiable（不可證偽）」！",
+      "pageRef": "pp. 48–52"
+    },
+    {
+      "id": "c02-03",
+      "section": "2.2",
+      "termEn": "Clinical / Case Studies & Naturalistic / Structured Observation",
+      "termZh": "臨床／個案研究與自然／結構觀察",
+      "definitionZh": "個案研究（Case study）深入長期研究單一或極少數具罕見特質的個體（如頭顱相連、丘腦相通的加拿大連體雙胞胎 Krista 與 Tatiana Hogan，雖共享部分感官與動作控制但仍為兩名獨立個體），優點是資料豐富深度無可匹敵，最大缺點是難以將發現推論（generalize）至一般大眾。自然觀察（Naturalistic observation）是在自然場域中「不引人注目地（inconspicuously）」觀察行為（如 Fanger 等人用無線麥克風在實驗幼兒園觀察同儕排擠、Jane Goodall 觀察野生黑猩猩，但 Goodall 因幫猩猩取名而非編號曾遭批影響客觀性；實境秀因攝影團隊跟拍違反隱蔽原則故不具真實性），優點是高度生態效度（ecological validity），缺點是缺乏控制且耗時費錢。結構觀察（Structured observation）則在特定設定任務中觀察（如 Mary Ainsworth 的陌生情境實驗 Strange Situation）。觀察研究須防觀察者偏誤（observer bias），透過明確編碼標準與跨評分者信度（inter-rater reliability）加以控制。",
+      "definitionEn": "Case studies provide unmatched depth on rare individuals (e.g., conjoined twins Krista & Tatiana Hogan) but suffer from poor generalizability. Naturalistic observation yields high ecological validity when observers remain inconspicuous (unlike reality TV), though it lacks control and risks observer bias (mitigated via clear coding criteria and inter-rater reliability). Structured observation records behavior during set tasks (e.g., Ainsworth's Strange Situation).",
+      "example": "研究員偽裝在洗手台戴隱形眼鏡暗中記錄如廁洗手率屬 Naturalistic observation；安排照顧者離開又返回玩具房觀察嬰兒依附反應屬 Structured observation。",
+      "examTip": "三種觀察秒判：研究極罕見連體嬰深度資料 → Case study（難推論）；自然場域低調觀察 → Naturalistic observation（高生態效度、缺控制）；固定流程階段任務 → Structured observation（Strange Situation）。",
+      "pageRef": "pp. 53–59"
+    },
+    {
+      "id": "c02-04",
+      "section": "2.2",
+      "termEn": "Surveys (Central Tendency), Archival Research & Longitudinal vs. Cross-Sectional Designs",
+      "termZh": "問卷調查、檔案研究與縱貫／橫斷設計",
+      "definitionZh": "問卷調查（Surveys）可迅速向大量樣本（sample，選自母群 population 的子集）收集資料而具較佳推論力，但深度不及個案研究，且受自陳不實與社會期許偏誤影響（如 Jenkins et al., 2012 發現受試者不願承認對阿拉伯裔美國人的外顯偏見，卻在間接社交意願題顯露微妙偏見）。常用集中趨勢指標包括眾數（mode）、中位數（median）與算術平均數（mean，最便於後續統計但對極端離群值 outliers 極敏感）。檔案研究（Archival research）利用既有紀錄或資料庫，省時省錢且不直接接觸受試者，但無法控制當初資料如何收集且跨來源格式未必一致。縱貫研究（Longitudinal，如追蹤數十萬人 20 年的癌症預防研究 CPS-3）長期反覆追蹤同一群人，免受世代差異干擾，但耗時耗財且流失率（attrition）極高；橫斷研究（Cross-sectional）同時比較不同年齡層群體，快速省錢但受「世代效應（cohort effects）」混淆（如不同世代對同性婚姻的態度差異反映成長社會氛圍而非單純老化）。",
+      "definitionEn": "Surveys capture large samples efficiently (summarized by mode, median, and outlier-sensitive mean) but lack depth and risk dishonest self-reports (Jenkins et al., 2012). Archival research analyzes existing records cheaply without participant contact but offers no control over data collection. Longitudinal designs track the same cohort over time (high attrition/cost, e.g., CPS-3), whereas cross-sectional designs compare age groups simultaneously (faster, but confounded by cohort effects).",
+      "example": "比較 20 歲、30 歲與 40 歲三組人當下的飲食習慣是 Cross-sectional（恐有世代效應）；追蹤同一批 20 歲者至 30 歲與 40 歲是 Longitudinal（恐有 attrition 流失）。",
+      "examTip": "超高頻雙向對比：Longitudinal 最大痛點是 **Attrition（退出流失）** 與時間金錢成本；Cross-sectional 最大痛點是 **Cohort effects（世代效應）**！",
+      "pageRef": "pp. 53–59"
+    },
+    {
+      "id": "c02-05",
+      "section": "2.3",
+      "termEn": "Correlation Coefficient (r), Confounding Variables & Correlation ≠ Causation",
+      "termZh": "相關係數 r、混淆變項與相關不等於因果",
+      "definitionZh": "相關係數 r 介於 -1 至 +1 之間，同時表示兩個變項關聯的「強度」與「方向」。數值絕對值越接近 1（不論正負）代表關聯越強、預測力越高（例如 r = -0.90 強於 r = +0.80）；越接近 0 代表越弱，r = 0 表示無關聯。正相關（+）代表兩變項同向變動（身高與體重、冰淇淋銷量與犯罪率）；負相關（-）代表反向變動（睡眠時數與疲倦度；Lowry et al., 2010 發現每週睡眠不足 5 小時天數與 GPA 呈弱負相關 r = -0.29）。切記負相關不等於無相關！相關研究雖具預測價值（如用 SAT 預測大學 GPA），但無論 r 多強都絕不能推論因果關係，因可能存在同時影響兩者的第三個「混淆變項（confounding variable）」（例如氣溫同時推升冰淇淋銷量與犯罪率；吃早餐麥片與心臟病風險降低亦然）。唯有真實驗才能確立因果。",
+      "definitionEn": "The correlation coefficient r (-1 to +1) indicates strength (magnitude closest to ±1) and direction (+ same direction, - opposite direction; negative ≠ zero). Even strong correlations cannot establish causality because a confounding variable (e.g., hot weather driving both ice cream sales and crime) may explain both variables; only controlled experiments demonstrate cause and effect.",
+      "example": "比較 r = -0.85 與 r = +0.70，前者關聯強度更大；而發現「喝咖啡越多乳癌風險越低」仍不可寫成「咖啡能預防乳癌」的因果標題。",
+      "examTip": "必殺考題套路：看到哪個 r 最強，直接忽略正負號比絕對值（|-0.90| > |+0.80|）！看到選項用「causes / leads to / interferes with」描述純相關結果，立刻判錯！",
+      "pageRef": "pp. 60–70"
+    },
+    {
+      "id": "c02-06",
+      "section": "2.3",
+      "termEn": "Illusory Correlations & Confirmation Bias",
+      "termZh": "錯覺相關與確認偏誤",
+      "definitionZh": "錯覺相關（Illusory correlation）指人們誤以為兩件事之間存在關聯，實則毫無關係。最經典例子為「滿月會讓人行為怪異」——儘管月球引力控制潮汐且人體富含水分，Rotton & Kelly（1985）對近 40 篇研究的統合分析證實月相與人類怪異行為完全無關（人們只是在滿月時更注意怪事）。錯覺相關常受確認偏誤（confirmation bias：只尋找支持既有直覺的證據、忽略反證）與易得性記憶驅動，且 Fiedler（2004）指出將特定負面行為錯誤歸因於特定群體的錯覺相關，正是形成偏見與歧視的重要機制。",
+      "definitionEn": "Illusory correlations are false beliefs that two unrelated phenomena are linked (e.g., full moon and odd behavior, debunked by Rotton & Kelly's 1985 meta-analysis of ~40 studies). Fueled by confirmation bias (ignoring disconfirming evidence), illusory correlations can also foster prejudicial attitudes and discrimination (Fiedler, 2004).",
+      "example": "護理師深信滿月夜急診室更瘋狂，因此每次滿月忙亂便銘記於心，卻自動忽略非滿月同樣忙亂的夜晚（confirmation bias → illusory correlation）。",
+      "examTip": "別把「真實存在但有第三變項混淆的相關（如冰淇淋與犯罪）」和「根本不存在關聯的 Illusory correlation（如滿月與怪異行為）」搞混！",
+      "pageRef": "pp. 60–70"
+    },
+    {
+      "id": "c02-07",
+      "section": "2.3",
+      "termEn": "Experimental Design: Experimental/Control Groups, IV/DV & Operational Definitions",
+      "termZh": "實驗設計：實驗／控制組、自／依變項與操作性定義",
+      "definitionZh": "科學實驗是唯一能確立因果關係的方法。最基本設計含實驗組（experimental group：接受實驗操弄）與控制組（control group：不接受操弄，作為比較基準並控制機率因子），兩組除操弄外其餘條件完全相同。自變項（Independent variable, IV）是由研究者主動操弄控制的因子；依變項（Dependent variable, DV）是研究者測量以檢驗 IV 效果的結果變項（例：電腦軟體教學 vs. 教師面授為 IV，45 分鐘後的代數測驗成績為 DV）。為確保結果清晰可解讀且可供他人重複（replicate），研究者必須為變項訂定精準可測的「操作性定義（operational definition）」。",
+      "definitionEn": "Experiments establish causation by comparing an experimental group (receiving the manipulation) and an otherwise identical control group. The experimenter manipulates the independent variable (IV) and measures its effect on the dependent variable (DV), using precise operational definitions so others can interpret and replicate the study.",
+      "example": "將「課堂學習成效（DV）」操作性定義為「45 分鐘代數課後在 20 題標準化代數測驗中答對的題數」。",
+      "examTip": "快速辨別口訣：研究者「主動分組／改變」的條件是 IV（原因）；最後「收集數據／量測」的指標是 DV（結果）。",
+      "pageRef": "pp. 60–70"
+    },
+    {
+      "id": "c02-08",
+      "section": "2.3",
+      "termEn": "Controlling Bias: Experimenter Bias, Placebo Effect & Single- vs. Double-Blind Studies",
+      "termZh": "控制偏誤：實驗者偏誤、安慰劑效應與單／雙盲設計",
+      "definitionZh": "實驗者偏誤（Experimenter bias）指研究者的期待無意間扭曲評分或互動結果；安慰劑效應（Placebo effect）指受試者僅因預期有效（例如吞下以為是抗憂鬱藥的糖丸 placebo）而實際產生主觀改善。在單盲研究（Single-blind study）中，受試者不知自己分在實驗組或控制組，但研究者知情（只能控管受試者期待）；在雙盲研究（Double-blind study）中，受試者與研究者雙方皆不知分組結果，能同時消除實驗者偏誤與受試者期待／安慰劑效應。",
+      "definitionEn": "Experimenter bias occurs when researcher expectations skew outcomes, while the placebo effect occurs when participants' own expectations shape their experience (controlled using an inert placebo like a sugar pill). Single-blind studies conceal group assignment from participants only, whereas double-blind studies conceal it from both participants and researchers to control both biases.",
+      "example": "臨床藥廠測試新抗憂鬱藥時，對照組服用外觀相同的糖丸，且發藥醫師與病患皆不知藥瓶編號對應真藥或糖丸（double-blind placebo-controlled trial）。",
+      "examTip": "考題常問哪種設計可「同時（both）」控制 experimenter bias 與 participant expectancy / placebo effect——必選 Double-blind study（配合 placebo 控制組）！",
+      "pageRef": "pp. 60–70"
+    },
+    {
+      "id": "c02-09",
+      "section": "2.3",
+      "termEn": "Random Sampling vs. Random Assignment, Quasi-Experiments & Statistical Significance",
+      "termZh": "隨機抽樣 vs. 隨機分派、準實驗與統計顯著性",
+      "definitionZh": "隨機抽樣（Random sample）指母群中每位成員皆有相等機率被選入樣本，目的是確保樣本具代表性以利推論至母群（對比過度依賴年輕、高學歷、偏自由且較單一的大學生便利樣本；Sears 1986; Arnett 2008）。隨機分派（Random assignment）指已選入樣本的每位受試者皆有相等機率被分到實驗組或控制組，目的是消除兩組間的既有系統性差異，使組間差異歸因於 IV。當 IV 無法由研究者直接操弄或因倫理禁止操弄（如性別、童年受虐）時，屬於準實驗（quasi-experimental design），無法做出因果推論。統計分析則檢驗組間差異出於機率的可能性：心理學通常採 p < 0.05（將「偽陽性 false positive」機率壓在 5% 以下）作為統計顯著（statistically significant）門檻。",
+      "definitionEn": "Random sampling gives every population member an equal chance of selection (ensuring generalizability), whereas random assignment gives every participant an equal chance of entering the experimental or control group (eliminating preexisting group differences for causal inference). When the IV cannot be ethically or practically manipulated (e.g., sex, abuse), the study is quasi-experimental and cannot prove causation. Statistical significance typically requires a <5% probability that results arose by chance (limiting false positives).",
+      "example": "從全市代數學生名單隨機抽出 200 人是 Random sampling；再以亂數把這 200 人均分進軟體組與面授組是 Random assignment。",
+      "examTip": "最愛互換的雙生詞：Sampling ＝「從母群選人進研究（關乎推論力）」；Assignment ＝「把已選入者分進實驗／控制組（關乎因果推論）」！",
+      "pageRef": "pp. 60–70"
+    },
+    {
+      "id": "c02-10",
+      "section": "2.3",
+      "termEn": "Peer Review, Replication Crisis & Retraction",
+      "termZh": "同儕審查、再現危機與論文撤稿",
+      "definitionZh": "心理學研究發表於同儕審查期刊（peer-reviewed journal articles，而非面向大眾的雜誌如 Psychology Today），由數名同領域專家通常採匿名方式審核研究動機、方法、倫理、統計與結論合理性，再由編輯決定直接接受（罕見）、修改後接受或退稿。同儕審查確保研究描述足夠清晰以便他人「再現（replicate：用不同樣本重複實驗檢驗信度）」。近年科學界關注「再現危機（replication crisis）」，甚至連諾貝爾獎得主 Frances Arnold 亦於 2020 年因無法再現結果主動撤稿。若發表論文涉及造假（falsification/fabrication）、嚴重設計缺陷或利益衝突，則會被正式撤稿（retraction），例如宣稱兒童疫苗導致自閉症的偽研究因主導者涉重大財務利益衝突遭撤稿（Offit, 2008），但反疫苗迷思仍釀成 2019 年美國 22 起麻疹疫情逾千例感染（Patel et al., 2019）。",
+      "definitionEn": "Peer-reviewed journal articles undergo anonymous expert vetting for quality control and clarity to enable replication (repeating studies with new samples). Failure to reproduce classic findings sparked a replication crisis (e.g., Nobel laureate Frances Arnold's 2020 retraction). Retractions rescind flawed or fraudulent papers—such as the debunked vaccine–autism papers tainted by financial conflict of interest (Offit, 2008).",
+      "example": "多組獨立實驗室以新樣本重複驗證某新藥療效卻屢屢失敗，科學界便會質疑原論文結論的可信度。",
+      "examTip": "記清楚疫苗—自閉症撤稿案細節：主因包含重大財務利益衝突（financial conflict of interest），且撤稿可由第一作者、共同作者、所屬機構或期刊編委會任何一方發起！",
+      "pageRef": "pp. 60–70"
+    },
+    {
+      "id": "c02-11",
+      "section": "2.3",
+      "termEn": "Reliability vs. Validity (Types & Asymmetry Rule)",
+      "termZh": "信度與效度（各類型與不對稱關係）",
+      "definitionZh": "信度（Reliability）指測量工具穩定且可重複產出一致結果的能力，包含跨評分者信度（inter-rater reliability）、內部一致性（internal consistency：量表測同一構念的不同題目彼此相關程度）與再測信度（test-retest reliability：多次施測結果一致程度）。效度（Validity）指工具準確測得其「預期測量目標」的程度，包含生態效度（ecological validity：推廣至真實世界的程度）、構念效度（construct validity：確實捕捉目標變項的程度）、表面效度（face validity：表面上看似合理的程度）與預測效度（predictive validity：如 SAT 預測大一 GPA，惟 Rothstein 2004 指其可能被高估達 150%，且截至 2019 年 3 月逾千所大專院校已放寬或取消 SAT/ACT 要求）。核心鐵律：任何有效的測量必然具信度（valid → reliable），但具高度信度的測量未必有效（如未校準的廚房電子秤每次都穩定多秤 20 克）！",
+      "definitionEn": "Reliability is measurement consistency (inter-rater, internal consistency, test-retest), whereas validity is accuracy in measuring the intended construct (ecological, construct, face, predictive—e.g., debates over SAT/ACT predictive validity). Crucially, any valid measure must be reliable, but a reliable measure is not necessarily valid (like an uncalibrated kitchen scale).",
+      "example": "一把未歸零的體重計每次站上去都穩定顯示 65.0 公斤（高再測信度），但實際體重是 60.0 公斤（低效度）。",
+      "examTip": "必背邏輯鐵律：**Valid 必然 Reliable；Reliable 未必 Valid！** 選項只要寫「如果工具很可靠就一定有效」或「有效工具可以沒有信度」，立刻判錯！",
+      "pageRef": "pp. 60–70"
+    },
+    {
+      "id": "c02-12",
+      "section": "2.4",
+      "termEn": "Research Ethics: IRB, Informed Consent, Deception/Debriefing, Tuskegee & IACUC",
+      "termZh": "研究倫理：IRB、知情同意、欺瞞與事後說明、塔斯基吉案與 IACUC",
+      "definitionZh": "凡獲聯邦資助涉及人類受試者之研究皆須經機構倫理審查委員會（IRB，由機構行政人員、科學家與社區成員組成）審查核准。IRB 要求參與完全自願且隨時可無罰則退出、資料嚴格保密，受試者須簽署知情同意書（informed consent；未滿 18 歲由父母或法定監護人簽署）。若預先告知完整研究目的會扭曲反應，在「不造成傷害」前提下允許使用適度欺瞞（deception），但實驗結束後必須進行完整誠實的事後說明（debriefing：揭露真實目的、資料用途與欺瞞原因）。歷史污點「塔斯基吉梅毒研究（Tuskegee Syphilis Study, 1932–1972）」招募 600 名非裔農村男性（屬準實驗），隱瞞診斷並在 1947 年盤尼西林問世後仍刻意不給予治療且禁止外求就醫，1972 年經媒體揭發後直接催生 1974 年《國家研究法（National Research Act）》。動物研究約 90% 使用齧齒類或鳥類，由機構動物照護與使用委員會（IACUC，含行政人員、科學家、獸醫與社區成員）審查並每半年（semi-annually）實地檢查動物設施以確保人道對待。",
+      "definitionEn": "Human research requires IRB approval (administrators, scientists, community members), voluntary participation, confidentiality, informed consent (parental/guardian consent if under 18), non-harmful deception only when necessary, and full debriefing afterward. The unethical Tuskegee Syphilis Study (1932–1972; withholding penicillin after 1947) prompted the National Research Act of 1974. Animal research (~90% rodents/birds) is overseen by an IACUC (including veterinarians) conducting semi-annual facility inspections.",
+      "example": "實驗為避免受試者察覺「衣著對印象評價」的真實目的而暫稱此為「記憶測驗」（deception），結束後立即完整說明真相與資料用途（debriefing）。",
+      "examTip": "委員會速配（課文 Review Q21）：**IACUC（含獸醫、每半年實檢）→ Animal research；IRB → Human research**！且未滿 18 歲須由父母或監護人簽署同意書。",
+      "pageRef": "pp. 71–74"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair02-01",
+      "category": "Scientific Reasoning",
+      "left": {
+        "termEn": "Deductive Reasoning",
+        "termZh": "演繹推理",
+        "keyPoint": "從一般理論或假設出發，推導具體邏輯預測並在現實世界檢驗（實驗研究高度仰賴演繹）。"
+      },
+      "right": {
+        "termEn": "Inductive Reasoning",
+        "termZh": "歸納推理",
+        "keyPoint": "從大量實證觀察出發，歸納建構廣泛通則或新理論（個案研究高度仰賴歸納；即使觀察無誤結論仍可能錯）。"
+      },
+      "trapWarning": "記法：De-ductive = Down（由上而下，從大理論驗證到具體預測）；In-ductive = In/Up（由下而上，從個別觀察歸納出理論）。"
+    },
+    {
+      "id": "pair02-02",
+      "category": "Observational Methods",
+      "left": {
+        "termEn": "Naturalistic Observation",
+        "termZh": "自然觀察",
+        "keyPoint": "在自然環境中「不引人注目」地觀察日常行為（如操場或野外黑猩猩），具高生態效度但缺乏控制。"
+      },
+      "right": {
+        "termEn": "Structured Observation",
+        "termZh": "結構觀察",
+        "keyPoint": "在研究者安排好的特定任務或階段中觀察行為（如 Mary Ainsworth 的陌生情境實驗 Strange Situation）。"
+      },
+      "trapWarning": "看到 Ainsworth 的 Strange Situation（玩具房、陌生人進入、照顧者離去再返回）是 Structured observation，不是純 Naturalistic observation！"
+    },
+    {
+      "id": "pair02-03",
+      "category": "Descriptive Designs",
+      "left": {
+        "termEn": "Case Study",
+        "termZh": "個案研究",
+        "keyPoint": "深入研究 1 至極少數罕見個案（如連體雙胞胎 Hogan 姊妹）；資料深度無可比擬，但「推論力（generalizability）」極差。"
+      },
+      "right": {
+        "termEn": "Survey Research",
+        "termZh": "問卷調查",
+        "keyPoint": "迅速收集大量樣本資料，具較高推論力，但每位受試者的資訊「深度有限」且易受自陳偏誤影響。"
+      },
+      "trapWarning": "兩者優缺點恰好鏡像互補：Case study＝高深度／低推論力；Survey＝高推論力／低深度＋自陳失真風險。"
+    },
+    {
+      "id": "pair02-04",
+      "category": "Developmental Designs",
+      "left": {
+        "termEn": "Longitudinal Research",
+        "termZh": "縱貫研究",
+        "keyPoint": "長期反覆測量「同一批人」（如 CPS-3 追蹤 20 年）；排除世代差異，但耗時耗資且面臨高流失率（attrition）。"
+      },
+      "right": {
+        "termEn": "Cross-Sectional Research",
+        "termZh": "橫斷研究",
+        "keyPoint": "在「同一時間點」比較不同年齡群體（20、30、40 歲）；快速經濟，但受「世代效應（cohort effects）」混淆。"
+      },
+      "trapWarning": "考試常問：研究發現 70 歲組比 20 歲組反對同性婚姻，無法區分究竟是老化還是成長年代氛圍不同——這是 Cross-sectional 的 Cohort effect！"
+    },
+    {
+      "id": "pair02-05",
+      "category": "Correlation Misconceptions",
+      "left": {
+        "termEn": "Negative Correlation (e.g., r = -0.85)",
+        "termZh": "負相關",
+        "keyPoint": "兩變項「反向」同步變動（一升一降），絕對值越接近 1 代表關聯與預測力越強。"
+      },
+      "right": {
+        "termEn": "No Correlation (r ≈ 0)",
+        "termZh": "無相關",
+        "keyPoint": "兩變項之間完全沒有系統性關聯（例如睡眠時數與鞋碼大小），毫無預測力。"
+      },
+      "trapWarning": "考生最常犯錯以為「負相關代表沒有關係或關係很弱」——錯！r = -0.90 的關係強度遠大於 r = +0.50！"
+    },
+    {
+      "id": "pair02-06",
+      "category": "False vs. Confounded Links",
+      "left": {
+        "termEn": "Confounded Real Correlation",
+        "termZh": "受混淆變項驅動的真實相關",
+        "keyPoint": "兩個變項在數據上確實共同變動，但背後由第三個混淆變項造成（如氣溫同時推升冰淇淋銷量與犯罪率）。"
+      },
+      "right": {
+        "termEn": "Illusory Correlation",
+        "termZh": "錯覺相關",
+        "keyPoint": "兩個變項在真實數據中「根本沒有關聯」（r ≈ 0），純屬人們受確認偏誤誤以為有關（如滿月與怪異行為）。"
+      },
+      "trapWarning": "區分要訣：冰淇淋與犯罪在數據上「確實正相關」（由氣溫混淆）；滿月與怪異行為在近 40 篇統合分析中「根本無相關」（Illusory correlation）！"
+    },
+    {
+      "id": "pair02-07",
+      "category": "Experimental Variables",
+      "left": {
+        "termEn": "Independent Variable (IV)",
+        "termZh": "自變項",
+        "keyPoint": "由實驗者主動操弄、控制的分組條件（實驗組與控制組唯一應存在的差異，扮演「原因」）。"
+      },
+      "right": {
+        "termEn": "Dependent Variable (DV)",
+        "termZh": "依變項",
+        "keyPoint": "由實驗者觀察量測的結果指標，預期會隨 IV 的改變而變化（扮演「結果」）。"
+      },
+      "trapWarning": "若變項（如生理性別或年齡）無法由研究者操弄，則屬 Quasi-experiment（準實驗），不可宣稱 IV 導致 DV！"
+    },
+    {
+      "id": "pair02-08",
+      "category": "Blinding Procedures",
+      "left": {
+        "termEn": "Single-Blind Study",
+        "termZh": "單盲研究",
+        "keyPoint": "僅受試者不知自己屬實驗組或控制組，但研究者知情；主要防範受試者期待／安慰劑效應，難完全杜絕實驗者偏誤。"
+      },
+      "right": {
+        "termEn": "Double-Blind Study",
+        "termZh": "雙盲研究",
+        "keyPoint": "研究者與受試者「雙方皆不知」分組配置，可同時防範實驗者偏誤與受試者期待／安慰劑效應。"
+      },
+      "trapWarning": "題幹若同時要防止「評分者看手寫模糊卷偏袒實驗組」與「受試者預期變好」，必須選 Double-blind 而非 Single-blind。"
+    },
+    {
+      "id": "pair02-09",
+      "category": "Randomization Procedures",
+      "left": {
+        "termEn": "Random Sampling (Selection)",
+        "termZh": "隨機抽樣",
+        "keyPoint": "母群中人人有相等機率「被選進樣本」，目的在確保樣本具代表性以利「推論至母群（generalizability）」。"
+      },
+      "right": {
+        "termEn": "Random Assignment",
+        "termZh": "隨機分派",
+        "keyPoint": "已入選樣本中人人有相等機率「被分到實驗組或控制組」，目的在消除兩組既有系統性差異以利「因果推論」。"
+      },
+      "trapWarning": "全章最經典的互換陷阱！看到「從母群抽出代表性樣本」→ Random sampling；看到「均分進實驗組與控制組」→ Random assignment。"
+    },
+    {
+      "id": "pair02-10",
+      "category": "Psychometrics",
+      "left": {
+        "termEn": "Reliability",
+        "termZh": "信度（一致性）",
+        "keyPoint": "測量結果穩定且可重複產出的程度（Inter-rater、Internal consistency、Test-retest）；高信度不保證正確。"
+      },
+      "right": {
+        "termEn": "Validity",
+        "termZh": "效度（準確性）",
+        "keyPoint": "工具確實準確測到目標構念的程度（Construct、Ecological、Face、Predictive）；任何有效工具必然具信度。"
+      },
+      "trapWarning": "廚房秤永遠固定多秤 10 克 ＝ 高信度、低效度！記住箭頭方向：Valid ⇒ Reliable，但 Reliable ⇏ Valid。"
+    },
+    {
+      "id": "pair02-11",
+      "category": "Human Ethics Procedures",
+      "left": {
+        "termEn": "Informed Consent",
+        "termZh": "知情同意（事前）",
+        "keyPoint": "實驗「開始前」簽署：說明流程、潛在風險、完全自願可隨時無罰則退出與資料保密（未滿 18 歲由監護人簽署）。"
+      },
+      "right": {
+        "termEn": "Debriefing",
+        "termZh": "事後說明（事後）",
+        "keyPoint": "實驗「結束後」進行（尤在涉及欺瞞時必須執行）：完整誠實揭露研究真正目的、資料用途及為何必須使用欺瞞。"
+      },
+      "trapWarning": "不要把事前簽署（Informed consent）和事後揭露欺瞞真相（Debriefing）弄混！"
+    },
+    {
+      "id": "pair02-12",
+      "category": "Ethics Committees",
+      "left": {
+        "termEn": "IRB (Institutional Review Board)",
+        "termZh": "機構倫理審查委員會",
+        "keyPoint": "審查涉及「人類受試者」的研究提案，由機構行政人員、科學家與社區成員組成。"
+      },
+      "right": {
+        "termEn": "IACUC (Institutional Animal Care and Use Committee)",
+        "termZh": "機構動物照護與使用委員會",
+        "keyPoint": "審查涉及「非人動物」的研究提案，成員包含行政人員、科學家、「獸醫（veterinarians）」與社區成員，並每半年（semi-annually）實檢動物設施。"
+      },
+      "trapWarning": "快速區辨：看到「獸醫」與「每半年實地檢查設施」就是 IACUC（動物）；人類研究則是 IRB！"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study02-01",
+      "researcher": "Chwalisz, Diener, & Gallagher",
+      "year": "1988",
+      "nameEn": "Falsifying Predictions of the James–Lange Theory via Spinal Cord Injury",
+      "nameZh": "脊髓損傷患者檢驗 James–Lange 理論可證偽性",
+      "section": "2.1",
+      "paradigm": "比較能感知身體生理喚起的對照組與因嚴重脊髓損傷而無法感知軀體生理變化者的情緒體驗，以檢驗 James–Lange 理論衍生的可證偽假設。",
+      "keyFindings": "無法感知生理喚起變化的脊髓損傷患者雖然情緒強度略低，但「仍然」能體驗情緒，展現科學理論如何透過可證偽假設被實證檢驗與修正。",
+      "examAngle": "作為科學可證偽性（falsifiability）的正面教材，與 Freud 無法證偽的本我／自我／超我形成鮮明對比。",
+      "pageRef": "pp. 48–52"
+    },
+    {
+      "id": "study02-02",
+      "researcher": "Dominus / Egnor (Krista & Tatiana Hogan)",
+      "year": "2011 / 2017",
+      "nameEn": "Case Study of Craniopagus Conjoined Twins Connected at the Thalamus",
+      "nameZh": "丘腦相連連體雙胞胎（Krista & Tatiana）個案研究",
+      "section": "2.2",
+      "paradigm": "長期深度追蹤加拿大頭顱相連、且大腦感官中繼站「丘腦（thalamus）」相通的罕見連體女嬰 Krista 與 Tatiana Hogan。",
+      "keyFindings": "姊妹倆可共享部分感官經驗與動作控制（例如一人看有趣電視另一人跟著笑），但仍是兩名獨立個體；展現個案研究無可取代的深度洞見，同時凸顯其因極度罕見而難以推論至一般大眾的侷限。",
+      "examAngle": "個案研究最經典教科書實例：深度無敵、但 generalizability 極低。",
+      "pageRef": "pp. 53–59"
+    },
+    {
+      "id": "study02-03",
+      "researcher": "Fanger, Frankel, & Hazen / Jane Goodall",
+      "year": "2012 / 1960s–2010",
+      "nameEn": "Inconspicuous Playground Observation & Field Observation of Chimpanzees",
+      "nameZh": "幼兒園低調自然觀察與珍古德黑猩猩田野研究",
+      "section": "2.2",
+      "paradigm": "Fanger 等人讓實驗幼兒園學童配戴易被遺忘的無線麥克風並遠距記錄同儕排擠；Jane Goodall 在非洲野外觀察野生黑猩猩長達近 50 年。",
+      "keyFindings": "證實保持低調不干擾（inconspicuous）可取得高度生態效度資料；同時 Goodall 因幫黑猩猩命名而非編號遭批評恐損及研究客觀距離，說明觀察者主觀偏誤的風險。",
+      "examAngle": "考自然觀察的「低調原則（對比實境秀攝影機）」與 Goodall 因命名黑猩猩引發的客觀性爭議。",
+      "pageRef": "pp. 53–59"
+    },
+    {
+      "id": "study02-04",
+      "researcher": "Jenkins, Ruppel, Kizer, Yehl, & Griffin",
+      "year": "2012",
+      "nameEn": "Direct vs. Indirect Survey Measurement of Post-9/11 Prejudice",
+      "nameZh": "9/11 後對阿拉伯裔美國人外顯與隱微偏見問卷調查",
+      "section": "2.2",
+      "paradigm": "向 140 名受試者施測 10 題問卷，同時包含「直接詢問」對各族裔的外顯偏見態度，以及「間接詢問」在不同場合主動與某族裔社交互動的意願。",
+      "keyFindings": "受試者在直接題目中均不願承認對任何族裔存有偏見，卻在間接題目中顯示明顯較不願與阿拉伯裔美國人社交互動，揭示問卷自陳受社會期許影響及間接提問的價值。",
+      "examAngle": "展現 Survey 研究中受試者傾向「表現得好看（look good）」的弱點，以及外顯 vs. 隱微態度的分離。",
+      "pageRef": "pp. 53–59"
+    },
+    {
+      "id": "study02-05",
+      "researcher": "American Cancer Society (CPS-3) / Jones",
+      "year": "2013 / ongoing",
+      "nameEn": "Cancer Prevention Study-3 (Longitudinal) vs. Same-Sex Marriage Age Survey (Cross-Sectional)",
+      "nameZh": "癌症預防縱貫研究（CPS-3）與同婚支持度橫斷調查對比",
+      "section": "2.2",
+      "paradigm": "CPS-3 追蹤數十萬名受試者長達 20 年並定期填寫生活史問卷；Jones（2013）等調查則在單一時間點比較不同年齡組對同性婚姻的支持度。",
+      "keyFindings": "早期癌症縱貫研究首次確立吸菸與癌症的顯著關聯，但須應對高 attrition 流失與龐大成本；橫斷調查顯示年輕人比年長者更支持同婚，但無法排除不同世代社會氛圍造成的 cohort effects。",
+      "examAngle": "縱貫（防世代效應、但高流失/高成本）vs. 橫斷（省時省錢、但受世代效應混淆）的標準教科書範例。",
+      "pageRef": "pp. 53–59"
+    },
+    {
+      "id": "study02-06",
+      "researcher": "Lowry, Dean, & Manders / Anderson et al.",
+      "year": "2010 / 2000",
+      "nameEn": "Sleep Deprivation–GPA Negative Correlation & Cereal–Heart Disease Claim",
+      "nameZh": "睡眠不足與 GPA 負相關及早餐麥片與心臟病相關解讀",
+      "section": "2.3",
+      "paradigm": "Lowry 等人計算大學生每週睡眠少於 5 小時天數與 GPA 的相關係數；Anderson 等人分析食用特定早餐麥片與心臟病風險的相關。",
+      "keyFindings": "睡眠不足天數與 GPA 呈弱負相關（r = -0.29），說明負相關代表反向關係而非無關係；吃麥片與較低心臟病風險雖具相關，但廣告若宣稱「吃麥片導致更健康」即犯下把相關當因果的謬誤。",
+      "examAngle": "考負相關判讀（r = -0.29）與識破商業廣告將相關研究誇大為因果宣稱（如早餐麥片或咖啡抗癌新聞標題）。",
+      "pageRef": "pp. 60–70"
+    },
+    {
+      "id": "study02-07",
+      "researcher": "Rotton & Kelly / Fiedler",
+      "year": "1985 / 2004",
+      "nameEn": "Lunar Effect Meta-Analysis & Illusory Correlations in Prejudice",
+      "nameZh": "滿月效應統合分析與錯覺相關促成偏見研究",
+      "section": "2.3",
+      "paradigm": "Rotton & Kelly（1985）統合分析近 40 篇檢驗月相與人類怪異行為之研究；Fiedler（2004）探討錯覺相關如何作用於社會群體刻板印象。",
+      "keyFindings": "滿月與人類怪異行為完全不存在關聯（純屬受確認偏誤強化的錯覺相關）；而將特定行為錯誤連結至特定社會群體的錯覺相關，會實際助長偏見態度與歧視行為。",
+      "examAngle": "記憶近 40 篇研究統合分析推翻滿月迷思，以及 Illusory correlation 並非無害，會導致偏見與歧視（Fiedler, 2004）。",
+      "pageRef": "pp. 60–70"
+    },
+    {
+      "id": "study02-08",
+      "researcher": "Sears / Arnett",
+      "year": "1986 / 2008",
+      "nameEn": "Over-Reliance on College Student Samples in Psychology",
+      "nameZh": "心理學研究過度依賴大學生樣本之批判",
+      "section": "2.3",
+      "paradigm": "檢視心理學各次領域發表的實證研究樣本來源組成，比較大學生樣本與一般母群人口特質。",
+      "keyFindings": "絕大多數心理學研究仰賴大學生受試者，而大學生相較一般大眾更年輕、受教育程度更高、政治立場偏自由且多元性較低，限制了研究發現推論至整體母群的能力。",
+      "examAngle": "連結 Random sampling（確保樣本代表性）與大學生便利樣本（convenience sample）的外部效度侷限。",
+      "pageRef": "pp. 60–70"
+    },
+    {
+      "id": "study02-09",
+      "researcher": "Offit / Patel et al. / Frances Arnold",
+      "year": "2008 / 2019 / 2020",
+      "nameEn": "Vaccine–Autism Retraction, Measles Outbreaks & the Replication Crisis",
+      "nameZh": "疫苗自閉症偽研究撤稿、麻疹疫情與再現危機",
+      "section": "2.3",
+      "paradigm": "檢視宣稱兒童疫苗導致自閉症之已發表論文遭撤稿的原因與公衛後果，以及近年包含諾貝爾得主 Frances Arnold（2020）主動撤稿在內的再現危機。",
+      "keyFindings": "大規模流行病學證實疫苗不致自閉症，原始研究因主導者涉重大財務利益衝突遭撤稿，惟錯誤宣傳已導致 2019 年美國出現 22 起麻疹疫情逾千例；再現危機雖暴露問題，也促使科學界更透明合作。",
+      "examAngle": "考 Retraction 的發起條件（造假、嚴重設計問題、利益衝突）與 Replication 對建立科學共識的核心角色。",
+      "pageRef": "pp. 60–70"
+    },
+    {
+      "id": "study02-10",
+      "researcher": "Kobrin et al. / Rothstein / Santelices & Wilson",
+      "year": "2008 / 2004 / 2010",
+      "nameEn": "Debate Over Predictive Validity & Bias in the SAT and ACT",
+      "nameZh": "SAT／ACT 預測效度與測驗偏誤論戰",
+      "section": "2.3",
+      "paradigm": "檢視 College Board 報告之 SAT 預測大學一年級 GPA 的效度（Kobrin et al., 2008），並對照批評者對測驗族群偏見與效度高估之分析。",
+      "keyFindings": "批評研究指出 SAT 恐不利於歷史邊緣族群（Santelices & Wilson, 2010），且其對大一 GPA 的預測效度可能被高估達 150%（Rothstein, 2004）；截至 2019 年 3 月已有逾 1,000 所大專院校放寬或取消 SAT/ACT 入學門檻。",
+      "examAngle": "Predictive validity 的真實世界案例，留意 150% 高估與超過 1,000 所高校取消／放寬門檻的細節。",
+      "pageRef": "pp. 60–70"
+    },
+    {
+      "id": "study02-11",
+      "researcher": "U.S. Public Health Service (Tuskegee Syphilis Study)",
+      "year": "1932–1972",
+      "nameEn": "Tuskegee Syphilis Study & the National Research Act of 1974",
+      "nameZh": "塔斯基吉梅毒研究與 1974 年國家研究法",
+      "section": "2.4",
+      "paradigm": "1932 年以免費醫療、餐點與喪葬保險招募 600 名阿拉巴馬州非裔農村男性（逾半數感染梅毒為實驗組、其餘為對照組，因無隨機分派屬準實驗），卻從未告知染病者真相。",
+      "keyFindings": "即使 1947 年盤尼西林已確認為有效療法，研究人員仍長達數十年拒絕給予治療且禁止受試者至他處就醫，釀成患者傳染妻兒與死亡；1972 年遭媒體曝光後終止，直接促成 1974 年《國家研究法》與現代嚴格 IRB 倫理規範。",
+      "examAngle": "常考細節：600 人、1932–1972（長達 40 年）、無隨機分派屬 Quasi-experiment、1947 已有盤尼西林卻故意不給、直接催生 1974 National Research Act！",
+      "pageRef": "pp. 71–74"
+    },
+    {
+      "id": "study02-12",
+      "researcher": "Horatio Piñero / Boaz / Sen Gupta / Calkins / Prosser",
+      "year": "1892–1934",
+      "nameEn": "Global & Diverse Pioneers of Psychological Research",
+      "nameZh": "全球與多元背景心理學研究先驅",
+      "section": "2.1",
+      "paradigm": "追溯歐美以外及女性／少數族裔研究者建立早期心理實驗室與研究傳統的歷史里程碑。",
+      "keyFindings": "Horatio Piñero 在阿根廷布宜諾斯艾利斯創辦南美首批實驗室；Boaz 與 Sen Gupta 分別在印度馬德拉斯大學與加爾各答大學創辦獨立心理系；Mary Whiton Calkins 於 1905 年成為 APA 首位女性會長；Inez Beverly Prosser 研究隔離與融合學校並影響 Brown v. Board of Education。",
+      "examAngle": "Ch. 2.1 特設 Notable Researchers 專欄高頻細節題：Calkins（1905 首任 APA 女會長）、Sumner（Father of Black Psychology）、Piñero（阿根廷）、Boaz & Sen Gupta（印度）。",
+      "pageRef": "pp. 48–52"
+    }
+  ],
+  "pdfPages": "pp. 47–82",
+  "theoryEvidence": [
+    {
+      "id": "te02-01",
+      "section": "§2.1",
+      "theoryEn": "Falsifiability & Scientific Method (Popper)",
+      "theoryZh": "可證偽性與科學方法",
+      "claim": "科學理論必須能提出可被實證數據推翻的預測（假說），並在歸納與演繹間反覆修正。",
+      "supportingEvidence": "明確區分可檢驗的實證心理學與偽科學／純哲學猜測，使跨實驗室驗證與知識累積成為可能。",
+      "limitsChallenges": "即使形式上可證偽，若研究存在 p-hacking、出版偏誤或樣本過小，仍可能導致大量無法複製的假陽性結果（複製危機 Replication Crisis）。"
+    },
+    {
+      "id": "te02-02",
+      "section": "§2.2",
+      "theoryEn": "Descriptive & Correlational vs. Experimental Designs",
+      "theoryZh": "描述／相關研究 vs. 實驗法",
+      "claim": "自然觀察、個案與調查法擅長高生態效度與初步探索；唯有操弄自變項並「隨機分派」的真實驗才能建立因果關係。",
+      "supportingEvidence": "相關係數 r 雖能精準量化關聯方向與強度，但無法排除第三變項（confounding variable）與反向因果；隨機分派能於操弄前平衡潛在混淆因素。",
+      "limitsChallenges": "許多重大人類議題（如童年創傷、孕期飲酒、吸菸致癌）基於研究倫理無法隨機分派，只能仰賴縱貫／準實驗與收斂證據。"
+    },
+    {
+      "id": "te02-03",
+      "section": "§2.2",
+      "theoryEn": "Longitudinal vs. Cross-Sectional Research",
+      "theoryZh": "縱貫研究 vs. 橫斷研究",
+      "claim": "縱貫法長期追蹤同一批人以觀察真實隨年齡變化；橫斷法同時比較不同年齡組以節省時間與成本。",
+      "supportingEvidence": "縱貫法能排除世代效應（cohort effects），精準追蹤個體軌跡。",
+      "limitsChallenges": "縱貫法面臨高昂經費與受試者流失（attrition）；橫斷法雖快，卻容易把「不同年代成長背景差異（世代效應）」誤當成「老化效應」。"
+    },
+    {
+      "id": "te02-04",
+      "section": "§2.3–2.4",
+      "theoryEn": "Reliability, Validity & Research Ethics (IRB / IACUC)",
+      "theoryZh": "信效度與研究倫理審查",
+      "claim": "良好測驗必須兼具信度（穩定一致）與效度（測到想測的構念）；所有人類與動物研究必須符合知情同意、無脅迫與風險最小化原則。",
+      "supportingEvidence": "雙盲設計（double-blind）能同時控制安慰劑效應與實驗者偏誤；事後解說（debriefing）能在必要欺瞞後保護受試者福祉。",
+      "limitsChallenges": "高信度絕不保證高效度（例：每次都穩定少秤 5 公斤的體重計有信度無效度）；嚴格實驗室控制亦常與外部推論性（generalizability）存在權衡。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr02-01",
+      "section": "§2.1",
+      "authors": "Open Science Collaboration",
+      "year": "2015",
+      "title": "Estimating the reproducibility of psychological science",
+      "venue": "Science, 349(6251), aac4716",
+      "takeawayZh": "重做 100 篇心理學期刊研究的大規模里程碑計畫，揭示複製危機並推動預註冊與開放資料標準。",
+      "url": "https://scholar.google.com/scholar?q=Open+Science+Collaboration+2015+Estimating+the+reproducibility+of+psychological+science"
+    },
+    {
+      "id": "fr02-02",
+      "section": "§2.3",
+      "authors": "Robert Rosenthal",
+      "year": "1966",
+      "title": "Experimenter Effects in Behavioral Research",
+      "venue": "Appleton-Century-Crofts",
+      "takeawayZh": "系統證實研究者的無意識期待如何改變受試者表現，奠定雙盲實驗（double-blind）的黃金標準。",
+      "url": "https://scholar.google.com/scholar?q=Robert+Rosenthal+1966+Experimenter+Effects+in+Behavioral+Research"
+    },
+    {
+      "id": "fr02-03",
+      "section": "§2.4",
+      "authors": "National Commission for the Protection of Human Subjects",
+      "year": "1979",
+      "title": "The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research",
+      "venue": "U.S. Department of Health, Education, and Welfare",
+      "takeawayZh": "針對塔斯基吉梅毒實驗等倫理醜聞制定的現代研究倫理憲章，確立尊重自主、行善與正義三大原則。",
+      "url": "https://scholar.google.com/scholar?q=The+Belmont+Report+1979+Ethical+Principles+Protection+of+Human+Subjects"
+    }
+  ]
+}

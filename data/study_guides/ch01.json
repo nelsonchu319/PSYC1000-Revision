@@ -1,0 +1,541 @@
+{
+  "chapterId": "ch01",
+  "number": 1,
+  "titleEn": "Introduction to Psychology",
+  "titleZh": "心理學導論",
+  "overview": "本章建立心理學作為「研究心智與行為之實證科學」的根基，追溯心理學自 19 世紀末脫離哲學獨立以來的各大歷史學派（結構主義、功能主義、精神分析、完形心理學、行為主義、人本主義、認知革命、女性主義與多元文化心理學），並綜覽當代主要次領域（生物、演化、感覺知覺、認知、發展、人格、社會、I-O、健康、運動、臨床／諮商與司法心理學）以及 PhD、PsyD、MD 與碩學士學位之職涯差異。",
+  "examWeightHint": "極高頻考點：科學方法的界限（可測量物質與能量，不含道德價值；Hypothesis vs. Theory）、Wundt（內省法/Leipzig 1879）與 Titchener（結構主義）vs. James（功能主義/達爾文適應）、Gestalt 整體觀、Watson/Skinner 行為主義、Maslow/Rogers 人本主義（反決定論與化約論）、Chomsky 與認知革命、WEIRD 偏誤與 Multicultural vs. Cross-cultural、歷史女性與少數族裔先驅（Washburn/Calkins/Cover Jones/Clarks/Sumner/Prosser/Bernal）、APA vs. APS、Evolutionary Psychology 兩大限制、Clinical vs. Counseling、PhD vs. PsyD vs. Psychiatrist (MD)。",
+  "coreConcepts": [
+    {
+      "id": "c01-01",
+      "section": "1.1",
+      "termEn": "Psychology as an Empirical Science (Hypothesis, Theory & Scientific Limits)",
+      "termZh": "心理學作為實證科學（假設、理論與科學界限）",
+      "definitionZh": "心理學是對心智與行為的科學研究（-ology 意指科學研究），於 19 世紀末脫離哲學成為獨立學科，同時兼具自然科學（生物基礎）與社會科學（人際互動）屬性。研究者運用實證方法（empirical method，依賴觀察與實驗而非僅靠邏輯論證或權威），在科學理論（theory：長期獲證據一致支持的廣泛解釋框架）下提出可驗證的暫定解釋（hypothesis）。科學只處理可感知且可測量的物質與能量，因此無法回答價值觀與道德問題（例如「鳥唱歌是因為開心」不可直接測驗，除非改測腦部狀態或詢問能自我報告的人類）。",
+      "definitionEn": "Psychology is the scientific study of mind and behavior, combining natural and social science approaches via the empirical method (observation and experimentation). Researchers derive testable hypotheses from broader, evidence-supported scientific theories. Because science deals only with perceivable, measurable matter and energy, it cannot resolve questions of values or morality.",
+      "example": "研究者無法直接測量麻雀是否「感到快樂」，但可以測量麻雀鳴叫時的特定腦區活動，或在人類受試者身上透過自陳量表檢驗愉悅感與唱歌頻率的關係。",
+      "examTip": "高頻基礎陷阱：Hypothesis（單一暫定、可檢驗的預測）不等於 Theory（獲大量長期證據支持的廣泛解釋系統）；此外看到「科學能證明某種道德價值最正確」必錯！",
+      "pageRef": "p. 20"
+    },
+    {
+      "id": "c01-02",
+      "section": "1.2",
+      "termEn": "Wilhelm Wundt, Voluntarism, Introspection & Structuralism",
+      "termZh": "馮特、意志論、內省法與結構主義",
+      "definitionZh": "德國學者 Wilhelm Wundt（1832–1920）是首位被稱為心理學家者，1873 年出版《生理心理學原理》、1879 年在萊比錫大學建立全球第一座心理學實驗室（可測至千分之一秒的反應時間）。他採用實驗內省法（introspection／internal perception）客觀剖析意識經驗的組成元素，並主張意志論（voluntarism：人有自由意志，受試者應知悉實驗意圖），1904 年亦著《民族心理學》納入文化研究。其學生 Edward Titchener 進一步發展出結構主義（structuralism），專注心智歷程的「內容／結構」而非「功能」。內省法的致命缺點在於高度主觀且受試者之間幾乎毫無一致性。",
+      "definitionEn": "Wilhelm Wundt founded the first psychology laboratory in Leipzig (1879) and used experimental introspection (paired with reaction-time instruments) to identify components of conscious experience, emphasizing voluntarism and culture. His student Edward Titchener developed structuralism, focusing on mental contents rather than function; however, introspection proved overly subjective with poor inter-rater agreement.",
+      "example": "受試者在隔音室看到閃光後按下按鈕記錄反應時間，並嘗試把自身主觀感受拆解為亮度、色調與持續時間等最基本元素。",
+      "examTip": "記清楚兩人分工：建立 1879 Leipzig 實驗室並提倡實驗內省與 voluntarism 的是 Wundt；正式命名並發展 Structuralism 的是其學生 Edward Titchener。",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "c01-03",
+      "section": "1.2",
+      "termEn": "William James & Functionalism",
+      "termZh": "威廉·詹姆斯與功能主義",
+      "definitionZh": "美國首位心理學家 William James（連同 John Dewey、Charles Sanders Peirce）創立功能主義（functionalism）。受達爾文自然選擇（natural selection）與適應（adaptation）演化論啟發，功能主義主張心理學應研究心智活動與行為如何幫助有機體適應環境以利生存繁衍，且重視「整個心智的運作」而非結構主義所拆解的孤立零件。方法上，James 雖也接受內省法，但進一步納入更客觀的測量方式（記錄儀器、心智活動的具體產物及解剖與生理檢視）。",
+      "definitionEn": "William James (the first American psychologist), along with Dewey and Peirce, established functionalism under Darwin's theory of natural selection. Functionalism studied how mental activities help organisms adapt to their environment and focused on the operation of the whole mind rather than discrete parts, combining introspection with more objective physiological and behavioral measures.",
+      "example": "研究焦慮情緒並非只描述心跳加快的瞬間感覺，而是探討焦慮如何促使人類偵測威脅並提升存活機率。",
+      "examTip": "考題出現「Darwin / natural selection / adaptation / how mental activities help an organism fit into its environment / operation of the whole mind」關鍵字，必選 Functionalism（William James）。",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "c01-04",
+      "section": "1.2",
+      "termEn": "Freud's Psychoanalytic Theory & Gestalt Psychology",
+      "termZh": "佛洛伊德精神分析論與完形心理學",
+      "definitionZh": "奧地利神經科醫師 Sigmund Freud 針對缺乏生理病因的「歇斯底里症（hysteria）」與神經官能症，提出精神分析論（psychoanalytic theory），主張行為與困擾源自潛意識（unconscious mind）與早期童年經驗，可透過夢境分析、自由聯想（腦中浮現的第一個詞）與口誤（slips of the tongue）探索潛意識。Drew Westen（1998）指出許多批評僅針對佛洛伊德早期學說而忽略其核心廣泛概念已獲實證支持，現代心理動力治療亦具臨床療效。另一方面，德國心理學家 Max Wertheimer、Kurt Koffka 與 Wolfgang Köhler 為逃避納粹移居美國並引進完形心理學（Gestalt psychology，「整體形式」），主張知覺是感官元素彼此組合成的整體（如樂曲旋律而非單獨音符），直接反駁 Wundt 的結構主義。",
+      "definitionEn": "Freud's psychoanalytic theory emphasized the unconscious mind (accessed via dream analysis, free association, and slips of the tongue) and early childhood experiences; Westen (1998) noted empirical support for several of Freud's broad clinical insights. Gestalt psychology (Wertheimer, Koffka, Köhler) argued that perception responds to organized wholes rather than isolated parts, directly opposing structuralism.",
+      "example": "同一段旋律換成不同樂器演奏仍被聽成同一首歌（Gestalt 整體關係）；個案反覆把上司名字叫成父親名字被解讀為潛意識衝突（Freud 口誤）。",
+      "examTip": "別把 Gestalt 說成「只關注單一零件」——它正好與 Structuralism 相反！此外，Gestalt 在美國影響力受限於逃亡放棄實驗室加上行為主義興起，但仍深刻影響知覺研究與人本主義。",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "c01-05",
+      "section": "1.2",
+      "termEn": "Behaviorism (Pavlov, Watson & Skinner)",
+      "termZh": "行為主義（巴夫洛夫、華生與史金納）",
+      "definitionZh": "俄國生理學家 Ivan Pavlov 透過狗聽聲音流口水研究制約反射（classical conditioning）。美國心理學家 John B. Watson（「行為主義之父」，約翰霍普金斯大學）認為無法客觀分析內在意識，主張心理學應轉向觀察與控制「可觀察的外顯行為（observable behavior）」，並廣泛以動物模型推論人類行為。B. F. Skinner 進一步聚焦行為後果（增強 reinforcement 與懲罰 punishment）如何塑造操作制約行為，並發明操作制約箱（Skinner box）。行為主義透過嚴謹實驗奠定心理學的客觀科學地位，並催生行為治療與行為矯治技術。",
+      "definitionEn": "Building on Pavlov's conditioned reflexes (classical conditioning), John B. Watson ('father of behaviorism') rejected studying consciousness in favor of objectively observing and controlling overt behavior. B. F. Skinner studied how reinforcement and punishment shape behavior using the operant conditioning chamber (Skinner box), cementing experimental rigor in psychology.",
+      "example": "實驗大鼠在 Skinner box 裡按下壓桿即可獲得食物顆粒（正向增強），因此按壓頻率顯著提高。",
+      "examTip": "行為主義三巨頭精準區分：Pavlov＝古典制約（生理反射配對）；Watson＝行為主義之父（反意識研究、主張控制外顯行為）；Skinner＝操作制約（增強/懲罰與 Skinner box）。",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "c01-06",
+      "section": "1.2",
+      "termEn": "Humanism (Maslow & Rogers) & The Cognitive Revolution",
+      "termZh": "人本主義（馬斯洛、羅傑斯）與認知革命",
+      "definitionZh": "人本主義（Humanism）反對佛洛伊德的悲觀與潛意識決定論，也反對行為主義的化約論與遺傳環境決定論，強調人類與生俱來的向善潛能、自主控制與意圖性。Abraham Maslow 提出需求層次論（最頂端為自我實現 self-actualization），主張偏向質性研究（但人本領域亦有幸福感、冥想與療效等量化研究，Friedman 2008）；Carl Rogers 創立案主中心治療（client-centered therapy），讓案主主導會談，治療師須展現無條件正向關懷（unconditional positive regard）、真誠（genuineness）與同理心（empathy）。1950 年代隨語言學、神經科學與電腦科學興起，由語言學家 Noam Chomsky 猛烈批評行為主義狹隘而引爆認知革命（Cognitive Revolution），1967 年 Ulric Neisser 出版首本《認知心理學》教科書，重新將心智歷程帶回心理學核心並開啟跨領域的認知科學（cognitive sciences）。",
+      "definitionEn": "Humanism (Maslow's hierarchy of needs culminating in self-actualization; Rogers's client-centered therapy featuring unconditional positive regard, genuineness, and empathy) rejected psychoanalytic pessimism and behaviorist reductionism/determinism. In the 1950s, linguistics (Noam Chomsky), neuroscience, and computer science sparked the cognitive revolution (Ulric Neisser's 1967 textbook), restoring mental processes to scientific psychology.",
+      "example": "語言學家 Chomsky 指出僅靠刺激—反應增強無法解釋兒童自發說出從未聽過的合文法句子，迫使心理學重新研究內在心智運作。",
+      "examTip": "高頻細節：Rogers 三大治療特質是 Unconditional positive regard, Genuineness, Empathy；引爆認知革命的關鍵語言學家是 Noam Chomsky；首本《Cognitive Psychology》教科書作者是 Ulric Neisser（1967）。",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "c01-07",
+      "section": "1.2",
+      "termEn": "Feminist, Multicultural & Cross-Cultural Psychology (WEIRD Bias)",
+      "termZh": "女性主義、多元文化與跨文化心理學（WEIRD 偏誤）",
+      "definitionZh": "1960 年代前心理學因白人男性主導而被稱為「無女性心理學（womanless psychology）」；Naomi Weisstein（1968）發表經典批判，痛斥男性心理學家憑文化偏見而非實驗驗證建構女性心理學，掀起女性主義心理學革命。多元與跨文化面向中，Henrich、Heine 與 Norenzayan（2010）指出心理學過度研究 WEIRD 社會——Western（西方）、Educated（受過教育）、Industrialized（工業化）、Rich（富裕）、Democratic（民主）——並錯誤地將結果推論至非 WEIRD 族群（其實在知覺、合作與道德推理上存在顯著差異）。多元文化心理學（Multicultural）聚焦「單一國家內」多元族群，而跨文化心理學（Cross-cultural）比較「不同國家間」族群（如美國 vs. 中國）。",
+      "definitionEn": "Naomi Weisstein's (1968) critique launched feminist psychology by exposing male cultural biases masquerading as science. Henrich, Heine, and Norenzayan (2010) showed that psychology over-relies on WEIRD (Western, Educated, Industrialized, Rich, Democratic) samples whose findings often fail to generalize globally. Multicultural psychology studies diverse groups within one country, whereas cross-cultural psychology compares populations across countries.",
+      "example": "研究員比較美國境內非裔、拉丁裔與亞裔大學生的歸屬感屬 Multicultural psychology；比較美國與中國成年人的道德判斷屬 Cross-cultural psychology。",
+      "examTip": "必考縮寫與區分：WEIRD = Western, Educated, Industrialized, Rich, Democratic；單國多元 ＝ Multicultural，跨國比較 ＝ Cross-cultural！",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "c01-08",
+      "section": "1.2",
+      "termEn": "Trailblazing Women & Minority Pioneers in Psychology",
+      "termZh": "心理學史上的女性與少數族裔開拓先驅",
+      "definitionZh": "多位早期女性與少數族裔學者突破制度歧視並留下里程碑貢獻：Margaret Floy Washburn（1894）是首位獲心理學博士的女性，著《The Animal Mind》；Mary Whiton Calkins 完成哈佛博士全部要求卻因女性身分遭拒發學位（導師為 William James），研究記憶的首因與近因效應及自我心理學；Mary Cover Jones（1924）在「小彼得（Little Peter）」實驗中成功消除對兔子的恐懼（接續 Watson 小艾伯特實驗）；Francis Cecil Sumner（1920）是美國首位非裔心理學博士，創辦霍華德大學心理系；Inez Beverly Prosser（1933）是首位非裔女性博士；Martha Bernal（1962）是首位拉丁裔女性博士；George I. Sanchez 挑戰對墨西哥裔美國兒童的偏頗智力測驗；Mamie Phipps Clark 與 Kenneth Clark 的「洋娃娃偏好實驗」成為美國最高法院 Brown v. Board of Education 廢除校園種族隔離的關鍵證據。",
+      "definitionEn": "Key pioneers include Margaret Floy Washburn (first woman PhD, 1894), Mary Whiton Calkins (denied Harvard PhD despite completing requirements under James; primacy/recency research), Mary Cover Jones (unconditioned Little Peter's fear of rabbits, 1924), Francis Cecil Sumner (first African American PhD, 1920), Inez Beverly Prosser (first African American woman PhD, 1933), Martha Bernal (first Latina PhD, 1962), George I. Sanchez (challenged biased testing), and Mamie & Kenneth Clark (doll studies cited in Brown v. Board of Education).",
+      "example": "Clark 夫婦呈現白人與黑人洋娃娃讓非裔兒童挑選，揭示隔離教育對兒童自我認同的傷害，直接促成最高法院歷史性去隔離判決。",
+      "examTip": "人物速配記憶：首位女博士＝Washburn（1894）；哈佛拒發學位＝Calkins；治癒怕兔小彼得＝Cover Jones；首位非裔博士＝Sumner（1920）；首位非裔女博士＝Prosser（1933）；首位拉丁裔女博士＝Bernal（1962）；洋娃娃與 Brown 案＝Clark 夫婦。",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "c01-09",
+      "section": "1.3",
+      "termEn": "Professional Organizations (APA vs. APS), Biopsychology & Evolutionary Psychology",
+      "termZh": "專業學會（APA vs. APS）、生物心理學與演化心理學",
+      "definitionZh": "美國心理學會（APA）為全球最大心理學組織（含 54 個分會），首任會長為 G. Stanley Hall（曾在 James 門下獲博士、任 Clark 大學首任校長）；美國心理科學學會（APS）則於 1988 年因 APA 內部「科學研究派與臨床實務派分歧」而成立，專注推動心理學的科學取向。當代領域中，生物心理學（Biopsychology，屬跨領域神經科學一環）探討行為的「立即生理成因」（神經系統結構與功能），而演化心理學（Evolutionary psychology，源於達爾文）探討行為的「終極演化成因」。演化心理學有兩大限制：(1) 觀察符合演化預測不代表該行為是遺傳決定而非純文化造成（Endler, 1986）；(2) 特質是在久遠史前環境下演化，我們對當時條件所知甚少，且該特質在「現代環境」未必具適應性（Buss 1989 37 國擇偶研究亦見文化例外）。",
+      "definitionEn": "The APA (54 divisions; first president G. Stanley Hall) is the largest psychology organization, whereas the APS was founded in 1988 to emphasize scientific psychology after scientific–clinical tensions. Biopsychology examines immediate physiological causes of behavior, while evolutionary psychology studies ultimate adaptive causes—limited by difficulty proving genetic versus cultural origins and uncertainty about ancestral environments.",
+      "example": "研究海馬迴神經元變化與記憶形成屬 Biopsychology；探討人類擇偶偏好如何在遠古提升繁衍成功屬 Evolutionary psychology。",
+      "examTip": "高頻陷阱：演化心理學假說在「當代環境」不需要仍具適應性（只需在遠古演化時具適應性即可），且「實證觀察吻合預測」並不足以證明該行為受基因控制！",
+      "pageRef": "pp. 30–37"
+    },
+    {
+      "id": "c01-10",
+      "section": "1.3",
+      "termEn": "Core Basic Subfields: Sensation/Perception, Cognitive, Developmental, Personality & Social",
+      "termZh": "核心基礎領域：感覺知覺、認知、發展、人格與社會心理學",
+      "definitionZh": "感覺與知覺探討生理感官接收與心理經驗建構（如鴨兔錯覺圖：相同感官刺激卻因注意力、過往經驗與文化產生截然不同的知覺）。認知心理學研究思維、注意、語言、問題解決與記憶。發展心理學研究畢生身心、認知與道德變化（如 Jean Piaget 提出的物體恆存性 object permanence，且當代高齡化使老年發展研究日益重要）。人格心理學從早期 Freud 心理性慾階段與 Gordon Allport 演進至當代量化的五大人格特質（Big Five / OCEAN：Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism，具跨生命穩定性與遺傳影響）。社會心理學研究人際互動與群體影響（如 Stanley Milgram 受納粹審判啟發的服從實驗：近 2/3 受試者遵從權威施予看似致命電擊，實則動用實驗同謀 confederates 無人受傷，並催生知情同意與限制欺瞞的倫理規範）。",
+      "definitionEn": "Basic research subfields include sensation and perception (e.g., the duck-rabbit illusion), cognitive psychology, developmental psychology (e.g., Piaget's object permanence across the lifespan), personality psychology (Big Five traits—OCEAN—which are relatively stable and heritable), and social psychology (e.g., Milgram's obedience study using confederates, which catalyzed research ethics guidelines).",
+      "example": "兩個觀眾看同一張鴨兔雙關圖，一人看見鴨子、一人看見兔子，說明知覺並非單純感官輸入的總和。",
+      "examTip": "留意 Milgram 數據細節：是「將近三分之二（nearly 2/3）」而非「不到一半」服從至最高電擊；且無人真正受傷，因被電擊者是實驗同謀（research confederate）。",
+      "pageRef": "pp. 30–37"
+    },
+    {
+      "id": "c01-11",
+      "section": "1.3",
+      "termEn": "Applied Subfields: I-O, Health (Biopsychosocial), Sport, Clinical/Counseling & Forensic",
+      "termZh": "應用次領域：I-O、健康、運動、臨床／諮商與司法心理學",
+      "definitionZh": "應用心理學包含五大主流領域：(1) 工業與組織心理學（I-O）將心理學應用於招募、管理與職場效能；(2) 健康心理學採「生物心理社會模式（biopsychosocial model）」，研究生物、心理與社會文化三因子如何交互決定健康；(3) 運動與鍛鍊心理學研究動機與表現焦慮，範圍不僅限運動員，也擴及消防、軍事行動、藝術表演與外科手術等高壓身心表現情境；(4) 臨床心理學（Clinical）聚焦心理障礙的診斷與治療，而諮商心理學（Counseling）聚焦「心理健康個體」的情緒、社會、職涯與健康調適；(5) 司法心理學（Forensic）處理法律體系中的受審能力評估、被告心智狀態、監護權、目擊證詞、專家證人與陪審團篩選（犯罪側寫師 criminal profilers 僅佔其中極小比例）。",
+      "definitionEn": "Applied subfields include I-O psychology, health psychology (biopsychosocial model), sport and exercise psychology (extending to firefighting, military, arts, and surgery), clinical psychology (diagnosing/treating psychological disorders) versus counseling psychology (optimizing functioning in psychologically healthy individuals), and forensic psychology (legal competency, testimony, custody, and expert witnesses, with criminal profilers representing only a small proportion).",
+      "example": "心理師在法庭擔任專家證人評估被告是否具備受審能力屬 Forensic；協助心理健康的大學生釐清職涯焦慮屬 Counseling；幫助消防員在火場維持冷靜判斷屬 Sport & Exercise psychology。",
+      "examTip": "兩個最愛考的冷門細節：(1) Sport & Exercise psychology 涵蓋消防、軍事、藝術與外科手術高壓表現；(2) Criminal profilers 只是 Forensic psychology 的極小部分，絕非全部！",
+      "pageRef": "pp. 30–37"
+    },
+    {
+      "id": "c01-12",
+      "section": "1.4",
+      "termEn": "Psychology Degrees & Careers (PhD, PsyD, MD, Master's & BA)",
+      "termZh": "心理學學位與職涯路徑（PhD、PsyD、MD、碩士與學士）",
+      "definitionZh": "欲在四年制大學任教通常須具博士學位（PhD，Doctor of Philosophy，此處 philosophy 指傳統文理學院各學科，須完成並口試答辯博士論文 dissertation，修業約 5–6 年，許多新科博士會先做 1–2 次博士後研究 postdoctoral training；二年制學院或兼任講師 adjunct 則常具碩士學位）。臨床實務另有 PsyD（Doctor of Psychology），較少強調研究、高度著重臨床應用技能。臨床心理師（PhD/PsyD）與精神科醫師（Psychiatrist，具醫學博士 MD）皆可執行心理治療與諮商，但前者專精施測與詮釋心理測驗，而後者具處方藥物權限。碩士學位已足夠擔任執照諮商師、學校心理師（school psychologist）、部分運動與企業顧問；心理學學士（BA）則可任教高中、從事管理（#1）、銷售（#2）、社工（#3）與人資（#5），且醫學院入學考 MCAT 現已納入行為心理基礎科目。",
+      "definitionEn": "Academic faculty roles at 4-year institutions typically require a PhD (5–6 years, research dissertation, often postdoctoral training). A PsyD emphasizes clinical application over research. While both licensed clinical psychologists (PhD/PsyD) and psychiatrists (MD) can provide therapy, clinical psychologists administer/interpret psychological tests whereas psychiatrists prescribe medications. Master's degrees qualify graduates for roles like licensed counselors and school psychologists, and BA graduates thrive in management, sales, social work, HR, and high school teaching.",
+      "example": "想在醫院開立抗憂鬱藥物並執行醫學診療須考取 MD 成為精神科醫師；想專注心理治療實務而少做學術研究則可攻讀 PsyD。",
+      "examTip": "必考三組學位門檻：4 年制大學教授 → PhD；少研究重臨床實務博士 → PsyD；學校心理師（School psychologist）最低門檻 → Master's；高中心理學教師最低門檻 → Bachelor's！",
+      "pageRef": "pp. 38–41"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair01-01",
+      "category": "Scientific Method",
+      "left": {
+        "termEn": "Hypothesis",
+        "termZh": "假設",
+        "keyPoint": "針對某現象如何或為何發生所提出的「暫定、具體且可檢驗的解釋」，須置於理論脈絡下並透過觀察或實驗驗證。"
+      },
+      "right": {
+        "termEn": "Scientific Theory",
+        "termZh": "科學理論",
+        "keyPoint": "針對自然界某面向、長期獲得大量實證證據一致支持的「廣泛解釋框架」，代表目前最完善的理解，絕非「未經證實的猜測」。"
+      },
+      "trapWarning": "日常用語常把 theory 當成「猜想」，但科學上 hypothesis 才是暫定猜想，theory 是長期獲實證支持的廣泛解釋系統！"
+    },
+    {
+      "id": "pair01-02",
+      "category": "Founding Schools",
+      "left": {
+        "termEn": "Structuralism (Wundt / Titchener)",
+        "termZh": "結構主義",
+        "keyPoint": "透過實驗內省法將意識經驗拆解為最基本的「組成元素／內容」（what are the parts of the mind）。"
+      },
+      "right": {
+        "termEn": "Functionalism (William James)",
+        "termZh": "功能主義",
+        "keyPoint": "受達爾文演化論啟發，研究心智活動「整體運作的適應功能」（how mental activities help an organism adapt to its environment）。"
+      },
+      "trapWarning": "速記：Structuralism 問「結構／零件（parts / contents）」；Functionalism 問「適應功能與整體運作（function / adaptation / whole mind）」。"
+    },
+    {
+      "id": "pair01-03",
+      "category": "Early Perception Views",
+      "left": {
+        "termEn": "Structuralism (Elementalist)",
+        "termZh": "結構主義（元素拆解）",
+        "keyPoint": "主張透過內省拆解個別感官元件來理解意識經驗。"
+      },
+      "right": {
+        "termEn": "Gestalt Psychology (Wertheimer, Koffka, Köhler)",
+        "termZh": "完形心理學（整體形式）",
+        "keyPoint": "主張個體知覺回應的是各部分彼此關聯形成的「整體形式」（如樂曲旋律大於單個音符總和），直接反對結構主義。"
+      },
+      "trapWarning": "課文複習題常問誰認同「知覺現象應視為其組成元素彼此結合的整體（combination of components as a whole）」——答案是 Max Wertheimer（Gestalt）！"
+    },
+    {
+      "id": "pair01-04",
+      "category": "Behaviorism Pioneers",
+      "left": {
+        "termEn": "John B. Watson & Ivan Pavlov",
+        "termZh": "華生與巴夫洛夫",
+        "keyPoint": "Pavlov 發現古典制約（刺激配對引發反射）；Watson 為行為主義之父，反對研究意識，主張觀察與控制外顯行為。"
+      },
+      "right": {
+        "termEn": "B. F. Skinner",
+        "termZh": "史金納",
+        "keyPoint": "聚焦行為「後果」——以正向／負向增強與懲罰塑造行為（操作制約），並設計 Skinner box。"
+      },
+      "trapWarning": "不要把 Skinner box 記成 Watson box，也不要把「行為主義之父」記成 Skinner（行為主義之父是 John B. Watson）！"
+    },
+    {
+      "id": "pair01-05",
+      "category": "Therapy Approaches",
+      "left": {
+        "termEn": "Psychoanalytic Therapy (Freud)",
+        "termZh": "精神分析治療",
+        "keyPoint": "由治療師扮演主導詮釋角色，透過夢境分析、自由聯想與口誤挖掘潛意識與童年衝突。"
+      },
+      "right": {
+        "termEn": "Client-Centered Therapy (Carl Rogers)",
+        "termZh": "案主中心治療",
+        "keyPoint": "屬人本主義，由「案主」主導會談進程，治療師提供無條件正向關懷、真誠與同理心，相信人天生有自我解決問題的潛能。"
+      },
+      "trapWarning": "最大對比點在「誰主導會談」與「人性假設」：Freud 偏悲觀決定論且由治療師詮釋；Rogers 相信向善潛能且由案主主導。"
+    },
+    {
+      "id": "pair01-06",
+      "category": "Cultural Psychology",
+      "left": {
+        "termEn": "Multicultural Psychology",
+        "termZh": "多元文化心理學",
+        "keyPoint": "在「單一國家境內」針對不同族裔或文化群體發展理論與進行研究。"
+      },
+      "right": {
+        "termEn": "Cross-Cultural Psychology",
+        "termZh": "跨文化心理學",
+        "keyPoint": "比較「不同國家之間」的人口群體差異（例如比較美國受試者與中國受試者）。"
+      },
+      "trapWarning": "關鍵字判別：within one country → Multicultural；across countries → Cross-cultural，兩者常在選擇題中被刻意對調！"
+    },
+    {
+      "id": "pair01-07",
+      "category": "Women Pioneers",
+      "left": {
+        "termEn": "Margaret Floy Washburn (1894)",
+        "termZh": "瑪格麗特·沃許本",
+        "keyPoint": "史上第一位「正式獲頒」心理學博士學位的女性，撰寫比較心理學經典《The Animal Mind》。"
+      },
+      "right": {
+        "termEn": "Mary Whiton Calkins (mid-1890s)",
+        "termZh": "瑪麗·卡爾金斯",
+        "keyPoint": "在 William James 指導下完成哈佛全部博士要求，但哈佛因她是女性而「拒發學位」；研究記憶首因／近因效應與自我心理學。"
+      },
+      "trapWarning": "切勿混淆誰「實際拿到」第一個女性博士（Washburn）與誰「完成學業卻被哈佛拒發」（Calkins）！"
+    },
+    {
+      "id": "pair01-08",
+      "category": "Professional Associations",
+      "left": {
+        "termEn": "APA (American Psychological Association)",
+        "termZh": "美國心理學會",
+        "keyPoint": "全球最大心理學組織，擁有 54 個分會涵蓋學術與臨床實務，首任會長為 G. Stanley Hall。"
+      },
+      "right": {
+        "termEn": "APS (Association for Psychological Science)",
+        "termZh": "美國心理科學學會",
+        "keyPoint": "1988 年因 APA 內部科學派與臨床派意見分歧而成立，專注推動心理學的「科學研究取向」並出版五本期刊。"
+      },
+      "trapWarning": "若題幹提到「1988 年成立、源於科學與臨床兩派分歧、聚焦心理學科學取向」，必選 APS 而非 APA。"
+    },
+    {
+      "id": "pair01-09",
+      "category": "Biological Perspectives",
+      "left": {
+        "termEn": "Biopsychology",
+        "termZh": "生物心理學",
+        "keyPoint": "關注行為的「立即生理成因（immediate causes）」：神經系統結構與功能、荷爾蒙、睡眠、藥物與神經可塑性。"
+      },
+      "right": {
+        "termEn": "Evolutionary Psychology",
+        "termZh": "演化心理學",
+        "keyPoint": "關注行為的「終極生物演化成因（ultimate causes）」：具遺傳基礎的行為如何透過自然選擇適應遠古物理與社會環境。"
+      },
+      "trapWarning": "區分 Immediate physiological mechanism（Biopsychology）vs. Ultimate evolutionary adaptation（Evolutionary psychology）。"
+    },
+    {
+      "id": "pair01-10",
+      "category": "Helping Professions",
+      "left": {
+        "termEn": "Clinical Psychology",
+        "termZh": "臨床心理學",
+        "keyPoint": "聚焦「心理障礙（psychological disorders）」與其他問題行為模式的診斷與治療。"
+      },
+      "right": {
+        "termEn": "Counseling Psychology",
+        "termZh": "諮商心理學",
+        "keyPoint": "聚焦「心理健康個體（psychologically healthy individuals）」的情緒、社會、職涯與健康相關調適成果。"
+      },
+      "trapWarning": "考試常出一位沒有精神疾病但面臨轉職或人際調適困擾的大學生案例——該情境最契合 Counseling psychology，而非 Clinical psychology。"
+    },
+    {
+      "id": "pair01-11",
+      "category": "Doctoral Degrees",
+      "left": {
+        "termEn": "PhD (Doctor of Philosophy)",
+        "termZh": "哲學博士",
+        "keyPoint": "強調原創科學研究與博士論文口試（dissertation），適合四年制大學教職、研究機構及研究型臨床工作。"
+      },
+      "right": {
+        "termEn": "PsyD (Doctor of Psychology)",
+        "termZh": "心理學專業博士",
+        "keyPoint": "較少強調研究訓練，重心放在「臨床場域的心理治療與實務應用」。"
+      },
+      "trapWarning": "別把 PhD 的 Philosophy 誤解成「必須主修哲學系」——它泛指傳統文理學院博士；強調臨床應用、少研究的是 PsyD。"
+    },
+    {
+      "id": "pair01-12",
+      "category": "Mental Health Credentials",
+      "left": {
+        "termEn": "Clinical Psychologist (PhD / PsyD)",
+        "termZh": "臨床心理師",
+        "keyPoint": "受心理學博士訓練並通過執照考，可執行心理治療、諮商，以及「施測與詮釋心理測驗」，通常不開立藥物。"
+      },
+      "right": {
+        "termEn": "Psychiatrist (MD)",
+        "termZh": "精神科醫師",
+        "keyPoint": "具醫學博士（MD）學位，同樣可提供心理治療與諮商，核心區別在於擁有「開立精神科處方藥物」的醫療權限。"
+      },
+      "trapWarning": "常見陷阱說「精神科醫師只能開藥、不能做心理治療」——錯！課文明確寫道「both can conduct therapy and counseling」，差別在於 MD 可開藥、心理師專長心理測驗。"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study01-01",
+      "researcher": "Wilhelm Wundt",
+      "year": "1879",
+      "nameEn": "First Psychology Laboratory & Reaction-Time Introspection",
+      "nameZh": "萊比錫第一座心理學實驗室與反應時間內省實驗",
+      "section": "1.2",
+      "paradigm": "在德國萊比錫大學隔音室中向受試者呈現光線、圖像或聲音刺激，由受試者按鍵以儀器精準記錄至千分之一秒的反應時間，並進行實驗內省報告。",
+      "keyFindings": "正式讓心理學成為獨立於哲學的實驗科學；然而訓練受試者進行內省仍過於主觀，不同個體對同一刺激的意識元素報告缺乏一致性。",
+      "examAngle": "心理學誕生的標誌年份（1879 Leipzig）；考題常連結 Wundt 的 voluntarism（受試者應知悉意圖）與內省法的主觀性缺點。",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "study01-02",
+      "researcher": "Ivan Pavlov / B. F. Skinner",
+      "year": "1900s–1930s",
+      "nameEn": "Conditioned Reflexes & the Operant Conditioning Chamber (Skinner Box)",
+      "nameZh": "制約反射與史金納箱操作制約研究",
+      "section": "1.2",
+      "paradigm": "Pavlov 將聲音與食物反覆配對觀察狗的唾液分泌反射；Skinner 則將動物置於隔絕外界的 Skinner box，當動物按下壓桿或按鈕時自動給予食物（增強）或噪音（懲罰）。",
+      "keyFindings": "證明不須揣測內在意識即可透過環境刺激配對（古典制約）與行為後果（操作制約）客觀預測並塑造外顯行為。",
+      "examAngle": "區分古典制約（Pavlov，非自主反射配對）vs. 操作制約（Skinner，主動操作壓桿受後果影響）。",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "study01-03",
+      "researcher": "Mary Cover Jones",
+      "year": "1924",
+      "nameEn": "Unconditioning Fear in Little Peter",
+      "nameZh": "小彼得兔恐懼消除實驗",
+      "section": "1.2",
+      "paradigm": "作為 John B. Watson「小艾伯特（Little Albert）」恐懼制約實驗的續篇，針對原本極度害怕兔子的幼童「小彼得（Little Peter）」進行系統性去制約介入。",
+      "keyFindings": "成功消除小彼得對兔子的恐懼，證明不僅可以制約出恐懼，亦可運用行為原則逆轉並治療恐懼反應。",
+      "examAngle": "女性先驅常考題：Watson 做 Little Albert（建立恐懼），Mary Cover Jones 做 Little Peter（消除恐懼）！",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "study01-04",
+      "researcher": "Mamie Phipps Clark & Kenneth Clark",
+      "year": "1939–1954",
+      "nameEn": "Doll Preference Studies & Brown v. Board of Education",
+      "nameZh": "洋娃娃偏好研究與布朗訴教育局案",
+      "section": "1.2",
+      "paradigm": "向美國非裔兒童呈現膚色不同（白人與黑人）但外觀相同的洋娃娃，詢問其偏好與正向特質歸屬，檢視種族隔離制度對兒童自我概念的心理影響。",
+      "keyFindings": "揭露種族隔離使非裔兒童內化自卑與偏好白人洋娃娃；該研究獲美國最高法院採納，成為 1954 年 Brown v. Board of Education 廢除公立學校種族隔離的關鍵科學依據，二人亦在哈林區創辦首座兒童指導中心。",
+      "examAngle": "多元文化心理學最具影響力的社會正義案例，必記 Clark 夫婦與 Brown v. Board of Education 的直接連結。",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "study01-05",
+      "researcher": "Naomi Weisstein",
+      "year": "1968",
+      "nameEn": "Feminist Critique of Psychology as a Science",
+      "nameZh": "女性主義對心理學男性偏見的經典批判",
+      "section": "1.2",
+      "paradigm": "檢視 1960 年代前主流男性心理學家（如 Bruno Bettelheim）關於女性本質與生涯動機的論述，對照其實證實驗證據之匱乏。",
+      "keyFindings": "揭露男性心理學家完全憑藉自身文化偏見建構「女性心理學」卻未經嚴謹實驗檢驗，促成現代女性主義心理學興起（重新發掘女性歷史貢獻、實證檢驗性別差異、質疑科學實踐中的男性中心偏見）。",
+      "examAngle": "標記 1968 年 Naomi Weisstein 為女性主義心理學革命的起點，以及 Crawford & Marecek（1989）的「womanless psychology」說法。",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "study01-06",
+      "researcher": "Henrich, Heine, & Norenzayan",
+      "year": "2010",
+      "nameEn": "The WEIRDest People in the World?",
+      "nameZh": "WEIRD 樣本過度代表性研究",
+      "section": "1.2",
+      "paradigm": "跨文化比較心理學文獻中大量來自西方大學生的樣本，與非西方、非工業化、非都市群體在多項心理功能上的表現。",
+      "keyFindings": "心理學研究過度仰賴 WEIRD（Western, Educated, Industrialized, Rich, Democratic）樣本並錯誤推廣至全人類，實則不同文化在知覺、合作行為與道德推理上存在顯著差異。",
+      "examAngle": "極高頻選擇題考點：拆解 WEIRD 五個字母原意，以及指出其對外部效度／跨文化推論的衝擊。",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "study01-07",
+      "researcher": "Drew Westen / Knekt et al. / Shedler",
+      "year": "1998 / 2008 / 2010",
+      "nameEn": "Re-evaluating Freud & Empirical Efficacy of Psychodynamic Therapy",
+      "nameZh": "重評佛洛伊德與現代心理動力治療療效實證",
+      "section": "1.2",
+      "paradigm": "Westen（1998）系統性檢視針對佛洛伊德學說的批評是否忽略其後期著作與後續實證；Knekt（2008）與 Shedler（2010）檢驗現代心理動力治療的臨床療效。",
+      "keyFindings": "佛洛伊德多項核心廣泛理念（童年經驗影響成人動機、潛意識與意識動機並存、動機衝突、自我與他人心智表徵、人格隨時間發展）皆獲後續實證支持，現代版心理動力療法亦證實有效。",
+      "examAngle": "破解「佛洛伊德所有觀點都已被科學徹底推翻」的絕對化錯誤選項！",
+      "pageRef": "pp. 21–29"
+    },
+    {
+      "id": "study01-08",
+      "researcher": "David Buss",
+      "year": "1989",
+      "nameEn": "37-Culture Study of Human Mate Preferences",
+      "nameZh": "37 國跨文化人類擇偶偏好研究",
+      "section": "1.3",
+      "paradigm": "橫跨全球 37 種文化調查男女在挑選長期伴侶時對「經濟賺錢潛力」與「年輕外貌（生殖潛力線索）」等特質的重視程度。",
+      "keyFindings": "整體而言女性比男性更重視伴侶的賺錢潛力，男性比女性更重視年輕與外貌吸引力，大體符合演化預測，但部分文化仍出現偏離；課文強調此類吻合仍不足以證明行為純屬遺傳而非文化（Endler, 1986）。",
+      "examAngle": "同時考 Buss（1989）的跨文化趨勢與「仍有文化例外、且吻合預測不等於證明基因決定」的方法論反思。",
+      "pageRef": "pp. 30–37"
+    },
+    {
+      "id": "study01-09",
+      "researcher": "Jean Piaget",
+      "year": "1950s",
+      "nameEn": "Object Permanence in Infant Cognitive Development",
+      "nameZh": "嬰兒物體恆存性認知發展研究",
+      "section": "1.3",
+      "paradigm": "向極年幼嬰兒展示玩具後將其藏於簾幕後方，觀察嬰兒是否理解物體雖被遮蔽仍持續存在。",
+      "keyFindings": "極年幼嬰兒表現得彷彿被藏起的物體已不復存在，顯示尚未發展出物體恆存性（object permanence）；惟獲得物體恆存性的確切年齡在後續研究中仍具爭議（Munakata et al., 1997）。",
+      "examAngle": "作為發展心理學的代表範例，注意「獲得年齡仍有爭議」這項精細限定條件。",
+      "pageRef": "pp. 30–37"
+    },
+    {
+      "id": "study01-10",
+      "researcher": "Stanley Milgram",
+      "year": "1961–1963",
+      "nameEn": "Obedience to Authority Experiment",
+      "nameZh": "米爾格蘭服從權威實驗",
+      "section": "1.3",
+      "paradigm": "受納粹戰犯 Adolf Eichmann 審判啟發，招募受試者依穿實驗袍權威者指示向另一房間（由實驗同謀 confederate 假扮）的「學習者」施予逐步升級的電擊。",
+      "keyFindings": "儘管受試者單憑報到即可領酬且隨時可退出，仍有近三分之二（nearly 2/3）服從指令施予自認為致命的電擊；雖無人實際受傷，但其欺瞞與潛在情緒傷害催生現代心理學研究倫理準則（限制欺瞞與要求知情同意）。",
+      "examAngle": "常考比例（nearly 2/3）、confederate（實驗同謀）的定義，以及該研究對現代研究倫理（informed consent & deception rules）的歷史推力。",
+      "pageRef": "pp. 30–37"
+    },
+    {
+      "id": "study01-11",
+      "researcher": "McCrae & Costa / Jang et al.",
+      "year": "1996 / 2008",
+      "nameEn": "Stability & Heritability of the Five Factor (Big Five) Model",
+      "nameZh": "五大人格特質模型之跨生命穩定性與遺傳基礎",
+      "section": "1.3",
+      "paradigm": "以量化測量方法長期追蹤並以行為遺傳研究檢驗開放性、盡責性、外向性、宜人性與神經質（OCEAN）五個向度。",
+      "keyFindings": "五大人格特質足以概括跨個體的人格差異，且在生命歷程中具高度相對穩定性並顯著受遺傳影響，對比早期 Freud 難以實驗檢驗的心理性慾階段論。",
+      "examAngle": "辨別 Big Five 五向度（OCEAN）與其量化、可測、穩定且具遺傳基礎的特性。",
+      "pageRef": "pp. 30–37"
+    },
+    {
+      "id": "study01-12",
+      "researcher": "Fogg, Harrington, Harrington, & Shatkin",
+      "year": "2012",
+      "nameEn": "Top Occupations for Psychology Bachelor's Graduates",
+      "nameZh": "心理學學士畢業生十大就業領域調查",
+      "section": "1.4",
+      "paradigm": "統計美國心理學學士（BA）畢業生進入職場後最常見的職業分佈排行（Table 1.1）。",
+      "keyFindings": "前三名為中高階管理（#1）、銷售（#2）與社會工作（#3），其後涵蓋其他管理（#4）、人資（#5）、行政（#6）、保險地產商業（#7）、行銷銷售（#8）、醫療照護（#9）與金融會計（#10），反映批判思考與溝通訓練的高度跨業轉移價值。",
+      "examAngle": "破解「心理系學士找不到工作或只能當心理師」的迷思，亦留意 MCAT 現已納入心理學基礎考試科目。",
+      "pageRef": "pp. 38–41"
+    }
+  ],
+  "pdfPages": "pp. 19–46",
+  "theoryEvidence": [
+    {
+      "id": "te01-01",
+      "section": "§1.2",
+      "theoryEn": "Structuralism vs. Functionalism",
+      "theoryZh": "結構主義 vs. 功能主義",
+      "claim": "Wundt 與 Titchener 主張用內省法將意識拆解為基本元素；William James 則受達爾文演化論啟發，強調心智歷程的適應功能。",
+      "supportingEvidence": "Wundt 在萊比錫建立首座心理實驗室並引入反應時測量，奠定科學心理學實驗傳統；功能主義則直接催生現代演化心理學與應用心理學。",
+      "limitsChallenges": "結構主義的「內省法」高度主觀且難以跨受試者重現（信度低）；功能主義初期對「適應功能」的解釋有時偏向事後推論，缺乏精準神經機制驗證。"
+    },
+    {
+      "id": "te01-02",
+      "section": "§1.2",
+      "theoryEn": "Psychoanalytic Theory (Freud)",
+      "theoryZh": "精神分析理論",
+      "claim": "潛意識衝突、童年早期經驗與性／攻擊驅力主導人類心理與神經症症狀。",
+      "supportingEvidence": "開創現代心理治療（談話療法）先河，並促使認知與社會心理學重視無意識（內隱）歷程與早期依附經驗的影響。",
+      "limitsChallenges": "核心假說（如伊底帕斯情結、潛抑記憶）難以「可證偽（falsifiable）」，樣本高度依賴少數維也納中上階層臨床個案，現代實證支持度薄弱。"
+    },
+    {
+      "id": "te01-03",
+      "section": "§1.2",
+      "theoryEn": "Behaviorism vs. Cognitive Revolution",
+      "theoryZh": "行為主義 vs. 認知革命",
+      "claim": "Watson 與 Skinner 主張心理學只應研究可觀察的刺激—反應與增強；1950s 認知革命（Chomsky、Neisser）則重新納入心智表徵與資訊處理。",
+      "supportingEvidence": "行為主義建立嚴謹實驗控制並衍生高度有效的行為療法（如 ABA、系統減敏）；認知革命結合電腦科學與神經造影，成為當代心理學主流。",
+      "limitsChallenges": "嚴格行為主義無法解釋人類語言的無限創造力（Chomsky 1959 批評 Skinner）及潛伏學習；早期認知模型則曾低估情緒與文化脈絡的影響。"
+    },
+    {
+      "id": "te01-04",
+      "section": "§1.3",
+      "theoryEn": "Biopsychosocial & Multicultural Perspective",
+      "theoryZh": "生物—心理—社會與多元文化取向",
+      "claim": "任何心理現象皆無法僅由單一學派解釋，須同時整合基因／神經、認知情緒與社會文化脈絡。",
+      "supportingEvidence": "跨文化研究（如 Henrich et al. 指出 WEIRD 樣本偏誤）與基因—環境交互作用研究證實單一西方大學生樣本無法推論全人類。",
+      "limitsChallenges": "跨層次整合在研究設計與統計建模上極具挑戰性，且歷史上少數族裔與女性心理學家（如 Francis Sumner、Inez Prosser、Mary Calkins）長期遭體制排擠，文獻代表性仍在補課。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr01-01",
+      "section": "§1.2",
+      "authors": "William James",
+      "year": "1890",
+      "title": "The Principles of Psychology",
+      "venue": "Henry Holt and Company (Classic Monograph)",
+      "takeawayZh": "功能主義心理學的開山鉅著，提出「意識流（stream of consciousness）」並將演化適應觀點引入心智研究。",
+      "url": "https://scholar.google.com/scholar?q=William+James+1890+The+Principles+of+Psychology"
+    },
+    {
+      "id": "fr01-02",
+      "section": "§1.2",
+      "authors": "Noam Chomsky",
+      "year": "1959",
+      "title": "A Review of B. F. Skinner's Verbal Behavior",
+      "venue": "Language, 35(1), 26–58",
+      "takeawayZh": "引爆「認知革命」的歷史性書評，論證單靠增強與刺激—反應無法解釋兒童迅速習得無限新句子的能力。",
+      "url": "https://scholar.google.com/scholar?q=Chomsky+1959+Review+of+Skinner+Verbal+Behavior+Language"
+    },
+    {
+      "id": "fr01-03",
+      "section": "§1.3",
+      "authors": "Joseph Henrich, Steven J. Heine, & Ara Norenzayan",
+      "year": "2010",
+      "title": "The weirdest people in the world?",
+      "venue": "Behavioral and Brain Sciences, 33(2–3), 61–83",
+      "takeawayZh": "揭露心理學研究過度依賴西方、受教育、工業化、富裕且民主（WEIRD）樣本，強化多元文化心理學的必要性。",
+      "url": "https://scholar.google.com/scholar?q=Henrich+Heine+Norenzayan+2010+The+weirdest+people+in+the+world"
+    }
+  ]
+}

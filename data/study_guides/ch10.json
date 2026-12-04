@@ -1,0 +1,541 @@
+{
+  "chapterId": "ch10",
+  "number": 10,
+  "titleEn": "Emotion and Motivation",
+  "titleZh": "情緒與動機",
+  "overview": "本章涵蓋推動人類行為的兩大核心引擎——動機與情緒：包含內在／外在動機與過度合理化效應、五大動機理論（本能論、驅力理論、Yerkes-Dodson 喚起定律、自我效能與社會動機、Maslow 需求層次與自我超越）、飢餓飽足生理機制、設定點理論爭議、BMI 爭議與飲食障礙（暴食症／嗜食症／厭食症／普瑞德威利症候群）、性能力與性動機的腦區分離（內側視前區 vs 杏仁核／伏隔核）、Kinsey 與 Masters & Johnson 研究、性傾向與性別認同（David Reimer 悲劇與 John Money 失敗）、以及八大情緒理論（James-Lange、Cannon-Bard、臉部回饋、Schachter-Singer 二因子、Lazarus 認知中介、自動情緒調節 AER、Barrett 建構論、Zajonc/LeDoux 雙路徑）、杏仁核次核團與海馬迴，以及七大普世表情與文化表達規則。理論派別與腦區配對極度密集，是 Final 最愛考「機制對調」與「實驗預測推論」的核心章節！",
+  "examWeightHint": "超高頻考點：(1) 過度合理化效應的兩大調節變項（實體金錢＞口頭稱讚；預期獎賞＞驚喜獎賞）；(2) Yerkes-Dodson 定律（簡單任務配「較高」喚起、複雜任務配「較低」喚起）；(3) 暴食症（有催吐補償）vs 嗜食症（DSM-5 新增、無催吐、靠強烈心理痛苦區別一般吃太多）vs 厭食症（停經、身體形象扭曲）；(4) 性行為腦區雙重分離：下視丘內側視前區（能力）vs 杏仁核＋伏隔核（動機）；(5) 六大情緒理論精準對比（尤其 James-Lange 唯一預測測謊準確、Schachter-Singer 腎上腺素告知組無情緒改變、Lazarus 評價先於標籤且常無意識、Barrett 情緒非天生而是預測建構、LeDoux 丘腦直通杏仁核快路徑）；(6) 杏仁核基底外側核（古典制約情緒記憶）vs 中央核（注意力與自律／內分泌調控）；(7) 七大普世表情含 Contempt（輕蔑），以及外顯情緒調節（Overt）比內隱（Covert）更能預測心理病理！",
+  "coreConcepts": [
+    {
+      "id": "c10-01",
+      "section": "10.1 Motivation",
+      "termEn": "Intrinsic vs. Extrinsic Motivation & The Overjustification Effect",
+      "termZh": "內在動機、外在動機與過度合理化效應",
+      "definitionZh": "動機（Motivation）指引導行為朝向目標的渴望或需求：內在動機（Intrinsic）源於個人內在滿足感；外在動機（Extrinsic）源於從外界獲得獎賞或滿足他人要求。當原本出於興趣的行為獲得外在酬賞（如 Odessa 把烘焙嗜好變成計薪工作），原本的內在動機反而下降、甚至停領報酬後不再想做，稱為「過度合理化效應（Overjustification effect, Deci et al., 1999）」。然而外在強化並非「必定」削弱內在動機，兩大關鍵條件：(1) 獎賞類型：實體獎賞（Tangible，如金錢）較易削弱內在動機，非實體口頭讚美（Intangible verbal praise）反而可能「提升」內在動機；(2) 預期性：若當事人「預期（expected）」會拿到獎賞，內在動機較易下降；若獎賞以「驚喜（surprise）」方式出現，內在動機通常得以維持。在課堂中（Niemiec & Ryan, 2009），歸屬感與尊重、淡化分數評量、賦予學生掌控權、提供具挑戰性但可完成且具理由的任務，均能提升學習內在動機。",
+      "definitionEn": "Intrinsic motivation arises from internal satisfaction; extrinsic arises from external rewards. The overjustification effect occurs when extrinsic rewards diminish intrinsic motivation—primarily with tangible (money) and expected rewards, whereas verbal praise or surprise rewards can preserve or boost intrinsic motivation.",
+      "example": "Odessa 熱愛烘焙，轉調超市烘焙部領薪後下班反而不愛烤點心（Overjustification effect）；但若顧客常口頭稱讚或意外送小禮物，內在興趣反而得以維持。",
+      "examTip": "超高頻 Part II 陷阱：聲稱「任何外在獎賞（包含口頭稱讚與意外獎賞）都會必然摧毀內在動機」→ 錯！口頭讚美可能提升、驚喜獎賞通常不削弱內在動機！",
+      "pageRef": "pp. 334–339"
+    },
+    {
+      "id": "c10-02",
+      "section": "10.1 Motivation",
+      "termEn": "Instinct Theory (James), Drive Theory (Homeostasis) & Yerkes-Dodson Arousal Law",
+      "termZh": "本能論、驅力理論（恆定性）與 Yerkes-Dodson 最適喚起定律",
+      "definitionZh": "William James（美國心理學之父）提出「本能論（Instinct theory）」，主張未經學習、物種特定的本能（如嬰兒尋乳吸吮）驅動生存行為；後遭批評忽略「學習」對人類行為的巨大影響（如 Watson 小艾伯特恐懼制約）。「驅力理論（Drive theory）」以恆定性（Homeostasis：由控制中心、受器與效應器維持生理平衡）為核心：偏離恆定 → 產生生理需求（Physiological need，如低血糖）→ 誘發心理驅力狀態（Drive state，如飢餓）→ 驅使覓食恢復平衡；若某行為成功降低驅力，便容易固化為「習慣（Habit）」。「喚起理論（Arousal theory）」延伸指出人類尋求維持「最適喚起水準」（喚起過低覺無聊而尋求刺激；過高則採取減壓行動）。Yerkes & Dodson (1908) 發現最適喚起取決於「任務難度」——**簡單任務在「較高」喚起下表現最佳；複雜困難任務則在「較低」喚起下表現最佳**（Yerkes-Dodson law）。",
+      "definitionEn": "James's instinct theory emphasized unlearned survival patterns (criticized for ignoring learning). Drive theory links homeostasis deviations to physiological needs, psychological drives, and habit formation. The Yerkes-Dodson law states that simple tasks peak at relatively higher arousal, whereas complex tasks peak at lower arousal.",
+      "example": "實力占優的壘球隊開賽太輕敵（喚起過低）反敗給弱隊；背單字或簡單體力活微緊張表現更好（簡單配高喚起），解複雜微積分證明則需冷靜（複雜配低喚起）。",
+      "examTip": "方向反轉頭號重災區：Yerkes-Dodson 定律是「簡單＝高喚起、複雜＝低喚起」——千萬別看快選成「複雜任務需要高喚起」！",
+      "pageRef": "pp. 334–339"
+    },
+    {
+      "id": "c10-03",
+      "section": "10.1 Motivation",
+      "termEn": "Self-Efficacy (Bandura), Social Motives (Murray/McClelland) & Maslow's Hierarchy (+ Self-Transcendence)",
+      "termZh": "自我效能、社會動機（成就／親和／親密）與 Maslow 需求層次（含自我超越）",
+      "definitionZh": "Albert Bandura (1994) 指出「自我效能（Self-efficacy：對自身完成特定任務能力的信念）」源自行為後果預期，深刻影響我們是否挑戰難題與面對挫折時是否堅持。社會動機（Murray 1938; McClelland; McAdams）三大核心：(1) 成就需求（Need for achievement）：驅動卓越表現與達成目標（屬 Murray「抱負 Ambition」領域）；(2) 親和需求（Need for affiliation）：追求與他人的正向互動；(3) 親密需求（Need for intimacy）：尋求深層且具意義的關係（註：支配與攻擊屬「權力 Power」領域，遊戲屬「人際情感 Interpersonal affection」領域）。Abraham Maslow (1943) 提出金字塔需求層次：生理 → 安全 → 愛與歸屬 → 尊嚴（Self-esteem）→ 自我實現（Self-actualization，發揮最大潛能，為終生歷程且僅少數人達成）；傳統理論主張須先滿足低層才能追求高層，因此遭批評過於主觀且無法解釋現實例外（如甘地絕食抗議）。晚年 Maslow 在自我實現之上新增最高層「自我超越（Self-transcendence, Koltko-Rivera 2006）」，代表為超越個人利益的意義與目標而自我犧牲。",
+      "definitionEn": "Bandura's self-efficacy drives persistence and goal-setting. Social motives include needs for achievement, affiliation (positive interactions), and intimacy (deep meaningful bonds). Maslow's hierarchy progresses from physiological to safety, belonging, esteem, and self-actualization (plus late-life self-transcendence above self-actualization, addressing real-world self-sacrifice like Gandhi).",
+      "example": "渴望結交許多新朋友、享受輕鬆社團互動＝Need for affiliation；渴望擁有一兩位能吐露心聲的靈魂伴侶＝Need for intimacy；甘地為國家獨立絕食＝Self-transcendence。",
+      "examTip": "必辨兩大細節：(1) Affiliation（廣泛正向互動）vs Intimacy（深層有意義的親密關係）；(2) Maslow 晚年在 Self-actualization「之上」新增了 Self-transcendence！",
+      "pageRef": "pp. 334–339"
+    },
+    {
+      "id": "c10-04",
+      "section": "10.2 Hunger and Eating",
+      "termEn": "Hunger/Satiation Physiology, Set-Point Theory Critique, BMI (AMA 2023) & Prader-Willi Syndrome",
+      "termZh": "飢餓與飽足生理、設定點理論批判、BMI 門檻與普瑞德威利症候群",
+      "definitionZh": "飢餓啟動：空胃收縮引發飢餓痛、血糖下降促使「胰臟與肝臟（pancreas and liver）」發出飢餓化學訊號。飽足（Satiation）停止進食：血糖上升促使胰臟與肝臟關閉飢餓訊號、食物通過腸胃道傳遞飽足訊號、脂肪細胞分泌飽足荷爾蒙「瘦素（Leptin）」；所有訊號匯聚於「下視丘與後腦（hypothalamus and hindbrain）」整合。代謝率（Metabolic rate）具高度個體差異。「設定點理論（Set-point theory）」主張每人有基因預定的理想體重且會代償抵抗改變，但遭實證質疑：Weinsier et al. (2000) 發現剛大幅減重者與對照組的代謝率「並無差異」，且該理論忽略社會環境因素。成人 BMI 分級：過重 25–29.9、肥胖 ≥30、重度肥胖 ＞40（美國約 40% 成人肥胖、近 3/4 成人過重）；但 BMI 無法區分肌肉與脂肪（運動員易誤判）亦忽略族裔體組成差異，**美國醫學會（AMA, 2023）已建議不再將 BMI 作為健康標準指標**。減重手術（Bariatric surgery）在術後 2 年內優於非手術療法，但尚缺乏長期追蹤研究。普瑞德威利症候群（Prader-Willi Syndrome, PWS）是兒童重度肥胖「首要遺傳成因」，伴隨強烈持續飢餓、代謝低下、認知情緒缺損及「下視丘異常」（致無法達性成熟；0–2 歲早期徵兆為肌張力不足與吸吮不良）。",
+      "definitionEn": "Hunger arises from stomach contractions and low blood glucose (pancreas/liver signals); satiation involves rising glucose, GI passage, and fat-cell leptin, integrated in the hypothalamus and hindbrain. Set-point theory lacks full empirical support (Weinsier 2000 found no metabolic drop after major weight loss). BMI cutoffs are 25–29.9 (overweight), ≥30 (obese), >40 (severely obese), but AMA (2023) advised de-emphasizing it. Prader-Willi syndrome involves hypothalamic abnormalities causing relentless hunger, low metabolism, and failed sexual maturation.",
+      "example": "脂肪細胞分泌的飽足抑食荷爾蒙＝Leptin；一位肌肉量極高的健美選手 BMI 達 31 卻體脂極低 → 凸顯 BMI 僅適用族群統計而非個人健康評估。",
+      "examTip": "四大陷阱數字與名詞：(1) 瘦素（Leptin）是脂肪細胞分泌的「飽足（satiety）」荷爾蒙（非誘發飢餓！）；(2) 重度肥胖是 BMI ＞40；(3) Set-point 理論「未獲」Weinsier (2000) 代謝下降預測支持；(4) PWS 源於「下視丘異常」故同時影響食慾與性發育！",
+      "pageRef": "pp. 340–345"
+    },
+    {
+      "id": "c10-05",
+      "section": "10.2 Hunger and Eating",
+      "termEn": "Eating Disorders: Bulimia Nervosa, Binge Eating Disorder (DSM-5) & Anorexia Nervosa",
+      "termZh": "三大飲食障礙：暴食症、嗜食症（DSM-5 新增）與厭食症",
+      "definitionZh": "(1) 暴食症（Bulimia nervosa）：反覆暴飲暴食後採取「不當補償行為（Compensatory behaviors）」（催吐、瀉藥或過度運動）；女性終生盛行率約 1%、男性 ＜0.5%；併發腎衰竭、心臟衰竭、牙齒酸蝕蛀牙（tooth decay）及焦慮憂鬱／物質濫用。(2) 嗜食症（Binge eating disorder）：2013 年 **DSM-5 正式新增**之診斷；反覆暴食後「**沒有**催吐等補償行為」，但伴隨強烈「心理痛苦、罪惡感與羞愧（distress, guilt, embarrassment）」——正是這股心理痛苦將嗜食症與一般「吃太多（overeating）」區隔開來！(3) 厭食症（Anorexia nervosa）：藉節食與／或過度運動維持遠低於平均之體重，常具「扭曲身體意象（Distorted body image / body dysmorphia）」（明明極瘦仍自覺過胖）；併發骨質流失、心腎衰竭、「停經（Amenorrhea）」、性腺功能低下甚至死亡；女性約 ＜1% 至 ＞4%，男性遠低。三者受西方「纖瘦理想（thin ideal）」媒體文化影響（西方白人 15–19 歲女性風險最高），同時亦具「遺傳易感性（genetic predisposition）」。",
+      "definitionEn": "Bulimia nervosa pairs binge eating with compensatory purging/exercise (kidney/heart failure, tooth decay). Binge eating disorder (added in DSM-5) involves binges WITHOUT purging, distinguished from overeating by intense guilt/distress. Anorexia nervosa involves starvation/excessive exercise, severely low weight, distorted body image, bone loss, and amenorrhea.",
+      "example": "反覆失控狂吃卻從不催吐或吃瀉藥，事後陷入極度羞恥與自責痛苦 → Binge eating disorder（而非 Bulimia 或單純 overeating）。",
+      "examTip": "必背差異：有暴食＋催吐／瀉藥／過度運動補償＝Bulimia；有暴食＋無補償＋強烈罪惡痛苦＝Binge eating disorder（DSM-5 承認）；體重遠低標準＋身體意象扭曲＋停經（Amenorrhea）＝Anorexia！",
+      "pageRef": "pp. 340–345"
+    },
+    {
+      "id": "c10-06",
+      "section": "10.3 Sexual Behavior, Sexuality, and Gender Identity",
+      "termEn": "Neural Dissociation of Sexual Ability vs. Motivation, Kinsey & Masters and Johnson",
+      "termZh": "性能力與性動機腦區分離、Kinsey 報告與 Masters & Johnson 性反應週期",
+      "definitionZh": "動物研究揭露「性行為能力」與「性動機」由兩套獨立神經系統掌管（公母鼠皆然！）：(1) 下視丘「內側視前區（Medial preoptic area, MPOA）」受損會徹底摧毀公鼠執行性交的「能力（ability）」，卻**不減損**其努力接近發情母鼠的「動機（motivation）」；(2) 邊緣系統的「杏仁核（Amygdala）與伏隔核（Nucleus accumbens）」受損則大幅降低「性動機」，但保留性行為「能力」！人類勃起功能障礙藥物熱銷亦印證兩者可分離；且人類所有性別的性動機皆隨血液「睪固酮（Testosterone）」濃度波動。Alfred Kinsey（1948/1953 兩冊報告）首創大規模「訪談與問卷調查」（雖因抽樣與統計誤差遭批評並失去洛克菲勒基金會經費），揭示女性對性的興趣經驗不亞於男性、自慰無健康危害、同性性行為相當普遍，並設計「金賽量表（Kinsey scale）」光譜。William Masters & Virginia Johnson (1966) 改採「實驗室直接生理觀察」（近 700 人、近 10,000 次性行為，量測血壓、呼吸、陰道潤滑、陰莖充血），歸納四階段性反應週期：**興奮期（Excitement）→ 高原期（Plateau）→ 高潮期（Orgasm）→ 消退期（Resolution）**（含高潮後暫無法再次高潮之「不應期 Refractory period」，隨年齡增長而拉長），並發現女性具多重高潮潛能、勃起陰莖大小（平均未勃 3 吋／勃起 6 吋）與伴侶快感無關、陰道具高度彈性（註：現代研究指出其結論亦非全盤精確）。",
+      "definitionEn": "Hypothalamic medial preoptic area lesions abolish sexual ability while sparing motivation; amygdala and nucleus accumbens damage reduces sexual motivation while sparing ability. Kinsey (1948/1953) used large surveys (Kinsey scale); Masters & Johnson (1966) used lab physiological observations to define the 4-phase sexual response cycle (excitement, plateau, orgasm, resolution + refractory period).",
+      "example": "公鼠 MPOA 受損後仍拚命壓桿尋找發情母鼠，卻無法完成交配 → 證明性能力（MPOA）與性動機（Amygdala / Nucleus accumbens）神經分離！",
+      "examTip": "本節頭號送命題：MPOA（下視丘）＝「能力（Ability）」；Amygdala + Nucleus accumbens（邊緣系統）＝「動機（Motivation）」！切勿張冠李戴；也別把 Kinsey（問卷訪談）跟 Masters & Johnson（實驗室生理直觀）搞混！",
+      "pageRef": "pp. 346–353"
+    },
+    {
+      "id": "c10-07",
+      "section": "10.3 Sexual Behavior, Sexuality, and Gender Identity",
+      "termEn": "Sexual Orientation, Gender Identity, Conversion Therapy Critique & The David Reimer Case",
+      "termZh": "性傾向、性別認同、扭轉治療批判與 David Reimer 個案",
+      "definitionZh": "性傾向（Sexual orientation：對他人或無人的情感、浪漫與情慾吸引；光譜含同性戀、異性戀、雙性戀、泛性戀 Pansexual、無性戀 Asexual〔無性吸引〕vs 無浪漫傾向 Aromantic〔無浪漫吸引〕）與性別認同（Gender identity：自身為男性、女性、皆非、皆是或其他性別的內在認同）**是兩個相關但截然不同的概念**！性傾向實證（成人 3%–10% 為同志）：非由家庭背景或教養造成（Bell et al., 1981），具顯著基因（估計佔至少一半變異，Pillard & Bailey 1998）、腦結構與身體生物基礎，並非個人選擇亦不可改變；「扭轉／修復治療（Conversion therapy）」既無效且具潛在傷害——其最常被引用的論文作者 Dr. Robert Spitzer 已於 2012 年公開撤回並向學界與 LGBTQ 社群致歉！性別認同關鍵術語：順性別（Cisgender，拉丁文 cis＝同一邊）、跨性別（Transgender，不必然經歷性別不安，也未必進行醫療／手術轉變）、性別不安（Gender dysphoria：DSM-5 須持續「≥6 個月」且致顯著痛苦／失能，兒童須口頭表達渴望；**WHO 2019 已改稱「性別不一致 Gender incongruence」並移至性健康類別，不再列為精神障礙**）；且「變裝（Cross-dressing）≠ 跨性別」、「雙性人（Intersex，生殖解剖／荷爾蒙／染色體異於典型二元）≠ 跨性別」。文化多元：印尼 Bugis 族數百年來承認至少 5 種性別（含靈性領袖 bissu）。David Reimer（Bruce/Brenda）悲劇：約翰霍普金斯大學 Dr. John Money 提出「心理性別中立理論（Theory of psychosexual neutrality）」（主張出生性別中立、早年社會化勝過生物），說服父母將包皮環切受損的男嬰閹割當女孩撫養並隱瞞真相、甚至捏造成功報告；Brenda 始終無法認同女性並在青少年期選擇改回男性 David（最終於 2004 年自殺），徹底動搖純社會化論並促成德國 2013 年允許雙性嬰兒登記為「未定性別」的立法！",
+      "definitionEn": "Sexual orientation (biologically influenced, not a choice; conversion therapy debunked & Spitzer recanted in 2012) is distinct from gender identity. DSM-5 gender dysphoria requires ≥6 months of distress (WHO 2019 reclassified it as 'gender incongruence' under sexual health). Cross-dressing ≠ transgender and intersex ≠ transgender. The tragic David Reimer case refuted John Money's psychosexual neutrality theory.",
+      "example": "無性戀（Asexual）指缺乏「性吸引」，仍可能有浪漫情感；缺乏「浪漫吸引」稱為 Aromantic；穿異性服裝作為個人風格表達（Cross-dressing）不代表就是跨性別。",
+      "examTip": "四大精準界線：(1) Asexual ≠ Aromantic；(2) Intersex ≠ Transgender ≠ Cross-dressing；(3) DSM-5 Gender dysphoria ≥6 個月，WHO 2019 已移出精神障礙；(4) David Reimer 個案「反駁」了 John Money 的心理性別中立說！",
+      "pageRef": "pp. 346–353"
+    },
+    {
+      "id": "c10-08",
+      "section": "10.4 Emotion",
+      "termEn": "Emotion vs. Mood & Classical Emotion Theories (James-Lange, Cannon-Bard, Facial Feedback)",
+      "termZh": "情緒 vs. 心境，以及三大經典情緒理論（James-Lange、Cannon-Bard、臉部回饋）",
+      "definitionZh": "情緒（Emotion）由四要素組成：主觀經驗、表達、認知評價與生理反應；與心境（Mood）有本質差異——**Emotion 較強烈、因特定事件觸發、具意識覺察與意向性（intentional）**；**Mood 持續較久、強度較低、無特定觸發事件、未必被意識察覺且不具意向性**。三大經典生理導向理論：(1) **James-Lange 理論**：刺激 → 交感神經「生理喚起（各情緒具獨特生理模式）」→ 覺察身體反應後才產生情緒體驗（例：看到毒蛇心跳加速發抖，**之後**才感到恐懼！此理論最支持「測謊器 Polygraph 應能精準區分情緒」）；(2) **Cannon-Bard 理論**：質疑不同情緒的生理反應不夠具區辨度，主張生理喚起與情緒體驗「**同時發生且彼此獨立（simultaneously, yet independently）**」；(3) **臉部回饋假說（Facial feedback hypothesis）**：臉部肌肉表情會反過來影響情緒體驗（Havas et al., 2010 以肉毒桿菌 Botox 麻痺皺眉肌後，憂鬱患者憂鬱程度減輕；Davis et al., 2009 壓抑表情會降低情緒強度；Soussignan 2002 大笑比微笑帶來更強正向情緒與生理差異）。",
+      "definitionEn": "Emotions are intense, event-triggered, conscious, and intentional; moods are prolonged, milder, eventless, and lack intentionality. James-Lange holds emotions follow distinct physiological arousal; Cannon-Bard holds arousal and emotion occur simultaneously and independently; Facial Feedback holds facial expressions influence emotional experience (e.g., Botox frown paralysis reducing depression).",
+      "example": "若服用完全阻斷交感神經喚起的藥物後遇到毒蛇，依 James-Lange 理論將「不會」體驗到恐懼；依 Cannon-Bard 理論則「仍會」正常感到恐懼！",
+      "examTip": "超經典思考考題（OpenStax 課後習題直接點名！）：唯一預測「測謊器應能精準區分不同情緒」的是「James-Lange 理論」（因它假設每種情緒有獨特生理喚起模式），但實證上測謊器效度極度存疑！",
+      "pageRef": "pp. 354–364"
+    },
+    {
+      "id": "c10-09",
+      "section": "10.4 Emotion",
+      "termEn": "Cognitive & Modern Emotion Theories: Schachter-Singer Two-Factor, Lazarus, AER, Barrett & Zajonc/LeDoux",
+      "termZh": "認知與當代情緒理論：二因子論、Lazarus 認知中介、AER、Barrett 建構論與雙路徑",
+      "definitionZh": "(1) **Schachter-Singer 二因子理論**（前驅為西班牙醫師 G. Marañon Posadillo）：認為各情緒生理喚起相似，須由「生理喚起 ＋ 依據情境給予認知標籤（Cognitive label）」共同產生情緒。1962 年腎上腺素實驗：全體注射腎上腺素產生相同交感喚起，被「告知」真實副作用組把心跳歸因於針劑而「無情緒改變」；「未告知／誤導」組則將喚起「錯誤歸因（misattribute）」於同室演戲的實驗助手（快樂或憤怒），因而隨之感到狂喜或憤怒！(2) **評價理論（Magda Arnold 首創）與 Lazarus 認知中介理論（1991）**：情緒由對刺激的認知評價（Appraisal）決定；與 Schachter-Singer 關鍵差異在於 Lazarus 主張評價是即時且常「**無意識（unconscious）**」的，並**先於（precedes）**認知標籤！(3) **自動情緒調節（AER, Mauss et al.）**：像騎腳踏車般不需刻意消耗思考即可運作的非故意情緒控制（類似基模／腳本），可為適應性（促進健康）或不良適應性（維持心理障礙）。(4) **情緒建構論（Constructivist theory, Lisa Feldman Barrett, 2017）**：情緒「並非天生內建於大腦」，而是大腦依經驗建構出的「概念預測（predictions）」——同樣胃部翻攪，在麵包店預測為「飢餓」，在等體檢報告時預測為「擔憂」。(5) **Zajonc (1980, 1998) 與 LeDoux (1996, 2002)**：主張某些情緒（如巨響驚嚇、直覺好惡 gut feeling）無須認知詮釋即發生；LeDoux 證實恐懼訊號有兩條神經路徑——**快速直通路徑（丘腦 Thalamus → 杏仁核 Amygdala，繞過皮質）**與**慢速精細路徑（丘腦 → 大腦皮質 Cortex → 杏仁核）**。",
+      "definitionEn": "Schachter-Singer two-factor theory combines similar physiological arousal with contextual cognitive labeling (1962 epinephrine/confederate study). Lazarus's cognitive-mediational theory holds immediate, often unconscious appraisal precedes labeling. Mauss's AER regulates emotion automatically. Barrett's constructivist theory treats emotions as learned predictions rather than innate circuits. Zajonc and LeDoux argue some emotions bypass cognition (fast thalamus→amygdala vs slow thalamus→cortex→amygdala).",
+      "example": "聽見背後突然一聲巨響還沒想清楚是什麼就瞬間嚇跳起來 → Zajonc 認知前情緒 / LeDoux 的「丘腦→杏仁核」快速路徑！",
+      "examTip": "五大認知／現代理論一句話分勝負：情境標籤＋錯誤歸因喚起＝Schachter-Singer；即時無意識評價先於標籤＝Lazarus；像騎車的非刻意調節＝AER (Mauss)；非天生、同一胃痛建構不同情緒＝Barrett；不經認知直覺好惡／丘腦直通杏仁核＝Zajonc & LeDoux！",
+      "pageRef": "pp. 354–364"
+    },
+    {
+      "id": "c10-10",
+      "section": "10.4 Emotion",
+      "termEn": "Neurobiology of Emotion: Limbic System, Amygdala Subnuclei & Hippocampus in PTSD",
+      "termZh": "情緒神經生物學：邊緣系統、杏仁核兩大次核團與 PTSD 海馬迴體積縮減",
+      "definitionZh": "邊緣系統（Limbic system）核心四大結構：下視丘（啟動交感神經反應）、丘腦（感覺中繼站，同時投射至杏仁核與高階皮質）、杏仁核（處理並傳遞情緒資訊，尤其恐懼與焦慮）、海馬迴（整合情緒經驗與認知）。**杏仁核兩大必背次核團**：(1) **基底外側核複合體（Basolateral complex）**：與各感覺腦區密集連結，對「古典制約」及為學習記憶賦予情緒價值至關重要；(2) **中央核（Central nucleus）**：參與「注意力（attention）」，並連結下視丘與腦幹以調控「自律神經與內分泌系統（autonomic & endocrine）」活動！動物實證：Moriceau & Sullivan (2006) 發現幼鼠在「無母鼠陪伴」下氣味配電擊會升高杏仁核活性並學會厭惡氣味，但在「母鼠陪伴」下杏仁核**不升高**且反而對該氣味產生偏好！Raineki et al. (2012) 證實出生後 8–12 天受虐幼鼠（墊料不足致母鼠疏於照顧，或無母時電擊）青少年期杏仁核過度活躍並出現類憂鬱行為。人類實證：杏仁核功能差異可作為區分「雙相障礙 vs 重度憂鬱症」的生物標記（Fournier et al., 2013）。海馬迴：PTSD 患者多處海馬迴「體積顯著縮減」（可能源於神經新生 neurogenesis 與樹突分支 dendritic branching 減少）；雖屬相關研究不可直接斷定因果，但藥物或 CBT 治療後行為改善且海馬迴體積會「回升」！",
+      "definitionEn": "In the limbic system, the amygdala's basolateral complex (sensory links) drives classical conditioning and emotional memory value, while the central nucleus mediates attention and autonomic/endocrine regulation via hypothalamus and brainstem. Early abuse elevates amygdala activity and depressive-like behavior (Raineki 2012). PTSD is associated with reduced hippocampal volume (lower neurogenesis/dendritic branching), which increases after effective medication or CBT.",
+      "example": "幼鼠同樣遭受「氣味＋電擊」，僅因母鼠是否在場就徹底逆轉杏仁核反應與偏好／厭惡結果 → 展現社會情境對杏仁核恐懼制約的驚人調控（Moriceau & Sullivan, 2006）。",
+      "examTip": "超容易被考倒的細部解剖：杏仁核「基底外側核（Basolateral）」管感覺連結與古典制約記憶；「中央核（Central）」管注意力與自律／內分泌系統！海馬迴縮減配「PTSD」（且屬相關證據，治療後可回升）！",
+      "pageRef": "pp. 354–364"
+    },
+    {
+      "id": "c10-11",
+      "section": "10.4 Emotion",
+      "termEn": "Universal Facial Expressions (Ekman's 7), Cultural Display Rules & Body Language",
+      "termZh": "七大普世臉部表情、文化表達規則與肢體語言",
+      "definitionZh": "文化表達規則（Cultural display rules）指特定文化規定何種情緒與頻率可被公開展現的標準：Matsumoto (1990) 發現美國受試者不論獨處或有他人在場都會表現恐懼、憤怒、厭惡等負面情緒，日本受試者則「只在獨處時」表露；重視社會凝聚力的文化傾向先抑制情緒以評估最適當回應。然而「辨識與產生」基本臉部表情的能力具跨文化普世性：Paul Ekman (1972) 赴巴布亞紐幾內亞研究從未接觸外人的石器前文字部落男性，加上「先天失明者（congenitally blind）」從未見過他人表情卻仍做出相同表情，印證 Darwin (1872) 演化普世說！七大普世表情（Ekman & Keltner, 1997）：**快樂（Happiness）、驚訝（Surprise）、悲傷（Sadness）、恐懼（Fright/Fear）、厭惡（Disgust）、輕蔑（Contempt）、憤怒（Anger）**。此外，人類對「肢體語言（Body language）」傳遞的情緒極為敏感，甚至在「無意識覺察」狀態下即可接收（de Gelder, 2006; Tamietto et al., 2009）。",
+      "definitionEn": "Cultural display rules govern when and how emotions are expressed (e.g., Japanese participants expressing negative emotions only when alone vs Americans alone or with others). Yet basic facial expressions are universal (Ekman's New Guinea study; congenitally blind individuals; Darwin 1872): 7 universal emotions—happiness, surprise, sadness, fright, disgust, contempt, and anger.",
+      "example": "天生全盲的人開心時依然揚起嘴角、厭惡時依然皺鼻 → 強有力反駁「基本臉部表情全靠視覺模仿學習」之說法！",
+      "examTip": "必背七大普世表情清單（尤記「輕蔑 Contempt」在列，而憂鬱 Melancholy、內疚 Guilt、嫉妒 Jealousy、驕傲 Pride 均不在 Ekman 7 大之列！），並區分「表情產生普世」vs「表達場合受文化規則規範」。",
+      "pageRef": "pp. 354–364"
+    },
+    {
+      "id": "c10-12",
+      "section": "10.4 Emotion",
+      "termEn": "ASD Emotional Processing & Covert vs. Overt Emotion Regulation (Aldao & Dixon-Gordon)",
+      "termZh": "自閉症情緒辨識表達缺損與內隱 vs. 外顯情緒調節策略",
+      "definitionZh": "自閉症光譜障礙（ASD）兒童在「辨識他人情緒狀態」（源於難以區辨非口語表情，Hobson 1986）以及「透過語調與臉部表情表達情緒」（Macdonald et al., 1989）兩方面皆存在困難；教育課程、CBT 與藥物治療在協助其處理情緒資訊上展現一定潛力。情緒調節（Emotion regulation）指個體調整情緒經驗與表達的方式，分為：(1) **內隱情緒調節策略（Covert strategies）**：發生於個體內心（如內在重新評估、壓抑思考）；(2) **外顯情緒調節策略（Overt strategies）**：涉及他人或外在行動（如向他人尋求建議、喝酒）。Aldao & Dixon-Gordon (2014) 研究 218 名大學生發現——**外顯情緒調節策略（Overt strategies）比內隱策略（Covert strategies）更能有效預測心理病理症狀（better predictors of psychopathology）**！另研究發現社交前狂飲（Pregaming）與情緒調節策略之間亦存在複雜關聯（Pederson, 2016）。",
+      "definitionEn": "Children with ASD struggle with both recognizing nonverbal emotional expressions and expressing emotions via voice/face. Emotion regulation divides into covert (internal) and overt (involving others or actions like seeking advice or drinking alcohol); Aldao & Dixon-Gordon (2014) found overt strategies were better predictors of psychopathology than covert strategies.",
+      "example": "心情低落時自己默默轉念＝Covert strategy；心情低落時找朋友討拍或藉酒澆愁＝Overt strategy（實證上 Overt 更能預測心理障礙症狀！）。",
+      "examTip": "超冷門卻極精準的 Connect the Concepts 考點：在 218 名大學生研究中，「Overt（外顯）」比「Covert（內隱）」情緒調節策略更能預測心理病理，千萬別直覺選反！",
+      "pageRef": "pp. 354–364"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair10-01",
+      "category": "10.1 過度合理化效應的調節界線",
+      "left": {
+        "termEn": "Tangible + Expected Extrinsic Rewards",
+        "termZh": "實體且可預期的外在獎賞（如薪水／獎金）",
+        "keyPoint": "最容易引發「過度合理化效應（Overjustification effect）」，讓原本喜愛的活動被重新歸類為「工作」，一旦撤除獎賞便失去內在動力。"
+      },
+      "right": {
+        "termEn": "Intangible Praise / Unexpected (Surprise) Rewards",
+        "termZh": "口頭稱讚或意外驚喜獎賞",
+        "keyPoint": "口頭讚美（verbal praise）反而可能「提升」內在動機；若當事人事先未預期、獎賞以驚喜形式出現，內在動機通常不會受損（Deci et al., 1999）。"
+      },
+      "trapWarning": "考題極愛寫「任何外在強化物都會降低內在動機」——記住口頭讚美與驚喜獎賞是兩大反例！"
+    },
+    {
+      "id": "pair10-02",
+      "category": "10.1 Yerkes-Dodson 最適喚起定律雙向對照",
+      "left": {
+        "termEn": "Simple Tasks → Relatively HIGH Arousal",
+        "termZh": "簡單任務 → 較高喚起水準表現最佳",
+        "keyPoint": "簡單、熟練、低認知負荷的任務在較高喚起下較能保持專注與衝勁，避免因無聊輕敵而失常。"
+      },
+      "right": {
+        "termEn": "Complex / Difficult Tasks → Relatively LOW Arousal",
+        "termZh": "複雜困難任務 → 較低喚起水準表現最佳",
+        "keyPoint": "需要精密思考、解題或高專注力的困難任務，一旦喚起過高便會因焦慮癱瘓表現，故在較低喚起下表現最佳。"
+      },
+      "trapWarning": "切記 Yerkes-Dodson 絕不是「所有任務都在中間喚起最好」，而是依難度左右偏移（簡單偏高、困難偏低）！"
+    },
+    {
+      "id": "pair10-03",
+      "category": "10.1 社會動機：Affiliation vs. Intimacy & Maslow 頂層演進",
+      "left": {
+        "termEn": "Need for Affiliation vs. Need for Intimacy",
+        "termZh": "親和需求 vs. 親密需求",
+        "keyPoint": "Affiliation＝鼓勵與他人保持「正向互動（positive interactions）」；Intimacy＝驅使尋求「深層且具意義的關係（deep, meaningful relationships）」。"
+      },
+      "right": {
+        "termEn": "Self-Actualization vs. Self-Transcendence (Maslow)",
+        "termZh": "自我實現 vs. 自我超越",
+        "keyPoint": "Self-actualization＝發揮個人最大潛能（原金字塔頂層）；Self-transcendence＝Maslow 晚年加在自我實現「之上」的新層級，追求超越個人私利的意義與奉獻（如甘地絕食）。"
+      },
+      "trapWarning": "別把 Self-transcendence 誤放在自我實現下面，也別混淆 Affiliation（廣泛交際）與 Intimacy（深層連結）！"
+    },
+    {
+      "id": "pair10-04",
+      "category": "10.2 飢餓與飲食調節：三大飲食障礙精辨",
+      "left": {
+        "termEn": "Bulimia Nervosa vs. Binge Eating Disorder",
+        "termZh": "暴食症 vs. 嗜食症（DSM-5 新增）",
+        "keyPoint": "兩者皆有暴食發作；Bulimia 必伴隨催吐、瀉藥或過度運動等「不當補償行為」（易致蛀牙、心腎衰竭）；Binge eating disorder 「無補償行為」，靠事後強烈「罪惡感與心理痛苦」區別一般吃太多！"
+      },
+      "right": {
+        "termEn": "Anorexia Nervosa vs. Prader-Willi Syndrome",
+        "termZh": "厭食症 vs. 普瑞德威利症候群（PWS）",
+        "keyPoint": "Anorexia 藉極端節食／過度運動維持過低體重，具扭曲身體意象與停經（Amenorrhea）；PWS 則是基因導致「下視丘異常」，引發持續劇烈飢餓、低代謝與兒童重度肥胖（且無法性成熟）。"
+      },
+      "trapWarning": "看到「暴食＋無催吐＋強烈愧疚痛苦」立刻鎖定 DSM-5 的 Binge eating disorder，千萬別選 Bulimia 或普通 overeating！"
+    },
+    {
+      "id": "pair10-05",
+      "category": "10.3 性行為腦區雙重分離（必考解剖陷阱！）",
+      "left": {
+        "termEn": "Medial Preoptic Area (Hypothalamus) → ABILITY",
+        "termZh": "下視丘內側視前區 → 掌管「性行為能力」",
+        "keyPoint": "受損會徹底破壞公鼠執行性交的「能力（ability）」，但公鼠依然拚命尋求發情母鼠（「性動機」完好無缺！）。"
+      },
+      "right": {
+        "termEn": "Amygdala & Nucleus Accumbens (Limbic) → MOTIVATION",
+        "termZh": "杏仁核與伏隔核 → 掌管「性動機」",
+        "keyPoint": "受損會顯著降低「性動機（motivation）」，但執行性行為的「能力（ability）」仍保持完整（公鼠與母鼠皆觀察到此分離現象！）。"
+      },
+      "trapWarning": "這對在 OpenStax 課後習題直接考過！記口訣：MPOA（下視丘）管「能不能做（Ability）」；杏仁核＋伏隔核（邊緣獎賞）管「想不想做（Motivation）」！"
+    },
+    {
+      "id": "pair10-06",
+      "category": "10.3 性學先驅研究法對照：Kinsey vs. Masters & Johnson",
+      "left": {
+        "termEn": "Alfred Kinsey (1948 / 1953)",
+        "termZh": "金賽報告",
+        "keyPoint": "方法＝大規模「個人訪談與問卷調查」（遭批抽樣與統計誤差，失洛克菲勒經費）；貢獻＝金賽量表（Kinsey scale）、揭示女性同樣對性有興趣、自慰無害、同性性行為普遍。"
+      },
+      "right": {
+        "termEn": "William Masters & Virginia Johnson (1966)",
+        "termZh": "麥斯特與強生研究",
+        "keyPoint": "方法＝「實驗室直接生理觀察」近 700 人、近 10,000 次性行為；貢獻＝四階段性反應週期（Excitement → Plateau → Orgasm → Resolution ＋ Refractory period）、陰莖大小與伴侶快感無關。"
+      },
+      "trapWarning": "OpenStax 習題考過：發現「性慾與性能力可分離」是動物腦損研究，**不是** Kinsey 研究的發現！"
+    },
+    {
+      "id": "pair10-07",
+      "category": "10.3 性傾向、性別認同與常混名詞精辨",
+      "left": {
+        "termEn": "Sexual Orientation vs. Gender Identity",
+        "termZh": "性傾向 vs. 性別認同",
+        "keyPoint": "Sexual orientation＝對他人的情感／浪漫／情慾吸引（Asexual 無性吸引 ≠ Aromantic 無浪漫吸引）；Gender identity＝內在自認的性別（Cisgender 順性別 vs Transgender 跨性別）。"
+      },
+      "right": {
+        "termEn": "Transgender vs. Intersex vs. Cross-Dressing",
+        "termZh": "跨性別 vs. 雙性人 vs. 變裝",
+        "keyPoint": "三者皆不可互換！Intersex 指先天生殖解剖／荷爾蒙／染色體異於典型二元（多數不自認跨性別）；Cross-dressing 屬個人衣著風格表達，不代表是跨性別；且並非所有跨性別者都有 Gender dysphoria！"
+      },
+      "trapWarning": "也別忘記 DSM-5（列為 Gender dysphoria，須 ≥6 個月）vs WHO 2019（更名 Gender incongruence 移出精神障礙，改歸性健康）的關鍵差異！"
+    },
+    {
+      "id": "pair10-08",
+      "category": "10.4 情感狀態精辨：Emotion vs. Mood",
+      "left": {
+        "termEn": "Emotion（情緒）",
+        "termZh": "強烈、針對特定事件、有意識且具意向性",
+        "keyPoint": "相對強烈（intense）、對特定經驗或想法的即時反應、通常被意識覺察且具有指向對象的意向性（intentionality）。"
+      },
+      "right": {
+        "termEn": "Mood（心境）",
+        "termZh": "持久、較溫和、無特定事件、不具意向性",
+        "keyPoint": "持續時間較長（prolonged）、強度較低（less intense）、並非因特定單一事件引起、未必被意識察覺且不具意向性（Beedie et al., 2011）。"
+      },
+      "trapWarning": "考題常把「prolonged, less intense, without a specific trigger」當作 Emotion 的定義——錯，那是 Mood！"
+    },
+    {
+      "id": "pair10-09",
+      "category": "10.4 三大經典情緒理論：James-Lange vs. Cannon-Bard vs. Schachter-Singer",
+      "left": {
+        "termEn": "James-Lange vs. Cannon-Bard",
+        "termZh": "詹姆士—蘭格 vs. 坎農—巴德",
+        "keyPoint": "James-Lange：先有獨特生理喚起 → 之後才體驗情緒（最支持測謊準確）；Cannon-Bard：生理喚起與情緒體驗「同時且獨立」發生（反對各情緒生理反應截然不同）。"
+      },
+      "right": {
+        "termEn": "Schachter-Singer Two-Factor Theory",
+        "termZh": "沙赫特—辛格二因子論",
+        "keyPoint": "認為各情緒生理喚起極為相似，須透過「情境脈絡給予認知標籤（cognitive label）」才產生特定情緒（1962 腎上腺素實驗：未獲告知者將喚起錯誤歸因於助手的狂喜或憤怒）。"
+      },
+      "trapWarning": "考前必看圖 10.21 順序：James-Lange（刺激→生理→情緒）；Cannon-Bard（刺激→生理∥情緒並行）；Schachter-Singer（刺激→生理＋認知標籤→情緒）！"
+    },
+    {
+      "id": "pair10-10",
+      "category": "10.4 現代認知與神經情緒理論：Lazarus vs. Zajonc/LeDoux vs. Barrett",
+      "left": {
+        "termEn": "Lazarus Cognitive-Mediational vs. Schachter-Singer",
+        "termZh": "拉札勒斯認知中介論 vs. 二因子論",
+        "keyPoint": "Lazarus (1991) 主張對刺激的認知評價（appraisal）即時且常為「無意識」，且評價「先於」認知標籤並直接決定情緒（對比 Schachter-Singer 聚焦事後標記生理喚起）。"
+      },
+      "right": {
+        "termEn": "Zajonc & LeDoux vs. Barrett's Constructivist Theory",
+        "termZh": "認知前雙路徑論 vs. 巴瑞特情緒建構論",
+        "keyPoint": "Zajonc/LeDoux 主張部分情緒完全繞過認知（直覺好惡／丘腦直通杏仁核快路徑）；Barrett (2017) 主張情緒絕非天生內建，而是大腦以過往經驗對相同生理狀態（如胃翻攪）做出的「概念預測建構」。"
+      },
+      "trapWarning": "最愛考對比：Zajonc/LeDoux＝部分恐懼無需認知直接觸發；Lazarus＝必經（常無意識的）評價中介；Barrett＝情緒非天生，是後天經驗預測建構！"
+    },
+    {
+      "id": "pair10-11",
+      "category": "10.4 杏仁核兩大次核團（神經解剖高頻對調！）",
+      "left": {
+        "termEn": "Basolateral Complex (Amygdala)",
+        "termZh": "基底外側核複合體",
+        "keyPoint": "與大腦各「感覺區域」密集相連，專門負責「古典制約（classical conditioning）」以及替學習與記憶賦予情緒價值。"
+      },
+      "right": {
+        "termEn": "Central Nucleus (Amygdala)",
+        "termZh": "中央核",
+        "keyPoint": "參與「注意力（attention）」，並連結「下視丘與腦幹（hypothalamus & brainstem）」以調控自律神經系統與內分泌系統活動（Pessoa, 2010）。"
+      },
+      "trapWarning": "記憶法：Basolateral（外側靠感覺皮質）＝感覺連結＋古典制約記憶；Central（中央深入連結下視丘腦幹）＝注意力＋自律與內分泌系統！"
+    },
+    {
+      "id": "pair10-12",
+      "category": "10.4 情緒調節與表達：Universal vs. Display Rules & Covert vs. Overt",
+      "left": {
+        "termEn": "Universal Expressions vs. Cultural Display Rules",
+        "termZh": "七大普世表情 vs. 文化表達規則",
+        "keyPoint": "「產生與辨識」7 大基本表情（含 Contempt）具先天跨文化普世性（Ekman 紐幾內亞、先天盲人）；但「何時、跟誰展現」受文化表達規則約束（日本受試者僅獨處時表達負面情緒）。"
+      },
+      "right": {
+        "termEn": "Covert vs. Overt Emotion Regulation (Aldao & Dixon-Gordon, 2014)",
+        "termZh": "內隱 vs. 外顯情緒調節策略",
+        "keyPoint": "Covert 發生於內心；Overt 涉及他人或行動（求助、飲酒）。實證研究 218 名大學生發現「Overt 外顯策略」比 Covert 更能有效預測心理病理！"
+      },
+      "trapWarning": "別把「表達規則有文化差異」誤推論成「基本臉部表情是文化學來的」，也別反轉 Overt＞Covert 預測心理病理的實證結果！"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study10-01",
+      "researcher": "Edward Deci, Richard Koestner, & Richard Ryan",
+      "year": "1972 / 1999",
+      "nameEn": "Overjustification Effect & Extrinsic Reward Moderators",
+      "nameZh": "過度合理化效應與外在獎賞調節變項統合分析",
+      "section": "10.1",
+      "paradigm": "檢視給予原本具內在動機的活動不同類型外在酬賞（實體金錢 vs 口頭讚美；預期 vs 驚喜）後，個體後續自發投入意願的變化。",
+      "keyFindings": "「可預期的實體獎賞（金錢）」最容易削弱內在動機（過度合理化效應）；相反地，「口頭稱讚（intangible praise）」可能提升內在動機，而「意外驚喜獎賞」通常不會損害內在動機。",
+      "examAngle": "Part I 情境題常以嗜好變工作（如烘焙）考定義，Part II 則愛以口頭稱讚與驚喜獎賞作為反例陷阱！",
+      "pageRef": "pp. 334–339"
+    },
+    {
+      "id": "study10-02",
+      "researcher": "Robert Yerkes & John Dodson",
+      "year": "1908",
+      "nameEn": "The Yerkes-Dodson Law of Optimal Arousal",
+      "nameZh": "耶基斯—多德森最適喚起定律",
+      "section": "10.1",
+      "paradigm": "探討不同生理喚起水準在簡單任務與複雜困難任務上對操作表現的影響曲線。",
+      "keyFindings": "整體呈倒 U 型關係（過低無聊、過高焦慮皆損表現），且最適喚起點隨任務難度移動：簡單任務在「較高」喚起表現最佳，困難複雜任務在「較低」喚起表現最佳。",
+      "examAngle": "必考倒 U 曲線判讀與簡單／複雜任務喚起方向對比。",
+      "pageRef": "pp. 334–339"
+    },
+    {
+      "id": "study10-03",
+      "researcher": "Roland Weinsier et al.",
+      "year": "2000",
+      "nameEn": "Empirical Challenge to Set-Point Theory of Body Weight",
+      "nameZh": "體重「設定點理論」代謝率假設實證檢驗",
+      "section": "10.2",
+      "paradigm": "比較近期大幅減重者與體重穩定對照組的基礎代謝率，以驗證設定點理論關於「減重後代謝率必代償性下降」的預測。",
+      "keyFindings": "剛大幅減重者與對照組之間「並無代謝率差異」，加上該理論忽略社會環境與食物可得性，削弱了嚴格設定點理論的實證基礎。",
+      "examAngle": "示範教科書中「直覺流行理論（Set-point theory）vs 未獲實證支持的預測」之標準考法。",
+      "pageRef": "pp. 340–345"
+    },
+    {
+      "id": "study10-04",
+      "researcher": "Barry Everitt (1990) & Jill Becker et al. (2001)",
+      "year": "1990 / 2001",
+      "nameEn": "Neural Dissociation of Sexual Ability and Motivation in Rats",
+      "nameZh": "大鼠性能力（內側視前區）與性動機（杏仁核／伏隔核）神經分離研究",
+      "section": "10.3",
+      "paradigm": "分別對公鼠與母鼠的下視丘內側視前區（MPOA）或邊緣系統（杏仁核、伏隔核）進行病灶實驗，量測其交配執行能力與為接觸配偶願意付出的努力。",
+      "keyFindings": "MPOA 受損徹底喪失交配「能力」但「動機」完好；杏仁核與伏隔核受損大幅降低「動機」但「能力」完好，證明兩者由獨立神經迴路調控。",
+      "examAngle": "極適合設計成 2×2 腦區病灶表格數據判讀題！",
+      "pageRef": "pp. 346–353"
+    },
+    {
+      "id": "study10-05",
+      "researcher": "Alfred Kinsey (1948, 1953) & Masters and Johnson (1966)",
+      "year": "1948–1966",
+      "nameEn": "Kinsey Sexual Surveys vs. Masters & Johnson Lab Observations",
+      "nameZh": "金賽性學問卷調查 vs. 麥斯特與強生實驗室生理觀察",
+      "section": "10.3",
+      "paradigm": "Kinsey 以大規模個人訪談收集人類性行為自陳數據；Masters & Johnson 在實驗室直接量測近 700 人、近 10,000 次性行為之血壓、呼吸與生殖器充血潤滑。",
+      "keyFindings": "Kinsey 提出金賽光譜量表並打破自慰與女性性欲迷思（但抽樣統計受批）；Masters & Johnson 建立四階段性反應週期（興奮→高原→高潮→消退＋不應期）並證明陰莖大小與伴侶快感無關。",
+      "examAngle": "常考兩組研究法差異（訪談 vs 實驗室生理實測）與具體發現歸屬。",
+      "pageRef": "pp. 346–353"
+    },
+    {
+      "id": "study10-06",
+      "researcher": "John Money (1962, 1975) / Case of David Reimer & Robert Spitzer (2012)",
+      "year": "1962–2012",
+      "nameEn": "The David Reimer Case (Psychosexual Neutrality Refuted) & Spitzer's Recantation",
+      "nameZh": "David Reimer 個案（推翻心理性別中立論）與 Spitzer 扭轉治療撤稿致歉",
+      "section": "10.3",
+      "paradigm": "Money 將陰莖受損男嬰 Bruce 閹割當女孩 Brenda 撫養以驗證「社會化＞生物」；Spitzer 曾發表修復治療論文後於 2012 年公開檢討其研究設計缺陷。",
+      "keyFindings": "Brenda 始終抗拒女性認同並改回男性 David（2004 自殺），駁斥純社會化論並促成德國 2013 年雙性嬰兒未定性別法；Spitzer 公開撤回論文並承認缺乏科學證據證明性傾向可被扭轉。",
+      "examAngle": "兩大科學倫理與性別／性傾向核心實證案，極常出現在 Part II 是非辨析中！",
+      "pageRef": "pp. 346–353"
+    },
+    {
+      "id": "study10-07",
+      "researcher": "Stanley Schachter & Jerome Singer",
+      "year": "1962",
+      "nameEn": "Epinephrine & Confederate Study (Two-Factor Theory of Emotion)",
+      "nameZh": "腎上腺素與情緒助手實驗（情緒二因子理論）",
+      "section": "10.4",
+      "paradigm": "男性受試者注射引發交感喚起的腎上腺素，分「正確告知副作用」與「未告知／誤導副作用」組，再與演出狂喜或憤怒的實驗助手同處一室。",
+      "keyFindings": "正確告知組將心跳歸因於針劑而「無情緒改變」；未告知／誤導組則利用情境線索將相同生理喚起「錯誤歸因（misattribute）」為狂喜或憤怒，證實生理喚起＋情境認知標籤共同造就情緒。",
+      "examAngle": "心理學史上最經典 2×2 實驗之一——務必記得「告知組＝無情緒變化、未告知組＝跟隨助手情緒」！",
+      "pageRef": "pp. 354–364"
+    },
+    {
+      "id": "study10-08",
+      "researcher": "David Havas et al. (2010) & Soussignan (2002)",
+      "year": "2002 / 2010",
+      "nameEn": "Botox Frown Paralysis & Facial Feedback Hypothesis",
+      "nameZh": "肉毒桿菌麻痺皺眉肌與臉部回饋假說實驗",
+      "section": "10.4",
+      "paradigm": "Havas 以 Botox 注射暫時麻痺憂鬱症受試者的皺眉肌群；Soussignan 操弄不同強度的微笑並量測主觀情緒與生理反應。",
+      "keyFindings": "皺眉肌被麻痺後，憂鬱受試者回報的憂鬱程度顯著降低；微笑強度愈大，對小事的快樂感愈高且伴隨生理喚起差異，支持臉部表情能反向調節情緒。",
+      "examAngle": "檢驗「表情 → 情緒」的雙向因果證據（Facial feedback hypothesis）。",
+      "pageRef": "pp. 354–364"
+    },
+    {
+      "id": "study10-09",
+      "researcher": "Stephanie Moriceau & Regina Sullivan (2006) / Raineki et al. (2012)",
+      "year": "2006 / 2012",
+      "nameEn": "Maternal Presence Buffering Amygdala Fear & Early Abuse Depressive Model",
+      "nameZh": "母鼠在場緩衝杏仁核恐懼制約與早期受虐類憂鬱動物實驗",
+      "section": "10.4",
+      "paradigm": "Moriceau 讓幼鼠在母鼠在場或不在場下經歷氣味配電擊；Raineki 讓出生 8–12 天幼鼠處於墊料不足（母鼠分心疏忽）或無母電擊組並追蹤至青少年期。",
+      "keyFindings": "無母時氣味配電擊升高杏仁核並形成氣味厭惡，有母時杏仁核「不升高」且反對氣味產生偏好；早期受虐幼鼠青少年期杏仁核過度活躍且呈現類憂鬱行為。",
+      "examAngle": "示範早期依附情境如何直接改寫杏仁核恐懼學習迴路與青少年情感脆弱性。",
+      "pageRef": "pp. 354–364"
+    },
+    {
+      "id": "study10-10",
+      "researcher": "Joseph LeDoux (1996, 2002) & Lisa Feldman Barrett (2017)",
+      "year": "1996–2017",
+      "nameEn": "Dual Fear Pathways of the Amygdala vs. Theory of Constructed Emotion",
+      "nameZh": "LeDoux 杏仁核恐懼雙路徑 vs. Barrett 情緒建構理論",
+      "section": "10.4",
+      "paradigm": "LeDoux 追蹤恐懼刺激經丘腦投射至杏仁核的神經傳導路徑；Barrett 整合三十年跨領域研究探討大腦如何由內感受與經驗建構情緒概念。",
+      "keyFindings": "LeDoux 證實快速無認知路徑（丘腦→杏仁核）與慢速精細路徑（丘腦→皮質→杏仁核）；Barrett 提出情緒非天生內建，大腦可對相同生理狀態（如胃翻攪）依情境預測建構出飢餓或擔憂。",
+      "examAngle": "現代情緒神經科學兩大對照觀點，極適合作為高階 Part I/II 理論辨析題。",
+      "pageRef": "pp. 354–364"
+    },
+    {
+      "id": "study10-11",
+      "researcher": "Paul Ekman (1972) & David Matsumoto (1990, 2008)",
+      "year": "1972–2008",
+      "nameEn": "New Guinea Universal Expressions & U.S.–Japan Cultural Display Rules",
+      "nameZh": "巴布亞紐幾內亞普世表情研究與美日文化表達規則比較",
+      "section": "10.4",
+      "paradigm": "Ekman 訪查與世隔絕的紐幾內亞前文字部落男性呈現四種生活情境之表情；Matsumoto 比較美國與日本受試者在獨處與他人在場時表達負面情緒的差異。",
+      "keyFindings": "確立 7 大跨文化普世表情（含先天盲人亦同：快樂、驚訝、悲傷、恐懼、厭惡、輕蔑、憤怒），但美國人獨處與眾人前皆表負面情緒，日本人僅在獨處時表露（文化表達規則）。",
+      "examAngle": "精準區分「基本表情生理機制普世」vs「社交場合表現受文化規則制約」。",
+      "pageRef": "pp. 354–364"
+    },
+    {
+      "id": "study10-12",
+      "researcher": "Amelia Aldao & Katherine Dixon-Gordon",
+      "year": "2014",
+      "nameEn": "Covert vs. Overt Emotion Regulation Strategies and Psychopathology",
+      "nameZh": "內隱 vs. 外顯情緒調節策略預測心理病理研究",
+      "section": "10.4",
+      "paradigm": "調查 218 名大學生使用內隱（內在心理）與外顯（涉及他人或行動如求助、飲酒）情緒調節策略的頻率及其心理障礙症狀。",
+      "keyFindings": "外顯情緒調節策略（Overt strategies）比內隱策略（Covert strategies）更能有效預測心理病理症狀。",
+      "examAngle": "Connect the Concepts 高頻冷門考點，考驗是否細讀課本專欄而非憑直覺猜測！",
+      "pageRef": "pp. 354–364"
+    }
+  ],
+  "pdfPages": "pp. 333–370",
+  "theoryEvidence": [
+    {
+      "id": "te10-01",
+      "section": "§10.1",
+      "theoryEn": "Drive Reduction, Yerkes-Dodson Arousal & Maslow's Hierarchy",
+      "theoryZh": "驅力減降、耶克斯—多德森喚起律與馬斯洛需求層次",
+      "claim": "動機源於恢復生理恆定（驅力減降）、維持最適喚起水準（Yerkes-Dodson），或依生理→安全→歸屬→尊重→自我實現階梯向上滿足。",
+      "supportingEvidence": "Yerkes-Dodson 倒 U 曲線廣泛獲實驗驗證（簡單任務適高喚起、複雜任務適較低喚起）；內在動機遭不當外在獎賞削弱（過度合理化效應）亦獲證實。",
+      "limitsChallenges": "單靠驅力減降無法解釋為何人類會主動尋求高刺激（如雲霄飛車、好奇探索）；Maslow 層次論則遭批缺乏實證檢驗且過度個人主義，未能解釋人們常在未滿足低層需求時追求高層理想。"
+    },
+    {
+      "id": "te10-02",
+      "section": "§10.2",
+      "theoryEn": "Set-Point Theory of Body Weight vs. Metabolic & Environmental Factors",
+      "theoryZh": "體重設定點理論 vs. 代謝與環境因素",
+      "claim": "設定點理論主張每人有基因決定的理想體重，偏離時身體會調整食慾與代謝率將體重拉回設定點。",
+      "supportingEvidence": "解釋了為何嚴格節食者往往面臨基礎代謝率下降、強烈飢餓感與體重反彈（yo-yo dieting）。",
+      "limitsChallenges": "現代肥胖盛行率在短短數十年內飆升（遠快於基因演化），顯示純設定點理論忽略了高熱量飲食環境、社會壓力與行為習慣的巨大推力。"
+    },
+    {
+      "id": "te10-03",
+      "section": "§10.4",
+      "theoryEn": "Four Classic Theories of Emotion (James-Lange, Cannon-Bard, Schachter-Singer, Lazarus)",
+      "theoryZh": "四大情緒理論對決（生理回饋 vs. 同時發生 vs. 雙因素認知標記）",
+      "claim": "James-Lange 主張「先反應再有情緒」；Cannon-Bard 主張「生理與情緒同時獨立發生」；Schachter-Singer 主張「生理喚起＋認知標記」；Lazarus 主張「先認知評估再觸發反應」。",
+      "supportingEvidence": "臉部回饋假說與神經生理模式支持部分 James-Lange；雙因素實驗（腎上腺素＋情境線索）支持 Schachter-Singer；LeDoux 杏仁核快／慢雙通路則調解了 Zajonc（無意識快速反應）與 Lazarus（皮質慢速評估）之爭。",
+      "limitsChallenges": "James-Lange 難以解釋為何恐懼與憤怒有極相似的交感神經喚起卻體驗迥異；Schachter-Singer 原始實驗亦因部分複製效果不穩而受到方法學檢討。"
+    },
+    {
+      "id": "te10-04",
+      "section": "§10.4",
+      "theoryEn": "Universal Facial Expressions (Ekman) vs. Cultural Display Rules",
+      "theoryZh": "七大普世臉部表情 vs. 文化表達規則",
+      "claim": "Paul Ekman 提出快樂、驚訝、悲傷、恐懼、厭惡、輕蔑、憤怒七種基本情緒具跨文化普世臉部表情。",
+      "supportingEvidence": "巴布亞紐幾內亞與世隔絕部落研究及先天盲童（自發微笑與皺眉）支持情緒表情的演化生物基礎。",
+      "limitsChallenges": "文化表達規則（cultural display rules，如集體主義文化在公開場合抑制負面情緒）與現代建構情緒論（Lisa Feldman Barrett）指出，情緒辨識與分類高度依賴語言與文化脈絡。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr10-01",
+      "section": "§10.4",
+      "authors": "Stanley Schachter & Jerome E. Singer",
+      "year": "1962",
+      "title": "Cognitive, social, and physiological determinants of emotional state",
+      "venue": "Psychological Review, 69(5), 379–399",
+      "takeawayZh": "情緒雙因素理論經典實驗（注射腎上腺素並操弄同夥情緒線索），闡明「生理喚起＋認知標籤」如何共同塑造情緒。",
+      "url": "https://scholar.google.com/scholar?q=Schachter+Singer+1962+Cognitive+social+and+physiological+determinants+of+emotional+state"
+    },
+    {
+      "id": "fr10-02",
+      "section": "§10.4",
+      "authors": "Joseph E. LeDoux",
+      "year": "1996",
+      "title": "The Emotional Brain: The Mysterious Underpinnings of Emotional Life",
+      "venue": "Simon & Schuster",
+      "takeawayZh": "揭示恐懼處理的視丘→杏仁核「快通路（低路）」與視丘→皮質→杏仁核「慢通路（高路）」，整合情緒神經科學。",
+      "url": "https://scholar.google.com/scholar?q=Joseph+LeDoux+1996+The+Emotional+Brain"
+    },
+    {
+      "id": "fr10-03",
+      "section": "§10.4",
+      "authors": "Paul Ekman & Wallace V. Friesen",
+      "year": "1971",
+      "title": "Constants across cultures in the face and emotion",
+      "venue": "Journal of Personality and Social Psychology, 17(2), 124–129",
+      "takeawayZh": "在巴布亞紐幾內亞無文字接觸部落測試基本臉部表情辨識，成為普世情緒理論與文化表達規則研究的起點。",
+      "url": "https://scholar.google.com/scholar?q=Ekman+Friesen+1971+Constants+across+cultures+in+the+face+and+emotion"
+    }
+  ]
+}

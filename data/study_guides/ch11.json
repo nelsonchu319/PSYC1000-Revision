@@ -1,0 +1,517 @@
+{
+  "chapterId": "ch11",
+  "number": 11,
+  "titleEn": "Personality",
+  "titleZh": "人格心理學",
+  "overview": "本章橫跨人格心理學兩千年演變：從古希臘體液說與顱相學，到 Freud 精神動力學（本我/自我/超我、七大防衛機制、性心理五階段）、四大新佛洛伊德學派（Adler、Erikson、Jung、Horney）、行為與社會認知取向（Skinner、Bandura、Rotter、Mischel）、人本主義（Maslow、Rogers）、生物與氣質取向、特質論（Allport、Cattell、Eysenck、Big Five、HEXACO）、跨文化視角，以及客觀與投射人格測驗（MMPI-2 vs Rorschach/TAT/RISB/C-TCB/TEMAS）。人物與相近術語極多，是 Final 最容易出現「概念對調」與「張冠李戴」的超級陷阱章！",
+  "examWeightHint": "高頻易混重災區：(1) 七大防衛機制情境辨析；(2) Adler/Erikson/Jung/Horney 核心術語配對（尤其 Electra complex 是 Jung 提出！）；(3) Self-efficacy vs Locus of Control vs Self-regulation；(4) Big Five 隨年齡升降趨勢；(5) MMPI-2 Lie Scale 與 Rorschach（Exner 計分例外有效）vs TAT 效度陷阱。",
+  "coreConcepts": [
+    {
+      "id": "c11-01",
+      "section": "11.1 What Is Personality?",
+      "termEn": "Personality & Historical Perspectives (Humors, Phrenology, Kant vs. Wundt)",
+      "termZh": "人格定義與早期歷史觀點（體液說、顱相學、康德 vs. 馮特）",
+      "definitionZh": "人格（Personality）指驅使個體以特定方式持續思考、感受與行為的長期穩定特質與模式（源自拉丁文 persona 面具）。Hippocrates 與 Galen 提出四體液氣質說：膽汁質（Choleric，黃膽汁/肝，熱情大膽）、憂鬱質（Melancholic，黑膽汁/腎，焦慮保留）、多血質（Sanguine，紅血/心，樂觀開朗）、黏液質（Phlegmatic，白黏液/肺，冷靜可靠）。Franz Gall (1780) 提出偽科學顱相學（Phrenology，量頭骨隆起）。Kant 主張四氣質互不重疊；Wundt 改以兩大維度軸（情緒強弱 emotional/nonemotional ＋ 可變/不可變 changeable/unchangeable）分類。",
+      "definitionEn": "Personality consists of long-standing traits and patterns propelling consistent thoughts, feelings, and behaviors. Early views included Hippocrates/Galen's four humors, Gall's phrenology, Kant's non-overlapping types, and Wundt's two-axis model.",
+      "example": "依 Wundt 兩軸：膽汁質（Choleric）＝強情緒＋可變；黏液質（Phlegmatic）＝弱情緒＋不可變。",
+      "examTip": "注意區分：Freud 才是提出「第一個全面人格理論（first comprehensive theory of personality）」的人，而非 Hippocrates、Gall 或 Wundt！",
+      "pageRef": "pp. 372–373"
+    },
+    {
+      "id": "c11-02",
+      "section": "11.2 Freud and the Psychodynamic Perspective",
+      "termEn": "Levels of Consciousness & Id, Ego, Superego",
+      "termZh": "意識冰山與人格三結構（本我、自我、超我）",
+      "definitionZh": "Freud 將心智比作冰山（僅約 1/10 為意識，其餘為潛意識），透過壓抑（Repression）將不可接受的衝動留在潛意識。人格由三系統互動形成：本我（Id，天生潛意識，依「享樂原則 Pleasure principle」求即時滿足）；超我（Superego，社會化道德良知，追求完美，未達標便生內疚）；自我（Ego，理性與外顯的自己，依「現實原則 Reality principle」在現實中協調本我與超我）。",
+      "definitionEn": "The unconscious id follows the pleasure principle; the superego acts as moral conscience; the rational ego follows the reality principle to balance id drives and superego standards.",
+      "example": "很餓想直接搶別人便當（Id）→「偷竊可恥」（Superego）→ 決定先去便利商店買飯糰（Ego）。",
+      "examTip": "冷門細節必記：Anna O.（Bertha Pappenheim，「談話療法 talking cure」）是由 Josef Breuer 治療的，Freud 本人從未見過 Anna O.！且現代語言學家指出「佛洛伊德口誤」多因疲勞或緊張而非潛意識性衝動。",
+      "pageRef": "pp. 374–379"
+    },
+    {
+      "id": "c11-03",
+      "section": "11.2 Freud and the Psychodynamic Perspective",
+      "termEn": "Ego Defense Mechanisms (All 7 Types)",
+      "termZh": "自我防衛機制（七大類型全整理）",
+      "definitionZh": "當自我無法調解本我與超我衝突而產生焦慮時，會在「無意識」下啟動扭曲現實的保護機制：(1) 壓抑 Repression（將焦慮記憶屏除於意識外）；(2) 反向作用 Reaction formation（表現出與真實衝動完全相反的行為）；(3) 退化 Regression（退回更幼稚的發展行為）；(4) 投射 Projection（否認自身衝動並歸咎於他人）；(5) 合理化 Rationalization（找看似合理的藉口開脫）；(6) 轉移 Displacement（把衝動發洩到較安全無威脅的替代對象）；(7) 昇華 Sublimation（將不可接受的衝動轉化為社會認可的建設性活動）。",
+      "definitionEn": "Unconscious ego strategies that distort reality to reduce anxiety: repression, reaction formation, regression, projection, rationalization, displacement, and sublimation.",
+      "example": "被老闆罵不敢頂嘴，回家對狗發脾氣＝Displacement；對某同事懷有敵意卻深信「是對方討厭我」＝Projection；因嫉妒剛出生的弟妹而重新討奶瓶喝＝Regression。",
+      "examTip": "最高頻考點！所有防衛機制都發生在「潛意識（unconscious）」——使用者當下並不知道自己正在使用防衛機制。",
+      "pageRef": "pp. 374–379"
+    },
+    {
+      "id": "c11-04",
+      "section": "11.2 Freud and the Psychodynamic Perspective",
+      "termEn": "Psychosexual Stages of Development & Fixation",
+      "termZh": "性心理發展階段與固著（Fixation）",
+      "definitionZh": "Freud 主張人格在童年早期定型，若某階段教養不當會產生固著：(1) 口腔期 Oral（0–1 歲，口，斷奶衝突 → 抽菸、暴食、咬指甲）；(2) 肛門期 Anal（1–3 歲，肛門，如廁訓練 → 嚴苛致肛門滯留型 anal-retentive 潔癖固執完美主義；放任致肛門排泄型 anal-expulsive 邋遢衝動）；(3) 性器期 Phallic（3–6 歲，生殖器，戀母 Oedipus complex / 閹割焦慮 / 戀父 Electra complex → 虛榮、過度野心）；(4) 潛伏期 Latency（6–12 歲，無性感帶、無衝突、性衝動休眠，專注學業同儕，嚴格來說不算 stage）；(5) 生殖期 Genital（12 歲以上，成熟性興趣）。",
+      "definitionEn": "Five developmental phases (Oral, Anal, Phallic, Latency period, Genital); unresolved conflicts cause adult fixation.",
+      "example": "父母對如廁訓練極度嚴厲，長大後變得極度一絲不苟、吝嗇又固執 → Anal-retentive fixation。",
+      "examTip": "超級陷阱：Electra complex 常被誤認是 Freud 提出，但實際上是由 Carl Jung 提出，且 Freud 後來還否決了它！",
+      "pageRef": "pp. 374–379"
+    },
+    {
+      "id": "c11-05",
+      "section": "11.3 Neo-Freudians",
+      "termEn": "Alfred Adler & Erik Erikson",
+      "termZh": "新佛洛伊德學派（一）：Adler 與 Erikson",
+      "definitionZh": "新佛洛伊德派普遍同意童年經驗重要，但「淡化性驅力」，轉而強調社會環境與文化。Alfred Adler 創立個體心理學（Individual psychology），主張童年自卑感與自卑情結（Inferiority complex）驅使人追求卓越，重視「意識動機」高於潛意識，提出三大社會任務（職業、友誼、親密伴侶）與出生序（Birth order，註：研究尚未定論證實）。Erik Erikson 提出畢生八階段「心理社會發展論（Psychosocial stages）」，反對 Freud 認為人格在童年即定型，主張人格終生持續發展。",
+      "definitionEn": "Adler founded individual psychology centered on inferiority complex, striving for superiority, conscious social tasks, and birth order; Erikson proposed 8 lifelong psychosocial stages.",
+      "example": "Erikson 第 5 階段（12–18 歲）為 Identity vs. confusion；第 6 階段（19–29 歲）為 Intimacy vs. isolation；第 7 階段（30–64 歲）為 Generativity vs. stagnation。",
+      "examTip": "對照重點：Adler 強調「意識動機＞潛意識」；Erikson 強調「終生（lifespan）發展」而非早年定型。",
+      "pageRef": "pp. 380–384"
+    },
+    {
+      "id": "c11-06",
+      "section": "11.3 Neo-Freudians",
+      "termEn": "Carl Jung & Karen Horney",
+      "termZh": "新佛洛伊德學派（二）：Jung 與 Horney",
+      "definitionZh": "Carl Jung 創立分析心理學（Analytical psychology），重視平衡意識與潛意識（主要在人生下半場邁向自我實現 self-realization），提出集體潛意識（Collective unconscious，全人類共享的祖先心理模式）與原型（Archetypes，如英雄、智者、騙徒；現代遺傳學反駁原型純屬基因編碼）、外向/內向（Extroversion/Introversion，MBTI 基礎）及面具（Persona）。Karen Horney 反駁陰莖嫉妒屬生物本質，主張性別差異源於「文化與特權」並提出子宮嫉妒（Womb envy）；聚焦基本焦慮（Basic anxiety）與三種因應風格：趨向他人（依賴討好）、對抗他人（攻擊剝削）、遠離他人（疏離孤立），唯有僵化強迫使用時才成為神經質策略。",
+      "definitionEn": "Jung proposed analytical psychology, collective unconscious, archetypes, introversion/extroversion, and persona. Horney argued gender differences are cultural (womb envy) and identified 3 coping styles for basic anxiety.",
+      "example": "內向者（Introvert）並非一定害羞不社交，關鍵在於「心理能量源自獨處與內在活動」而非社交場合。",
+      "examTip": "兩大高頻陷阱：(1) 現代研究已否決 Archetypes 寫在基因組中（Roesler, 2012）；(2) Horney 的三種 coping styles 本身是日常正常因應方式，只有「僵化且強迫性使用（rigidly and compulsively）」才會變神經質！",
+      "pageRef": "pp. 380–384"
+    },
+    {
+      "id": "c11-07",
+      "section": "11.4 Learning Approaches",
+      "termEn": "Skinner, Bandura (Reciprocal Determinism & Self-Efficacy), Rotter & Mischel",
+      "termZh": "行為與社會認知取向：Skinner、Bandura、Rotter 與 Mischel",
+      "definitionZh": "學習取向只聚焦可觀察、可測量的行為，具科學可驗證性。Skinner 認為環境的增強與懲罰完全決定反應傾向（Response tendencies），人格終生隨環境改變。Bandura 提出社會認知論：交互決定論（Reciprocal determinism：認知、行為、情境三者雙向同時互塑）、觀察學習（替代性增強）與自我效能（Self-efficacy：對自身能力的信心，具情境特定性）。Rotter 提出控制點（Locus of control）：內控（相信結果靠自己努力，學業健康更佳）vs 外控（歸咎運氣或他人）。Mischel 引發「人—情境之爭（Person-situation debate）」，指出行為跨不同情境不一致，但在「相似情境跨時間」一致，並以棉花糖實驗研究自我調節（Self-regulation / willpower）。",
+      "definitionEn": "Skinner emphasized environmental contingencies across life; Bandura proposed reciprocal determinism and self-efficacy; Rotter proposed internal/external locus of control; Mischel studied person-situation consistency and self-regulation.",
+      "example": "某學生英文課自信滿滿但數學課退縮 → Self-efficacy（能力信心具領域特定性）；考差時說「這科老師就是針對我，念也沒用」→ External locus of control。",
+      "examTip": "必考現代複製細節：Watts, Duncan, & Quan (2018) 以更大樣本重檢棉花糖實驗，發現延遲滿足與青少年成就的關聯「比 Mischel 原研究弱得多」，且高度受家庭背景與早期認知能力影響！",
+      "pageRef": "pp. 385–388"
+    },
+    {
+      "id": "c11-08",
+      "section": "11.5 Humanistic Approaches",
+      "termEn": "Humanism as 'Third Force': Maslow & Rogers",
+      "termZh": "人本主義「第三勢力」：Maslow 與 Rogers",
+      "definitionZh": "人本主義是對「精神分析悲觀決定論」與「行為主義機械被動論」的反動，強調自由意志、自我決定與健康個體的成長潛能。Abraham Maslow 研究健康傑出人物，提出需求層次論，最高層為自我實現（Self-actualization），並區分匱乏需求與成長需求。Carl Rogers 聚焦自我概念（Self-concept），區分真實自我（Real self）與理想自我（Ideal self）：兩者高度接近為「一致性（Congruence）」（藉父母無條件正向關懷 Unconditional positive regard 培養），落差過大則為「不一致（Incongruence）」並導致適應不良。",
+      "definitionEn": "Humanism emphasizes free will and growth. Maslow studied self-actualization; Rogers focused on congruence between real self and ideal self nurtured by unconditional positive regard.",
+      "example": "實際上的自己內向怕生（Real self），卻深信必須成為萬人迷才值得被愛（Ideal self）→ 高度 Incongruence。",
+      "examTip": "人本主義「不認為生物基因具決定性」，也不同意佛洛伊德把焦點局限於心理病態。",
+      "pageRef": "p. 389"
+    },
+    {
+      "id": "c11-09",
+      "section": "11.6 Biological Approaches",
+      "termEn": "Behavioral Genetics, Minnesota Twin Study, Temperament & Evolutionary View",
+      "termZh": "生物取向、明尼蘇達雙胞胎研究、氣質與演化觀點",
+      "definitionZh": "明尼蘇達分開撫養雙胞胎研究（Bouchard et al., 1979–1999，350 對雙胞胎）發現同卵雙胞胎不論同養或分養人格皆高度相似，領導力、服從權威、幸福感、疏離感、抗壓性、恐懼感等特質遺傳度（Heritability）皆逾 0.50——但特質絕非由「單一基因」決定，而是多基因＋表觀遺傳（Epigenetics）與環境互動結果。氣質（Temperament）為天生生物傾向：Thomas & Chess (1977) 分為隨和型、困難型、慢熱型；Rothbart (2000) 提出成人氣質兩維度：反應性（Reactivity）與自我調節（Self-regulation）。演化心理學家 David Buss 提出生活史理論（Life-history theory）與昂貴訊號理論（Costly signaling theory）。",
+      "definitionEn": "Minnesota Twin Study showed >0.50 heritability for several traits via polygenic + epigenetic mechanisms. Temperament includes Thomas & Chess's infant types and Rothbart's reactivity/self-regulation.",
+      "example": "同樣面對突發新環境，有人立刻極度焦慮（高 Reactivity），但能靠深呼吸穩住情緒（高 Self-regulation）。",
+      "examTip": "切記 Heritability 是「群體間差異歸因於遺傳的比例」，且任何人格特質都不是單一基因決定！",
+      "pageRef": "p. 390"
+    },
+    {
+      "id": "c11-10",
+      "section": "11.7 Trait Theorists",
+      "termEn": "Allport, Cattell (16PF), Eysenck (PEN), Big Five (OCEAN) & HEXACO",
+      "termZh": "特質論五大模型：Allport、Cattell、Eysenck、Big Five 與 HEXACO",
+      "definitionZh": "Allport 整理 4,500 詞為三層特質：首要特質（Cardinal，極少見、主導一生如葛朗台的貪婪）、核心特質（Central，構成日常性格如友善忠誠）、次要特質（Secondary，特定情境下的偏好態度如演講前緊張）。Cattell 縮減為 16 個連續向度（16PF）。Eysenck 夫婦從生物氣質出發，最初提 2 維度（外向/內向、神經質/穩定，高神經質＝交感神經系統過度活躍），後增第 3 維度「精神質 vs 超我控制（Psychoticism vs. Superego control）」。五因素模型（Big Five: OCEAN：開放性、盡責性、外向性、親和性、神經質）折衷 Cattell（過寬）與 Eysenck 二因子（過窄），跨文化穩健。HEXACO 在五因素上另加「誠實—謙遜（Honesty-Humility）」並改神經質為「情緒性（Emotionality）」。",
+      "definitionEn": "Allport classified cardinal/central/secondary traits; Cattell built 16PF; Eysencks proposed E/N plus Psychoticism; Big Five (OCEAN) is the dominant continuum model; HEXACO adds Honesty-Humility.",
+      "example": "Big Five 終生變化：隨年齡增長，盡責性（C）與親和性（A，50–70 歲達峰）微升；神經質（N）與外向性（E）微降。",
+      "examTip": "超易考實證關聯：高 Conscientiousness ↔ 學業成功；高 O + 高 E ↔ 冒險極限運動；低 Agreeableness 男性 ↔ 反而賺得較多錢（Judge et al., 2012）！",
+      "pageRef": "pp. 391–395"
+    },
+    {
+      "id": "c11-11",
+      "section": "11.8 Cultural Understandings of Personality",
+      "termEn": "Selective Migration, Cultural Trait Trends & 3 Cross-Cultural Approaches",
+      "termZh": "選擇性遷徙、跨文化特質差異與三種文化研究取向",
+      "definitionZh": "Rentfrow et al. (2013) 發現美國三大區域人格群聚（中西部/深南友善傳統、西部放鬆創意、東北部壓力易怒），並以「選擇性遷徙（Selective migration，人們選擇搬到符合自身人格的地方）」解釋。跨文化差異：亞洲集體主義文化外向性較低、中南美洲開放性較高、歐洲神經質較高；個人主義偏向個人導向特質，集體主義偏向社會導向特質。三種文化研究取向（Cheung et al., 2011）：(1) 文化比較取向（Cultural-comparative）：把西方理論（如 Big Five）放到他文化檢驗普適性；(2) 本土取向（Indigenous）：反對西方主導，直接從在地文化構念開發新工具；(3) 結合取向（Combined）：融合西方與本土以同時理解普適與文化特異性。",
+      "definitionEn": "Selective migration explains regional clusters. Cross-cultural personality uses cultural-comparative (testing Western models), indigenous (culture-specific constructs), or combined approaches.",
+      "example": "用 Big Five 問卷在全球 50 國驗證五因素是否成立 → Cultural-comparative approach。",
+      "examTip": "別把 Selective migration（主動搬去合適地區）跟文化塑造（當地文化改變個人）搞混！",
+      "pageRef": "pp. 396–397"
+    },
+    {
+      "id": "c11-12",
+      "section": "11.9 Personality Assessment",
+      "termEn": "Self-Report Inventories (MMPI-2 / Lie Scale) vs. Projective Tests",
+      "termZh": "客觀自陳量表（MMPI-2／測謊量表） vs. 投射測驗",
+      "definitionZh": "自陳量表屬客觀測驗（Likert 量表或是非題），省時省錢但易受社會期許／「裝好（faking good）」影響。MMPI（1943, 504 題）→ MMPI-2（1989, 567 題是非題，10 個臨床量表＋15 題測謊量表 Lie/L Scale 偵測裝好＋信度量表，目前最廣泛使用）→ MMPI-2-RF（2008, 338 題，省一半時間）。投射測驗依據 Freud「投射」機制呈現模糊刺激，難以裝好但耗時且多數信效度堪憂（唯獨採 Exner 計分系統的 Rorschach 墨跡測驗被視為具信效度！）。常見投射測驗：Rorschach（對稱墨跡）、TAT（Murray & Morgan，8–12 張圖說故事，幾乎無標準化且信效度偏低）、RISB（Rotter 40 題未完成句子，約 20 分鐘）、C-TCB（20 張非裔彩色生活圖）與 TEMAS（西班牙裔／少數族裔青少年）。",
+      "definitionEn": "Self-reports (e.g., MMPI-2 T/F with Lie scale) are cost-effective but vulnerable to faking good. Projective tests (Rorschach, TAT, RISB, C-TCB, TEMAS) resist faking but vary in validity (Rorschach+Exner is valid; TAT has low validity).",
+      "example": "求職者在 MMPI-2 對「我從未說過謊」等極端正面題都答「是」→ 觸發 Lie (L) Scale 警示 faking good。",
+      "examTip": "致命細節：Part II 很愛說「所有投射測驗都完全沒有信效度」→ 錯！課本明確指出使用 Exner 計分系統的 Rorschach 具信效度；同時也常把 MMPI-2-RF 說成比 MMPI-2 更廣泛使用 → 錯！MMPI-2 仍更廣泛使用。",
+      "pageRef": "pp. 398–402"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair11-01",
+      "category": "11.2 防衛機制（一）：投射 vs. 轉移 vs. 反向作用",
+      "left": {
+        "termEn": "Projection vs. Displacement",
+        "termZh": "投射 vs. 轉移",
+        "keyPoint": "Projection 是把「自己的不可接受衝動」當成「別人對自己的感受」（自己討厭同事卻以為是同事討厭自己）；Displacement 是把衝動「發洩到較安全無威脅的替代對象」（被上司罵後回家踢椅子或罵小孩）。"
+      },
+      "right": {
+        "termEn": "Reaction Formation",
+        "termZh": "反向作用",
+        "keyPoint": "把內心不可接受的衝動「翻轉成完全相反的態度與行為」（例：潛意識受同性吸引卻刻意表現大男人並霸凌同志同學；痛恨某人卻過度熱情奉承）。"
+      },
+      "trapWarning": "口訣區分：把自己的念頭「怪到別人頭上」＝Projection；找「出氣筒」＝Displacement；做「完全相反的事」＝Reaction formation！"
+    },
+    {
+      "id": "pair11-02",
+      "category": "11.2 防衛機制（二）：合理化 vs. 昇華 vs. 壓抑",
+      "left": {
+        "termEn": "Rationalization vs. Repression",
+        "termZh": "合理化 vs. 壓抑",
+        "keyPoint": "Rationalization 是承認事件存在，但編造看似有理的藉口減輕焦慮（沒考上說「那間學校本來就不適合我」）；Repression 是直接把焦慮記憶整塊「塞進潛意識並遺忘」（像調大車內音樂蓋過怪聲）。"
+      },
+      "right": {
+        "termEn": "Sublimation",
+        "termZh": "昇華",
+        "keyPoint": "把本能的攻擊或性衝動轉化為「社會認可、具建設性的活動」（例：將強烈攻擊衝動投入拳擊運動、雕刻或外科手術）。"
+      },
+      "trapWarning": "別把「出氣筒（Displacement，如摔東西）」跟「建設性轉換（Sublimation，如打競技拳擊）」混為一談！"
+    },
+    {
+      "id": "pair11-03",
+      "category": "11.2 肛門期固著二分",
+      "left": {
+        "termEn": "Anal-Retentive Personality",
+        "termZh": "肛門滯留型人格",
+        "keyPoint": "成因＝如廁訓練「過度嚴苛（harsh）」。特徵＝過度控制、吝嗇、固執、強迫性整潔與完美主義。"
+      },
+      "right": {
+        "termEn": "Anal-Expulsive Personality",
+        "termZh": "肛門排泄型人格",
+        "keyPoint": "成因＝如廁訓練「過度放任（too lenient）」。特徵＝缺乏自控、雜亂、粗心、沒條理、易情緒爆發。"
+      },
+      "trapWarning": "考題常故意將「嚴苛訓練」配到「雜亂無章」進行方向反轉！"
+    },
+    {
+      "id": "pair11-04",
+      "category": "11.3 新佛洛伊德派：Adler vs. Jung",
+      "left": {
+        "termEn": "Adler (Individual Psychology)",
+        "termZh": "阿德勒（個體心理學）",
+        "keyPoint": "關鍵詞：自卑情結（Inferiority complex）、追求卓越、三大社會任務、出生序、強調「意識動機＞潛意識」。"
+      },
+      "right": {
+        "termEn": "Jung (Analytical Psychology)",
+        "termZh": "榮格（分析心理學）",
+        "keyPoint": "關鍵詞：集體潛意識（Collective unconscious）、原型（Archetypes）、內向/外向、面具（Persona）、人生下半場自我實現、提出 Electra complex。"
+      },
+      "trapWarning": "名字極易混：Individual psychology＝Adler；Analytical psychology＝Jung！而且 Electra complex 是 Jung 提的不是 Freud！"
+    },
+    {
+      "id": "pair11-05",
+      "category": "11.3 新佛洛伊德派：Erikson vs. Horney",
+      "left": {
+        "termEn": "Erikson (Psychosocial Lifespan)",
+        "termZh": "艾瑞克森（畢生心理社會論）",
+        "keyPoint": "八階段貫穿從出生到老年（Trust→Autonomy→Initiative→Industry→Identity→Intimacy→Generativity→Integrity），反對人格童年定型。"
+      },
+      "right": {
+        "termEn": "Horney (Basic Anxiety & Coping Styles)",
+        "termZh": "荷妮（基本焦慮與三種因應風格）",
+        "keyPoint": "反駁陰莖嫉妒為文化特權產物、提子宮嫉妒；三種因應（趨向、對抗、遠離他人），僅在僵化強迫使用時變神經質。"
+      },
+      "trapWarning": "Horney 也與 Jung 一樣強調「自我實現（self-realization）」潛能，但焦慮三風格是 Horney 獨有。"
+    },
+    {
+      "id": "pair11-06",
+      "category": "11.4 社會認知三巨頭最易混概念",
+      "left": {
+        "termEn": "Self-Efficacy (Bandura)",
+        "termZh": "自我效能（班杜拉）",
+        "keyPoint": "對「自己完成特定任務的能力信心（confidence in own abilities）」，具情境特定性（例：英文有信心、數學沒信心）。"
+      },
+      "right": {
+        "termEn": "Locus of Control (Rotter) vs. Self-Regulation (Mischel)",
+        "termZh": "控制點（羅特） vs. 自我調節（米歇爾）",
+        "keyPoint": "Locus of Control＝相信「人生結果由自己努力還是外在運氣掌控」（內控/外控）；Self-Regulation＝意志力與延遲滿足以達成目標（棉花糖實驗）。"
+      },
+      "trapWarning": "本區是全章頭號陷阱！記住：能力信心＝Self-efficacy；成敗歸因權力＝Locus of control；抗拒誘惑延遲滿足＝Self-regulation！"
+    },
+    {
+      "id": "pair11-07",
+      "category": "11.4 人格穩定性之爭：Skinner vs. Mischel vs. Freud",
+      "left": {
+        "termEn": "Skinner vs. Freud",
+        "termZh": "史金納 vs. 佛洛伊德",
+        "keyPoint": "Freud 主張人格在「童年早期固定」且由潛意識驅力主導；Skinner 主張人格「終生可變」，完全由外部環境增強與懲罰塑形。"
+      },
+      "right": {
+        "termEn": "Mischel's Person-Situation Resolution",
+        "termZh": "米歇爾的人—情境觀點",
+        "keyPoint": "行為在「不同情境之間」不一致，但在「相似情境跨時間」相當一致；人類是主動詮釋獎賞結構的「情境處理者（situation processors）」。"
+      },
+      "trapWarning": "別誤以為 Mischel 說人類行為完全隨機不一致！他指出的是「跨情境不一致，但同類情境跨時間一致」。"
+    },
+    {
+      "id": "pair11-08",
+      "category": "11.5–11.6 自我概念 vs. 氣質",
+      "left": {
+        "termEn": "Congruence vs. Incongruence (Rogers)",
+        "termZh": "一致性 vs. 不一致（羅傑斯）",
+        "keyPoint": "比較 Real self（實際的自己）與 Ideal self（想成為的自己）：相近＝Congruence（高自我價值）；落差大＝Incongruence（適應不良）。"
+      },
+      "right": {
+        "termEn": "Reactivity vs. Self-Regulation (Rothbart)",
+        "termZh": "反應性 vs. 自我調節（天生氣質）",
+        "keyPoint": "屬於具生物基礎的氣質兩維度：Reactivity＝面對新刺激的第一時間情緒反應強度；Self-regulation＝控制該反應的能力。"
+      },
+      "trapWarning": "別把 Rogers 的 Congruence（真實/理想自我一致）跟 Big Five 的 Conscientiousness（盡責性）看錯字！"
+    },
+    {
+      "id": "pair11-09",
+      "category": "11.7 特質論層級：Allport 三類特質",
+      "left": {
+        "termEn": "Cardinal Trait vs. Central Trait",
+        "termZh": "首要特質 vs. 核心特質",
+        "keyPoint": "Cardinal trait 極罕見，單一特質支配整個人生（如德蕾莎修女的利他）；Central traits 是每個人都有的多項主要性格（友善、忠誠、易怒）。"
+      },
+      "right": {
+        "termEn": "Secondary Trait",
+        "termZh": "次要特質",
+        "keyPoint": "較不明顯、僅在「特定情境」浮現的偏好或態度（例：沙拉醬一定要分開放、平常不焦慮但上台演講會緊張）。"
+      },
+      "trapWarning": "考題常把「大多數人都有 5–10 個首要特質（Cardinal）」當干擾項——錯！Cardinal 極少見，多數人是由多個 Central traits 構成！"
+    },
+    {
+      "id": "pair11-10",
+      "category": "11.7 特質維度對照：Cattell vs. Eysenck vs. Big Five vs. HEXACO",
+      "left": {
+        "termEn": "Cattell (16PF) vs. Eysenck (2→3 Factors)",
+        "termZh": "卡特爾 16 因素 vs. 艾森克 2→3 維度",
+        "keyPoint": "Cattell 16PF（被批過寬）；Eysenck 先提 2 維度 E/N（被批過窄），後補第 3 維度「精神質 vs 超我控制（Psychoticism vs Superego control）」。"
+      },
+      "right": {
+        "termEn": "Big Five (OCEAN) vs. HEXACO",
+        "termZh": "大五人格 vs. HEXACO 六因素",
+        "keyPoint": "Big Five（O, C, E, A, N）最主流；HEXACO 多出「Honesty-Humility（誠實—謙遜）」並將 N 改為「Emotionality」。"
+      },
+      "trapWarning": "記住 Big Five 年齡趨勢：C、A 隨年齡「上升」，N、E 隨年齡「微降」——極易在 Part II 反轉成陷阱！"
+    },
+    {
+      "id": "pair11-11",
+      "category": "11.8 跨文化研究三大取向",
+      "left": {
+        "termEn": "Cultural-Comparative Approach",
+        "termZh": "文化比較取向",
+        "keyPoint": "拿既有的「西方人格理論／量表（如 Big Five）」到其他文化測試是否具跨文化效度與普適性。"
+      },
+      "right": {
+        "termEn": "Indigenous vs. Combined Approach",
+        "termZh": "本土取向 vs. 結合取向",
+        "keyPoint": "Indigenous 從當地文化出發自建全新構念與工具（反制西方霸權）；Combined 同時整合西方與本土視角以兼具普適與在地差異。"
+      },
+      "trapWarning": "把西方 Big Five 翻譯成中文測試台灣學生＝Cultural-comparative；以「人情／面子」自編華人專屬人格量表＝Indigenous！"
+    },
+    {
+      "id": "pair11-12",
+      "category": "11.9 測驗工具對照：MMPI-2 vs. Rorschach vs. TAT vs. C-TCB/TEMAS",
+      "left": {
+        "termEn": "Self-Report (MMPI-2 / MMPI-2-RF)",
+        "termZh": "客觀自陳量表（MMPI-2）",
+        "keyPoint": "567 題是非題（RF 版 338 題），客觀省錢、有 10 臨床量表與 L 測謊量表抓 faking good，但受試者較易刻意迎合社會期許。"
+      },
+      "right": {
+        "termEn": "Projective Tests (Rorschach, TAT, RISB, C-TCB, TEMAS)",
+        "termZh": "投射測驗",
+        "keyPoint": "模糊刺激、不易裝好但耗時。唯獨 Exner 計分版 Rorschach 具信效度；TAT 標準化幾乎為零、信效度低；C-TCB 針對非裔成人、TEMAS 針對西語裔／少數族裔青少年。"
+      },
+      "trapWarning": "C-TCB（20 張非裔彩色生活圖）vs TEMAS（西班牙文 temas＝主題，少數族裔／西語裔青少年）常在選項中互相對調！"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study11-01",
+      "researcher": "Josef Breuer & Sigmund Freud",
+      "year": "1880–1895",
+      "nameEn": "Case of Anna O. & Studies on Hysteria",
+      "nameZh": "Anna O. 個案與《歇斯底里研究》",
+      "section": "11.2",
+      "paradigm": "Breuer 治療出現局部癱瘓、失憶與幻覺的 Bertha Pappenheim（化名 Anna O.），發現讓她暢談經歷可緩解症狀（Talking cure）。",
+      "keyFindings": "雖為 Freud 潛意識與談話療法的起點，但 Freud 從未親見 Anna O.；因 Freud 堅持歇斯底里源自童年性創傷，兩人最終分道揚鑣。",
+      "examAngle": "冷門事實考點：治療 Anna O. 的是 Breuer 而非 Freud。",
+      "pageRef": "pp. 374–379"
+    },
+    {
+      "id": "study11-02",
+      "researcher": "Walter Mischel, Ebbesen, & Raskoff (1972) / Watts et al. (2018)",
+      "year": "1972 / 2018",
+      "nameEn": "The Marshmallow Test & Modern Replication",
+      "nameZh": "棉花糖實驗（延遲滿足）與 2018 大樣本重檢",
+      "section": "11.4",
+      "paradigm": "讓學齡前幼童選擇立刻吃 1 顆棉花糖，或等待研究員回來獲得 2 顆，長期追蹤至高中與成年。",
+      "keyFindings": "原研究顯示能等待者 SAT 較高、人際與婚姻較穩；但 Watts et al. (2018) 用更大具代表性樣本發現相關性遠比原研究弱，且強烈受早期認知能力、家庭背景與居家環境等情境因素影響。",
+      "examAngle": "仿 Stanford Prison Experiment 的「經典發現 vs 現代修正」雙重考法！",
+      "pageRef": "pp. 385–388"
+    },
+    {
+      "id": "study11-03",
+      "researcher": "Thomas Bouchard et al.",
+      "year": "1979–1999",
+      "nameEn": "Minnesota Study of Twins Reared Apart",
+      "nameZh": "明尼蘇達分開撫養雙胞胎研究",
+      "section": "11.6",
+      "paradigm": "長達 20 年追蹤 350 對同卵與異卵雙胞胎（涵蓋同養與自幼分開撫養）。",
+      "keyFindings": "同卵雙胞胎不論同養或分開撫養人格皆高度相似；領導力、服從權威、幸福感、疏離感、抗壓性、恐懼感遺傳度皆超過 0.50（由多基因與表觀遺傳共同影響）。",
+      "examAngle": "證明遺傳對人格具顯著影響，但非「單一基因決定論」。",
+      "pageRef": "p. 390"
+    },
+    {
+      "id": "study11-04",
+      "researcher": "Alexander Thomas & Stella Chess / Mary Rothbart",
+      "year": "1977 / 2000",
+      "nameEn": "Infant Temperament Types & Adult Temperament Dimensions",
+      "nameZh": "嬰兒氣質三類型與成人氣質二維度",
+      "section": "11.6",
+      "paradigm": "追蹤嬰兒天生情緒與活動反應模式，以及延伸至成人期的氣質維度。",
+      "keyFindings": "Thomas & Chess 分為隨和型（easy）、困難型（difficult）、慢熱型（slow to warm up）；Rothbart 提煉出反應性（reactivity）與自我調節（self-regulation）兩大成人氣質核心。",
+      "examAngle": "氣質具天生生物基礎，但仍會受家庭互動與成熟度調節。",
+      "pageRef": "p. 390"
+    },
+    {
+      "id": "study11-05",
+      "researcher": "Gordon Allport & Henry Odbert / Raymond Cattell",
+      "year": "1936 / 1957",
+      "nameEn": "Lexical Trait Taxonomy & 16PF Questionnaire",
+      "nameZh": "詞彙特質分類與 16PF 人格量表",
+      "section": "11.7",
+      "paradigm": "Allport 從英文詞典找出 4,500 個人格詞分為三層；Cattell 透過因素分析縮減為 171 詞再精簡為 16 個連續維度。",
+      "keyFindings": "確立「人格差異是程度上的連續光譜（continuum）而非全有或全無」之現代測評基礎。",
+      "examAngle": "區分 Allport（3 層級：Cardinal/Central/Secondary）vs Cattell（16 個連續向度）。",
+      "pageRef": "pp. 391–395"
+    },
+    {
+      "id": "study11-06",
+      "researcher": "Hans & Sybil Eysenck",
+      "year": "1963 / 1985",
+      "nameEn": "Biological Two-Factor & Three-Factor Trait Model",
+      "nameZh": "艾森克生物特質模型（E-N-P）",
+      "section": "11.7",
+      "paradigm": "從遺傳氣質與神經生理喚起建構人格向度，對照古希臘四氣質象限。",
+      "keyFindings": "原提外向/內向＋神經質/穩定（高神經質者交感神經系統過度活躍，低壓力即觸發戰逃反應），1985 年新增第 3 維度「精神質 vs 超我控制」。",
+      "examAngle": "高神經質的生理機制（overactive sympathetic nervous system）是常考跨章連結點！",
+      "pageRef": "pp. 391–395"
+    },
+    {
+      "id": "study11-07",
+      "researcher": "Robert McCrae & Paul Costa / Terracciano et al. / Judge et al.",
+      "year": "1997 / 2005 / 2012",
+      "nameEn": "Five Factor Model (Big Five) Cross-Cultural & Lifespan Studies",
+      "nameZh": "大五人格跨文化、畢生變化與收入實證研究",
+      "section": "11.7",
+      "paradigm": "跨文化檢驗 OCEAN 五因素結構，並追蹤成年期變化及與學業、運動、薪資之關聯。",
+      "keyFindings": "五因素跨文化穩健；隨年齡 C 與 A 上升（A 於 50–70 歲達峰），N 與 E 微降；高 C 預測學業成功，高 O+E 預測冒險運動，低 A 男性反而薪資較高（Judge et al., 2012）。",
+      "examAngle": "Big Five 每個向度的實證相關與隨年齡升降方向是 Part II 最愛考點。",
+      "pageRef": "pp. 391–395"
+    },
+    {
+      "id": "study11-08",
+      "researcher": "Peter Rentfrow et al.",
+      "year": "2009 / 2013",
+      "nameEn": "U.S. Regional Personality Clusters & Selective Migration",
+      "nameZh": "美國區域人格群聚與選擇性遷徙研究",
+      "section": "11.8",
+      "paradigm": "分析超過 150 萬名美國民眾的人格測驗資料與地理分布。",
+      "keyFindings": "歸納出三大區域群聚：中西部/深南（友善傳統）、西部（放鬆穩定創意）、東北部（壓力易怒憂鬱），部分源於選擇性遷徙，且區域 O/C 分數可預測投票傾向與創業率。",
+      "examAngle": "與 Selective migration 定義綁定出情境題。",
+      "pageRef": "pp. 396–397"
+    },
+    {
+      "id": "study11-09",
+      "researcher": "Beutler, Nussbaum, & Meredith",
+      "year": "1988",
+      "nameEn": "Longitudinal MMPI Study of Police Officers",
+      "nameZh": "警員縱貫 MMPI 追蹤研究",
+      "section": "11.9",
+      "paradigm": "對新進警員在入職時、入職 2 年及入職 4 年重複施測 MMPI。",
+      "keyFindings": "入職 2 年後警員出現酗酒脆弱性、身體化症狀與焦慮上升；第 4 年顯示高度酒精相關風險，展示 MMPI 於高壓職業篩選與長期追蹤的應用。",
+      "examAngle": "說明 MMPI 除臨床診斷外，亦廣泛用於執法職業篩檢與諮商。",
+      "pageRef": "pp. 398–402"
+    },
+    {
+      "id": "study11-10",
+      "researcher": "Hermann Rorschach (1921) / John Exner (2002) / Murray & Morgan (1930s)",
+      "year": "1921–2002",
+      "nameEn": "Rorschach (Exner System) vs. Thematic Apperception Test (TAT)",
+      "nameZh": "羅夏克墨跡測驗（Exner 計分）vs. 主題統覺測驗（TAT）",
+      "section": "11.9",
+      "paradigm": "比較兩大經典投射測驗的標準化程度與心理計量信效度。",
+      "keyFindings": "Rorschach 經 Exner 系統標準化後，被視為有效且具信度（可測憂鬱、精神病、焦慮）；TAT（8–12 張模糊圖說故事）則幾乎無標準化、信效度中低，且具文化偏誤（引發 Robert Williams 開發 C-TCB 與 Constantino 開發 TEMAS）。",
+      "examAngle": "極易在 Part II 混淆兩者的信效度評價！",
+      "pageRef": "pp. 398–402"
+    }
+  ],
+  "pdfPages": "pp. 371–410",
+  "theoryEvidence": [
+    {
+      "id": "te11-01",
+      "section": "§11.2–11.3",
+      "theoryEn": "Psychodynamic & Neo-Freudian Theories (Freud, Adler, Jung, Horney)",
+      "theoryZh": "精神動力與新佛洛伊德理論之現代實證檢驗",
+      "claim": "人格由潛意識衝突、童年固著（Freud）、自卑補償與出生序（Adler）、或遺傳集體原型（Jung）塑造。",
+      "supportingEvidence": "防衛機制（如合理化、投射）、早期依附與無意識歷程等寬泛概念已由現代社會與認知心理學重新轉化驗證；Jung 的內外向維度融入所有當代人格量表。",
+      "limitsChallenges": "性心理階段難以科學證偽；現代基因研究反駁 Jung 原型寫在基因組中（Roesler, 2012）；實證研究亦未定論證實 Adler 的出生序假設。"
+    },
+    {
+      "id": "te11-02",
+      "section": "§11.4",
+      "theoryEn": "Social-Cognitive Theory & Mischel's Person-Situation Debate",
+      "theoryZh": "社會認知論與「人—情境之爭」（含棉花糖實驗 2018 重檢）",
+      "claim": "Bandura 提出認知—行為—環境交互決定論與自我效能；Mischel 主張行為跨不同情境不一致，但在同類情境跨時間一致，強調延遲滿足（意志力）。",
+      "supportingEvidence": "自我效能與內控點在學業、健康與職場具強大預測力；人—情境交互觀點成功化解早期特質論與情境論的對立。",
+      "limitsChallenges": "Watts, Duncan, & Quan (2018) 用更大具代表性樣本重檢棉花糖實驗，發現延遲滿足與青少年成就的關聯「遠弱於原實驗」，且高度受家庭背景與早期認知能力影響。"
+    },
+    {
+      "id": "te11-03",
+      "section": "§11.6–11.7",
+      "theoryEn": "Five Factor Model (Big Five / OCEAN) & Behavioral Genetics",
+      "theoryZh": "大五人格模型與行為遺傳學證據",
+      "claim": "人格可由 O、C、E、A、N 五大連續維度精準描述，並同時受多基因遺傳與環境塑造。",
+      "supportingEvidence": "五因素跨文化、跨年齡高度穩健（McCrae & Costa, 1997）；明尼蘇達雙胞胎研究顯示多項特質遺傳度 >0.50；高 C 預測學業成功，隨年齡 C/A 上升、N/E 下降。",
+      "limitsChallenges": "Big Five 偏重「描述」而非「解釋心理動力機制」，且遺漏誠實—謙遜（催生 HEXACO 模型）；此外純西方詞彙基礎可能遺漏在地文化構念（催生本土與結合取向）。"
+    },
+    {
+      "id": "te11-04",
+      "section": "§11.9",
+      "theoryEn": "Self-Report Inventories (MMPI-2) vs. Projective Tests (Rorschach / TAT)",
+      "theoryZh": "客觀自陳量表 vs. 投射測驗之心理計量爭議",
+      "claim": "客觀量表標準化高但易「裝好（faking good）」；投射測驗藉模糊刺激繞過防衛但解讀偏主觀。",
+      "supportingEvidence": "MMPI-2 內建 Lie (L) 效度量表有效偵測裝好；採 Exner 標準計分系統的 Rorschach 墨跡測驗已被證實對憂鬱、焦慮與精神病具信效度。",
+      "limitsChallenges": "TAT 等多數投射測驗幾乎無標準化、信效度中低（Lilienfeld et al., 2000）常不可用於法庭，且傳統圖卡對少數族裔存在文化偏誤（促使 C-TCB 與 TEMAS 誕生）。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr11-01",
+      "section": "§11.4",
+      "authors": "Tyler W. Watts, Greg J. Duncan, & Haonan Quan",
+      "year": "2018",
+      "title": "Revisiting the Marshmallow Test: A conceptual replication investigating links between early delay of gratification and later outcomes",
+      "venue": "Psychological Science, 29(7), 1159–1177",
+      "takeawayZh": "以近千名代表性樣本重檢 Mischel 棉花糖實驗，揭示控制家庭背景與早期認知後，延遲滿足對青春期成就的預測力大幅縮小。",
+      "url": "https://scholar.google.com/scholar?q=Watts+Duncan+Quan+2018+Revisiting+the+Marshmallow+Test+Psychological+Science"
+    },
+    {
+      "id": "fr11-02",
+      "section": "§11.7",
+      "authors": "Robert R. McCrae & Paul T. Costa, Jr.",
+      "year": "1997",
+      "title": "Personality trait structure as a human universal",
+      "venue": "American Psychologist, 52(5), 509–516",
+      "takeawayZh": "跨德、葡、希伯來、中、韓、日等多語種檢驗大五人格結構，為 Five Factor Model 的普適性奠定實證基石。",
+      "url": "https://scholar.google.com/scholar?q=McCrae+Costa+1997+Personality+trait+structure+as+a+human+universal"
+    },
+    {
+      "id": "fr11-03",
+      "section": "§11.9",
+      "authors": "Scott O. Lilienfeld, James M. Wood, & Howard N. Garb",
+      "year": "2000",
+      "title": "The scientific status of projective techniques",
+      "venue": "Psychological Science in the Public Interest, 1(2), 27–66",
+      "takeawayZh": "權威系統評鑑 Rorschach、TAT 與繪畫測驗的科學信效度與法庭適用性，正好呼應 OpenStax 11.9 的嚴謹批判。",
+      "url": "https://scholar.google.com/scholar?q=Lilienfeld+Wood+Garb+2000+The+scientific+status+of+projective+techniques"
+    }
+  ]
+}

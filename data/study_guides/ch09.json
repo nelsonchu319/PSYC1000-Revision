@@ -1,0 +1,506 @@
+{
+  "chapterId": "ch09",
+  "number": 9,
+  "titleEn": "Lifespan Development",
+  "titleZh": "畢生發展",
+  "overview": "本章追蹤人類「從子宮到墳墓（from the womb to the tomb）」在生理、認知與心理社會三大領域的演變。核心考點極為密集：三大發展爭議、Erikson 畢生八階段、Piaget 認知四階段與現代修正（Baillargeon / Postformal / Theory of Mind）、Kohlberg 道德三層次與 Gilligan 女性視角批評、產前三期與致畸原、Ainsworth 四大依附風格、Baumrind 四大教養風格與華人文化特例、青春期成熟時機與大腦、社會情緒選擇論，以及安寧療護與 Kübler-Ross 五階段迷思。",
+  "examWeightHint": "超高頻混肴區：(1) Assimilation vs Accommodation；(2) Preoperational（缺守恆、自我中心）vs Concrete（守恆、可逆性）vs Formal（抽象假設）vs Postformal（邏輯融合情緒情境）；(3) Avoidant（不理父母）vs Resistant（黏人又推開、難安撫）vs Disorganized（受虐、僵直混亂）；(4) Authoritative vs Authoritarian（第一代華裔美國人特例！）vs Permissive（低自律但高自尊低憂鬱！）；(5) 安寧療護創始人是 Cicely Saunders（非 Kübler-Ross）且安寧病患往往活得「更久」；(6) Kübler-Ross 五階段順序不固定且非人人全經歷！",
+  "coreConcepts": [
+    {
+      "id": "c09-01",
+      "section": "9.1 What Is Lifespan Development?",
+      "termEn": "Three Developmental Domains, Normative Approach & Three Core Debates",
+      "termZh": "發展三大領域、常模取向與三大核心爭議",
+      "definitionZh": "發展心理學涵蓋三大領域：生理（Physical）、認知（Cognitive）、心理社會（Psychosocial，注意不是 psychological！）。常模取向（Normative approach）以平均年齡估計發展里程碑（生物里程碑如青春期較具普適性；社會里程碑如入學年齡受文化影響）。三大核心爭議：(1) 連續性（Continuous，平緩累積如身高）vs 不連續性（Discontinuous，分階段突躍如 Piaget/Freud/Erikson）；(2) 單一歷程 vs 多元歷程（如巴拉圭 Aché 族幼童因母親長期抱著採集，23–25 個月才學走，但 9 歲時爬樹與用工具能力反超美國兒童）；(3) 先天遺傳（Nature）vs 後天環境（Nurture）雙向互動（如 Hart & Risley 3,000 萬字詞彙鴻溝研究）。",
+      "definitionEn": "Development spans physical, cognitive, and psychosocial domains. Three core debates: continuous vs. discontinuous, one course vs. many courses (e.g., Aché motor timing), and nature vs. nurture.",
+      "example": "Aché 兒童走路雖比西方晚 1 年，卻在 9 歲時超越美國同齡童的動作能力 → 證明文化會改變里程碑「時程」，但基本動作功能普世存在。",
+      "examTip": "經典選擇題陷阱：問哪個「不是」發展三大領域 → 選 Psychological（正確三領域是 Physical, Cognitive, Psychosocial）！",
+      "pageRef": "pp. 292–295"
+    },
+    {
+      "id": "c09-02",
+      "section": "9.2 Lifespan Theories",
+      "termEn": "Erikson's Eight Psychosocial Stages (0 to 65+)",
+      "termZh": "Erikson 畢生心理社會發展八階段",
+      "definitionZh": "Erikson 修正 Freud，強調社會關係與「終生」發展，每階段皆有特定心理社會任務：(1) 0–1 歲：信任 vs 不信任（Trust vs. mistrust）；(2) 1–3 歲：自主 vs 羞愧懷疑（Autonomy vs. shame/doubt，「我要自己做」期）；(3) 3–6 歲：主動 vs 內疚（Initiative vs. guilt，主動規劃遊戲與目標）；(4) 7–11 歲：勤奮 vs 自卑（Industry vs. inferiority，小學與同儕比較能力）；(5) 12–18 歲：認同 vs 角色混淆（Identity vs. role confusion）；(6) 19–29 歲：親密 vs 孤立（Intimacy vs. isolation，需先建立穩固自我認同）；(7) 30–64 歲：生產／繁衍 vs 停滯（Generativity vs. stagnation，貢獻社會與養育指導後代）；(8) 65 歲以上：統整 vs 絕望（Integrity vs. despair，回顧一生）。",
+      "definitionEn": "Eight lifelong psychosocial conflicts: Trust/Mistrust, Autonomy/Shame, Initiative/Guilt, Industry/Inferiority, Identity/Confusion, Intimacy/Isolation, Generativity/Stagnation, and Integrity/Despair.",
+      "example": "2 歲幼兒堅持自己挑衣服穿（Autonomy vs. shame/doubt）；45 歲主管熱心指導後輩與參與志工（Generativity vs. stagnation）。",
+      "examTip": "最容易寫混的兩組相鄰階段：1–3 歲 Autonomy（「自己做」獨立性）vs 3–6 歲 Initiative（主動發起活動與計畫）vs 7–11 歲 Industry（學業與同儕能力比較）！",
+      "pageRef": "pp. 296–303"
+    },
+    {
+      "id": "c09-03",
+      "section": "9.2 Lifespan Theories",
+      "termEn": "Piaget's Cognitive Theory: Schemata, Assimilation vs. Accommodation & 4 Stages",
+      "termZh": "Piaget 認知發展論：同化 vs. 調適與四階段",
+      "definitionZh": "Piaget 主張不連續分階段認知發展，兒童透過「同化（Assimilation：把新資訊歸入既有基模，如指著綿羊喊狗狗）」與「調適（Accommodation：因新經驗修改既有基模並建立「綿羊」新基模）」更新心智模型。四階段：(1) 感覺動作期 Sensorimotor（0–2 歲）：物體恆存（Object permanence，5–8 個月）與陌生人焦慮；(2) 前運思期 Preoperational（2–6/7 歲）：符號思考、假裝遊戲、自我中心（Egocentrism，三山實驗）、缺乏守恆概念（Conservation，把一片披薩切 5 小塊就以為變多）；(3) 具體運思期 Concrete operational（7–11 歲）：對具體事物邏輯思考、掌握守恆與可逆性（Reversibility）；(4) 形式運思期 Formal operational（11/12 歲起）：抽象假設推理，並出現「青春期再度自我中心」（覺得小痘痘全世界都盯著看）。",
+      "definitionEn": "Children adapt schemata via assimilation (fitting into existing schema) and accommodation (modifying schema). Four stages: sensorimotor, preoperational, concrete operational, and formal operational.",
+      "example": "看到 4 隻腳毛茸茸的羊喊「狗狗」＝Assimilation；媽媽糾正後修改狗的定義並另建羊的基模＝Accommodation。",
+      "examTip": "必記現代對 Piaget 的三大修正：(1) Baillargeon (1987) 證實 3 個月大嬰兒即懂固體不能穿透（比 Piaget 早得多）；(2) 3–5 歲即發展出心智理論（Theory of Mind，理解他人錯誤信念）；(3) 許多學者增設第 5 階段「後形式思維（Postformal thought）」：成人依情境整合「邏輯與情緒」！",
+      "pageRef": "pp. 296–303"
+    },
+    {
+      "id": "c09-04",
+      "section": "9.2 Lifespan Theories",
+      "termEn": "Vygotsky, Neuroconstructivism, Kohlberg's Moral Levels & Gilligan's Critique",
+      "termZh": "Vygotsky、神經建構論、Kohlberg 道德發展與 Gilligan 批評",
+      "definitionZh": "Vygotsky 社會文化理論強調發展深植於文化與歷史互動。神經建構論（Neuroconstructivism）強調基因、神經元、大腦、身體與社會環境跨層次雙向互動。Kohlberg 以「海因茲偷藥困境（Heinz dilemma）」分析人們背後的「道德推理（而非回答是或否）」分為三層次：前習俗（Pre-conventional，<9 歲，避罰／利己）、習俗（Conventional，早青春期，遵從社會規範與法律）、後習俗（Post-conventional，抽象普世人權原則，少數人完全達成）。Carol Gilligan (1982) 批評 Kohlberg 樣本僅限上層白人男性，主張女性並非道德不足，而是以「人際連結與關懷」角度推理（例：若偷藥坐牢會與垂死妻子分離）。",
+      "definitionEn": "Vygotsky emphasized culture/history. Kohlberg ranked moral reasoning (not yes/no answers) into pre-conventional, conventional, and post-conventional levels. Gilligan argued women reason differently via interpersonal care, not deficiency.",
+      "example": "即使具備後習俗推理能力的人，在日常小事上仍可能出於前習俗理由做決定，且「道德推理不等於實際道德行為（talk the talk vs. walk the walk）」。",
+      "examTip": "Kohlberg 核心評分原則：不論回答「該偷」或「不該偷」，分級唯一依據是「背後的推理理由（reasoning）」！",
+      "pageRef": "pp. 296–303"
+    },
+    {
+      "id": "c09-05",
+      "section": "9.3 Stages of Development",
+      "termEn": "Prenatal Stages (Germinal, Embryonic, Fetal) & Teratogens",
+      "termZh": "產前發展三階段與致畸原（Teratogens）",
+      "definitionZh": "(1) 胚種期 Germinal（第 1–2 週）：精卵結合為單細胞受精卵（Zygote），行有絲分裂（Mitosis），超過半數無法存活逾兩週，尚未著床。(2) 胚胎期 Embryonic（第 3–8 週）：著床子宮內膜成胚胎（Embryo），形成胎盤（Placenta），心臟開始跳動、主要器官與神經管（Neural tube，日後成腦與脊髓）形成。(3) 胎兒期 Fetal（第 9–40 週）：9–12 週性器官分化、16 週具指紋、24 週聽覺發育且具存活機會、16–28 週大腦體積近乎翻倍、37 週器官發育成熟。致畸原（Teratogen）指任何傷害胚胎／胎兒的生物、化學或物理環境因子：酒精無任何安全劑量，是美國「最主要的可預防智能障礙成因」，引發 FASD（小頭、眼裂小、人中平滑、上唇薄、低 IQ）；吸菸降胎兒血氧致早產／低體重／死產／SIDS；懷孕期特定器官發育的敏感窗口稱為關鍵期（Critical/sensitive period，如靈長類第 19–20 天暴露酒精致嚴重顏面異常）。",
+      "definitionEn": "Prenatal order: Germinal (wks 1–2, zygote/mitosis) → Embryonic (wks 3–8, implantation/placenta/organs/neural tube) → Fetal (wks 9–40, growth/viability at 24 wks). Teratogens (alcohol, nicotine, drugs, viruses) harm during critical periods.",
+      "example": "南卡羅來納州 1990 年代強制通報／逮捕吸毒孕婦的政策反效果：只針對低收入公費診所、未經 IRB 審查，且嚇阻孕婦接受產檢！",
+      "examTip": "順序與時間窗必考：Zygote (Germinal, 1–2w) → Embryo (Embryonic, 3–8w，器官與神經管形成) → Fetus (Fetal, 9–40w，24w 具聽覺與早產存活機會)。",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "c09-06",
+      "section": "9.3 Stages of Development",
+      "termEn": "Newborn Reflexes, Blooming vs. Pruning, Motor Skills & Theory of Mind",
+      "termZh": "新生兒反射、神經綻放與修剪、動作技能與心智理論",
+      "definitionZh": "健康新生兒天生具備求生反射（約 4–5 個月消失）：尋乳反射（Rooting，碰臉頰轉頭吸吮）、吸吮反射（Sucking）、抓握反射（Grasping）、驚嚇／莫羅反射（Moro，墜落感時張開雙臂再收回並哭泣）。視力是最晚熟感官但已偏好人臉；聽覺偏母親聲音；嗅覺 1 週大即可辨認生母氣味（MacFarlane, 1978）。大腦先經歷早期神經連結暴增的「綻放期（Blooming）」，再進入移除冗餘連結以提升效率的「修剪期（Pruning，延續至青春期）」；2 歲達成人腦 55%、6 歲達 90%，而額葉直至「25 歲左右／20 出頭」才完全成熟。精細動作（Fine motor：手指/腳趾/眼睛，如剪刀寫字）vs 粗大動作（Gross motor：四肢大肌群，如跑跳）。3–5 歲發展出心智理論（Theory of Mind, TOM），能理解他人擁有與自己不同的想法與「錯誤信念（false beliefs）」。",
+      "definitionEn": "Newborn reflexes (rooting, sucking, grasping, Moro) fade by 4–5 months. Brain blooming is followed by efficiency-boosting pruning; frontal lobes mature in early 20s. Fine vs. gross motor skills. Theory of mind emerges at ages 3–5.",
+      "example": "把糖果放進蠟筆盒後問 4 歲小孩「剛進門的哥哥會以為盒子裡裝什麼？」答「蠟筆」＝已具 Theory of Mind（理解錯誤信念）。",
+      "examTip": "切記「Pruning（神經修剪）」不是腦退化，而是透過減少多餘連結讓大腦運作「更有效率（more efficiently）」！",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "c09-07",
+      "section": "9.3 Stages of Development",
+      "termEn": "Attachment Theory: Harlow, Bowlby & Ainsworth's 4 Attachment Styles",
+      "termZh": "依附理論：Harlow、Bowlby 與 Ainsworth 四大依附型態",
+      "definitionZh": "Harry Harlow (1958) 恆河猴實驗推翻「奶水決定論」，證實「身體接觸的溫暖與安全感（comfort and security）」比食物更是依附關鍵。John Bowlby 提出「安全堡壘（Secure base）」，主張需照顧者敏銳回應＋雙向愉悅互動，但誤認依附為全有或全無。Mary Ainsworth (1970) 以「陌生情境實驗（Strange Situation，12–18 個月）」區分依附差異（Main & Solomon 1990 增第 4 型）：(1) 安全型（Secure，最常見最健康）：視父母為安全堡壘，分離難過、重逢開心；照顧者敏銳回應。(2) 逃避型（Avoidant）：不理父母、對父母與陌生人反應相同、不在乎離開、重逢反應冷淡；照顧者遲鈍冷漠。(3) 反抗／焦慮型（Resistant）：黏人恐懼不探索，分離極度焦躁生氣，重逢時「排斥父母互動且難以安撫」；照顧者回應「不一致（inconsistent）」。(4) 混亂型（Disorganized，Main & Solomon）：行為怪異、僵直、亂跑或見父母回來反而逃跑；最常見於「受虐兒童」。",
+      "definitionEn": "Harlow proved comfort > nourishment. Bowlby defined secure base. Ainsworth's Strange Situation identified Secure (responsive), Avoidant (insensitive), Resistant (inconsistent, clingy yet rejecting), and Disorganized (Main & Solomon; abused children).",
+      "example": "鏡子紅點測驗（Amsterdam, 1972）：約 18 個月大幼兒看見鏡中自己鼻頭紅點會去摸自己的鼻子，標誌「自我覺察／自我概念」萌芽。",
+      "examTip": "對 Ainsworth 的兩大現代批評：(1) 未充分考量嬰兒天生「氣質（temperament）」影響；(2) 未考量依附表現的「文化差異（culture）」！",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "c09-08",
+      "section": "9.3 Stages of Development",
+      "termEn": "Baumrind's 4 Parenting Styles, Cultural Nuance & PVEST",
+      "termZh": "Baumrind 四大教養風格、文化差異與 PVEST 理論",
+      "definitionZh": "Diana Baumrind 提出四大教養風格：(1) 權威／民主型（Authoritative）：高要求＋高溫暖、訂立合理界線並解釋理由、容許彈性例外 → 美國兒童自尊與社交最佳。(2) 專制／威權型（Authoritarian）：嚴格服從、少溫暖、不講理彈性 → 在美國常致焦慮退縮，但「具重要文化例外」：Russell, Crockett, & Chao (2010) 發現第一代華裔美國人（Chinese American）在專制教養下學業表現與權威型同樣優秀！(3) 寬容／放任型（Permissive）：低要求、極少懲罰、像朋友般溫暖溺愛 → 缺自律、成績差、風險行為較高，但「同時具正面效果」：高自尊、社交較佳、憂鬱較低（Darling, 1999）。(4) 忽視／冷漠型（Uninvolved/Neglectful）：低要求＋低溫暖 → 各項適應最差。另記：Clark 夫婦娃娃實驗（促成 Brown v. Board of Education）vs Inez Beverly Prosser（1930s 發現隔離學校非裔兒自我概念較佳）；Margaret Beale Spencer 的 PVEST 結合現象學與 Bronfenbrenner 生態系統論。",
+      "definitionEn": "Baumrind's styles: Authoritative (warm+limits), Authoritarian (strict+low warmth, equally effective academically for 1st-gen Chinese Americans), Permissive (warm+few limits; low discipline yet higher self-esteem/lower depression), Uninvolved (worst outcomes).",
+      "example": "孩子天生「困難氣質」也可能反過來誘發父母變得焦躁或疏離（教養與氣質是雙向互動，Sanson & Rothbart 1995）。",
+      "examTip": "超高頻英文單字陷阱：Authoritative（溫暖＋講理界線）vs Authoritarian（高壓服從＋低溫暖）拼法極像，千萬別看錯！",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "c09-09",
+      "section": "9.3 Stages of Development",
+      "termEn": "Adolescence: Puberty Timing, Frontal Lobe, Cognitive Empathy & Storm-and-Stress Myth",
+      "termZh": "青春期：成熟時機、額葉發展、認知同理心與「風暴壓力」迷思",
+      "definitionZh": "青春期是「社會建構概念」，始於青春期生理成熟：腎上腺初現（Adrenarche）與性腺初現（Gonadarche）；第一性徵（生殖器官：子宮、卵巢、睪丸）vs 第二性徵（乳房、臀部、鬍鬚、變聲）；初經（Menarche ~12–13 歲）與初精（Spermarche ~13–14 歲）。早熟男較受歡迎自信但物質濫用與早性行為風險高；早熟女易憂鬱、物質濫用與飲食障礙；晚熟男易憂鬱、與父母衝突且遭霸凌。受支持的跨性別青少年焦慮憂鬱率未高於對照組（Olson et al., 2016）。認知同理心（Cognitive empathy / TOM）女生約 13 歲、男生約 15 歲開始上升。重要破除迷思：多數青少年並未經歷 G. Stanley Hall 宣稱的劇烈「風暴與壓力」，多數對父母懷抱正向感受；Galvan et al. (2007) fMRI 顯示腦獎賞中樞活性與「冒險行為」相關，但與「衝動性或風險知覺」無關，挑戰青少年天生更衝動的刻板印象！",
+      "definitionEn": "Adolescence is socially constructed. Early-maturing girls and late-maturing boys face elevated depression risks. Most teens do not experience extreme storm-and-stress; Galvan et al. (2007) linked reward-center activity to risk-taking, not impulsivity.",
+      "example": "16 歲青少年之所以較常出現高風險決策，部分源於掌管判斷與衝動控制的「額葉」要到 20 出頭（約 25 歲）才完全發育完成。",
+      "examTip": "區分早熟／晚熟高危族群：女生是「早熟」風險高（憂鬱、飲食障礙）；男生則是「晚熟」更易憂鬱被霸凌（早熟男雖自信但高物質濫用）！",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "c09-10",
+      "section": "9.3 Stages of Development",
+      "termEn": "Emerging Adulthood, Adult Cognitive Aging & Socioemotional Selectivity Theory",
+      "termZh": "成年初顯期、成人認知老化與社會情緒選擇理論",
+      "definitionZh": "成年初顯期（Emerging adulthood, Arnett 2000，18 歲至 20 中葉）：西方工業化社會延長教育與晚婚下的新階段，專注探索工作與愛情（含畢業後返家住的「迴力鏢世代 Boomerang Generation」）。生理能力於 20 多歲達峰，中年（40–60s）漸衰（停經約 50 歲）；但認知能力在早中成年維持穩定：晶體智力（Crystallized）隨年齡「維持穩定甚至提升（至 30–50 中葉仍穩或升）」，流動智力（Fluid）則於「晚成年（60s+）」開始變慢（部分源於皮質紋狀體連結退化 corticostriatal degeneration, Forstmann et al. 2011）。心智與體能活動可減緩失智風險（地中海飲食降阿茲海默風險，鉛鐵鋅暴露增風險）。工作滿意度更取決於人際互動、趣味、自主與升遷機會，而非單純薪水！社會情緒選擇理論（Socioemotional selectivity theory, Carstensen 1992）：隨年齡增長，社交圈「數量減少」，但留下的親密關係「一樣親近甚至更親密」！",
+      "definitionEn": "Emerging adulthood (18–mid-20s) is a Western cultural product. Crystallized intelligence stays steady/improves with age, while fluid intelligence slows in late adulthood. Socioemotional selectivity theory: social networks shrink in size but remain equally or more close.",
+      "example": "72 歲退休教授不再參加大型泛泛之交聚會，只固定與三位摯友和家人深度相處 → Socioemotional selectivity theory。",
+      "examTip": "高頻反直覺考點：(1) 老化不是所有智力一起降（Crystallized 穩／升，Fluid 晚年降）；(2) 老年人朋友變少不代表更孤獨（質量更親密）！",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "c09-11",
+      "section": "9.4 Death and Dying",
+      "termEn": "Hospice Care, Kübler-Ross's 5 Stages of Grief & Legal End-of-Life Directives",
+      "termZh": "安寧療護、Kübler-Ross 哀傷五階段與臨終法律文件",
+      "definitionZh": "安寧療護（Hospice）由 Cicely Saunders (1967, 英國) 首創（美國首間由 Florence Wald 1974 創立），旨在醫院外（常於家中）提供有尊嚴的疼痛管理與人性關懷。研究證實安寧病患滿意度高、減輕家屬照護負擔，且「往往比非安寧病患活得更長（live longer）」！Elizabeth Kübler-Ross (1969) 提出面對死亡的五階段（口訣 DABDA）：否認（Denial）→ 憤怒（Anger）→ 討價還價（Bargaining）→ 憂鬱（Depression）→ 接受（Acceptance），但「重要限制」：各階段順序因人而異，並非每個人都會經歷全部五階段，亦非所有臨終者都經歷負面情緒（具宗教靈性信念者通常更能調適）。臨終文件：生前遺囑／預立醫療指示（Living will / Advance directive，書面詳述醫療處置意願）、不施行心肺復甦術同意書（DNR Order）、醫療代理人（Health care proxy，指定失能時由誰代為決策）。",
+      "definitionEn": "Cicely Saunders founded the first modern hospice (1967); hospice patients often live longer. Kübler-Ross's 5 stages (Denial, Anger, Bargaining, Depression, Acceptance) vary in order and are not universally experienced. Advance directives include living wills, DNRs, and health care proxies.",
+      "example": "卡內基美隆教授 Randy Pausch 罹患末期胰臟癌卻以充滿希望與幽默的《最後的演講》活完最後一年，展現非典型的正向臨終歷程。",
+      "examTip": "三大臨終考場地雷：(1) 第一間現代安寧醫院創辦人是 Cicely Saunders（不是 Kübler-Ross！）；(2) 安寧病患平均壽命「更長」而非更短；(3) DABDA 順序「不固定」且「非必經」！",
+      "pageRef": "pp. 325–326"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair09-01",
+      "category": "9.1 發展三大爭議核心對照",
+      "left": {
+        "termEn": "Continuous vs. Discontinuous Development",
+        "termZh": "連續性 vs. 不連續性發展",
+        "keyPoint": "Continuous＝平緩漸進累積（如逐年長高）；Discontinuous＝分階段質變突躍（Freud、Erikson、Piaget、Kohlberg 皆屬階段論／不連續）。"
+      },
+      "right": {
+        "termEn": "Biological vs. Social Milestones (One vs. Many Courses)",
+        "termZh": "生物里程碑 vs. 社會里程碑",
+        "keyPoint": "生物里程碑（如青春期）跨文化較普適；社會里程碑（如幾歲入學）高度受文化影響；連走路時機也受育兒方式影響（Aché 族 23–25 個月才走）。"
+      },
+      "trapWarning": "別把「階段理論（Piaget/Erikson）」誤標成 Continuous development！"
+    },
+    {
+      "id": "pair09-02",
+      "category": "9.2 Erikson 童年三階段（超易混！）",
+      "left": {
+        "termEn": "Autonomy vs. Shame/Doubt (1–3) vs. Initiative vs. Guilt (3–6)",
+        "termZh": "自主 vs. 羞愧懷疑（幼兒期）vs. 主動 vs. 內疚（學齡前）",
+        "keyPoint": "1–3 歲 Autonomy＝基本自我控制與獨立（「我要自己穿衣服」）；3–6 歲 Initiative＝主動發起遊戲、規劃目標與社交互動（過度控制會讓孩子產生內疚）。"
+      },
+      "right": {
+        "termEn": "Industry vs. Inferiority (7–11)",
+        "termZh": "勤奮 vs. 自卑（小學期）",
+        "keyPoint": "小學階段開始與同儕比較學業、運動與社交表現，勝任則生自信成就感，不如人則生自卑。"
+      },
+      "trapWarning": "看到「2 歲堅持自己挑衣服」選 Autonomy；看到「4 歲自己策畫角色扮演遊戲」選 Initiative；看到「9 歲比拼數學與棒球成績」選 Industry！"
+    },
+    {
+      "id": "pair09-03",
+      "category": "9.2 Piaget 認知更新雙機制",
+      "left": {
+        "termEn": "Assimilation",
+        "termZh": "同化",
+        "keyPoint": "用「原有的基模」直接套用並納入新經驗（例：只認識狗的 2 歲童看到綿羊也喊「狗狗！」）。"
+      },
+      "right": {
+        "termEn": "Accommodation",
+        "termZh": "調適",
+        "keyPoint": "當原有基模解釋不通時，「修改舊基模或建立全新基模」（例：聽媽媽糾正後，縮小狗的定義並新建「綿羊」基模）。"
+      },
+      "trapWarning": "字根速記：As-simil-ation（same＝塞進相同舊框）；Ac-commo-dation（change＝改裝擴建新房間）！"
+    },
+    {
+      "id": "pair09-04",
+      "category": "9.2 Piaget 階段特徵對決",
+      "left": {
+        "termEn": "Preoperational (2–6) vs. Concrete Operational (7–11)",
+        "termZh": "前運思期 vs. 具體運思期",
+        "keyPoint": "前運思期具符號／假裝遊戲，但「自我中心」且「不懂守恆」（切碎披薩以為變多）；具體運思期掌握「守恆（Conservation）」與「可逆性（Reversibility）」，但限於具體實物。"
+      },
+      "right": {
+        "termEn": "Formal Operational (11+) vs. Postformal Thought (Adulthood)",
+        "termZh": "形式運思期 vs. 後形式思維",
+        "keyPoint": "形式運思期能做抽象假設邏輯推理（並出現青春期再度自我中心）；後形式思維（第 5 階段）則能依現實情境「把邏輯與情緒整合」做出彈性判斷。"
+      },
+      "trapWarning": "物體恆存（Object permanence）在 0–2 歲「感覺動作期」，切勿跟 7–11 歲的守恆（Conservation）搞混！"
+    },
+    {
+      "id": "pair09-05",
+      "category": "9.2 道德發展：Kohlberg vs. Gilligan",
+      "left": {
+        "termEn": "Kohlberg's 3 Moral Levels",
+        "termZh": "Kohlberg 道德推理三層次",
+        "keyPoint": "只看「推理理由」不看是否偷藥：前習俗（怕罰/利己）→ 習俗（求認同/守法）→ 後習俗（普世倫理與生命價值高於財產）。"
+      },
+      "right": {
+        "termEn": "Carol Gilligan's Care Critique",
+        "termZh": "Gilligan 的性別與關懷批評",
+        "keyPoint": "批 Kohlberg 僅以白人上層男性為樣本；主張女性並非道德落後，而是重視「人際連結與關係維護」（怕海因茲入獄導致夫妻分離）。"
+      },
+      "trapWarning": "Kohlberg 理論本身亦有大局限：「道德推理（怎麼說）」不等於「道德行為（怎麼做）」！"
+    },
+    {
+      "id": "pair09-06",
+      "category": "9.3 產前三階段精準劃分",
+      "left": {
+        "termEn": "Germinal (Wks 1–2) vs. Embryonic (Wks 3–8)",
+        "termZh": "胚種期 vs. 胚胎期",
+        "keyPoint": "Germinal＝受精卵（Zygote）行有絲分裂、尚未著床；Embryonic＝著床後成胚胎（Embryo）、胎盤形成、心跳開始、器官與神經管形成。"
+      },
+      "right": {
+        "termEn": "Fetal Stage (Wks 9–40)",
+        "termZh": "胎兒期",
+        "keyPoint": "第 9 週起稱胎兒（Fetus）：9–12 週性器官分化、16 週有指紋、24 週具聽覺與早產存活機會、16–28 週腦體積翻倍。"
+      },
+      "trapWarning": "心臟開始跳動與神經管形成發生在「第 3–8 週胚胎期（Embryonic）」，不要誤選胎兒期！"
+    },
+    {
+      "id": "pair09-07",
+      "category": "9.3 新生兒四大反射 & 大小動作",
+      "left": {
+        "termEn": "Rooting Reflex vs. Moro Reflex",
+        "termZh": "尋乳反射 vs. 莫羅（驚嚇）反射",
+        "keyPoint": "Rooting＝輕觸臉頰便轉頭張口吸吮；Moro＝感覺墜落時突然張開雙臂、再猛然收回並哭泣。"
+      },
+      "right": {
+        "termEn": "Fine Motor Skills vs. Gross Motor Skills",
+        "termZh": "精細動作 vs. 粗大動作",
+        "keyPoint": "Fine＝手指、腳趾、眼睛小肌群（剪紙、握筆、拿湯匙）；Gross＝手臂、腿部大肌群（平衡、跑步、跳躍）。"
+      },
+      "trapWarning": "使用剪刀剪形狀屬於 Fine motor skills，騎三輪車跑跳屬於 Gross motor skills。"
+    },
+    {
+      "id": "pair09-08",
+      "category": "9.3 四大依附風格（必考死穴！）",
+      "left": {
+        "termEn": "Avoidant vs. Resistant Attachment",
+        "termZh": "逃避型 vs. 反抗型依附",
+        "keyPoint": "Avoidant＝不在乎離開、對父母如陌生人、重逢冷淡（照顧者冷漠遲鈍）；Resistant＝極黏人不敢玩、離開狂哭生氣、重逢「邊黏又邊推開難以安撫」（照顧者回應「不一致」）。"
+      },
+      "right": {
+        "termEn": "Secure vs. Disorganized Attachment",
+        "termZh": "安全型 vs. 混亂型依附",
+        "keyPoint": "Secure＝視父母為安全堡壘、分離難過重逢開心（敏銳回應）；Disorganized（Main & Solomon）＝僵直、怪異亂跑或見父母回來反而逃開（最常見於「受虐兒」）。"
+      },
+      "trapWarning": "對照記：冷漠不理父母＝Avoidant；黏人卻又推開難安撫＝Resistant；怪異僵直／受虐＝Disorganized！"
+    },
+    {
+      "id": "pair09-09",
+      "category": "9.3 四大教養風格（拼字與文化地雷！）",
+      "left": {
+        "termEn": "Authoritative vs. Authoritarian",
+        "termZh": "權威民主型 vs. 專制威權型",
+        "keyPoint": "Authoritative＝溫暖＋合理要求＋講理由＋具彈性（美國最推崇）；Authoritarian＝高壓服從＋僵硬＋少溫暖（但第一代華裔美籍學童在專制教養下學業與權威型一樣好！）。"
+      },
+      "right": {
+        "termEn": "Permissive vs. Uninvolved (Neglectful)",
+        "termZh": "寬容放任型 vs. 忽視冷漠型",
+        "keyPoint": "Permissive＝高溫暖＋極少規則懲罰（缺自律、成績差，但「高自尊、社交佳、低憂鬱」）；Uninvolved＝低溫暖＋低要求（最全面受損）。"
+      },
+      "trapWarning": "Part II 最愛出「放任型教養只有壞處毫無優點」或「專制型在所有文化都導致學業失敗」→ 兩句都是錯的！"
+    },
+    {
+      "id": "pair09-10",
+      "category": "9.3 青春期性徵與早晚熟差異",
+      "left": {
+        "termEn": "Primary vs. Secondary Sexual Characteristics",
+        "termZh": "第一性徵 vs. 第二性徵",
+        "keyPoint": "Primary＝直接生殖所需器官（子宮、卵巢、睪丸）；Secondary＝非直接生殖器官之成熟外觀（乳房、臀部、鬍鬚、低沉嗓音）。"
+      },
+      "right": {
+        "termEn": "Early-Maturing Girls vs. Late-Maturing Boys",
+        "termZh": "早熟女孩 vs. 晚熟男孩",
+        "keyPoint": "早熟女孩＝憂鬱、物質濫用、飲食障礙風險較高；晚熟男孩＝憂鬱、親子衝突與遭霸凌風險較高（早熟男雖自信受歡迎但有物質與早性行為風險）。"
+      },
+      "trapWarning": "別把乳房發育或變聲錯當 Primary sexual characteristics！"
+    },
+    {
+      "id": "pair09-11",
+      "category": "9.3 成年老化：智力變化與社交網絡",
+      "left": {
+        "termEn": "Crystallized vs. Fluid Intelligence in Aging",
+        "termZh": "老化中的晶體 vs. 流動智力",
+        "keyPoint": "Crystallized（累積知識技能）隨年齡「保持穩定甚至進步」；Fluid（處理速度與推理）於「晚成年（60s+）」開始衰退（部分因皮質紋狀體退化）。"
+      },
+      "right": {
+        "termEn": "Socioemotional Selectivity Theory (Carstensen)",
+        "termZh": "社會情緒選擇理論",
+        "keyPoint": "年老時社交圈與朋友「數量變少」，但留下的親密關係「同樣親近甚至更親密」，絕非單純社交孤立。"
+      },
+      "trapWarning": "切記體能 20 多歲即達峰並於中年漸降，但認知能力在早中成年維持穩定，直到晚成年才見流動智力下滑！"
+    },
+    {
+      "id": "pair09-12",
+      "category": "9.4 臨終三種法律文件與安寧療護",
+      "left": {
+        "termEn": "Living Will (Advance Directive) vs. DNR Order",
+        "termZh": "生前遺囑（預立醫療指示）vs. 不急救同意書（DNR）",
+        "keyPoint": "Living will / Advance directive＝書面說明失能時希望或不希望接受哪些醫療干預；DNR＝專指心跳或呼吸停止時，醫護「不得施行心肺復甦」。"
+      },
+      "right": {
+        "termEn": "Health Care Proxy",
+        "termZh": "醫療代理人",
+        "keyPoint": "書面指定「某位特定人士」，當本人無法表達意願時代替自己做出醫療決定（可包含於生前遺囑中）。"
+      },
+      "trapWarning": "指定「誰幫我決定」＝Health care proxy；指示「心肺停止別急救」＝DNR；整體書面醫療意願＝Living will / Advance directive。"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study09-01",
+      "researcher": "Hillard Kaplan & Heather Dove (1987)",
+      "year": "1987",
+      "nameEn": "Motor Development in the Aché Society of Paraguay",
+      "nameZh": "巴拉圭 Aché 族動作發展跨文化研究",
+      "section": "9.1",
+      "paradigm": "觀察以森林採集維生、母親長期抱著幼兒的巴拉圭 Aché 族群兒童之走路與攀爬發展。",
+      "keyFindings": "Aché 兒童約 23–25 個月才開始走路（遠晚於西方的 12 個月），但到 9 歲時其動作技能反超美國同齡兒童（能爬 25 呎高樹並操作工具）。",
+      "examAngle": "證明文化育兒實踐會大幅改變里程碑時間點（many courses），卻不阻礙最終動作功能精熟。",
+      "pageRef": "pp. 292–295"
+    },
+    {
+      "id": "study09-02",
+      "researcher": "Betty Hart & Todd Risley (2003, 2006)",
+      "year": "2003 / 2006",
+      "nameEn": "The 30-Million-Word Gap Study",
+      "nameZh": "三千萬字詞彙鴻溝縱貫研究",
+      "section": "9.1",
+      "paradigm": "分析 1,300 小時不同社經背景家庭的親子日常語言互動。",
+      "keyFindings": "3 歲前高收入家庭兒童聽到的字數比低收入家庭多約 3,000 萬字、認識的字彙幾乎多一倍；入幼兒園前成就測驗高 60%。混齡混背景學前教育（Schechter & Byeb, 2007）可顯著縮小差距。",
+      "examAngle": "說明環境（Nurture）與社經地位如何在入學前即塑造認知與成就落差。",
+      "pageRef": "pp. 292–295"
+    },
+    {
+      "id": "study09-03",
+      "researcher": "Renée Baillargeon (1987, 2011)",
+      "year": "1987",
+      "nameEn": "Infant Impossible Event (Truck & Box) Study",
+      "nameZh": "嬰兒不可能事件（卡車穿箱）凝視實驗",
+      "section": "9.3",
+      "paradigm": "讓年僅 3 個月大的嬰兒看玩具卡車滾過軌道，隨後在軌道上放一個看似實心的箱子，卻讓卡車毫無阻礙地「穿過」箱子。",
+      "keyFindings": "3 個月大嬰兒對「卡車穿過實心箱」的不可能事件凝視時間顯著更長，證實嬰兒理解物體恆存與固體屬性的年齡遠早於 Piaget 所稱的 5–8 個月！",
+      "examAngle": "批判 Piaget 低估嬰兒早期認知能力的頭號實證研究！",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "study09-04",
+      "researcher": "Harry Harlow (1958)",
+      "year": "1958",
+      "nameEn": "Wire vs. Cloth Surrogate Mother Monkey Study",
+      "nameZh": "鐵絲 vs. 絨布代理母猴實驗",
+      "section": "9.3",
+      "paradigm": "給剛出生即與生母分離的恆河猴幼猴兩隻代理母猴：能供奶的冷冰冰鐵絲母猴 vs 不供奶但柔軟的絨布母猴。",
+      "keyFindings": "幼猴絕大多數時間緊抱柔軟的絨布母猴，只在飢餓時短暫爬去鐵絲母猴喝奶 → 證實「溫暖接觸與安全感（comfort and security）」比食物更是依附核心（現代倫理觀點下屬殘忍不道德實驗）。",
+      "examAngle": "推翻早期「誰餵奶就依附誰」的營養依附論。",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "study09-05",
+      "researcher": "Mary Ainsworth (1970) & Main & Solomon (1990)",
+      "year": "1970 / 1990",
+      "nameEn": "The Strange Situation Attachment Procedure",
+      "nameZh": "陌生情境依附實驗",
+      "section": "9.3",
+      "paradigm": "讓 12–18 個月大幼兒與照顧者共處玩具室，觀察陌生人進入、照顧者短暫離開與重逢時幼兒的行為反應。",
+      "keyFindings": "區分出安全型、逃避型、反抗型三種依附（Main & Solomon 補入常見於受虐兒的混亂型），推翻 Bowlby 認為依附為「全有或全無」的假設。",
+      "examAngle": "重逢反應（reunion behavior）是區辨四種依附型態的最精準線索！",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "study09-06",
+      "researcher": "Beulah Amsterdam (1972) & MacFarlane (1978)",
+      "year": "1972 / 1978",
+      "nameEn": "The Rouge/Mirror Self-Recognition Test & Maternal Scent Study",
+      "nameZh": "鏡子紅點自我辨識實驗 ＆ 新生兒生母氣味實驗",
+      "section": "9.3",
+      "paradigm": "Amsterdam 在幼兒鼻頭點紅漆照鏡子；MacFarlane 將 1 週大母乳新生兒置於生母與陌生哺乳母親的紗布墊間。",
+      "keyFindings": "18 個月大幼兒會伸手摸自己的鼻子（標誌自我概念出現）；超過三分之二的 1 週大新生兒轉向自己生母氣味的紗布墊。",
+      "examAngle": "精準記憶 18 個月＝鏡子自我辨識、24–36 個月＝能指認照片中的自己。",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "study09-07",
+      "researcher": "Kenneth & Mamie Clark (1950) vs. Inez Beverly Prosser (1930s) & Margaret Beale Spencer",
+      "year": "1930s–1997",
+      "nameEn": "Doll Studies, School Segregation & PVEST",
+      "nameZh": "娃娃實驗、隔離學校研究與 PVEST 理論",
+      "section": "9.3",
+      "paradigm": "Clark 夫婦研究非裔兒童對白/黑娃娃偏好（助推 Brown v. Board of Education）；Prosser 比較隔離與融合學校非裔兒自我概念；Spencer 提出 PVEST。",
+      "keyFindings": "Clark 發現非裔兒多選白娃娃；Prosser 發現隔離學校非裔兒自我概念反較正向（部分因融合學校教師低期待）；Spencer 以 PVEST 結合現象學與 Bronfenbrenner 生態系統論解釋少數族裔青少年如何賦予經驗意義。",
+      "examAngle": "區分歷史里程碑（Clark 娃娃實驗首登美國最高法院）與現代詮釋（Rogers & Meltzoff 2017）。",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "study09-08",
+      "researcher": "Diana Baumrind (1971, 1991) & Russell, Crockett, & Chao (2010)",
+      "year": "1971 / 2010",
+      "nameEn": "Four Parenting Styles & Cross-Cultural Chinese American Outcomes",
+      "nameZh": "四大教養風格與第一代華裔美籍學童文化研究",
+      "section": "9.3",
+      "paradigm": "比較權威、專制、放任、忽視四種教養對不同文化背景兒童的影響。",
+      "keyFindings": "權威型在現代美國最佳；但 Russell 等人 (2010) 發現第一代華裔美國人（Chinese American）在專制（Authoritarian）教養下的學業表現與權威型同樣優異。",
+      "examAngle": "絕佳跨文化反例：沒有單一教養風格在所有文化都絕對最優！",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "study09-09",
+      "researcher": "Adriana Galvan et al. (2007) & Laura Carstensen (1992)",
+      "year": "1992 / 2007",
+      "nameEn": "Adolescent Reward Center fMRI & Socioemotional Selectivity Theory",
+      "nameZh": "青少年大腦獎賞中樞 fMRI ＆ 晚年社會情緒選擇理論",
+      "section": "9.3",
+      "paradigm": "Galvan 以 fMRI 比較兒童、青少年與成人的獎賞中樞活性與冒險/衝動性；Carstensen 研究老年社交網絡變化。",
+      "keyFindings": "青少年獎賞中樞活性與「冒險行為」相關，但與「衝動性與風險知覺」無關（挑戰青少年天生更衝動之說）；年長者朋友變少但親密度維持甚至加深。",
+      "examAngle": "兩大破除年齡刻板印象（青少年＝衝動風暴、老人＝孤獨萎縮）的必考研究！",
+      "pageRef": "pp. 304–324"
+    },
+    {
+      "id": "study09-10",
+      "researcher": "Cicely Saunders (1967), Temel et al. (2010) & Elizabeth Kübler-Ross (1969)",
+      "year": "1967–2010",
+      "nameEn": "Modern Hospice Care Outcomes & Five Stages of Grief",
+      "nameZh": "現代安寧療護壽命實證 ＆ 哀傷五階段模型",
+      "section": "9.4",
+      "paradigm": "追蹤安寧療護與一般醫院臨終照護病患的滿意度與存活期，並檢視臨終哀傷歷程。",
+      "keyFindings": "Saunders 首創現代安寧療護，研究顯示安寧病患滿意度更高且「平均活得更久」；Kübler-Ross 五階段（DABDA）並非固定順序，亦非每個人都會經歷所有階段。",
+      "examAngle": "常考對安寧療護與五階段模型的常見誤解。",
+      "pageRef": "pp. 325–326"
+    }
+  ],
+  "pdfPages": "pp. 291–332",
+  "theoryEvidence": [
+    {
+      "id": "te09-01",
+      "section": "§9.2–9.3",
+      "theoryEn": "Piaget's Discrete Cognitive Stages vs. Modern Infant Cognition & Postformal Thought",
+      "theoryZh": "Piaget 分階段認知論 vs. 現代嬰兒認知與後形式思維",
+      "claim": "Piaget 主張兒童經四個不連續階段發展思考，於 5–8 個月形成物體恆存，並於形式運思期達認知頂峰。",
+      "supportingEvidence": "大量實驗驗證了兒童從具體思維走向抽象假設推理的普遍演進方向（守恆、可逆性、三山任務）。",
+      "limitsChallenges": "Baillargeon (1987) 證明 3 個月大嬰兒已懂固體不能穿透，顯示 Piaget 嚴重低估嬰兒能力；Siegler (2005) 指出發展比離散階段更連續；許多學者增設整合邏輯與情緒的成人「後形式思維」。"
+    },
+    {
+      "id": "te09-02",
+      "section": "§9.2",
+      "theoryEn": "Kohlberg's Moral Stages vs. Carol Gilligan's Ethics of Care",
+      "theoryZh": "Kohlberg 道德發展論 vs. Gilligan 關懷倫理批評",
+      "claim": "Kohlberg 主張道德推理依前習俗→習俗→後習俗三層次演進，並以抽象正義原則為最高階段。",
+      "supportingEvidence": "跨年齡研究確實觀察到兒童隨認知成長從避罰利己轉向社會規範與抽象原則思考。",
+      "limitsChallenges": "Gilligan (1982) 指出 Kohlberg 僅以白人上層男性建立常模，女性強調人際連結與關懷並非道德缺陷；此外道德推理不等於實際道德行為（talk the talk vs. walk the walk）。"
+    },
+    {
+      "id": "te09-03",
+      "section": "§9.3",
+      "theoryEn": "Attachment Theory (Bowlby/Ainsworth) & Baumrind's Parenting Styles",
+      "theoryZh": "依附理論與 Baumrind 教養風格之跨文化檢視",
+      "claim": "敏銳照顧造就安全依附，權威民主型（Authoritative）教養帶來最健康兒童發展。",
+      "supportingEvidence": "Harlow 猴實驗證實接觸安全感大於奶水；陌生情境實驗預測後續情緒調節與同儕關係；在美國文化中權威型教養與高自尊、高學業相關。",
+      "limitsChallenges": "批評指出 Ainsworth 低估天生氣質與文化差異（Rothbaum et al., 2000）；Russell et al. (2010) 發現第一代華裔美籍兒在專制（Authoritarian）教養下學業與權威型同樣優秀；教養與孩子氣質具雙向互塑。"
+    },
+    {
+      "id": "te09-04",
+      "section": "§9.3–9.4",
+      "theoryEn": "Adolescent 'Storm & Stress' & Kübler-Ross's 5 Stages of Grief",
+      "theoryZh": "青少年風暴壓力說 ＆ Kübler-Ross 哀傷五階段之現代修正",
+      "claim": "G. Stanley Hall 稱青春期必歷劇烈風暴壓力；Kübler-Ross 提出臨終面對死亡的 DABDA 五階段。",
+      "supportingEvidence": "青春期額葉尚未成熟確與較高冒險行為相關；DABDA 幫助醫護與家屬理解臨終常見情緒反應並推動安寧療護意識。",
+      "limitsChallenges": "實證推翻普遍風暴說——多數青少年與父母關係正向（Steinberg & Morris, 2001）且 Galvan (2007) 挑戰青少年更衝動之說；Kübler-Ross 五階段並非固定順序，亦非人人皆經歷全部階段或負面情緒。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr09-01",
+      "section": "§9.3",
+      "authors": "Renée Baillargeon",
+      "year": "1987",
+      "title": "Object permanence in 3½- and 4½-month-old infants",
+      "venue": "Developmental Psychology, 23(5), 655–664",
+      "takeawayZh": "透過「預期違背（violation-of-expectation）」凝視時間法，推翻 Piaget 關於嬰兒 8 個月才懂物體恆存的經典估計。",
+      "url": "https://scholar.google.com/scholar?q=Baillargeon+1987+Object+permanence+in+3.5+and+4.5+month+old+infants"
+    },
+    {
+      "id": "fr09-02",
+      "section": "§9.2",
+      "authors": "Carol Gilligan",
+      "year": "1982",
+      "title": "In a Different Voice: Psychological Theory and Women's Development",
+      "venue": "Harvard University Press",
+      "takeawayZh": "女性主義心理學里程碑，有力批判 Kohlberg 單一男性樣本偏誤，提出重視人際連結的關懷倫理視角。",
+      "url": "https://scholar.google.com/scholar?q=Carol+Gilligan+1982+In+a+Different+Voice+Psychological+Theory"
+    },
+    {
+      "id": "fr09-03",
+      "section": "§9.3",
+      "authors": "Laura L. Carstensen",
+      "year": "1992",
+      "title": "Social and emotional patterns in adulthood: Support for socioemotional selectivity theory",
+      "venue": "Psychology and Aging, 7(3), 331–338",
+      "takeawayZh": "提出社會情緒選擇理論，解釋為何老年人社交圈縮小卻反而更重視深層親密關係，扭轉晚年孤立刻板印象。",
+      "url": "https://scholar.google.com/scholar?q=Carstensen+1992+Support+for+socioemotional+selectivity+theory+Psychology+and+Aging"
+    }
+  ]
+}

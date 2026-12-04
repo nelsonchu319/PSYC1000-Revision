@@ -1,0 +1,1103 @@
+{
+  "chapterId": "ch13",
+  "titleEn": "Industrial-Organizational Psychology",
+  "titleZh": "工業與組織心理學",
+  "styleGuideVersion": "CUHK-Midterm-Aligned-v2-Expanded21",
+  "questions": [
+    {
+      "id": "ch13-p1-01",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.1",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A hospital hires a psychologist to redesign the touchscreen interface, alarm tones, and physical mounting height of bedside infusion pumps so that fatigued ICU nurses make fewer dosage-entry errors during night shifts. Which area of I-O psychology best describes this specialist's work?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Industrial psychology, because it assesses individual nurse performance and establishes standardized hiring tests for intensive care units.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Industrial psychology 聚焦職位分析、招募測驗、培訓、績效評估與僱傭合法性，而非設計醫療儀器觸控介面與警報聲以降低操作失誤。"
+        },
+        {
+          "id": "B",
+          "text": "Human factors psychology, because it optimizes the physical and cognitive interface between individual workers and their tools or equipment.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Human factors psychology（歐洲稱 ergonomics）專注於個別員工與機器、軟體、顯示器及工作環境的物理與認知互動介面，以提升安全、健康與生產力。"
+        },
+        {
+          "id": "C",
+          "text": "Organizational psychology, because it improves interpersonal relationships, leadership style, and collective team culture across hospital wards.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Organizational psychology 研究員工關係、工作滿意度、激勵、領導、團隊與組織文化，題幹情境並未涉及人際或團隊互動。"
+        },
+        {
+          "id": "D",
+          "text": "Humanitarian work psychology, because it builds permanent job skills for marginalized low-income populations and supports disaster relief efforts.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Humanitarian work psychology（HWP）致力於協助弱勢或低收入群體建立永久 KSAs 及災難人道援助，與 ICU 幫浦介面人因設計無關。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "速辨三大 I-O 領域：選育用評法規 → Industrial；人際士氣領導文化 → Organizational；人機／軟體／工具安全介面 → Human Factors（Ergonomics）。"
+    },
+    {
+      "id": "ch13-p1-02",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.1",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Consultants at an electronics factory increase overhead lighting on an assembly line and observe a 15% jump in output. To test whether brightness caused the gain, they dim the lights far below baseline—yet output rises again, only dropping back to normal after the consultants finish observing and leave. This pattern most directly illustrates:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Hawthorne effect, in which worker performance improves simply because employees know they are being observed and attended to.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Elton Mayo（1929–1932）在 Hawthorne Works 發現即使照明惡化，只要員工知道自己正受研究者觀察與關注，產量便會提升，一旦關注撤離效果隨即消退（Hawthorne effect）。"
+        },
+        {
+          "id": "B",
+          "text": "Taylor's scientific management effect, in which rest breaks and standardized tool motions permanently multiply daily physical output.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Taylor（1911）的時間與動作研究靠休息排程與動作優化提升搬運產量，且效果不會因「調暗燈光反而更好、觀察者離開就回落」來解釋。"
+        },
+        {
+          "id": "C",
+          "text": "The team halo effect, in which outside observers give entire work groups credit for gains while blaming individuals for factory errors.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Team halo effect（Naquin & Tynan, 2003）是對團隊成功與失敗的歸因偏誤，與被觀察導致短期績效上升無關。"
+        },
+        {
+          "id": "D",
+          "text": "Strengths-based management, in which supervisors boost long-term productivity by focusing exclusively on employees' enduring talents.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Strengths-based management（Donald Clifton）強調發揮員工天賦優勢，與觀察者效應完全不同。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "Hawthorne effect 兩大特徵：(1) 即使物理條件變差（調暗燈光），只要有人關注表現仍上升；(2) 關注消失後表現隨即回落，標誌著組織心理學的開端。"
+    },
+    {
+      "id": "ch13-p1-03",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.2",
+      "trapTypes": [
+        "double_negative",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about job analysis and employee selection is NOT supported by I-O psychology research or U.S. legal precedent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Structured interviews with identical questions and standardized rating scales predict future job performance better than unstructured interviews.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。McDaniel 等人（1994）的統合分析證實結構化面試對工作績效的預測力顯著優於非結構化面試。"
+        },
+        {
+          "id": "B",
+          "text": "Job analyses constructed solely from job descriptions supplied by current job incumbents tend to be the least reliable source of data.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。Dierdorff & Wilson（2003）研究指出，由目前在職者（incumbents）自我描述所得的工作分析信度最低。"
+        },
+        {
+          "id": "C",
+          "text": "Rejecting a job applicant for scoring above an upper cognitive-test cutoff automatically violates federal anti-discrimination statutes.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確答案（此陳述為「錯誤」）！在 Jordan v. New London（2000）案中，Robert Jordan 因 Wonderlic 測驗考 33 分超過上限 27 分而遭警局拒錄，聯邦第二巡迴法院裁定只要同一標準平等適用於所有應徵者，設定分數上限並不構成違法歧視。"
+        },
+        {
+          "id": "D",
+          "text": "Worker-oriented job analysis identifies the knowledge, skills, and abilities needed for a role rather than rating individual task difficulty.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。Worker-oriented job analysis（又稱 Job specification）界定 KSAs（Knowledge, Skills, Abilities），而評定任務頻率、難度與重要性屬 Task-oriented。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "反直覺判例 Jordan v. New London（2000）：因分數「過高」設上限刷人並不自動違法，關鍵在於該分數線是否對所有候選人一視同仁。"
+    },
+    {
+      "id": "ch13-p1-04",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.2",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "An HR analytics team tracks four-year outcomes for junior female and minority analysts enrolled in a corporate mentoring program. Based on the data table below, which interpretation best aligns with I-O psychology research on mentoring?",
+      "table": {
+        "headers": [
+          "Mentor–Protégé Pairing",
+          "Mean Psychosocial Support (1–7)",
+          "3-Year Promotion Rate",
+          "Mean Annual Pay Increase"
+        ],
+        "rows": [
+          [
+            "Same-gender / same-race",
+            "6.2",
+            "23%",
+            "4.1%"
+          ],
+          [
+            "Cross-gender / cross-race",
+            "4.6",
+            "42%",
+            "7.9%"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The table contradicts empirical research, because studies show same-gender and same-race mentors consistently yield faster promotions and higher pay.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。實證結果正好相反：同性別/同種族導師提供較佳心理社會支持，而非更高的升遷與加薪。"
+        },
+        {
+          "id": "B",
+          "text": "The table reflects the fact that women and racial minorities rarely receive any mentoring at all compared with White male peers.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（字眼誤導）。課文明確指出女性與少數族裔並非「缺乏導師（do not lack mentors overall）」，而是缺乏「同性別/同種族」導師，因為高階主管多為白人男性。"
+        },
+        {
+          "id": "C",
+          "text": "The table shows that mentoring benefits only junior protégés, since senior mentors typically experience lower job satisfaction and commitment.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。Eby et al.（2006）與 Allen et al.（2006）證實導師制度對「導師本人」亦有正向效益，包括較高的工作滿意度、組織承諾、薪資與晉升。"
+        },
+        {
+          "id": "D",
+          "text": "The table matches empirical findings: same-gender/race pairs foster stronger psychosocial support, whereas cross-gender/race pairs predict higher pay and advancement.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全吻合 Koberg et al.（1998）與 Parks-Yancy（2012）的經典分化結果：同質配對帶來更強的心理社會支持（6.2 vs. 4.6），而跨性別/跨種族配對（常連結掌握資源的白人男性高層）反而帶來更高晉升率與加薪幅度。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "導師制度性別/種族悖論：Same-gender/race → 較高 Psychosocial support；Cross-gender/race → 較高 Career advancement & Pay！"
+    },
+    {
+      "id": "ch13-p1-05",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.2",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A logistics company begins requiring all freight-loading workers to hold a four-year college degree. Internal records show the degree requirement screens out racial minority applicants at three times the rate of White applicants, and validation testing reveals no correlation between degree status and freight-loading performance. Under U.S. employment law, this policy:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Violates Title VII under the Griggs v. Duke Power Co. precedent because the non-job-related requirement disproportionately impacts a protected racial group.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！在 Griggs v. Duke Power Co. 判例中，最高法院裁定即使表面中立的學歷門檻（如高中畢業證書），只要對特定種族造成不成比例排除且與工作表現無直接關聯，即違反 1964 年民權法案 Title VII。"
+        },
+        {
+          "id": "B",
+          "text": "Is fully legal as a Bona Fide Occupational Qualification (BFOQ) because employers may set educational standards tied to race when turnover is high.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。第一，教育學歷無關工作績效不能構成 BFOQ；第二，法律上對「種族（race）」完全不存在任何 BFOQ 例外！"
+        },
+        {
+          "id": "C",
+          "text": "Is protected by the Americans with Disabilities Act (ADA) as long as the company offers paid tutoring as a reasonable accommodation.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。ADA（1990）保護的是身心障礙者免受歧視並要求提供合理調整，與無關工作的學歷門檻造成種族不成比例影響無關。"
+        },
+        {
+          "id": "D",
+          "text": "Is lawful under the Jordan v. New London ruling because applying the exact same credential rule to every applicant prevents any Title VII liability.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Jordan v. New London 涉及的是智力測驗分數上限（非受保護族群不成比例歧視）；Griggs 案明確裁定即使規則表面一視同仁，若對受保護種族產生不成比例影響且與工作無關仍屬違法。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "Griggs v. Duke Power Co. 黃金準則：學歷或測驗要求若對特定種族產生不成比例排除（disparate impact），除非證明與工作績效直接相關，否則違反 Title VII。"
+    },
+    {
+      "id": "ch13-p1-06",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.2",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "A boutique hotel chain refuses to hire male front-desk concierges, arguing that guest satisfaction surveys show travelers prefer being greeted by women and that feminine warmth is central to its marketing brand. Under U.S. courts' three-part test for sex-based Bona Fide Occupational Qualifications (BFOQs), why will this hiring policy most likely fail?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because federal law prohibits all sex-based BFOQ exceptions across every occupation, permitting BFOQs strictly for age and religion.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（單字毒藥）。聯邦法確實允許極少數「性別」BFOQ（例如男監守衛或涉及病人隱私的護理照護），並非全面禁止。"
+        },
+        {
+          "id": "B",
+          "text": "Because mere customer preference does not establish that sex is necessary to the 'essence of the business,' mirroring the Pan Am flight-attendant ruling.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！法院審查性別 BFOQ 的三要件之一為「企業本質測試（essence of the business）」：正如 Pan Am 航空不得以乘客偏好為由只招女性空服員一樣，單憑顧客偏好無法證明性別為飯店接待業務本質所必需。"
+        },
+        {
+          "id": "C",
+          "text": "Because the Equal Pay Act forbids employers from surveying customer preferences whenever women earn less than men in hospitality roles.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Equal Pay Act 規範同工同酬，與飯店性別 BFOQ 審查三要件無關。"
+        },
+        {
+          "id": "D",
+          "text": "Because sex-based hiring restrictions are governed solely by First Amendment artistic expression rather than Title VII BFOQ standards.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。第一修正案藝術言論自由僅適用於電影／戲劇選角（特別是無法適用 BFOQ 的種族角色），一般商業服務業性別限制須接受 Title VII 的 BFOQ 三要件審查。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "性別 BFOQ 三要件：(1) 幾乎所有異性皆無法勝任；(2) 該性別屬「企業本質（essence of the business）」——單靠顧客偏好（Pan Am 案）必敗；(3) 無法做出合理替代調整。"
+    },
+    {
+      "id": "ch13-p1-07",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.3",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Six months after giving its claims processors a generous 20% salary raise, an insurance firm is surprised to find that their job satisfaction scores remain near the bottom of the company. Interviews reveal that the processors perform repetitive, low-challenge tasks with ambiguous performance expectations. Based on I-O research, what explains this outcome and what should management change?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pay level is the single strongest predictor of job satisfaction, so the firm must raise wages again until salaries surpass industry norms.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。Judge et al.（2010）發現薪資水準與工作滿意度僅呈「弱相關」，並不是最強預測因子。"
+        },
+        {
+          "id": "B",
+          "text": "Job satisfaction is driven almost entirely by employee personality traits, meaning workplace redesign cannot meaningfully improve morale.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（絕對化用語）。雖然性格與生活滿意度有關，但 Saari & Judge（2004）證實可透過改善「工作內容」顯著提升工作滿意度，絕非單由性格決定。"
+        },
+        {
+          "id": "C",
+          "text": "Employees quickly adapt to higher pay so pay correlates only weakly with satisfaction; redesigning work content—variety, challenge, and role clarity—is the strongest lever.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Saari & Judge（2004）指出「工作內容（work content：多樣性、適當難度/挑戰性、角色清晰度）」是工作滿意度最強預測因子；Judge et al.（2010）則證明人們會迅速適應加薪，因此薪資僅與滿意度呈弱相關。"
+        },
+        {
+          "id": "D",
+          "text": "Because job satisfaction predicts actual turnover more strongly than absenteeism, the firm should simply focus on retaining employees with bonuses.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。研究顯示工作滿意度與退縮／缺勤（absenteeism）相關較顯著，但與「實際離職率（turnover）」本身僅呈弱相關。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "工作滿意度核心結論：Work content（多樣性、挑戰性、角色清晰度）是最強預測因子（Saari & Judge, 2004）；Pay level 因適應效應僅呈弱相關（Judge et al., 2010）。"
+    },
+    {
+      "id": "ch13-p1-08",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.3",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "To reduce work–family conflict among parents, a consulting firm transitions staff to full-time telecommuting, introduces flextime, and advises spouses to offer purely emotional reassurance while managers remain hands-off about family issues. According to Lapierre and Allen's (2006) empirical findings, what is the most likely result of this initiative?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Conflict will likely persist or worsen, because telecommuting makes family demands more salient, flextime does not aid coping, and practical chore help plus supervisor support are crucial.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全精準命中 Lapierre & Allen（2006）的四項反直覺實證：(1) 遠距辦公反而讓家庭需求更顯眼而惡化衝突；(2) 彈性工時無助因應；(3) 實際家務協助比單純情緒安慰有效；(4) 直屬主管的支持能顯著減輕衝突。"
+        },
+        {
+          "id": "B",
+          "text": "Conflict will plummet dramatically, because telecommuting and flextime eliminate time-based conflict while emotional support outperforms practical chore assistance.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（完全反轉）。把 Lapierre & Allen（2006）的每一項實證結論都說反了：遠距工作會讓衝突惡化、彈性工時沒幫上忙、實際分擔家務勝過情緒支持。"
+        },
+        {
+          "id": "C",
+          "text": "Conflict will decline only for male employees, because women experience strictly unidirectional interference from work into family life rather than vice versa.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（單字毒藥）。工作—家庭衝突是「雙向的（bidirectional）」（工作干擾家庭、家庭也干擾工作），且女性反而回報較高的衝突壓力。"
+        },
+        {
+          "id": "D",
+          "text": "Conflict will disappear once employees work from home, because immediate-supervisor support matters only when staff are physically monitored in an office.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。直屬主管支持是減輕衝突的關鍵保護因子，而轉為在家遠距辦公反而會讓衝突加劇而非消失。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "牢記 Lapierre & Allen（2006）四要點：Practical home support > Emotional support；Supervisor support 有效；Flextime 無效；Telecommuting 反而更糟！"
+    },
+    {
+      "id": "ch13-p1-09",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "At a modern automotive plant, every assembly technician is authorized to pull an overhead stop cord whenever they detect a defect, halting the entire line so engineers and workers can collaboratively fix the root cause without individual blame. Which management philosophy does this practice directly exemplify?",
+      "options": [
+        {
+          "id": "A",
+          "text": "McGregor's Theory X, which relies on tight supervision, time clocks, and individual penalties to curb worker avoidance of responsibility.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Theory X 假設員工討厭工作、逃避責任，主張打卡嚴管、懲罰威脅且出錯歸咎個人，與題幹完全相反。"
+        },
+        {
+          "id": "B",
+          "text": "Taylor's scientific management, which assumes only managers possess the expertise to determine optimal workflows on a factory floor.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Taylor 認為只有管理階層懂得最佳方法並要求工人嚴格服從，而非授權基層作業員停線並共同解決問題。"
+        },
+        {
+          "id": "C",
+          "text": "Bass's transactional leadership, which focuses primarily on enforcing strict compliance through punishments to preserve the organizational status quo.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Transactional leadership 強調透過獎懲監督來維持現狀，而非基於信任員工內在動機的參與授權制度。"
+        },
+        {
+          "id": "D",
+          "text": "McGregor's Theory Y, which assumes workers enjoy meaningful work and thrive when granted participation, empowerment, and collaborative problem-solving.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文正是以「豐田（Toyota）生產線允許任何員工發現瑕疵即拉線停產並共同檢討」作為 McGregor（1960）Theory Y（相信員工樂於工作並追求成就與責任）的經典實例。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "Toyota 允許任何作業員停線解錯 ＝ McGregor Theory Y 的教科書代表範例；打卡／鍵盤監控／威脅懲罰 ＝ Theory X。"
+    },
+    {
+      "id": "ch13-p1-10",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.3",
+      "trapTypes": [
+        "concept_swap",
+        "absolute_wording"
+      ],
+      "difficulty": "hard",
+      "stem": "A newly appointed transformational director urges two veteran bookkeepers—both of whom score low on need for personal growth and high on need for structured leadership—to abandon fixed checklists and continuously reinvent their own roles. Within months, both bookkeepers report sharply lower job satisfaction. Which I-O concept best accounts for this backlash?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Procedural justice, because employees reject workplace changes whenever pay cuts are announced without thorough managerial explanations.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Procedural justice（Greenberg, 1993）關注決策與減薪溝通程序的公平性，本題並未涉及薪資削減或程序不公。"
+        },
+        {
+          "id": "B",
+          "text": "Followership fit, because pushing low-growth-need followers to develop lowers satisfaction while high need-for-leadership workers prefer clear structure.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！追隨者研究（Followership）指出領導成效是雙向適配：Schyns 等人（2008）發現對「低成長需求」的部屬強推成長反而降低其滿意度，Felfe & Schyns（2006）亦指出「高領導需求」的員工在清晰結構下表現更佳。"
+        },
+        {
+          "id": "C",
+          "text": "The Hawthorne effect, because veteran employees inevitably reduce their output once charismatic supervisors stop observing their daily tasks.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Hawthorne effect 探討被觀察所造成的短期產量上升與撤離後回落，並非領導風格與追隨者需求錯配。"
+        },
+        {
+          "id": "D",
+          "text": "Social loafing, because veteran employees intentionally withhold effort whenever leadership encourages autonomous individual workflows.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Social loafing 發生於「團隊共同作業」時個人責任被稀釋而偷懶，與題幹個人需求錯配導致滿意度下降無關。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "領導不是單向套公式：即使 Transformational leadership 整體較有效，仍須配合 Followership 特質（need for growth 與 need for leadership）。"
+    },
+    {
+      "id": "ch13-p1-11",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A hospital's surgical team executes a highly standardized heart-valve procedure with precision and is praised collectively as 'an extraordinary unit.' Weeks later, when a similar surgery suffers a complication, administrators pin the blame solely on one nurse anesthetist rather than the group. Respectively, this team type and attribution bias are best classified as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A problem-resolution team and social loafing.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Problem-resolution team 處理尚未明確的診斷問題（如 CDC 疫調小組），而非執行高度標準化既定計畫；且歸因偏誤並非社會懈怠。"
+        },
+        {
+          "id": "B",
+          "text": "A creative team and the Hawthorne effect.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Creative team 負責發想創意方案（如汽車造型設計團隊），且成功歸團隊、失敗怪個人並非霍桑效應。"
+        },
+        {
+          "id": "C",
+          "text": "A tactical team and the team halo effect.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！執行明確既定高精準計畫的外科手術團隊（或 SWAT 特警隊）屬於 Larson & LaFasto（1989）的 Tactical team；而成功歸功整個團隊、失敗卻怪罪個別成員正是 Naquin & Tynan（2003）的 Team halo effect。"
+        },
+        {
+          "id": "D",
+          "text": "A virtual team and procedural injustice.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Virtual team 指跨地理以數位科技協作的遠端團隊，外科手術團隊屬實體同步作業；後者歸因偏誤為 Team halo effect。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "團隊三類型速記：CDC 疫調 → Problem resolution；汽車設計 → Creative；SWAT／外科手術 → Tactical。Team halo effect ＝「贏了誇團隊，輸了怪個人」。"
+    },
+    {
+      "id": "ch13-p1-12",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A tech startup prints 'Radical Transparency & Balance' in its employee handbook, decorates its open office with quirky mascot posters and insider slang, yet staff silently accept without ever questioning that turning down weekend emails ruins promotion chances. According to Ostroff, Kinicki, and Tamkins (2003), the handbook motto, lobby decor/slang, and unspoken weekend norm represent, respectively:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Espoused values, observable artifacts, and basic assumptions.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！依 Ostroff 等人（2003）組織文化三層次：手冊公開宣稱的理念為 Espoused values；海報、標誌與內部行話為 Observable artifacts；不可觀察且無人質疑的深層潛規則為 Basic assumptions。"
+        },
+        {
+          "id": "B",
+          "text": "Observable artifacts, basic assumptions, and espoused values.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（順序錯置）。海報與行話屬最表層的 Observable artifacts，深層無人質疑的潛規則才是最底層的 Basic assumptions。"
+        },
+        {
+          "id": "C",
+          "text": "Basic assumptions, espoused values, and observable artifacts.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（順序錯置）。公開寫在手冊上的口號是 Espoused values，而非不可觀察的 Basic assumptions。"
+        },
+        {
+          "id": "D",
+          "text": "Espoused values, basic assumptions, and observable artifacts.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（順序錯置）。後兩項顛倒：辦公室吉祥物海報與內部行話是 Observable artifacts，而默認週末必須回信的潛規則才是 Basic assumptions。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "組織文化三層次（由表及裡）：Observable artifacts（標誌/行話/儀式）→ Espoused values（公開口號規範）→ Basic assumptions（不可見、不被質疑的深層預設）。"
+    },
+    {
+      "id": "ch13-p1-13",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.3",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "An HR department investigates two complaints. In Case 1, a department director tells an analyst that her upcoming promotion depends on accompanying him for an overnight stay on a business trip. In Case 2, a peer tells a single mildly off-color joke once at an annual picnic, with no offensive behavior before or after. Under EEOC sexual harassment criteria, how should these cases be classified?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Case 1 is hostile environment harassment, whereas Case 2 is quid pro quo harassment because it occurred at a company-sponsored event.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念互換）。以升遷交換性好處是 Quid pro quo，不是 Hostile environment；且 Case 2 無任何利益交換，亦未達重複模式。"
+        },
+        {
+          "id": "B",
+          "text": "Both Case 1 and Case 2 legally qualify as hostile environment harassment because even a single inappropriate joke automatically meets EEOC standards.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（單字毒藥）。課文明確指出：孤立的單一事件（isolated occurrence）不構成 Hostile environment 性騷擾，必須是重複出現的模式（pattern of repeated occurrences）。"
+        },
+        {
+          "id": "C",
+          "text": "Neither Case 1 nor Case 2 constitutes illegal harassment because Case 1 involved no physical contact and Case 2 involved equal-status coworkers.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（法理錯誤）。Case 1 只要主管明示或暗示以職場升遷作為交換性好處的條件即構成違法 Quid pro quo，無須發生實際肢體接觸。"
+        },
+        {
+          "id": "D",
+          "text": "Case 1 constitutes quid pro quo harassment, whereas Case 2 is an isolated occurrence that does not by itself establish hostile environment harassment.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Case 1 涉及權力落差並以升遷換取性好處，明確構成 Quid pro quo 性騷擾；Case 2 僅屬單一孤立冒犯笑話，尚未形成重複模式，依課文與 EEOC 標準不構成 Hostile environment 性騷擾。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "性騷擾兩大分界：Quid pro quo ＝ 以職場獎懲換取性好處（單次即構成）；Hostile environment ＝ 冒犯言行/影像營造敵意氛圍（須為重複模式，單一孤立事件不構成）。"
+    },
+    {
+      "id": "ch13-p1-14",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "Greenberg and Barling (1999) demonstrated that predictors of workplace aggression differ depending on the target. Based on their findings, which option correctly identifies Targets X, Y, and Z in the table below?",
+      "table": {
+        "headers": [
+          "Aggression Target",
+          "Primary Predictors Identified by Greenberg & Barling (1999)"
+        ],
+        "rows": [
+          [
+            "Target X",
+            "Personal history of aggression + alcohol consumption"
+          ],
+          [
+            "Target Y",
+            "Feeling unfairly treated or untrusted at work"
+          ],
+          [
+            "Target Z",
+            "Job insecurity + alcohol consumption"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Target X = Supervisor; Target Y = Coworker; Target Z = Subordinate.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（配對錯置）。「覺得受不公對待或不獲信任」預測對主管（Supervisor）而非對同事的攻擊。"
+        },
+        {
+          "id": "B",
+          "text": "Target X = Coworker; Target Y = Supervisor; Target Z = Subordinate.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！依 Greenberg & Barling（1999）：對同事（Coworker）的攻擊由過去攻擊史＋飲酒預測；對主管（Supervisor）的攻擊由覺得不公或不獲信任預測；對下屬（Subordinate）的攻擊由工作不安全感＋飲酒預測。"
+        },
+        {
+          "id": "C",
+          "text": "Target X = Subordinate; Target Y = Supervisor; Target Z = Coworker.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（配對錯置）。X 與 Z 互換了：「工作不安全感＋飲酒」預測對下屬（Subordinate）施暴，而非對同事。"
+        },
+        {
+          "id": "D",
+          "text": "Target X = Coworker; Target Y = Subordinate; Target Z = Supervisor.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（配對錯置）。Y 與 Z 互換了：感受不公與不被信任主要誘發對主管（Supervisor）的職場攻擊。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "Greenberg & Barling（1999）三目標速記：同事（Coworker）＝ 攻擊史＋酒；主管（Supervisor）＝ 不公＋不信任；下屬（Subordinate）＝ 工作不安全感＋酒。"
+    },
+    {
+      "id": "ch13-p1-15",
+      "chapterId": "ch13",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "13.4",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "A cybersecurity center tracks 45,000 operator decisions over 60 days as analysts classify network alerts as either benign events or real security breaches. Based on the results summarized below, which conclusion best matches Bruno and Abrahão's (2012) human factors study?",
+      "table": {
+        "headers": [
+          "Daily Decision Volume (Cognitive Effort)",
+          "False Alarms (Safe Event Flagged as Breach)",
+          "Misses (Real Breach Dismissed as Safe)"
+        ],
+        "rows": [
+          [
+            "Low (~500 decisions/day)",
+            "4.2%",
+            "1.1%"
+          ],
+          [
+            "Moderate (~750 decisions/day)",
+            "8.1%",
+            "1.2%"
+          ],
+          [
+            "High (~1,100 decisions/day)",
+            "13.6%",
+            "1.1%"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rising cognitive effort causes operators to overlook real intrusions at sharply higher rates while false alarms steadily decline.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（完全反轉）。表格與 Bruno & Abrahão（2012）結果正好相反：高負荷下 False alarms 由 4.2% 飆升至 13.6%，而 Misses 穩定維持在約 1.1%–1.2%。"
+        },
+        {
+          "id": "B",
+          "text": "The data confirm that automated alert interfaces eliminate human error once analysts handle more than 1,000 decisions per day.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（與數據矛盾）。每日決策數突破 1,000 次時誤報率反而最高（13.6%），顯示高度認知負荷放大而非消除人為判斷錯誤。"
+        },
+        {
+          "id": "C",
+          "text": "Higher daily cognitive effort significantly increases false alarms without increasing misses, underscoring the need for human-factors cognitive engineering.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Bruno & Abrahão（2012）在巴西銀行資安中心 60 天約 45,000 次決策中發現：隨每日認知負荷上升，把安全事件誤判為入侵的 False alarms 顯著上升，但漏掉真實入侵的 Misses 並未增加，凸顯人因認知工程的重要性。"
+        },
+        {
+          "id": "D",
+          "text": "The pattern proves that operators intentionally ignored breach warnings for two weeks, replicating the exact cognitive mechanism of the 2013 Target hack.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Target 2013 年資料外洩是安全人員把真實入侵訊號誤解長達兩週（屬漏報／誤判真實威脅），而非誤報上升且絕非「蓄意忽視」。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "Bruno & Abrahão（2012）反直覺關鍵字：高認知負荷（決策量上升）→ False alarms（誤報）上升，但 Misses（漏報）並未上升！"
+    },
+    {
+      "id": "ch13-p2-01",
+      "chapterId": "ch13",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "13.1",
+      "trapTypes": [
+        "concept_swap",
+        "absolute_wording"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about the history, pioneers, and subfields of I-O psychology are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Walter Dill Scott was the first psychologist to apply psychological principles to advertising, publishing The Theory of Advertising in 1903.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Walter Dill Scott（Wundt 學生）是首位將心理學應用於廣告的心理學家，於 1903 年出版《The Theory of Advertising》。"
+        },
+        {
+          "id": "B",
+          "text": "During World War I, Robert Yerkes designed the Army Alpha test specifically for illiterate or non-English-speaking draftees, whereas Army Beta assessed literate English speakers.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念互換）。剛好顛倒！Army Alpha 是針對識字英語徵兵者的「語文」測驗，Army Beta 才是針對不識字或非英語者的「非語文」測驗。"
+        },
+        {
+          "id": "C",
+          "text": "Lillian Gilbreth, known as the 'mother of modern management,' studied worker fatigue and job satisfaction and invented refrigerator door shelves and the foot-pedal trash can.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Lillian Gilbreth（1914《The Psychology of Management》）被譽為「現代管理之母」，同時關注效率、疲勞與工作滿意度，並發明冰箱門架與腳踏垃圾桶。"
+        },
+        {
+          "id": "D",
+          "text": "Frederick Taylor's scientific management was warmly embraced by labor unions because it encouraged factory workers to design their own schedules independently of managers.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（史實顛倒）。工會強烈批評 Taylor 的科學管理剝削勞工、視工人天性懶惰且假設只有管理者才知道最佳工作方式。"
+        },
+        {
+          "id": "E",
+          "text": "Humanitarian work psychology applies I-O principles to help marginalized or low-income populations build permanent KSAs and support humanitarian disaster relief.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Humanitarian work psychology（HWP，2009 構思、2012 成立）運用 I-O 心理學協助弱勢低收入族群建立永久 KSAs 及災難救援工作。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "E"
+      ],
+      "takeawayZh": "I-O 先驅必記：Scott＝首位廣告心理學；Army Alpha＝語文／Beta＝非語文；Gilbreth＝現代管理之母＋冰箱門架/腳踏垃圾桶；Taylor＝時間動作研究但遭工會批評。"
+    },
+    {
+      "id": "ch13-p2-02",
+      "chapterId": "ch13",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "13.2",
+      "trapTypes": [
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about employee selection, training evaluation, and performance appraisal are supported by I-O psychology research? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In McDaniel et al.'s (1994) meta-analysis, structured interviews predicted subsequent job performance more effectively than unstructured interviews.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！McDaniel 等人（1994）統合分析明確證實結構化面試對未來工作績效的預測效度高於非結構化面試。"
+        },
+        {
+          "id": "B",
+          "text": "In Atkins and Wood's (2002) evaluation of 360-degree feedback, self and peer ratings were unreliable and supervisors tended to underrate modest self-raters.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Atkins & Wood（2002）發現 360 度回饋中的自評與同儕評分不可靠，且主管往往低估給自己謙虛分數的員工（但 Tornow 認為評分落差具學習價值）。"
+        },
+        {
+          "id": "C",
+          "text": "In Levine and Feldman's (2002) same-sex mock interviews, men who maintained higher levels of eye contact were judged significantly more likable than men with less eye contact.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。Levine & Feldman（2002）在同性模擬面試中發現：高眼神接觸讓「女性」更討喜，卻讓「男性」顯得較不討喜（less likable）！"
+        },
+        {
+          "id": "D",
+          "text": "Arthur et al. (2003) identified four criteria for measuring training effectiveness: immediate reaction, end-of-training learning tests, supervisor behavioral ratings, and organizational results.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Arthur et al.（2003）四大培訓成效指標依序為：立即反應、學習測驗、主管行為評量，以及生產力/利潤等組織結果。"
+        },
+        {
+          "id": "E",
+          "text": "Non-KSA factors such as implicit weight bias against obese applicants (Agerström & Rooth, 2011) and physical attractiveness (Hosoda et al., 2003) can influence hiring outcomes.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Agerström & Rooth（2011）透過履歷附照證實對肥胖求職者的隱性偏見，Hosoda 等人（2003）亦指出外貌吸引力在招募與升遷中具優勢（儘管 1970s–1990s 效果漸減）。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "takeawayZh": "本題 4 項皆真，唯獨 C 埋了方向反轉陷阱：Levine & Feldman（2002）同性模擬面試中，高眼神接觸反而讓男性「較不討喜」。"
+    },
+    {
+      "id": "ch13-p2-03",
+      "chapterId": "ch13",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "13.2",
+      "trapTypes": [
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about U.S. anti-discrimination laws, EEOC enforcement, and the gender pay gap are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Under federal employment law, race qualifies as a Bona Fide Occupational Qualification (BFOQ) whenever a film studio casts actors to match a historical figure's ethnicity.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（單字毒藥／法理混淆）。「種族」絕無任何 BFOQ 例外！影視選角能考量種族靠的是美國憲法第一修正案（First Amendment）的藝術表現自由，而非 BFOQ。"
+        },
+        {
+          "id": "B",
+          "text": "The Americans with Disabilities Act (ADA) requires reasonable workplace accommodations and has been expanded to cover alcoholism, former drug use, obesity, and psychiatric disabilities.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！1990 年 ADA 要求雇主提供合理調整（如坡道、閱讀輔助、休息時間），且適用範圍已擴及酗酒、曾有藥癮、肥胖與精神障礙。"
+        },
+        {
+          "id": "C",
+          "text": "Under federal laws enforced by the EEOC, workplace age discrimination protections apply exclusively to employees aged 60 or older.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（數字陷阱）。聯邦年齡歧視保護起算點是「40 歲或以上（40 or older）」，而非 60 歲！"
+        },
+        {
+          "id": "D",
+          "text": "Lips (2013) criticized the human capital model of the gender pay gap for underestimating discrimination, noting that women's educational and job choices are themselves constrained by bias.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Corbett & Hill（2012）控制科系與職業後仍有約 7% 差距未解，而 Lips（2013）指出人力資本模型低估真實歧視，因女性的科系與職業選擇本身即受歧視與社會限制影響。"
+        },
+        {
+          "id": "E",
+          "text": "Interviewers in the United States may legally ask applicants about their marital status, citizenship, or birth state as long as those same questions are asked of every candidate.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（法理陷阱）。在美國面試中詢問婚姻狀況、美國公民身分、出生地、年齡、殘疾、宗教或同住者均屬違法問題，即使對每位求職者都問也不合法。"
+        }
+      ],
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "takeawayZh": "僱傭法規三大常考紅線：(1) 種族零 BFOQ 例外；(2) 年齡保護門檻是 40+；(3) 婚姻/公民身分/出生地等違法面試問題不能靠「人人皆問」洗白。"
+    },
+    {
+      "id": "ch13-p2-04",
+      "chapterId": "ch13",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "13.3",
+      "trapTypes": [
+        "concept_swap",
+        "absolute_wording",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about organizational restructuring, management approaches, and leadership research are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "An acquisition occurs when two organizations of approximately equal power and status combine, whereas a merger occurs when one dominant firm buys out a smaller company.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念互換）。完全顛倒！Merger 才是兩個地位相當的組織對等合併；Acquisition 才是一家組織買下另一家成為主導夥伴。"
+        },
+        {
+          "id": "B",
+          "text": "Kaiser and Overfield (2011) confirmed that managers using Donald Clifton's strengths-based approach consistently achieved higher performance when they ignored weaknesses and maximized strengths.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（結論反轉）。Kaiser & Overfield（2011）反而警告：採用優勢管理的經理人常忽略改善弱點且過度使用優勢，結果「損害」了工作績效！"
+        },
+        {
+          "id": "C",
+          "text": "In Eagly et al.'s (2003) meta-analysis of leadership, women showed a slight tendency toward transformational leadership and also used transactional rewards for good performance more often than men.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！這是極精細的課文實證細節：Eagly et al.（2003）發現女性不僅略偏向轉換型領導，而且在交易型行為中比男性「更常」使用績效獎勵（rewards for performance），但整體性別差異仍很小。"
+        },
+        {
+          "id": "D",
+          "text": "Job satisfaction correlates strongly with actual employee turnover rates, and its relationship with life satisfaction operates strictly in one direction from life to work.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重錯誤）。第一，工作滿意度與實際離職率僅呈「弱相關」；第二，Judge & Watanabe（1993）證實工作滿意度與生活滿意度是「雙向互惠（reciprocal）」關係，非單向。"
+        },
+        {
+          "id": "E",
+          "text": "Because transformational leadership is generally more effective than transactional leadership, successful transformational leaders completely avoid using transactional rewards or supervision.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（絕對化用語）。課文明確指出轉換型領導雖整體更有效，但多數有效領導者會「同時混用」交易型與轉換型兩種風格。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "高精準度單真題（僅 C 正確）：務必留意 Eagly et al.（2003）關於女性既略偏轉換型又更常用「績效獎勵」的細節，並識破 Merger/Acquisition 互換與 Clifton 優勢管理反效果。"
+    },
+    {
+      "id": "ch13-p2-05",
+      "chapterId": "ch13",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "13.3",
+      "trapTypes": [
+        "one_word_poison",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about workplace diversity, generational practices, and workplace violence are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Pettigrew and Tropp's (2006) meta-analysis, intergroup contact moderately reduced prejudice, with the strongest gains occurring when supported by institutional authority alongside equal standing and common goals.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Pettigrew & Tropp（2006）統合分析顯示接觸假說能中度降低偏見，特別是在地位平等、共同目標、合作及「機構權威支持（institutional support）」同時具備時效果最強。"
+        },
+        {
+          "id": "B",
+          "text": "Murder is the second leading cause of workplace death in the United States overall and the primary (#1) cause of workplace death among women.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文明確引用統計指出謀殺是美國整體職場第 2 大死因，卻是女性職場第 1 大死因（許多案件由親密伴侶犯下）。"
+        },
+        {
+          "id": "C",
+          "text": "In Hoogendoorn et al.'s (2013) business-team study, gender-balanced teams outperformed both mostly-male and mostly-female teams because researchers proved mixed teams communicated more frequently.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重細節陷阱）。Hoogendoorn et al.（2013）僅證實性別均衡團隊勝過「男性為主」團隊——書中特別註明該研究缺乏足夠「女性為主」團隊樣本，且「未能確定」造成優勢的具體機制！"
+        },
+        {
+          "id": "D",
+          "text": "In Greenberg's (1993) procedural justice study, participants given a brief, uninformative explanation for a pay reduction stole significantly more pay than those given an extensive explanation.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Greenberg（1993）經典實驗顯示當減薪僅附草率簡短解釋時，受試者私自多拿酬勞的偷竊行為顯著飆升，凸顯程序正義的重要。"
+        },
+        {
+          "id": "E",
+          "text": "Reverse mentoring refers to pairing newly hired executives with retired senior managers to preserve traditional organizational culture and historical norms.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Reverse mentoring（反向導師）是指由年輕世代（如 Millennials）教導資深員工數位工具與社群媒體技能，不是退休主管教新主管。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "takeawayZh": "極細考點抓漏：Hoogendoorn et al.（2013）沒有足夠「女性為主團隊」資料、也未確定作用機制；Reverse mentoring ＝ 年輕員工教資深主管數位技能。"
+    },
+    {
+      "id": "ch13-p2-06",
+      "chapterId": "ch13",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "13.1–13.4",
+      "trapTypes": [
+        "none_true_trap",
+        "one_word_poison",
+        "direction_reversal",
+        "absolute_wording"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about job analysis, work–family balance, teams, and human factors psychology are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In worker-oriented job analysis, the acronym KSAs stands for Knowledge, Skills, and Aspirations, which are best assessed through unstructured interviews.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（單字毒藥＋雙重錯誤）。KSAs 是 Knowledge, Skills, and **Abilities**（不是 Aspirations！），且結構化面試的預測效度高於非結構化面試。"
+        },
+        {
+          "id": "B",
+          "text": "According to Lapierre and Allen (2006), emotional support from family reduces work–family conflict more effectively than practical chore help, and telecommuting substantially eases conflict.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（雙重方向反轉）。實際家務協助（practical support）比情緒支持有效，且遠距辦公（telecommuting）反而讓工作—家庭衝突更嚴重！"
+        },
+        {
+          "id": "C",
+          "text": "In Bruno and Abrahão's (2012) study of banking security operators, higher daily decision volume produced a sharp rise in missed real intrusions while false alarms stayed flat.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。完全相反！隨每日認知負荷上升，是「誤報（false alarms）」顯著上升，而「漏報（misses）」並未增加。"
+        },
+        {
+          "id": "D",
+          "text": "According to Howell (2003), human factors psychologists are usually brought in only at the end of software projects, whereas traditional manufacturing industries consistently involve them at the very start.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。Howell（2003）正好指出相反現象：軟體專案多在「初期（beginning）」即納入人因專家，而傳統產業往往到「末期測試評估（end）」才介入。"
+        },
+        {
+          "id": "E",
+          "text": "Because work teams pool diverse perspectives, teams almost always outperform individuals, and when a team fails, observers reliably hold the entire group responsible rather than single members.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（絕對化用語＋概念反轉）。團隊常因社會懈怠與溝通衝突而未必優於個人；且依據 Team halo effect（Naquin & Tynan, 2003），團隊失敗時觀察者反而傾向怪罪「個別成員」而非整個團隊！"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "本題為仿 Midterm Q30「全不選（None are true）」高階陷阱題！五個選項各自暗藏一處課文反轉或單字毒藥（KSAs、Lapierre & Allen、Bruno & Abrahão、Howell 2003、Team halo effect）。"
+    }
+  ]
+}

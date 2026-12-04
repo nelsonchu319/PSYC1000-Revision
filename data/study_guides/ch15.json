@@ -1,0 +1,612 @@
+{
+  "chapterId": "ch15",
+  "number": 15,
+  "titleEn": "Psychological Disorders",
+  "titleZh": "心理障礙",
+  "overview": "本章是全書篇幅最長、資訊密度最高的超級大章（橫跨 11 個小節，涵蓋異常定義、DSM-5 vs ICD、病因觀點與素質—壓力模型、焦慮症、強迫相關障礙、PTSD、情感障礙與自殺迷思、思覺失調症、解離症、兒童神經發展障礙 ADHD/ASD，以及三大群集 10 種人格障礙）。因症狀標準（如持續時間門檻：2 週、1 個月、6 個月、2 年、1 週）、神經傳導物質與腦區配對、及高度相近診斷極多，是 Final 考場「概念對調」、「時間／數字陷阱」與「反直覺實證數據」的一級重災區！",
+  "examWeightHint": "超高頻考點：(1) DSM-5 關鍵時間與診斷門檻（Panic/PTSD ≥1月、GAD ≥6月、MDD ≥2週、PDD ≥2年、Mania ≥1週且雙相症「不強制」曾有憂鬱發作、ASPD ≥18歲且15歲前有傾向）；(2) 腦區與神經傳導物質精準配對（Panic→藍斑核 NE、OCD→眼眶額葉皮質、MDD→杏仁核過高＋左前額葉過低＋高皮質醇、Schizophrenia→邊緣系統高 DA 致正性症狀 vs 前額葉低 DA 致負性症狀、自殺→低血清素）；(3) 思覺失調症≠解離性身分障礙（DID）；(4) 三大認知憂鬱理論（Beck 基模 vs 絕望論「穩定＋全面」vs 反芻）；(5) 自殺高峰在春季非冬季、疫苗與自閉症／糖分與 ADHD 均無因果；(6) 人格障礙 A/B/C 三群集與 Schizoid vs Avoidant、OCD vs OCPD、BPD vs ASPD 精準辨析。",
+  "coreConcepts": [
+    {
+      "id": "c15-01",
+      "section": "15.1 What Are Psychological Disorders?",
+      "termEn": "Defining Psychopathology: Harmful Dysfunction (Wakefield), APA 4 Criteria & Thomas Szasz",
+      "termZh": "心理障礙定義：有害功能失調、APA 四大準則與 Szasz 迷思論",
+      "definitionZh": "心理病理學（Psychopathology）研究心理障礙的症狀、病因（Etiology）與治療。單純「非典型（Atypical，如美國 4% 紅髮）」或「違反文化期待（如日本不對陌生人回笑、亞拉非文化視直視眼神為冒犯）」均不足以判定為障礙。Jerome Wakefield (1992) 提出「有害功能失調（Harmful dysfunction）」模型：必須同時具備 (a) 演化形成之內在心理機制故障（Dysfunction），且 (b) 依所屬文化標準造成顯著痛苦或日常功能損害（Harm）。APA (2013) 正式定義融合此模型，包含四大要件：(1) 思考、感受、行為顯著異常；(2) 反映生物、心理或發展機制之功能失調；(3) 導致顯著痛苦（Distress）或社會/職業功能受損（Disability）；(4) 非屬特定生活事件下「文化可預期或認可」的正常反應（如喪親悲慟）。反對派精神科醫師 Thomas Szasz (1960/1961) 則稱精神疾病是社會控制異己的「迷思（Myth of Mental Illness）」，主張疾病只存在於身體器官，心理困擾實為「生活問題（Problems in living）」，他並率先挑戰將同性戀視為精神疾病。",
+      "definitionEn": "Psychopathology studies symptoms, etiology, and treatment. Neither atypicality nor norm violation alone defines a disorder. Wakefield's harmful dysfunction requires both breakdown of an internal mechanism and culturally judged harm. APA requires significant disturbance, underlying dysfunction, distress/disability, and exclusion of culturally expected responses.",
+      "example": "親人離世後數週深感悲痛、想獨處＝文化可預期的哀傷反應（非障礙）；因害怕蜘蛛而辭職失業、足不出戶＝內在恐懼學習機制失調＋嚴重生活損害（Harmful dysfunction）。",
+      "examTip": "考題極愛把「行為非常罕見（Atypical）」或「違反社會常規（Violating cultural expectations）」當成充分條件——記住兩者單獨皆「不足以（insufficient）」構成心理障礙！",
+      "pageRef": "pp. 548–551"
+    },
+    {
+      "id": "c15-02",
+      "section": "15.2 Diagnosing and Classifying",
+      "termEn": "DSM-5 vs. ICD, Comorbidity & DSM Historical Revisions",
+      "termZh": "DSM-5 與 ICD 分類系統、共病性與 DSM 演變爭議",
+      "definitionZh": "DSM-5（2013，美國精神醫學會 American Psychiatric Association 出版，注意與心理學會同名縮寫 APA）為美國臨床與全球研究主流，列明診斷特徵、標準、終生盛行率、風險因子與共病性（Comorbidity：同一人同時罹患兩種以上障礙，如 41% OCD 患者共病 MDD；6/10 物質使用障礙者共病其他精神疾病，NIDA 建議須於停藥且戒斷期過後再行精準診斷）。歷史演變：DSM-I (1952) 僅 106 項診斷 → DSM-III (1980) 擴至 265 項並詳述標準 → DSM-IV 達 297 項 → DSM-5 頁數更長但收錄診斷反而「減為 237 項」。同性戀於 1973 年自 DSM 移除，DSM-III 曾設妥協診斷「自我不協調同性戀（ego-dystonic homosexuality）」，於 1986 年自 DSM-III-R 徹底移除。DSM-5 爭議包括過度病理化與「診斷通膨」，例如移除了 DSM-IV 的「喪親排除條款（bereavement exclusion）」。WHO 出版的 ICD（ICD-10／ICD-11）全球臨床診斷使用率較高，亦監測全球整體健康與傳染病；DSM 則因診斷標準最明確、說明詳盡，更受「研究領域」青睞。",
+      "definitionEn": "DSM-5 (APA, 2013; 237 disorders, down from 297 in DSM-IV) offers explicit criteria favored for research and U.S. clinical use; WHO's ICD is used more frequently worldwide for clinical diagnosis and public health monitoring. Comorbidity is the co-occurrence of two or more disorders.",
+      "example": "超過半數以憂鬱症為主要診斷者同時共病焦慮症（反之亦然）；DSM-5 刪除 bereavement exclusion 後，喪親哀慟若達標也可能被診斷為重度憂鬱症。",
+      "examTip": "三大數字與對調陷阱：(1) 全球臨床更常用 ICD、研究更看重 DSM（切勿寫反！）；(2) DSM-5 雖比 DSM-IV 厚，但診斷數是「減少」（297 → 237）；(3) 同性戀 1973 移除、ego-dystonic homosexuality 1986 移除。",
+      "pageRef": "pp. 552–554"
+    },
+    {
+      "id": "c15-03",
+      "section": "15.3 Perspectives",
+      "termEn": "Supernatural, Biological & Diathesis-Stress Model (Zuckerman)",
+      "termZh": "病因觀點：超自然觀（舞蹈狂熱）、生物觀與素質—壓力模型",
+      "definitionZh": "超自然觀（Supernatural perspective）將異常歸咎於惡靈附身或黑魔法（如 16–17 世紀歐洲修女集體抽搐、新英格蘭獵巫恐慌，以及現代奈及利亞部分文化信仰）。史學家 John Waller (2009) 解釋 11–17 世紀歐洲「舞蹈狂熱（Dancing mania）」源於三因素結合：極端心理痛苦（饑荒瘟疫）、社會傳染（Social contagion）與超自然詛咒信念所誘發的非自主恍惚狀態。生物觀（Biological perspective）聚焦基因、神經傳導物質、荷爾蒙與腦結構異常。當代主流則為整合生物與心理社會因素的「素質—壓力模型（Diathesis-stress model, Zuckerman, 1999）」：個體必須「同時」具備潛在脆弱傾向（Diathesis，可為生物遺傳，亦可為「心理脆弱性」如悲觀思維）與外在負面壓力事件（Stress）才會發病；且所需壓力程度與素質高低呈「反比（inversely proportional）」。",
+      "definitionEn": "Supernatural views attribute disorders to spirits/magic (Waller explained dancing mania via distress, social contagion, and supernatural belief). Biological views focus on genes, neurochemistry, and brain abnormalities. The diathesis-stress model holds that both predisposition (biological or psychological) and stress are necessary, with required stress inversely proportional to diathesis.",
+      "example": "高遺傳風險者遇到中等壓力就可能發病，低遺傳風險者則需極端創傷壓力才可能觸發障礙；「習慣性悲觀歸因」也屬於心理層面的 Diathesis。",
+      "examTip": "高頻暗箭：Diathesis「不一定」是生物遺傳基因！課本明言某些 Diathesis 是心理層面的（如自我挫敗的悲觀思考傾向）。",
+      "pageRef": "pp. 555–557"
+    },
+    {
+      "id": "c15-04",
+      "section": "15.4 Anxiety Disorders",
+      "termEn": "Anxiety Disorders I: Fear vs. Anxiety, Specific Phobia, Agoraphobia & Social Anxiety Disorder",
+      "termZh": "焦慮障礙（一）：恐懼 vs. 焦慮、特定畏懼症、廣場畏懼症與社交焦慮症",
+      "definitionZh": "恐懼（Fear）是對「迫近威脅」的即時反應；焦慮（Anxiety）則是對「潛在未來威脅」的擔憂、迴避與警覺。焦慮障礙是「最常發生」的心理障礙大類（美國終生盛行率約 25%–30%，女性遠高於男性，12 個月盛行率女 23% vs 男 14%）。特定畏懼症（Specific phobia，12.5%）對特定物體／情境（如恐高 Acrophobia、恐蛇 Ophidiophobia、恐血 Hematophobia、恐針 Trypanophobia、幽閉 Claustrophobia）產生過度非理性恐懼；Rachman (1977) 提出三大習得途徑：古典制約、替代觀察學習（Modeling）、口語訊息傳遞；加上 Seligman (1971)「演化預備學習（Prepared learning）」解釋為何人與猴更易對蛇／蜘蛛而非花朵／摩托車產生畏懼。廣場畏懼症（Agoraphobia，1.4%）在 DSM-5 為獨立焦慮障礙，核心非單純怕空曠，而是害怕身處「若恐慌發作難以逃離或求助」的場所（公車、賣場、人潮、獨自離家）。社交焦慮症（Social anxiety disorder，>12%）害怕受他人負面評價與出糗，患者常使用「安全行為（Safety behaviors）」（避眼神接觸、先背講稿、坐後排、穿素色衣、拼命問對方問題），反而無法推翻負面信念並引來負評；亦常以飲酒自我療癒，透過「負增強」導致高度共病酒精使用障礙。遺傳氣質「行為抑制（Behavioral inhibition）」使社交焦慮風險激增逾 7 倍！",
+      "definitionEn": "Fear reacts to imminent threat; anxiety anticipates potential threat. Specific phobias arise via classical conditioning, vicarious learning, or verbal transmission, shaped by evolutionary prepared learning. Agoraphobia fears inescapable places during panic. Social anxiety disorder involves fear of negative evaluation, counterproductive safety behaviors, alcohol self-medication (negative reinforcement), and behavioral inhibition (>7x risk).",
+      "example": "社交焦慮者在派對上自願當攝影師或全程問別人問題以避開焦點＝Safety behaviors；92% 社交焦慮成人回報童年曾遭嚴重嘲弄（對比恐慌症僅 35%）。",
+      "examTip": "區分細節：(1) 廣場畏懼症不只怕空曠（open spaces），還怕「密閉賣場（enclosed spaces）」與公共交通，重點是「難逃離／難求助」；(2) 社交焦慮喝酒緩解焦慮＝負增強（Negative reinforcement），非正增強！",
+      "pageRef": "pp. 558–563"
+    },
+    {
+      "id": "c15-05",
+      "section": "15.4 Anxiety Disorders",
+      "termEn": "Anxiety Disorders II: Panic Disorder & Generalized Anxiety Disorder (GAD)",
+      "termZh": "焦慮障礙（二）：恐慌症與廣泛性焦慮症",
+      "definitionZh": "恐慌發作（Panic attack）是突發並在「10 分鐘內達峰」的極度恐懼與生理暴走（心跳狂飆、呼吸困難、頭暈、瀕死感／怕失控），本身「並非」心理障礙（約 23% 美國人曾有孤立恐慌發作）。唯有反覆（>1 次）出現「非預期（Unexpected）」恐慌發作，加上至少「1 個月」持續擔憂再度發作、憂慮後果或採取自我挫敗迴避行為，才診斷為恐慌症（Panic disorder，4.7%，常被稱為「對恐懼的恐懼 fear of fear」）。病因：遺傳度約 43%；腦幹「藍斑核（Locus coeruleus）」之正腎上腺素（Norepinephrine）異常活躍；古典制約理論（細微身體感覺如氣喘後微喘成為 CS，氣喘患者恐慌症率近 3 倍）；Clark (1996) 認知理論（將喝咖啡／起立頭暈等正常身體變化做「災難化誤解」，如以為心臟病發）。廣泛性焦慮症（GAD，5.7%，女為男 2 倍）為持續、失控且無謂的日常擔憂（Freud 稱浮動性焦慮 free-floating anxiety），診斷須「多數日子持續至少 6 個月」，並伴隨 6 項症狀中至少 3 項（坐立難安、注意力難集中、易疲勞、肌肉緊繃、易怒、睡眠困難）；GAD 亦會增加心臟病與中風風險，認知理論認為擔憂是用以逃避更強烈痛苦情緒（如童年受虐記憶）的心理策略。",
+      "definitionEn": "Panic attacks peak within 10 minutes and are not themselves a disorder (~23% lifetime). Panic disorder (4.7%) requires recurrent unexpected attacks plus ≥1 month of worry/avoidance; implicated mechanisms include locus coeruleus norepinephrine, interoceptive classical conditioning, and catastrophic cognitive misinterpretations. GAD (5.7%) requires uncontrollable worry more days than not for ≥6 months plus ≥3 of 6 somatic/cognitive symptoms.",
+      "example": "每次進隧道才恐慌發作（僅 Expected attacks）不符合恐慌症必要標準——DSM-5 明確要求必須有「非預期（Unexpected）」恐慌發作！",
+      "examTip": "必背時間門檻與解剖：恐慌發作「10 分鐘」達峰；恐慌症擔憂「≥1 個月」＋必須有 Unexpected 發作＋「藍斑核（Locus coeruleus）／NE」；GAD 擔憂「≥6 個月」＋6 選 3 症狀。",
+      "pageRef": "pp. 558–563"
+    },
+    {
+      "id": "c15-06",
+      "section": "15.5 OCD",
+      "termEn": "Obsessive-Compulsive & Related Disorders: OCD, Body Dysmorphic Disorder & Hoarding Disorder",
+      "termZh": "強迫及相關障礙：強迫症、身體畸形障礙與囤積障礙",
+      "definitionZh": "強迫症（OCD，終生 2.3%）包含：(1) 強迫意念（Obsessions）：持續、非自願、侵入且極度痛苦的想法、畫面或衝動（如污染、懷疑沒關水、對稱、過度道德責任），患者通常知道其非理性卻難以壓抑；(2) 強迫行為（Compulsions）：重複儀式化的外顯行為（洗手、檢查、排列）或「內隱心智行為（默數、祈禱、默唸）」，目的在「減輕強迫意念引發的痛苦」，非出於樂趣，亦與所怕事件缺乏現實關聯。病因：同卵雙胞胎一致率 57% vs 異卵 22%（一等親風險 5 倍），涉血清素、多巴胺、麩胺酸基因；前額葉之「眼眶額葉皮質（Orbitofrontal cortex, OFC）」與整個 OCD 迴路在誘發任務時顯著「過度活躍（Hyperactive）」且連結度過高（但影像屬相關性，無法推論因果）；Mowrer (1960) 二因子學習論主張強迫意念／焦慮由「古典制約」習得，強迫行為則因緩解焦慮之「操作制約負增強（Negative reinforcement）」而維持。同類獨立障礙還包括：身體畸形障礙（Body dysmorphic disorder，2.4%，過度專注於不存在或微不足道的身體缺陷，尤以皮膚、臉部、頭髮為主）與囤積障礙（Hoarding disorder，DSM-5 已視為獨立障礙而非 OCD 症狀，因覺得「日後有用」或情感依附而無法丟棄無用物品至居住空間癱瘓）。",
+      "definitionEn": "OCD (2.3%) involves intrusive distressing obsessions and repetitive behavioral/mental compulsions performed to reduce anxiety (not for pleasure). It involves moderate heritability (57% MZ vs 22% DZ), hyperactive orbitofrontal cortex/OCD circuit, and Mowrer's classical conditioning + negative reinforcement model. Related independent disorders include body dysmorphic disorder (2.4%) and hoarding disorder.",
+      "example": "腦中不斷浮現「會害死鄰居」的念頭＝Obsession；為了抵銷念頭而在心裡從 1,000 倒數＝Compulsion（心理儀式也算 Compulsion！）。",
+      "examTip": "雙重陷阱：(1) 默數、默唸祈禱屬於「Compulsion」而非 Obsession；(2) Hoarding disorder 在 DSM-5 已是獨立診斷，並非單純 OCD 症狀；(3) OFC 是「過度活躍（hyperactive）」，且須排除其他疾病（如思覺失調症）始能診斷囤積症。",
+      "pageRef": "pp. 564–567"
+    },
+    {
+      "id": "c15-07",
+      "section": "15.6 PTSD",
+      "termEn": "Posttraumatic Stress Disorder (PTSD): Criteria, Risk/Protective Factors & Learning/Cognitive Models",
+      "termZh": "創傷後壓力症（PTSD）：診斷準則、風險與保護因子、學習與認知模型",
+      "definitionZh": "PTSD 早期稱彈震症（Shell shock）或戰鬥神經症，DSM-5 已將其自焦慮症移至「創傷及壓力相關障礙（Trauma-and-Stressor-Related Disorders）」。其最大特色是 DSM 中「唯一明確規定病因（極端創傷）」的障礙：必須親身經歷、目睹或接觸（如急救人員）涉及實際或威脅性死亡、重傷或性暴力的事件。症狀須「持續至少 1 個月」，含侵入性痛苦記憶、經驗重現（Flashbacks：數秒至數天彷彿事件正在重演）、迴避線索、持續負面情緒（愧疚羞恥憤怒）、疏離感、易怒爆發與過度驚嚇反應（Exaggerated startle）。美國終生約 7%（女 9.7% vs 男 3.6%；人為傷害如性侵／戰鬥的致病風險高於天災）。風險因子：創傷嚴重度、缺乏即時社會支持、後續生活壓力、女性、低社經地位、低智力、童年逆境、個人／家族病史、神經質與身體化傾向（Somatization），以及血清素基因「短對偶基因（Short allele）」與創傷的素質—壓力互動（Xie et al., 2009）。保護因子：即時「社會支持（Social support）」與社區參與顯著降低發病並促進緩解（1,377 名越戰退伍軍人 14 年追蹤）。機制：古典制約（患者呈現「加速習得＋延遲消弱 delayed extinction」）與 Ehlers & Clark (2000) 認知模型（創傷記憶編碼破碎不連貫＋對創傷做負面評價如自責，引發迴避而鎖死症狀）。",
+      "definitionEn": "Reclassified under Trauma-and-Stressor-Related Disorders in DSM-5, PTSD is the only DSM disorder explicitly specifying a cause (extreme trauma) and requires ≥1 month of intrusion/flashbacks, avoidance, negative mood/cognition, and hyperarousal. Risk rises with interpersonal trauma, low social support, neuroticism/somatization, and short serotonin-gene alleles; maintenance involves classical conditioning (delayed extinction) and fragmented trauma memories plus negative appraisals.",
+      "example": "經歷空難後，只要聽到頭頂飛機聲（CS）便出現劇烈警覺與恐慌（CR），且比一般人更難消弱（Delayed extinction）。",
+      "examTip": "記牢四個獨一無二細節：(1) DSM 中「唯一明訂病因」的障礙；(2) DSM-5 已不在 Anxiety Disorders 下；(3) 症狀須「≥1 個月」；(4) 人為暴力／性侵比天災更易致 PTSD！",
+      "pageRef": "pp. 568–569"
+    },
+    {
+      "id": "c15-08",
+      "section": "15.7 Mood Disorders",
+      "termEn": "Depressive Disorders: Major Depressive Disorder (MDD), Specifiers & Persistent Depressive Disorder (PDD)",
+      "termZh": "憂鬱障礙：重度憂鬱症、亞型標註與持續性憂鬱症（輕鬱症）",
+      "definitionZh": "重度憂鬱症（MDD，又稱單極憂鬱，精神醫學界「普通感冒」）美國終生盛行率 16.9%（年 6.6%；女約 20% vs 男 13%，非因女性較願求助，而反映生物與性別環境經驗；亞洲盛行率顯著低於歐美澳）。診斷須持續「至少 2 週」，出現幾乎每天大部分時間情緒低落及／或對既往愛好喪失興趣樂趣，並伴隨多項症狀（體重顯著增減、失眠或嗜睡、精神運動性激動或遲滯、疲倦、無價值感或內疚、專注困難、自殺意念）。MDD 具「發作性（Episodic）」：約 70% 一年內康復（12% 五年後仍重度受損），但復發率隨次數遞增——1 次發作後 50%–60% 復發、2 次後 70%、3 次後 90%！生活壓力事件尤以含羞辱貶抑性質的「離開事件（Exit events，如遭伴侶主動分手）」誘發 MDD 機率達喪親的 2 倍以上。DSM-5 標註（Specifiers，非獨立障礙）：(1) 季節性模式（Seasonal pattern，如秋冬發作）；(2) 圍產期發作（Peripartum onset，懷孕期間或產後「4 週內」發作，約 14% 產婦篩檢陽性、近 20% 有自傷念頭）。持續性憂鬱症（Persistent depressive disorder, PDD，舊稱輕鬱症 Dysthymia）則是慢性低落情緒持續「至少 2 年」加至少 2 項憂鬱症狀，程度較輕未達 MDD 全部標準，但期間仍可疊加 MDD 發作。",
+      "definitionEn": "MDD (16.9% lifetime; episodic) requires ≥2 weeks of depressed mood and/or loss of pleasure plus somatic/cognitive symptoms; recurrence jumps from 50–60% (after 1st) to 70% (2nd) and 90% (3rd). Specifiers include seasonal pattern and peripartum onset (during pregnancy or within 4 weeks postpartum). Persistent depressive disorder (dysthymia) involves chronic sadness for ≥2 years.",
+      "example": "遭伴侶無情提分手（羞辱性 Exit event）誘發 MDD 的風險，竟高於親人過世的 2 倍以上（Kendler et al., 2003）。",
+      "examTip": "時間與亞型陷阱：MDD＝「≥2 週」；圍產期＝懷孕中或產後「4 週內」；PDD＝「≥2 年」＋至少 2 項症狀，且 PDD 期間「仍可能」出現完整重度憂鬱發作！",
+      "pageRef": "pp. 570–579"
+    },
+    {
+      "id": "c15-09",
+      "section": "15.7 Mood Disorders",
+      "termEn": "Bipolar Disorder, Biological & Cognitive Models of Mood Disorders, and Suicide Facts",
+      "termZh": "雙相情緒障礙、情感障礙之神經與認知模型、自殺實證真相",
+      "definitionZh": "雙相障礙（Bipolar disorder，終生約 1%，男高於女，約半數 25 歲前發病，90% 共病焦慮或物質濫用，36% 曾企圖自殺、15%–19% 死於自殺）核心診斷標準為「一生至少經歷一次躁期發作（Manic episode，持續至少 1 週的異常高昂／易怒情緒與精力激增，含意念飛躍 flight of ideas、誇大妄想 grandiosity、幾乎不需睡眠、魯莽消費／投資）」，**重度憂鬱發作雖常見但「非」診斷必要條件**！一年 ≥4 次發作屬快速循環（Rapid-cycling）。遺傳度雙相症遠高於 MDD（同卵一致率 67% vs 16%；MDD 50% vs 38%；親屬風險雙相 9 倍 vs MDD 2 倍）。神經機制：MDD 藥物提升血清素與正腎上腺素，雙相症藥物鋰鹽（Lithium）則「阻斷突觸正腎上腺素活性」；憂鬱者「杏仁核（Amygdala）過度活躍（即使無意識呈現悲傷臉孔亦然）」且「左側前額葉皮質（Left PFC）活性低下」無法抑制負面情緒，伴隨「皮質醇（Cortisol）過高」（皮質醇本身會活化杏仁核並抑制 PFC）；5-HTTLPR 短基因（LS/SS）遇壓力／9 歲前受虐才大幅提高憂鬱風險（Caspi 2003; Brown & Harris 2013）。三大認知憂鬱論：(1) Beck 憂鬱基模（自我/世界/未來悲觀＋認知偏誤）；(2) Abramson 絕望論（將負面事件歸因為「穩定 Stable ＋ 全面 Global」而非不穩定＋特定）；(3) Nolen-Hoeksema 反芻論（被動反覆咀嚼憂鬱症狀，解釋女性憂鬱率較高）。自殺並非 DSM-5 獨立障礙，但 90% 死者有精神診斷：男性自殺率為女性 4 倍（佔 79%，多用槍械；女性多用毒藥）；高峰在「春季（4–5 月）」而非冬季（冬季最低！）；酒精依賴者自殺風險 10 倍；名人自殺報導引發模仿效應高出 14 倍且「報紙＞電視」；極低「血清素」與暴力衝動自殺高度相關。",
+      "definitionEn": "Bipolar disorder (~1% lifetime; higher heritability than MDD: 67% vs 16% MZ/DZ) requires ≥1 manic episode (≥1 week); depressive episodes are NOT required. MDD involves hyperactive amygdala, hypoactive left PFC, elevated cortisol, and 5-HTTLPR × stress interaction. Cognitive models: Beck's schemas, hopelessness theory (stable+global attributions), and rumination. Suicide peaks in spring (not winter), is 4x higher in males, shows stronger newspaper/celebrity contagion, and links to low serotonin.",
+      "example": "「考試失敗是因為我天生笨（Stable），而且這會毀掉我一輩子前途（Global）」→ Hopelessness theory；鋰鹽（Lithium）靠阻斷 NE 治療雙相症。",
+      "examTip": "全章最容易全軍覆沒的五大反直覺事實：(1) 雙相症診斷「不要求」曾有憂鬱發作；(2) 雙相症遺傳度＞MDD 且男性盛行率較高；(3) 自殺高峰在「春季 4–5 月」，冬季反而最低；(4) 報紙自殺報導比電視更容易引發模仿效應；(5) 鋰鹽是「阻斷」而非提升 NE！",
+      "pageRef": "pp. 570–579"
+    },
+    {
+      "id": "c15-10",
+      "section": "15.8 Schizophrenia",
+      "termEn": "Schizophrenia I: Psychosis, Positive/Disorganized Symptoms & Negative Symptoms",
+      "termZh": "思覺失調症（一）：精神病本質、正性／解組症狀與負性症狀",
+      "definitionZh": "思覺失調症（Schizophrenia，終生約 1%，多於 20 歲出頭初診）是與現實脫節的「精神病性障礙（Psychotic disorder）」。Eugen Bleuler (1911) 雖取希臘文「心智功能分裂（schizo + phrene）」，但本病「絕非」人格分裂（DID）。五大類核心症狀：(1) 幻覺（Hallucinations）：無外在刺激的知覺經驗，「聽幻覺（Auditory）」佔約 2/3 最常見（視、嗅幻覺較少）；(2) 妄想（Delusions）：違背現實且證據反駁仍堅信的錯誤信念，分被害妄想（Paranoid）、誇大妄想（Grandiose）、身體妄想（Somatic，如覺得蟑螂吃腎臟）及思想插入／抽離（Thought insertion / withdrawal）；(3) 解組思考（Disorganized thinking）：言語零碎、鬆散聯想（Loose associations）、邏輯荒謬或「離題（Tangentiality，如問職業訓練卻回曾搭過火車）」；(4) 解組／異常動作行為：傻笑、無目的動作或「僵直行為（Catatonic behavior）」（僵硬怪異姿勢 Posturing、完全靜止無語之木僵 Catatonic stupor）；(5) 負性症狀（Negative symptoms）：正常情緒、行為與驅力的明顯減少或缺失——情緒表達減弱（Diminished emotional expression）、動機缺失（Avolition，連洗澡梳洗都缺乏動力）、言語貧乏（Alogia）、社交退縮（Asociality）與快感缺失（Anhedonia）。",
+      "definitionEn": "Schizophrenia (~1% lifetime; early 20s onset) is a psychotic disorder—NOT split personality. Symptoms include hallucinations (2/3 auditory), delusions (paranoid, grandiose, somatic, thought insertion/withdrawal), disorganized thinking (loose associations, tangentiality), disorganized/catatonic motor behavior, and negative symptoms (diminished expression, avolition, alogia, asociality, anhedonia).",
+      "example": "聽到不存在的聲音評論自己＝Auditory hallucination；堅信鄰居是間諜要毒殺自己＝Paranoid delusion；整天不洗澡也不想展開任何活動＝Avolition（負性症狀）。",
+      "examTip": "必分辨五個負性症狀英文精準定義：Avolition＝缺動機、Alogia＝少說話、Asociality＝缺社交興趣、Anhedonia＝無法感受快樂、Diminished emotional expression＝面無表情語調平淡！",
+      "pageRef": "pp. 580–583"
+    },
+    {
+      "id": "c15-11",
+      "section": "15.8 Schizophrenia",
+      "termEn": "Schizophrenia II: Etiology (Genes, Dopamine, Ventricles, Prenatal, Marijuana), Prodromal Signs & Violence Myth",
+      "termZh": "思覺失調症（二）：病因（領養研究、多巴胺、腦室、產前、大麻）、前驅症狀與暴力迷思",
+      "definitionZh": "領養研究（排除共同家庭環境混淆）證實素質—壓力互動：Tienari et al. (2004) 追蹤 303 名領養者，僅有「高遺傳風險＋不良領養家庭」組發病率暴衝至 36.8%，高遺傳＋健康家庭僅 5.8%（與低遺傳不良 5.3%、健康 4.8% 幾乎無異）。修正版「多巴胺假說（Dopamine hypothesis）」依腦區區分：**邊緣系統（Limbic system）多巴胺過量 → 幻覺、妄想等正性症狀**；**前額葉皮質（PFC）多巴胺不足 → 負性症狀**（新型抗精神病藥亦阻斷血清素受體）。腦部解剖：腦室擴大（Enlarged ventricles，意指腦組織流失）、額葉灰質減少、認知任務額葉活性降低。產前因素：產科併發症、母親「第一孕期（First trimester）」感染流感或遭逢至親過世重壓。大麻縱貫研究（45,000 名瑞典徵兵 15 年追蹤，Andréasson et al., 1987）：曾吸食 ≥1 次風險 2 倍、≥50 次風險 6 倍，且提早發病年齡；但大麻「非必要亦非充分（neither essential nor sufficient）」因子。前驅症狀（Prodromal symptoms）指早期輕微精神病徵兆（異常思維、多疑、功能退化），用於預測高風險者並及早介入。司法心理學重點：嚴重精神疾病患者僅佔所有暴力行為 3%–5%，卻有「超過 10 倍」機率成為犯罪受害者；且因精神障礙無罪（NGRI）者常在精神病院被收容「一樣久甚至更久」於監獄刑期！",
+      "definitionEn": "Tienari's adoption study proved diathesis-stress (36.8% only when high genetic risk + disturbed family). Refined dopamine hypothesis links excess limbic DA to hallucinations/delusions and low PFC DA to negative symptoms. Brain findings: enlarged ventricles and reduced frontal gray matter. Risks include first-trimester maternal flu/stress and adolescent marijuana (causal risk factor, neither essential nor sufficient). Severe mental illness accounts for only 3–5% of violent acts (>10x more likely to be victims).",
+      "example": "母親在懷孕「第一孕期」染上流感或痛失親人，子女成年後思覺失調風險顯著上升；青少年重度吸食大麻 50 次以上風險增至 6 倍。",
+      "examTip": "兩大極易寫反的細節：(1) 多巴胺不是「全腦過高」，而是「邊緣系統過高（正性）＋前額葉過低（負性）」；(2) NGRI（因精神異常無罪）不是「逃過懲罰」，反而常在精神醫療機構被監禁更久！",
+      "pageRef": "pp. 580–583"
+    },
+    {
+      "id": "c15-12",
+      "section": "15.9 Dissociative Disorders",
+      "termEn": "Dissociative Disorders: Amnesia (+ Fugue), Depersonalization/Derealization & DID Controversy",
+      "termZh": "解離障礙：解離性失憶（含漫遊）、自我感喪失／現實感喪失與解離性身分障礙",
+      "definitionZh": "解離障礙核心是個體與核心自我（Core sense of self）分裂，導致「心理性（非腦傷器質性）」的記憶與身分失調。DSM-5 包含三類：(1) 解離性失憶症（Dissociative amnesia，社區年盛行率約 1.8%）：通常在極端壓力或創傷後無法回憶重要個人資訊，非一般遺忘；部分伴隨「解離性漫遊（Dissociative fugue，法文逃離）」，突發離家出走、身分混淆甚至建立新身分。爭議：1800 年前文獻無創傷後解離性失憶紀錄、2003 年全球僅見 13 篇病例，但精神科門診研究達近 10% 顯示可能被低估；(2) 自我感喪失／現實感喪失障礙（Depersonalization/Derealization disorder）：Depersonalization 是覺得「脫離自己」（像機器人、思想不屬自己、靈魂出竅），Derealization 是覺得「周遭世界不真實」（如在霧中或夢中、環境像人工佈景）；(3) 解離性身分障礙（DID，舊稱多重人格，社區 1.5%）：呈現 ≥2 個鮮明獨立人格狀態，且必須有超過一般遺忘的記憶斷層（如袋中出現陌生購物物品）。爭議與現代證據：1970 年代暢銷書《Sybil》後 1980 年代病例暴增，懷疑派認為屬治療師誘導（Iatrogenic）；但多起童年創傷獲醫療司法紀錄佐證，且 Reinders et al. (2019) 以 fMRI 發現真實 DID 患者與刻意偽裝對照組的腦部掃描存在顯著差異，支持其真實性；另有最新研究探討「非病理性多重身分光譜（non-pathological multiplicity）」。",
+      "definitionEn": "Dissociative disorders involve psychologically (not physically) caused disruptions in self, memory, and identity: dissociative amnesia (sometimes with dissociative fugue), depersonalization (detachment from self)/derealization (detachment from world), and DID (≥2 distinct personality states plus memory gaps). While some argue DID is iatrogenic (post-Sybil surge), corroborated trauma records and Reinders et al. (2019) fMRI differences versus simulators support its legitimacy.",
+      "example": "覺得自己身體像機器人、彷彿從天花板看著自己說話＝Depersonalization；覺得街上行人和建築都像假的紙板舞台佈景＝Derealization。",
+      "examTip": "記憶法：De-PERSONAL-ization（person＝自己不真實）；De-REAL-ization（real world＝外界不真實）；且解離性失憶是「心理創傷」所致，絕非頭部外傷！",
+      "pageRef": "pp. 584–585"
+    },
+    {
+      "id": "c15-13",
+      "section": "15.10 Childhood Disorders",
+      "termEn": "Neurodevelopmental Disorders: ADHD & Autism Spectrum Disorder (ASD)",
+      "termZh": "兒童神經發展障礙：注意力不足／過動症（ADHD）與自閉症光譜障礙（ASD）",
+      "definitionZh": "DSM-5 歸類為神經發展障礙（Neurodevelopmental disorders），童年早期診斷但許多人持續至成年。ADHD 盛行率約 8% 兒童（男為女 3 倍，可能受男孩攻擊行為較易轉介影響；約 60% 持續至成年，持續者高達 81% 有共病）。核心為不專注（Inattention）及／或過動衝動（Hyperactivity/Impulsivity），最早由 Hans Hoffman (1920s) 描述。病因高度遺傳（同卵中位一致率 .66、異卵 .20、無血緣領養手足 .09；不專注遺傳度 71%、過動 73%），動機／獎賞區「多巴胺活性過低」（故用中樞興奮劑 Ritalin / Adderall 提升多巴胺！）、額葉體積較小且活性偏低（削弱行為抑制）。迷思澄清：糖分攝取對兒童行為認知「完全無影響」（Wolraich 1995）；不良教養「非」主因；反而「產前母親吸菸（尼古丁暴露）」與嚴重 ADHD 顯著相關！自閉症光譜障礙（ASD，最早由 Leo Kanner 1943 稱早期嬰兒自閉症；美國約 1/59 兒童，男為女 4 倍）核心為三大領域障礙：(1) 社交互動缺損（避眼神、獨處）；(2) 溝通缺損（無語、鸚鵡式仿說 Echoed speech、不解非口語線索）；(3) 重複刻板行為或高度局限固著興趣（對常規微變極度痛苦）。DSM-5 取消了「亞斯伯格症（Asperger's disorder）」單獨診斷並整合為光譜，且 ASD「不等於」智能障礙（雖常共病）。遺傳力極強（同卵 60%–90% vs 異卵／手足 5%–10%），涉及突觸迴路基因與環境汙染物（汞、排放物、維生素 D 缺乏）。MMR 疫苗致自閉症論文已因「造假與不道德行為」撤稿；DeStefano et al. (2013) 比對 256 名 ASD 與 752 名對照童證實疫苗免疫原（Immunogens）數量與 ASD 完全無關！",
+      "definitionEn": "ADHD (~8% children, ~60% persist into adulthood) features inattention/hyperactivity-impulsivity linked to high heritability (71–73%), low dopamine in reward/frontal areas (treated with dopamine-boosting stimulants), smaller frontal lobes, and prenatal nicotine—NOT sugar or bad parenting. ASD (1 in 59; 4:1 boys:girls; Kanner 1943) features social, communication, and repetitive/restricted-interest deficits, absorbed Asperger's in DSM-5, shows 60–90% MZ concordance, and has ZERO causal link to MMR vaccines (DeStefano et al., 2013).",
+      "example": "為何用「興奮劑（Ritalin / Adderall）」治療過動兒？因為 ADHD 患者大腦動機獎賞與額葉區的多巴胺活性「偏低」，興奮劑正是藉由提升多巴胺來強化前額葉抑制功能！",
+      "examTip": "五大必考澄清：(1) ADHD 是多巴胺「不足」而非過多；(2) 糖分對 ADHD 無效，產前尼古丁才有關；(3) 領養手足一致率 .09（>0）暗示環境仍有微弱影響，但不良教養非主因；(4) DSM-5 已移除 Asperger's 獨立診斷；(5) 疫苗免疫原研究徹底推翻 MMR 迷思！",
+      "pageRef": "pp. 586–591"
+    },
+    {
+      "id": "c15-14",
+      "section": "15.11 Personality Disorders",
+      "termEn": "Personality Disorders: Clusters A, B, C, Borderline PD & Antisocial PD",
+      "termZh": "人格障礙：A／B／C 三大群集、邊緣型與反社會型人格障礙",
+      "definitionZh": "人格障礙（美國逾 9%，最常見為迴避型 Avoidant 與孤立型 Schizoid）是明顯偏離文化期待、普遍且僵化、始於青少年或成年早期並造成痛苦或人際衝突的長期人格風格。DSM-5 分三大群集（10 種）：Cluster A（古怪／怪異 Odd/Eccentric）：妄想型 Paranoid、孤立型 Schizoid（對人際毫無興趣、冷漠）、思覺失調型 Schizotypal（思考知覺言行怪異）；Cluster B（戲劇化／情緒化／衝動不穩 Dramatic/Emotional/Erratic）：反社會型 Antisocial、做作型 Histrionic（極度戲劇化、不當焦點即不適）、自戀型 Narcissistic（誇大特權感、缺同理心）、邊緣型 Borderline；Cluster C（焦慮／恐懼 Anxious/Fearful）：迴避型 Avoidant（怕批評拒絕而迴避，除非保證無條件接納）、依賴型 Dependent（順從黏人、無法自行決定）、強迫型人格障礙 OCPD（僵化完美主義與規則執著，**不等於 OCD**）。邊緣型（BPD，1.4%，門診 10%、住院 20%）核心為人際、自我形象與情緒高度不穩及衝動，無法忍受獨處、極度害怕被拋棄（甚至自殘／自殺姿態）、對伴侶從極度理想化瞬間轉為妖魔化、突換生涯目標、強烈不當憤怒；素質（高尋求新奇＋高傷害迴避氣質、親屬率 24.9%）與童年虐待／忽視互動所致。反社會型（ASPD，3.6%，男為女 3 倍）無視他人權益、說謊詐欺、衝動具攻擊性、毫無罪惡感或同理心、具「表面魅力（Superficial charm）」，診斷須「年滿 18 歲」且「15 歲前即有反社會傾向」。DSM-5 替代特質模型將其歸為高「敵對性（Antagonism）」與「去抑制（Disinhibition）」。生理特徵：預期電擊時「皮膚導電度（Skin conductance，交感神經反應）顯著偏低」（Hare, 1965），且高額獎賞反而損害其知覺、執行功能與抑制控制（Stuppy-Sullivan & Baskin-Sommers, 2019）。",
+      "definitionEn": "DSM-5 groups 10 inflexible, pervasive personality disorders (>9% prevalence; avoidant & schizoid most common) into Cluster A (Odd/Eccentric: Paranoid, Schizoid, Schizotypal), Cluster B (Dramatic/Erratic: Antisocial, Histrionic, Narcissistic, Borderline), and Cluster C (Anxious/Fearful: Avoidant, Dependent, OCPD ≠ OCD). BPD (1.4%) centers on instability and fear of abandonment; ASPD (3.6%, 3:1 men, age ≥18 with conduct history <15) involves violating rights without remorse, low sympathetic skin conductance to punishment cues, and reward-impaired executive control.",
+      "example": "早年「borderline」原意指處於焦慮與精神病交界，但現代 BPD 已完全不同，核心是自我形象／情緒／人際劇烈動盪與懼怕被遺棄。",
+      "examTip": "四組必考細節：(1) 最常見的人格障礙是 Avoidant 與 Schizoid（不是 BPD 或 ASPD！）；(2) ASPD 須「≥18 歲」始能診斷，但須具「15 歲前」反社會病史；(3) OCPD（Cluster C 完美主義控制狂）≠ OCD（侵入意念＋減焦慮儀式）；(4) ASPD 在預期懲罰時交感神經皮膚導電度「偏低」而非偏高！",
+      "pageRef": "pp. 592–598"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair15-01",
+      "category": "15.2 兩大診斷手冊與 DSM 演變",
+      "left": {
+        "termEn": "DSM-5 (APA, 2013)",
+        "termZh": "精神疾病診斷與統計手冊第五版",
+        "keyPoint": "美國主流；診斷標準最明確、解釋文字最詳盡，故「研究領域（research）」最受推崇；收錄 237 項障礙（比 DSM-IV 的 297 項少！），並移除了憂鬱症的「喪親排除條款」。"
+      },
+      "right": {
+        "termEn": "ICD-10 / ICD-11 (WHO)",
+        "termZh": "國際疾病分類",
+        "keyPoint": "世界衛生組織出版；「全球臨床診斷（clinical diagnosis worldwide）」使用頻率更高，同時涵蓋生理疾病、傳染病與全球族群健康監測。"
+      },
+      "trapWarning": "Part II 最愛把兩者功能對調（說 DSM 全球臨床用得比 ICD 多，或說 DSM-5 診斷數比 DSM-IV 更多）——兩者皆錯！"
+    },
+    {
+      "id": "pair15-02",
+      "category": "15.4 恐懼、焦慮與恐慌之核心界線",
+      "left": {
+        "termEn": "Fear vs. Isolated Panic Attack",
+        "termZh": "恐懼 vs. 孤立恐慌發作",
+        "keyPoint": "Fear 是對「迫近立即威脅」的瞬間反應；Panic attack 是 10 分鐘內達峰的生理／心理劇烈恐懼，約 23% 美國人曾有經驗，本身「不是」心理障礙。"
+      },
+      "right": {
+        "termEn": "Anxiety vs. Panic Disorder",
+        "termZh": "焦慮 vs. 恐慌症",
+        "keyPoint": "Anxiety 是對「潛在未來威脅」的擔憂迴避；Panic disorder（4.7%）必須有反覆「非預期（Unexpected）」恐慌發作＋「≥1 個月」持續擔憂發作或行為改變。"
+      },
+      "trapWarning": "只要題幹提到「只會在搭電梯或進隧道時發作（Expected panic attacks）」，就「不符合」DSM-5 恐慌症診斷，反而偏向特定畏懼症！"
+    },
+    {
+      "id": "pair15-03",
+      "category": "15.4 三大畏懼／迴避型焦慮症精辨",
+      "left": {
+        "termEn": "Specific Phobia vs. Agoraphobia",
+        "termZh": "特定畏懼症 vs. 廣場畏懼症",
+        "keyPoint": "Specific phobia（12.5%）針對特定物體或單一情境（蛇、針頭、搭飛機）；Agoraphobia（1.4%，獨立診斷）害怕「一旦恐慌發作難以逃離或獲救」的場所（大眾運輸、人潮、商場、獨自外出）。"
+      },
+      "right": {
+        "termEn": "Social Anxiety Disorder",
+        "termZh": "社交焦慮症",
+        "keyPoint": "（>12%）恐懼核心是「被他人負面評價、羞辱或排斥」；難以迴避時會採用 Safety behaviors（避眼神、背稿、坐後排），反而招致反效果，且與遺傳性 Behavioral inhibition 高度相關（風險 >7 倍）。"
+      },
+      "trapWarning": "看到「在人多的百貨公司怕沒辦法逃出去」＝Agoraphobia；看到「在餐廳怕吃相難看被別人嘲笑」＝Social anxiety disorder！"
+    },
+    {
+      "id": "pair15-04",
+      "category": "15.5 & 15.11 強迫症 vs. 強迫型人格障礙（世紀必考混淆！）",
+      "left": {
+        "termEn": "Obsessive-Compulsive Disorder (OCD)",
+        "termZh": "強迫症（§15.5）",
+        "keyPoint": "存在侵入性、非自願且令人極度痛苦的強迫意念（Obsessions），並藉重複行為或心理儀式（Compulsions，如洗手、默數）來「暫時降低焦慮（負增強）」；患者多自知非理性。"
+      },
+      "right": {
+        "termEn": "Obsessive-Compulsive Personality Disorder (OCPD)",
+        "termZh": "強迫型人格障礙（§15.11 Cluster C）",
+        "keyPoint": "無真正侵入性強迫意念與減焦慮儀式，而是一種僵化、固執的「完美主義與規則秩序控制狂」人格，過度投入工作而犧牲休閒友誼、堅持照自己的方式行事、不願花錢。"
+      },
+      "trapWarning": "看到「為了趕走沾染病菌的恐怖念頭每天洗手 40 次」＝OCD；看到「極度執著清單規則完美主義、連朋友聚會都放棄且堅持別人都照他流程做」＝OCPD！"
+    },
+    {
+      "id": "pair15-05",
+      "category": "15.7 情感障礙診斷門檻與必備條件",
+      "left": {
+        "termEn": "Major Depressive Disorder (MDD) vs. Persistent Depressive Disorder (PDD)",
+        "termZh": "重度憂鬱症 vs. 持續性憂鬱症（Dysthymia）",
+        "keyPoint": "MDD 屬「發作性（Episodic）」，症狀強烈須持續「≥2 週」；PDD 屬慢性輕至中度低落，須持續「≥2 年」（且期間仍可能疊加 MDD 發作）。"
+      },
+      "right": {
+        "termEn": "Bipolar Disorder (Manic Episode Requirement)",
+        "termZh": "雙相情緒障礙（躁期必備門檻）",
+        "keyPoint": "診斷「唯一必要條件」是曾有至少 1 次「躁期發作（Manic episode，持續 ≥1 週）」。重度憂鬱發作雖常見但「不是」診斷必要條件！遺傳度（同卵 67% vs 異卵 16%）高於 MDD。"
+      },
+      "trapWarning": "最致命陷阱：題目說「診斷 Bipolar disorder 必須同時有過至少一次躁期和一次重度憂鬱期」→ 錯！DSM-5 明訂只需至少一次躁期即可診斷！"
+    },
+    {
+      "id": "pair15-06",
+      "category": "15.7 三大憂鬱認知理論對決",
+      "left": {
+        "termEn": "Beck's Cognitive Theory vs. Hopelessness Theory (Abramson et al.)",
+        "termZh": "貝克憂鬱基模論 vs. 絕望理論",
+        "keyPoint": "Beck 強調童年形成的「憂鬱基模（Depressive schemas）」與認知偏誤，引發對「自我、世界、未來」的悲觀；Hopelessness theory 特指將負面事件歸因為「穩定（Stable，永不改變）＋全面（Global，毀掉全人生）」而非不穩定＋特定。"
+      },
+      "right": {
+        "termEn": "Rumination Theory (Nolen-Hoeksema)",
+        "termZh": "反芻思考理論",
+        "keyPoint": "聚焦人們對「自身憂鬱症狀」的反應方式——反覆、被動地咀嚼「為什麼我這麼沒動力」，而非主動解決問題或轉移注意力；女性較易反芻，解釋了女性憂鬱盛行率較高。"
+      },
+      "trapWarning": "記住歸因配對陷阱：絕望論是「Stable + Global」（如「我天生笨、一輩子完蛋」），若改成「Unstable + Specific」（如「那天感冒只是運氣差」）則是健康歸因！"
+    },
+    {
+      "id": "pair15-07",
+      "category": "15.7 自殺實證數據 vs. 大眾迷思",
+      "left": {
+        "termEn": "Empirical Suicide Facts (OpenStax §15.7)",
+        "termZh": "自殺實證真相",
+        "keyPoint": "高峰在「春季（4–5 月）」、冬季最低；男性自殺死亡率是女性「4 倍」（佔 79%，最常用槍械；女性最常用毒藥）；「報紙」報導比電視更易觸發模仿，名人報導效應高出 14 倍；與「低血清素」有關。"
+      },
+      "right": {
+        "termEn": "Common Exam Distractor Myths",
+        "termZh": "常見考題迷思干擾項",
+        "keyPoint": "誤稱冬季聖誕節自殺率最高、誤稱女性自殺死亡率高於男性、誤稱電視新聞比報紙更具傳染力、誤稱自殺是 DSM-5 獨立診斷類別（實為 MDD 症狀指標之一，非獨立障礙）。"
+      },
+      "trapWarning": "每一個迷思在 Midterm 風格中都是完美的 Part II 陷阱句，考前務必把「春季高峰＋男性 4 倍＋報紙＞電視＋低血清素」四條刻進腦海！"
+    },
+    {
+      "id": "pair15-08",
+      "category": "15.8 思覺失調症：幻覺 vs. 妄想",
+      "left": {
+        "termEn": "Hallucinations (Perceptual)",
+        "termZh": "幻覺（知覺層面）",
+        "keyPoint": "在「缺乏外在刺激」下的虛假知覺經驗；以「聽幻覺（Auditory，佔 2/3）」最常見（聽到人聲交談或評論自己），視覺與嗅覺幻覺較少。"
+      },
+      "right": {
+        "termEn": "Delusions (Cognitive Beliefs)",
+        "termZh": "妄想（信念層面）",
+        "keyPoint": "違背現實且面對反證仍堅信不移的錯誤信念；分被害妄想（FBI 監控）、誇大妄想（自認耶穌）、身體妄想（蟑螂吃腎臟）及思想插入／抽離。"
+      },
+      "trapWarning": "「聽到收音機裡有聲音命令自己」＝Auditory hallucination；「深信警察在家裝了監視器要害自己」＝Paranoid delusion（兩者常互換當干擾項！）。"
+    },
+    {
+      "id": "pair15-09",
+      "category": "15.8 思覺失調症：正性症狀 vs. 負性症狀（含多巴胺腦區分化！）",
+      "left": {
+        "termEn": "Positive Symptoms & Limbic Excess Dopamine",
+        "termZh": "正性症狀（多出異常）與邊緣系統高多巴胺",
+        "keyPoint": "指正常人沒有而「多出來」的異常（幻覺、妄想、解組思考／動作）。現代多巴胺假說指出「邊緣系統（Limbic system）多巴胺過量」主要導致幻覺與妄想。"
+      },
+      "right": {
+        "termEn": "Negative Symptoms & Prefrontal Low Dopamine",
+        "termZh": "負性症狀（缺乏正常）與前額葉低多巴胺",
+        "keyPoint": "指正常功能「減少或缺失」：Diminished emotional expression、Avolition（無動機）、Alogia（少言）、Asociality（孤僻）、Anhedonia（無快感）。主要與「前額葉皮質（PFC）多巴胺偏低」相關！"
+      },
+      "trapWarning": "千萬別以為「負性症狀＝不好的／危險的症狀」或「多巴胺過高導致所有症狀」——前額葉多巴胺是「過低」導致負性症狀！"
+    },
+    {
+      "id": "pair15-10",
+      "category": "15.8 & 15.9 思覺失調症 vs. 解離性身分障礙（世紀大眾誤解！）",
+      "left": {
+        "termEn": "Schizophrenia (Psychotic Disorder)",
+        "termZh": "思覺失調症",
+        "keyPoint": "雖源自希臘文「心智功能分裂（Bleuler, 1911）」，實指思考、知覺與情緒與現實脫節（幻覺、妄想、解組、負性症狀），**並無多重人格**。"
+      },
+      "right": {
+        "termEn": "Dissociative Identity Disorder (DID)",
+        "termZh": "解離性身分障礙（舊稱多重人格）",
+        "keyPoint": "出現 ≥2 個截然不同的人格狀態，伴隨超過一般遺忘的記憶斷層（常與童年創傷相關）；雖有時內在對話看似聽見聲音，本質屬解離障礙而非精神病。"
+      },
+      "trapWarning": "這對概念是心理學導論最經典的「一字之差」送命題，考題常故意用 Bleuler 的字源來誘使學生誤把思覺失調當成雙重人格！"
+    },
+    {
+      "id": "pair15-11",
+      "category": "15.9 解離障礙內部辨析",
+      "left": {
+        "termEn": "Depersonalization vs. Derealization",
+        "termZh": "自我感喪失 vs. 現實感喪失",
+        "keyPoint": "Depersonalization＝覺得與「自己」疏離不真實（像機器人、動作言語不受控、靈魂出竅旁觀自己）；Derealization＝覺得與「周遭世界」疏離不真實（如在霧中、夢境、人造舞台）。"
+      },
+      "right": {
+        "termEn": "Dissociative Amnesia vs. Dissociative Fugue",
+        "termZh": "解離性失憶 vs. 解離性漫遊",
+        "keyPoint": "Dissociative amnesia 是心理壓力／創傷後遺忘重要個人資訊（非腦震盪等器質因素）；Dissociative fugue 是其中的特殊症狀——突然離家出走、身分混淆甚至改用新身分。"
+      },
+      "trapWarning": "看到車禍撞到頭失憶 → 屬於器質性失憶，**不是** Dissociative amnesia！解離障礙必定是「心理性而非生理性」成因。"
+    },
+    {
+      "id": "pair15-12",
+      "category": "15.10 兒童神經發展障礙：ADHD vs. Autism Spectrum Disorder",
+      "left": {
+        "termEn": "ADHD (Attention Deficit/Hyperactivity)",
+        "termZh": "注意力不足／過動症",
+        "keyPoint": "核心為不專注、過動與衝動；動機與額葉區「多巴胺不足」＋額葉體積較小；糖分無關、產前母親吸菸有關；兒童 8%，約 60% 延續至成年。"
+      },
+      "right": {
+        "termEn": "Autism Spectrum Disorder (ASD)",
+        "termZh": "自閉症光譜障礙",
+        "keyPoint": "核心為社交互動缺損、溝通缺損（如仿說）、重複刻板行為與「高度局限固著興趣」；同卵一致率 60%–90%；DSM-5 併入 Asperger's；與 MMR 疫苗毫無因果關聯。"
+      },
+      "trapWarning": "OpenStax 課後習題直接考過：「Restricted and fixated interests（局限固著興趣）」屬於 ASD 而「非」ADHD 核心症狀！"
+    },
+    {
+      "id": "pair15-13",
+      "category": "15.11 人格障礙易混對組：Schizoid vs. Avoidant vs. Schizotypal",
+      "left": {
+        "termEn": "Schizoid (Cluster A) vs. Avoidant (Cluster C)",
+        "termZh": "孤立型人格障礙 vs. 迴避型人格障礙",
+        "keyPoint": "兩者都獨來獨往，但動機完全相反！Schizoid 是「真心對人際毫無興趣、對讚美批評冷漠」；Avoidant 是「內心渴望接納但極度害怕批評與拒絕，除非保證無條件接納否則迴避」。"
+      },
+      "right": {
+        "termEn": "Schizotypal (Cluster A) vs. Schizophrenia",
+        "termZh": "思覺失調型人格障礙 vs. 思覺失調症",
+        "keyPoint": "Schizotypal 展現怪異信念、異常知覺、獨特言談與不當情緒（古怪特質），但未達思覺失調症那種完全與現實斷裂的精神病程度。"
+      },
+      "trapWarning": "最愛考的隱藏差異：同為社交孤立，「不在乎別人看法、不想交友」＝Schizoid；「極度在意負評、怕丟臉才躲開」＝Avoidant（這兩種正是美國最常見的人格障礙！）。"
+    },
+    {
+      "id": "pair15-14",
+      "category": "15.11 Cluster B 雙核心：Borderline PD vs. Antisocial PD",
+      "left": {
+        "termEn": "Borderline Personality Disorder (BPD)",
+        "termZh": "邊緣型人格障礙",
+        "keyPoint": "核心為「不穩定」＋「無法獨處／極度害怕被拋棄」；關係在理想化與妖魔化間擺盪、慢性空虛感、自我認同劇變、強烈憤怒與自殘／自殺姿態；高新奇尋求＋高傷害迴避氣質×童年受虐。"
+      },
+      "right": {
+        "termEn": "Antisocial Personality Disorder (ASPD)",
+        "termZh": "反社會型人格障礙",
+        "keyPoint": "核心為「長期侵犯他人權益＋毫無悔意與同理心」；說謊詐欺、表面魅力、衝動違法、欠債不還；須「≥18 歲」且 15 歲前有反社會傾向；預期懲罰時交感神經「皮膚導電度偏低」。"
+      },
+      "trapWarning": "兩者都有衝動、魯莽駕駛與物質濫用！分水嶺在於：BPD 驅動力是「怕被遺棄與情緒自我不穩」，ASPD 驅動力是「冷血操弄、侵犯他人權益且無罪惡感」。"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study15-01",
+      "researcher": "Jerome Wakefield (1992) vs. Thomas Szasz (1960/1961)",
+      "year": "1960–1992",
+      "nameEn": "Harmful Dysfunction Model vs. The Myth of Mental Illness",
+      "nameZh": "有害功能失調模型 vs. 精神疾病迷思論",
+      "section": "15.1",
+      "paradigm": "從哲學與精神醫學概念出發，界定何謂真正的心理障礙及精神科診斷的合法邊界。",
+      "keyFindings": "Wakefield 提出雙要件「有害功能失調」（內在心理機制故障＋文化脈絡下造成實質損害），成為 APA 正式定義骨幹；Szasz 則主張無生理病灶即非疾病，將心理困擾視為「生活問題」，雖具爭議但推動了同性戀除病化與病患人權保障。",
+      "examAngle": "必辨兩者立場差異：看到「內在機制失調＋生活損害」選 Wakefield；看到「problems in living / 社會控制異己」選 Szasz。",
+      "pageRef": "pp. 548–551"
+    },
+    {
+      "id": "study15-02",
+      "researcher": "John Waller",
+      "year": "2009",
+      "nameEn": "Historical Analysis of European Dancing Mania",
+      "nameZh": "歐洲中世紀「舞蹈狂熱」歷史心理學分析",
+      "section": "15.3",
+      "paradigm": "檢視 11–17 世紀歐洲多起數千人狂舞至腳底流血之歷史文獻，與蜘蛛毒、麥角菌中毒假說比較。",
+      "keyFindings": "提出三因子整合解釋：饑荒瘟疫引發的「極端心理痛苦（Psychological distress）」＋「社會傳染（Social contagion）」＋「超自然詛咒信念（Belief in supernatural forces）」，使人們在高度預期下進入非自主恍惚狀態。",
+      "examAngle": "展示歷史上超自然歸因如何與心理壓力、文化信念共同塑形集體異常行為。",
+      "pageRef": "pp. 555–557"
+    },
+    {
+      "id": "study15-03",
+      "researcher": "Stanley Rachman (1977) / Susan Mineka & Michael Cook (1989, 1993)",
+      "year": "1977–1993",
+      "nameEn": "Three Learning Pathways & Prepared Learning of Phobias in Monkeys",
+      "nameZh": "畏懼症三途徑與恆河猴演化預備學習實驗",
+      "section": "15.4",
+      "paradigm": "Rachman 歸納畏懼習得三途徑；Cook & Mineka (1989) 讓實驗室猴子觀看示範猴對玩具蛇／鱷魚（演化威脅相關）或花朵／玩具兔（威脅無關）表現恐懼的影片。",
+      "keyFindings": "觀察猴僅對蛇與鱷魚快速習得替代性恐懼，對花朵與兔子則完全無習得恐懼，實證支持 Seligman (1971) 之演化「預備學習（Prepared learning）」。",
+      "examAngle": "完美結合「替代學習（Vicarious learning）」與「演化預備學習（Prepared learning）」出實驗結果推論題！",
+      "pageRef": "pp. 558–563"
+    },
+    {
+      "id": "study15-04",
+      "researcher": "O. H. Mowrer (1960) / Simon et al. (2010) / Beucke et al. (2013)",
+      "year": "1960–2013",
+      "nameEn": "Two-Factor Conditioning & Orbitofrontal Cortex Hyperactivity in OCD",
+      "nameZh": "OCD 二因子制約模型與眼眶額葉皮質過度活躍研究",
+      "section": "15.5",
+      "paradigm": "以行為學習論拆解強迫循環，並以腦造影觀察 OCD 患者面對馬桶、歪斜畫作等誘發照片時的腦區活動。",
+      "keyFindings": "古典制約使中性物體（如門把）連結焦慮與強迫意念，強迫行為則因緩解焦慮之「負增強」而強化；影像顯示 OCD 患者「眼眶額葉皮質（OFC）」與 OCD 迴路顯著過度活躍且連結異常增強（屬相關性證據）。",
+      "examAngle": "跨章連動題最愛考：強迫行為＝操作制約之「負增強（Negative reinforcement）」，腦造影不能直接推論因果！",
+      "pageRef": "pp. 564–567"
+    },
+    {
+      "id": "study15-05",
+      "researcher": "Koenen et al. (2003) / Ehlers & Clark (2000)",
+      "year": "2000–2003",
+      "nameEn": "Vietnam Veterans 14-Year Social Support Study & Cognitive Model of PTSD",
+      "nameZh": "越戰退伍軍人 14 年社會支持追蹤與 PTSD 認知模型",
+      "section": "15.6",
+      "paradigm": "追蹤 1,377 名越戰退伍軍人長達 14 年檢視社會支持與社區參與對 PTSD 的影響；Ehlers & Clark 分析創傷記憶結構與認知評價。",
+      "keyFindings": "返鄉時感受較高社會支持與積極參與社區者，較不易罹患 PTSD 且更易緩解；認知模型指出「破碎不連貫的創傷記憶編碼」加上「負面自我評價（如我活該被性侵）」引發迴避策略，導致症狀持續。",
+      "examAngle": "測驗 PTSD 保護因子（Social support）與雙重認知維持機制（Fragmented memory + Negative appraisals）。",
+      "pageRef": "pp. 568–569"
+    },
+    {
+      "id": "study15-06",
+      "researcher": "Avshalom Caspi et al. (2003) / Brown & Harris (2013)",
+      "year": "2003 / 2013",
+      "nameEn": "5-HTTLPR Gene × Life Stress & Childhood Maltreatment Interaction",
+      "nameZh": "5-HTTLPR 血清素基因與生活壓力／童年受虐互動研究",
+      "section": "15.7",
+      "paradigm": "比較攜帶短對偶基因（LS / SS）與雙長對偶基因（LL）者在遭遇多重生活壓力或 9 歲前童年受虐後的重度／慢性憂鬱發病率。",
+      "keyFindings": "攜帶 1 或 2 個短基因（LS/SS）者「唯有在遭遇壓力或童年受虐時」憂鬱風險才大幅躍升；無壓力時風險並不高，而 LL 基因型即便遭遇童年受虐也未提高慢性憂鬱風險——堪稱 Diathesis-stress 模型教科書級鐵證！",
+      "examAngle": "高度適合改編為「2×2 基因型 × 壓力」表格數據判讀題！",
+      "pageRef": "pp. 570–579"
+    },
+    {
+      "id": "study15-07",
+      "researcher": "Surguladze et al. (2005) / Davidson et al. (2009) / Asberg et al. (1976)",
+      "year": "1976–2009",
+      "nameEn": "Amygdala-PFC Imbalance in Depression & Low Serotonin in Violent Suicide",
+      "nameZh": "憂鬱症杏仁核／左前額葉失衡與低血清素暴力自殺研究",
+      "section": "15.7",
+      "paradigm": "量測憂鬱患者觀看悲傷面孔（含閾下無意識呈現）時之腦部活性，並追蹤重鬱患者腦脊髓液血清素代謝物與自殺行為之關聯。",
+      "keyFindings": "憂鬱者杏仁核對負面刺激過度活躍（且刺激消失後仍持續），左側 PFC 則活性偏低無法抑制杏仁核；血清素極低之重鬱患者自殺企圖「更頻繁且手段更暴力」（低血清素同時連結憂鬱、攻擊性與衝動）。",
+      "examAngle": "記清方向：杏仁核「升」、左前額葉「降」、皮質醇「升」、血清素「降」！任何一項反轉即成陷阱。",
+      "pageRef": "pp. 570–579"
+    },
+    {
+      "id": "study15-08",
+      "researcher": "Leonard Heston (1966) / Pekka Tienari et al. (2004)",
+      "year": "1966 / 2004",
+      "nameEn": "Adoption Studies of Schizophrenia (Finnish Study)",
+      "nameZh": "思覺失調症領養研究（芬蘭 303 名領養兒追蹤）",
+      "section": "15.8",
+      "paradigm": "Heston 追蹤 97 名領養兒 36 年；Tienari 追蹤 303 名領養兒，按生母病史分高（145 人）／低（158 人）遺傳風險，並按養父母家庭功能分健康／失調（高批評、衝突）四組。",
+      "keyFindings": "Heston：高遺傳組 11% 發病 vs 對照組 0%。Tienari：高遺傳＋失調家庭發病率達 36.8%，遠高於高遺傳＋健康家庭（5.8%）、低遺傳＋失調家庭（5.3%）與低遺傳＋健康家庭（4.8%），證明基因與環境缺一不可。",
+      "examAngle": "最完美的「2×2 領養數據表格題」素材，同時檢驗為何領養研究能克服雙胞胎／家庭研究的共享環境混淆！",
+      "pageRef": "pp. 580–583"
+    },
+    {
+      "id": "study15-09",
+      "researcher": "Sven Andréasson et al. (1987) / Moore et al. (2007)",
+      "year": "1987 / 2007",
+      "nameEn": "Swedish Conscripts Longitudinal Marijuana & Schizophrenia Study",
+      "nameZh": "瑞典 45,000 名新兵大麻與思覺失調症 15 年縱貫研究",
+      "section": "15.8",
+      "paradigm": "追蹤逾 45,000 名瑞典入伍青年 15 年，依入伍前大麻使用頻率比較後續思覺失調症發病率，並配合 35 篇縱貫統合分析。",
+      "keyFindings": "曾使用 ≥1 次者發病風險逾 2 倍，使用 ≥50 次者高達 6 倍，且與精神病提早發病有關；但課本強調大麻具因果風險作用卻「非必要亦非充分（not essential or sufficient）」。",
+      "examAngle": "Part II 絕佳考點：區分「縱貫支持因果風險因子」vs 過度絕對化說成「所有吸大麻者都會發病／所有患者都吸過大麻」。",
+      "pageRef": "pp. 580–583"
+    },
+    {
+      "id": "study15-10",
+      "researcher": "A. A. T. S. Reinders et al. (2019)",
+      "year": "2019",
+      "nameEn": "fMRI Neuroimaging Differentiation of Genuine vs. Simulated DID",
+      "nameZh": "解離性身分障礙（DID）真實患者與偽裝者之 fMRI 腦造影對照",
+      "section": "15.9",
+      "paradigm": "比較臨床確診之 DID 患者與被指示在掃描期間「刻意偽裝 DID」的健康對照組之 fMRI 腦部影像差異。",
+      "keyFindings": "兩組腦掃描呈現顯著神經活動差異，有力反駁 DID 全屬裝病或純粹治療師誘導（Iatrogenic）之質疑，佐證其為真實臨床狀況。",
+      "examAngle": "呈現 DID 爭議的平衡觀點：既要懂《Sybil》引發過度診斷疑慮，也要知道 2019 fMRI 證據支持其真實性。",
+      "pageRef": "pp. 584–585"
+    },
+    {
+      "id": "study15-11",
+      "researcher": "Frank DeStefano, Price, & Weintraub (2013) / Wolraich et al. (1995)",
+      "year": "1995 / 2013",
+      "nameEn": "Debunking Vaccine-Autism & Sugar-ADHD Myths",
+      "nameZh": "推翻「MMR 疫苗致自閉症」與「糖分致過動」兩大迷思",
+      "section": "15.10",
+      "paradigm": "DeStefano 比對 256 名 ASD 兒童與 752 名對照童在出生至 3 月、7 月、2 歲三階段接種疫苗所接觸的免疫原（Immunogens）總量；Wolraich 統合分析 16 篇糖分與兒童行為研究。",
+      "keyFindings": "ASD 組與對照組在各年齡層接觸的疫苗免疫原量毫無顯著差異（原 1990s 論文早已因造假撤稿）；糖分攝取對兒童行為與認知表現「完全無影響」。",
+      "examAngle": "同時扣緊 Ch. 2 研究方法（8/12 名兒童接種後發病＝「相關不等於因果」）與 Ch. 15 兒童發展障礙！",
+      "pageRef": "pp. 586–591"
+    },
+    {
+      "id": "study15-12",
+      "researcher": "Robert Hare (1965) / Cadoret et al. (1995) / Stuppy-Sullivan & Baskin-Sommers (2019)",
+      "year": "1965–2019",
+      "nameEn": "Autonomic Fearlessness, Adoption Interaction & Reward Dysfunction in ASPD",
+      "nameZh": "反社會人格之低皮膚導電度、領養互動與高額獎賞認知受損研究",
+      "section": "15.11",
+      "paradigm": "Hare 量測受試者預期電擊時之手部皮膚導電度（交感神經反應）；Cadoret 檢視生父母有 ASPD 之領養兒；Stuppy-Sullivan (2019) 對 119 名受刑男性施測認知與高額獎賞任務。",
+      "keyFindings": "反社會傾向者在預期電擊時皮膚導電度顯著偏低（缺乏恐懼喚起）；領養兒僅在高遺傳＋不良養家下顯著展現反社會行為；高額獎賞反而「損害」ASPD 患者的知覺、執行功能與高工作記憶負荷下的抑制能力。",
+      "examAngle": "超具迷惑性的 Part I/II 考點：一般人以為高額獎賞會「提升」ASPD 表現或預期電擊會讓他們更緊張——實證結果完全相反！",
+      "pageRef": "pp. 592–598"
+    }
+  ],
+  "pdfPages": "pp. 547–608",
+  "theoryEvidence": [
+    {
+      "id": "te15-01",
+      "section": "§15.1–15.2",
+      "theoryEn": "Harmful Dysfunction (Wakefield) & DSM-5 Categorical Diagnosis vs. Labeling Critique",
+      "theoryZh": "有害功能失調與 DSM-5 診斷分類 vs. 標籤效應批評",
+      "claim": "心理障礙須同時符合內部機制失調（dysfunction）與文化認定之有害／痛苦失能（harm），由 DSM-5 透過標準化症狀清單分類。",
+      "supportingEvidence": "DSM-5 提升跨臨床工作者的診斷一致性（信度）、促成跨國流行病學研究與保險給付依據；高度共病現象亦引導臨床全面篩檢。",
+      "limitsChallenges": "Rosenhan (1973) 假病人實驗與現代評論警告診斷標籤易致污名化與確認偏誤；DSM-5 亦因類別界線過硬、將正常悲傷（bereavement exclusion 移除）過度病理化而受批評。"
+    },
+    {
+      "id": "te15-02",
+      "section": "§15.3 & §15.7",
+      "theoryEn": "Diathesis-Stress Model, Monoamine Hypothesis & Beck's Cognitive Triad (Depression)",
+      "theoryZh": "素質—壓力模型、單胺假說與 Beck 認知三元素（憂鬱症）",
+      "claim": "憂鬱症源於生物易感性＋環境壓力互動（如 5-HTTLPR 基因與童年虐待）；認知論強調對自己、世界與未來的負面自動化想法與絕望歸因。",
+      "supportingEvidence": "Caspi et al. (2003) 呈現經典基因—環境互動；Beck 認知理論催生高實證療效的認知治療；抗憂鬱劑確能緩解中重度憂鬱。",
+      "limitsChallenges": "純粹「血清素不足＝憂鬱」的簡化單胺假說已遭質疑（SSRI 數小時內即升高突觸血清素，卻需 2–4 週才見臨床療效，顯示下游神經可塑性與迴路重塑更關鍵）；此外大型整合分析對單一 5-HTTLPR 候選基因互動的可複製性提出保留。"
+    },
+    {
+      "id": "te15-03",
+      "section": "§15.8",
+      "theoryEn": "Dopamine Hypothesis & Neurodevelopmental Model of Schizophrenia",
+      "theoryZh": "思覺失調症之多巴胺假說與神經發展模型",
+      "claim": "多巴胺過度活躍引發妄想幻覺等正性症狀；同時孕期併發症、腦室擴大與前額葉灰質減少反映早期神經發展異常。",
+      "supportingEvidence": "阻斷多巴胺受體的抗精神病藥可減輕正性症狀，安非他命過量會誘發類精神病症狀；Gottesman (1991) 雙胞胎研究顯示同卵共病率高達 ~48%（異卵 ~17%）；Tienari 領養研究展現基因×家庭環境交互。",
+      "limitsChallenges": "早期多巴胺假說無法解釋情感平淡等「負性症狀」（現已知前額葉多巴胺反而是「不足」，且麩胺酸 NMDA 系統亦高度涉入）；同卵雙胞胎共病率非 100%，證明非遺傳環境因素不可或缺。"
+    },
+    {
+      "id": "te15-04",
+      "section": "§15.9",
+      "theoryEn": "Dissociative Identity Disorder (DID): Posttraumatic Model vs. Sociocognitive Critique",
+      "theoryZh": "解離性身分障礙（DID）：創傷防衛論 vs. 社會認知質疑",
+      "claim": "主流創傷模型認為嚴重童年虐待迫使兒童以解離分裂身分作為心理求生機制；質疑派則認為部分案例受治療師暗示與媒體腳本塑形。",
+      "supportingEvidence": "高達約 95% DID 患者報告童年曾遭極端身體或性虐待（Ross et al., 1990），且腦造影顯示不同人格切換時伴隨可測得之生理與神經活動差異。",
+      "limitsChallenges": "1980 年代《Sybil》等流行媒體爆紅後診斷數暴增，引發是否存有醫源性暗示（iatrogenic suggestion）或角色扮演成分的長期爭論。"
+    },
+    {
+      "id": "te15-05",
+      "section": "§15.10–15.11",
+      "theoryEn": "Neurodevelopmental Origins of ASD (Refuting Vaccine Myth) & Antisocial/Borderline PD",
+      "theoryZh": "自閉症譜系神經病因（破除疫苗謠言）＆ 人格障礙生物社會觀",
+      "claim": "ASD 屬高度遺傳之早期腦連結發展障礙；反社會人格（低自主神經喚起、前額葉異常）與邊緣型人格（遺傳衝動＋無效化創傷環境）皆源自基因與環境互動。",
+      "supportingEvidence": "大量跨國百萬兒童研究徹底否決 MMR 疫苗致自閉症（Wakefield 1998 論文因造假被《Lancet》撤稿）；Raine 等神經造影證實反社會者前額葉灰質減少與恐懼制約遲鈍。",
+      "limitsChallenges": "人格障礙在 DSM-5 採二分法類別診斷（有／無），但實證顯示人格障礙更接近連續特質光譜極端，且與憂鬱、物質濫用共病率極高。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr15-01",
+      "section": "§15.1",
+      "authors": "Jerome C. Wakefield",
+      "year": "1992",
+      "title": "The concept of mental disorder: On the boundary between biological facts and social values",
+      "venue": "American Psychologist, 47(3), 373–388",
+      "takeawayZh": "提出「有害功能失調（Harmful Dysfunction）」理論，精準界定生物功能異常與文化價值判斷如何共同構成心理障礙。",
+      "url": "https://scholar.google.com/scholar?q=Wakefield+1992+The+concept+of+mental+disorder+harmful+dysfunction+American+Psychologist"
+    },
+    {
+      "id": "fr15-02",
+      "section": "§15.2",
+      "authors": "David L. Rosenhan",
+      "year": "1973",
+      "title": "On being sane in insane places",
+      "venue": "Science, 179(4070), 250–258",
+      "takeawayZh": "轟動學界的假病人潛入精神病院實驗，揭示一旦貼上「思覺失調症」診斷標籤，正常行為（如寫筆記）也會被詮釋為病態症狀。",
+      "url": "https://scholar.google.com/scholar?q=Rosenhan+1973+On+being+sane+in+insane+places+Science"
+    },
+    {
+      "id": "fr15-03",
+      "section": "§15.7",
+      "authors": "Aaron T. Beck",
+      "year": "1967 / 2008",
+      "title": "The evolution of the cognitive model of depression and its neurobiological correlates",
+      "venue": "American Journal of Psychiatry, 165(8), 969–977",
+      "takeawayZh": "認知治療之父回顧憂鬱認知三元素（自我、世界、未來）與負向基模如何整合現代神經生物發現。",
+      "url": "https://scholar.google.com/scholar?q=Aaron+Beck+2008+The+evolution+of+the+cognitive+model+of+depression+American+Journal+of+Psychiatry"
+    },
+    {
+      "id": "fr15-04",
+      "section": "§15.8",
+      "authors": "Irving I. Gottesman",
+      "year": "1991",
+      "title": "Schizophrenia Genesis: The Origins of Madness",
+      "venue": "W. H. Freeman",
+      "takeawayZh": "經典遺傳流行病學總整理（OpenStax Figure 15.15 風險圖直接來源），呈現從一般人 1% 到同卵雙胞胎 48% 的親等共病梯度。",
+      "url": "https://scholar.google.com/scholar?q=Irving+Gottesman+1991+Schizophrenia+Genesis+The+Origins+of+Madness"
+    }
+  ]
+}

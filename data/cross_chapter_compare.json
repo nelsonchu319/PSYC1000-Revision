@@ -1,0 +1,604 @@
+{
+  "version": "1.0",
+  "titleZh": "跨章節綜合比較總表（Cross-Chapter Compare）",
+  "subtitleZh": "專攻 Cumulative Final 最愛跨章混考的 6 大核心脈絡：腦區／腺體、神經傳導與用藥、六大學派全景、發展階段對照、經典實驗現代修正、跨章撞名術語。",
+  "tables": [
+    {
+      "id": "brain_endocrine",
+      "titleEn": "Brain Regions & Endocrine Systems Across Chapters",
+      "titleZh": "全書腦區與內分泌功能總覽",
+      "badge": "生理×認知×臨床",
+      "summaryZh": "整合 Ch. 3 基礎解剖、Ch. 4 睡眠節律、Ch. 5 感官皮質、Ch. 8 記憶系統、Ch. 10 飢餓情緒、Ch. 14 壓力軸與 Ch. 15 精神障礙之腦區考點。",
+      "columns": ["腦區／內分泌腺體", "橫跨章節", "各章核心功能與機制", "跨章考點與常見混淆陷阱"],
+      "recallColIndex": 2,
+      "rows": [
+        {
+          "id": "be-01",
+          "chapters": ["ch03", "ch04", "ch10", "ch14"],
+          "cells": [
+            "Hypothalamus（下視丘）與 SCN",
+            "Ch. 3, 4, 10, 14",
+            "Ch. 3：體溫、食慾、性行為等恆定中樞並指揮腦垂腺；Ch. 4：內含視交叉上核（SCN）作生理時鐘，並與丘腦合控慢波睡眠；Ch. 10：外側下視丘（LH）啟動進食、腹內側（VMH）停食；Ch. 14：啟動 HPA 軸釋放 CRH。",
+            "高頻陷阱：(1) 摧毀 LH → 拒食、摧毀 VMH → 暴食（方向勿反）；(2) SCN 在下視丘，分泌褪黑激素的則是「松果體」！"
+          ]
+        },
+        {
+          "id": "be-02",
+          "chapters": ["ch03", "ch04", "ch14"],
+          "cells": [
+            "Pineal Gland（松果體）vs. Pituitary Gland（腦垂腺）",
+            "Ch. 3, 4, 14",
+            "Pineal（Ch. 4）：受黑暗刺激、光線抑制，分泌褪黑激素（Melatonin）調節晝夜節律。Pituitary（Ch. 3/4/14）：「主腺體（Master gland）」，睡眠時分泌生長激素、FSH、LH；壓力時受下視丘指令分泌 ACTH 刺激腎上腺。",
+            "兩大腺體超常對調！分泌 Melatonin＝Pineal；分泌 GH / FSH / LH / ACTH＝Pituitary。"
+          ]
+        },
+        {
+          "id": "be-03",
+          "chapters": ["ch03", "ch04", "ch05"],
+          "cells": [
+            "Thalamus（丘腦）vs. Pons（橋腦）",
+            "Ch. 3, 4, 5",
+            "Thalamus（Ch. 3/4/5）：除「嗅覺（smell）」外所有感覺訊息的中繼站；並與下視丘合作調控 NREM 慢波睡眠。Pons（Ch. 3/4）：連接後腦與其餘腦部，並專責調控「REM 睡眠」。",
+            "兩大必考細節：(1) 唯一不經丘腦的感官是「嗅覺」；(2) 慢波睡眠＝丘腦＋下視丘，REM 睡眠＝橋腦！"
+          ]
+        },
+        {
+          "id": "be-04",
+          "chapters": ["ch03", "ch08", "ch15"],
+          "cells": [
+            "Hippocampus（海馬迴）",
+            "Ch. 3, 8, 15",
+            "Ch. 3/8：負責外顯／陳述性記憶（Explicit/Declarative）的鞏固與空間記憶，受損會引發「順向失憶症（Anterograde amnesia，如 H.M.）」但保留舊記憶與程序性學習；Ch. 15：PTSD 與重度憂鬱患者常見海馬迴體積縮小。",
+            "關鍵區辨：H.M. 切除海馬迴後「仍能習得鏡像描繪（程序性內隱記憶，由小腦負責）」，也記得術前童年記憶！"
+          ]
+        },
+        {
+          "id": "be-05",
+          "chapters": ["ch03", "ch08", "ch10", "ch15"],
+          "cells": [
+            "Amygdala（杏仁核）",
+            "Ch. 3, 8, 10, 15",
+            "Ch. 3/10：處理恐懼、憤怒與情緒賦義（兩條路徑：快路徑直達杏仁核、慢路徑經視覺皮質）；Ch. 8：調節情緒記憶強度與古典恐懼制約；Ch. 15：焦慮症、PTSD 與憂鬱症中常呈過度活躍。",
+            "杏仁核不是儲存所有記憶的倉庫，而是透過壓力荷爾蒙強化「情緒性記憶」的編碼深度。"
+          ]
+        },
+        {
+          "id": "be-06",
+          "chapters": ["ch03", "ch04", "ch08"],
+          "cells": [
+            "Cerebellum（小腦）vs. Basal Ganglia（基底核）",
+            "Ch. 3, 4, 8",
+            "Cerebellum（Ch. 3/8）：協調平衡、精細動作與「程序性內隱記憶（Procedural memory）」及眨眼制約。Basal Ganglia（Ch. 4/15）：參與動作控制與衝動調節（ADHD 興奮劑提升前額葉與基底核活性）。",
+            "考題愛把「騎腳踏車／彈鋼琴記憶」錯配給海馬迴——正確是小腦（Cerebellum）！"
+          ]
+        },
+        {
+          "id": "be-07",
+          "chapters": ["ch03", "ch07", "ch09", "ch15"],
+          "cells": [
+            "Prefrontal Cortex（前額葉皮質）",
+            "Ch. 3, 7, 9, 15",
+            "Ch. 3：執行功能、計畫、判斷、衝動控制（Phineas Gage 個案）；Ch. 7：Kishiyama (2009) 發現貧窮兒童外側前額葉功能下降；Ch. 9：直到 20 出頭／約 25 歲才完全發育成熟；Ch. 15：思覺失調與反社會人格常具前額葉異常。",
+            "額葉是最後成熟的大腦區域（6 歲腦容量雖達 90%，但額葉要到 20 出頭才成熟）。"
+          ]
+        },
+        {
+          "id": "be-08",
+          "chapters": ["ch03", "ch05", "ch07"],
+          "cells": [
+            "Broca's Area vs. Wernicke's Area & 感官皮質",
+            "Ch. 3, 5, 7",
+            "Broca's area（左額葉）：語言「產出」；Wernicke's area（左顳葉）：語言「理解」。枕葉＝視覺皮質；顳葉＝聽覺皮質；頂葉＝體感覺皮質（Somatosensory）；額葉＝動作皮質。Ch. 7：語言對色彩知覺的影響主要在左半球（Regier & Kay, 2009）。",
+            "千萬別反置：理解卻說不出＝Broca；說得流利卻詞不達意且聽不懂＝Wernicke！"
+          ]
+        },
+        {
+          "id": "be-09",
+          "chapters": ["ch03", "ch10", "ch14"],
+          "cells": [
+            "Adrenal Glands（腎上腺）與 HPA Axis",
+            "Ch. 3, 10, 14",
+            "Ch. 3/14：交感神經系統促使腎上腺釋放腎上腺素／正腎上腺素（快速戰逃）；HPA 軸（Hypothalamus→Pituitary→Adrenal）釋放皮質醇（Cortisol），短期供能但長期抑制免疫系統（Psychoneuroimmunology）。",
+            "區分 Selye GAS 三階段：Alarm（警覺）→ Resistance（抵抗）→ Exhaustion（耗竭，皮質醇長期衝擊免疫）。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neurotransmitters_drugs",
+      "titleEn": "Neurotransmitters, Psychoactive Drugs & Clinical Medications",
+      "titleZh": "神經傳導物質、精神活性藥物與臨床用藥總表",
+      "badge": "生心×藥物×治療",
+      "summaryZh": "一口氣串聯 Ch. 3 神經傳導基礎、Ch. 4 四大精神活性藥物受體機制、Ch. 15 心理障礙神經假說與 Ch. 16 精神藥理處遇。",
+      "columns": ["神經傳導系統", "基礎功能（Ch. 3）", "精神活性藥物機制（Ch. 4）", "心理障礙與用藥（Ch. 15–16）", "必防反轉地雷"],
+      "recallColIndex": 2,
+      "rows": [
+        {
+          "id": "nd-01",
+          "chapters": ["ch03", "ch04", "ch15", "ch16"],
+          "cells": [
+            "Dopamine (DA) 多巴胺",
+            "獎賞、愉悅、動機、動作控制（黑質退化→帕金森氏症）",
+            "古柯鹼：阻斷 DA 再回收；安非他命：既阻斷再回收又促進釋放（反直覺用於 ADHD 提升 PFC/基底核衝動控制）",
+            "思覺失調「多巴胺假說」：邊緣系統 DA 過高致正性症狀、前額葉 DA 過低致負性症狀；抗精神病藥多為 DA 拮抗劑",
+            "古柯鹼 vs 安非他命差在「是否同時促進釋放」；且思覺失調不是全腦單純 DA 過高（前額葉反而是過低）！"
+          ]
+        },
+        {
+          "id": "nd-02",
+          "chapters": ["ch03", "ch04", "ch15", "ch16"],
+          "cells": [
+            "Serotonin (5-HT) 血清素",
+            "情緒穩定、睡眠、食慾、喚起調節",
+            "LSD 與 Mescaline（迷幻劑）：作為「血清素致效劑（Serotonin agonists）」；長期濫用興奮劑會耗竭單胺類（DA/NE/5-HT）",
+            "重度憂鬱症、OCD 與焦慮症關聯 5-HT 功能低下；SSRI（如 Prozac/Zoloft）阻斷 5-HT 再回收（需數週見效）",
+            "LSD 是 Serotonin「致效劑」不是拮抗劑；SSRI 不是立刻見效，通常需 2–4 週以上才顯著改善情緒！"
+          ]
+        },
+        {
+          "id": "nd-03",
+          "chapters": ["ch03", "ch04", "ch16"],
+          "cells": [
+            "GABA（主要抑制性）",
+            "中樞神經系統最主要抑制性傳導物質，降低神經元放電",
+            "酒精、巴比妥酸鹽、苯二氮平類（Depressants）：皆為「GABA 致效劑」，開啟 Cl⁻ 通道讓負離子流入",
+            "抗焦慮藥物（Benzodiazepines，如 Xanax/Valium）快速鎮靜但具高度依賴風險；RBD 亦常以 Clonazepam 治療",
+            "超高頻陷阱：長期重度「酒精／巴比妥酸鹽」戒斷會「致命（life-threatening）」，且它們是 GABA agonist 非 antagonist！"
+          ]
+        },
+        {
+          "id": "nd-04",
+          "chapters": ["ch03", "ch04", "ch16"],
+          "cells": [
+            "Glutamate（主要興奮性）",
+            "中樞最主要興奮性傳導物質，學習與長期增益（LTP）關鍵",
+            "PCP（天使塵）與 Ketamine（氯胺酮）：作為「NMDA 麩胺酸受體拮抗劑（NMDA glutamate antagonists）」",
+            "雙極症情緒穩定劑鋰鹽（Lithium）阻斷正腎上腺素並促進抑制平衡（需監測血中濃度以防毒性）",
+            "切勿把 LSD（血清素致效劑）與 PCP/Ketamine（NMDA 麩胺酸拮抗劑）對調！"
+          ]
+        },
+        {
+          "id": "nd-05",
+          "chapters": ["ch03", "ch04"],
+          "cells": [
+            "Acetylcholine (ACh) 乙醯膽鹼",
+            "肌肉收縮、記憶與注意力（不足與阿茲海默症相關）",
+            "尼古丁（Nicotine）：屬興奮劑，主要作用於「乙醯膽鹼受體（ACh receptors）」",
+            "阿茲海默症藥物常透過抑制乙醯膽鹼分解來延緩認知衰退",
+            "陷阱：尼古丁雖是興奮劑，但主要作用於 ACh 受體；咖啡因則是腺苷（Adenosine）拮抗劑，兩者主機制皆非多巴胺！"
+          ]
+        },
+        {
+          "id": "nd-06",
+          "chapters": ["ch03", "ch04"],
+          "cells": [
+            "Endorphins / Opioids 內生性鴉片",
+            "天然止痛（Analgesic）與愉悅感",
+            "Opiates（天然：嗎啡、可待因）與 Opioids（合成：芬太尼、羥考酮、美沙酮）；Methadone 緩解戒斷、Naloxone 緊急逆轉過量",
+            "處方鴉片類不到 1 週即可能生理成癮，反彈痛常被誤認原病灶未癒",
+            "致死陷阱：鴉片類致死主因是「過量（overdose 呼吸抑制）」，戒斷本身雖如重感冒般極痛苦卻通常「不會致命」！"
+          ]
+        },
+        {
+          "id": "nd-07",
+          "chapters": ["ch04"],
+          "cells": [
+            "Adenosine（腺苷）& Hypocretin（下視丘泌素）",
+            "腺苷累積促進睡意；下視丘泌素維持清醒穩定",
+            "咖啡因（Caffeine）：「腺苷拮抗劑（Adenosine antagonist）」阻斷睡意訊號",
+            "猝睡症（Narcolepsy）與腦內 Hypocretin 不足有關，但現有興奮劑藥物尚未直接作用於 Hypocretin 系統",
+            "咖啡因若為腺苷「致效劑」會讓人更想睡——提神是因為它是「拮抗劑」！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perspectives_disorders_therapy",
+      "titleEn": "Major Psychological Perspectives: Roots, Personality, Etiology & Therapy",
+      "titleZh": "六大心理學派：起源、人格、病因與治療全景對照",
+      "badge": "Ch.1×6×11×15×16",
+      "summaryZh": "將 Ch. 1 學派史、Ch. 6 學習論、Ch. 11 人格、Ch. 15 心理障礙病因觀與 Ch. 16 治療取向一次對齊，杜絕學派張冠李戴。",
+      "columns": ["心理學派", "歷史起源與代表人物（Ch. 1）", "人格與學習核心（Ch. 6/11）", "心理障礙病因觀（Ch. 15）", "核心治療技術（Ch. 16）"],
+      "recallColIndex": 4,
+      "rows": [
+        {
+          "id": "pdt-01",
+          "chapters": ["ch01", "ch11", "ch15", "ch16"],
+          "cells": [
+            "Psychodynamic / Psychoanalytic（精神動力）",
+            "Sigmund Freud（潛意識、童年性創傷）；新佛洛伊德派 Adler, Jung, Erikson, Horney",
+            "本我／自我／超我、七大潛意識防衛機制、性心理五階段與固著（Freud 認為早年定型）",
+            "壓抑於潛意識的童年衝突、防衛機制過度使用與內在驅力失衡",
+            "自由聯想（Free association）、解夢（Manifest/Latent）、移情（Transference）與阻抗分析；較少雙盲隨機對照實證"
+          ]
+        },
+        {
+          "id": "pdt-02",
+          "chapters": ["ch01", "ch06", "ch11", "ch16"],
+          "cells": [
+            "Behavioral（行為取向）",
+            "Pavlov（古典制約）、Watson（小阿爾伯特）、Skinner（操作制約）",
+            "只看可觀察行為；Skinner 認為人格隨環境增強／懲罰終生改變（Response tendencies）",
+            "焦慮、恐懼症與不良習慣乃透過錯誤制約或增強習得（如逃避焦慮帶來的負增強）",
+            "反制約（厭惡治療、系統減敏感法 Systematic desensitization / 焦慮階層）、暴露療法（含 VR）、代幣制度（Token economy）"
+          ]
+        },
+        {
+          "id": "pdt-03",
+          "chapters": ["ch01", "ch07", "ch11", "ch15", "ch16"],
+          "cells": [
+            "Cognitive & CBT（認知與認知行為）",
+            "認知革命（Chomsky, Neisser）；Aaron Beck（認知治療）、Albert Ellis（REBT）",
+            "基模、自動化思考、Bandura 交互決定論與自我效能、Rotter 控制點",
+            "非理性信念與認知扭曲（全有全無、過度類化、驟下結論）；憂鬱症習得無助與負向歸因風格（內在、穩定、全面）",
+            "CBT 同時改變認知扭曲與適應不良行為（ABC 模型：Activating event→Belief→Consequence）；實證最廣泛（憂鬱、焦慮、PTSD、失眠）"
+          ]
+        },
+        {
+          "id": "pdt-04",
+          "chapters": ["ch01", "ch11", "ch16"],
+          "cells": [
+            "Humanistic（人本主義「第三勢力」）",
+            "Abraham Maslow（需求層次）、Carl Rogers（個案中心）— 反對精神分析悲觀與行為主義機械論",
+            "強調自由意志與成長潛能；Rogers 區分真實自我與理想自我（Congruence vs. Incongruence）",
+            "成長潛能受阻、因「有條件的價值感」導致真實自我與理想自我嚴重不一致",
+            "非指導式個案中心治療（Client-centered / Rogerian）：主動傾聽、無條件正向關懷（Unconditional positive regard）、真誠（Genuineness）、同理心（Empathy）"
+          ]
+        },
+        {
+          "id": "pdt-05",
+          "chapters": ["ch03", "ch11", "ch15", "ch16"],
+          "cells": [
+            "Biological / Biomedical（生物醫療）",
+            "神經科學、行為遺傳學（Bouchard 雙胞胎研究）與精神藥理學",
+            "先天生物氣質（Thomas & Chess / Rothbart）、多基因＋表觀遺傳（絕非單一基因決定）",
+            "遺傳脆弱性、神經傳導物質失衡、腦結構異常（結合壓力為「素質—壓力模型 Diathesis-Stress」）",
+            "精神藥物（SSRI、抗精神病藥、鋰鹽、苯二氮平類）、重度難治憂鬱用 ECT（改良版安全但伴記憶缺失）或 TMS"
+          ]
+        },
+        {
+          "id": "pdt-06",
+          "chapters": ["ch01", "ch11", "ch12", "ch15", "ch16"],
+          "cells": [
+            "Sociocultural（社會文化取向）",
+            "Vygotsky（社會文化發展）、Cheung et al.（跨文化結合取向）",
+            "個人主義 vs 集體主義差異、選擇性遷徙（Rentfrow）、文化友善投射測驗（C-TCB / TEMAS）",
+            "歧視、貧窮、移民壓力、污名化（Stigma）與文化特定症候群影響求助與發病",
+            "家庭／伴侶／團體治療、文化勝任力（Cultural competence，非強制同化）、社群心理衛生與去污名化（克服語言、交通、自足信念障礙）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developmental_stages",
+      "titleEn": "Lifespan & Psychosexual Stage Theories Side-by-Side",
+      "titleZh": "畢生與人格發展階段理論大合體（Ch. 9 × Ch. 11）",
+      "badge": "Erikson×Piaget×Freud",
+      "summaryZh": "最容易把年齡與任務張冠李戴的三大階段論一次橫向對齊，附帶 Kohlberg、依附與神經關鍵期錨點。",
+      "columns": ["年齡區間", "Erikson 心理社會（Ch. 9/11）", "Piaget 認知（Ch. 9）", "Freud 性心理（Ch. 11）", "其他關鍵里程碑（Ch. 9）"],
+      "recallColIndex": 1,
+      "rows": [
+        {
+          "id": "ds-01",
+          "chapters": ["ch09", "ch11"],
+          "cells": [
+            "0–1 歲（嬰兒期）",
+            "Trust vs. Mistrust（信任 vs 不信任）：照顧者是否穩定滿足基本需求",
+            "Sensorimotor（0–2 歲感覺動作期）：感官動作探索、5–8 個月物體恆存、陌生人焦慮",
+            "Oral（口腔期，口）：斷奶衝突 → 成年固著：抽菸、暴食、咬指甲",
+            "1 週辨生母氣味（MacFarlane）；3 個月懂固體特性（Baillargeon 挑戰 Piaget）；4–5 個月新生兒反射消失；1 歲音素辨識縮窄至母語（Ch. 7）"
+          ]
+        },
+        {
+          "id": "ds-02",
+          "chapters": ["ch09", "ch11"],
+          "cells": [
+            "1–3 歲（幼兒期）",
+            "Autonomy vs. Shame & Doubt（自主 vs 羞愧懷疑）：「Me do it!」自己挑衣服、建立獨立感",
+            "Sensorimotor → Preoperational（2 歲起進入前運思期）",
+            "Anal（肛門期，肛門）：嚴苛訓練→Anal-retentive（潔癖固執）；放任→Anal-expulsive（雜亂衝動）",
+            "12–18 個月 Ainsworth 陌生情境依附；18 個月鏡子紅點自我辨識（Amsterdam）；2 歲腦達 55%；3 歲 3,000 萬字詞彙鴻溝（Hart & Risley）"
+          ]
+        },
+        {
+          "id": "ds-03",
+          "chapters": ["ch09", "ch11"],
+          "cells": [
+            "3–6 歲（學齡前期）",
+            "Initiative vs. Guilt（主動 vs 內疚）：主動規劃假裝遊戲與目標，過度控制致內疚",
+            "Preoperational（2–6/7 歲前運思期）：符號思考、自我中心（三山實驗）、缺守恆概念",
+            "Phallic（性器期，生殖器）：Oedipus / Electra complex（Jung 提出！）→ 固著：虛榮、過度野心",
+            "3–5 歲出現「心智理論（Theory of Mind，蠟筆盒錯誤信念）」；6 歲大腦體積達 90%；Kohlberg 前習俗道德（<9 歲）"
+          ]
+        },
+        {
+          "id": "ds-04",
+          "chapters": ["ch09", "ch11"],
+          "cells": [
+            "6/7–11/12 歲（小學期）",
+            "Industry vs. Inferiority（勤奮 vs 自卑）：與同儕比較學業、運動與能力",
+            "Concrete Operational（7–11 歲具體運思期）：具體實物邏輯、掌握守恆（Conservation）與可逆性（Reversibility）",
+            "Latency Period（潛伏期，無性感帶）：性衝動休眠，無衝突無固著，專注學業同儕",
+            "Aché 族兒童 9 歲攀樹技能超越美國童；具體運算無法處理純抽象假設"
+          ]
+        },
+        {
+          "id": "ds-05",
+          "chapters": ["ch09", "ch11"],
+          "cells": [
+            "12–18 歲（青春期）",
+            "Identity vs. Role Confusion（認同 vs 角色混淆）：探索「我是誰」、價值觀與角色",
+            "Formal Operational（11/12 歲起形式運思期）：抽象假設推理＋青春期再度自我中心",
+            "Genital（12 歲起生殖期）：成熟性興趣與社會認可之親密關係",
+            "早熟女＆晚熟男憂鬱風險高；認知同理心女 13／男 15 歲起升；Galvan (2007) 獎賞中樞連「冒險」而非「衝動」；Kohlberg 習俗道德"
+          ]
+        },
+        {
+          "id": "ds-06",
+          "chapters": ["ch09", "ch11"],
+          "cells": [
+            "18–29 歲（成年初顯／早成年）",
+            "Intimacy vs. Isolation（親密 vs 孤立，19–29 歲）：須先具穩固認同方能建立深度親密",
+            "現代學者增設第 5 階段：Postformal Thought（後形式思維，依現實情境整合邏輯與情緒）",
+            "（Freud 認為人格已於童年早年大致定型，此為 Erikson/Skinner 反對焦點）",
+            "Arnett (2000) 成年初顯期（18–20 中葉，西方文化產物）；額葉約 20 出頭／25 歲成熟；生理體能 20s 達峰"
+          ]
+        },
+        {
+          "id": "ds-07",
+          "chapters": ["ch09", "ch11"],
+          "cells": [
+            "30–64 歲（中成年）",
+            "Generativity vs. Stagnation（生產／繁衍 vs 停滯）：透過養育、指導後輩與志工貢獻下一代",
+            "晶體智力（Crystallized）穩定甚至上升；後形式思維成熟",
+            "（Big Five 趨勢：隨年齡 C 與 A 上升，A 於 50–70 歲達峰；N 與 E 微降）",
+            "收入常達峰，但工作滿意度更重趣味、自主與人際；女性停經約 50 歲"
+          ]
+        },
+        {
+          "id": "ds-08",
+          "chapters": ["ch09", "ch11"],
+          "cells": [
+            "65+ 歲（晚成年）",
+            "Integrity vs. Despair（統整 vs 絕望）：回顧一生是否充實無憾",
+            "流動智力（Fluid）開始變慢（皮質紋狀體退化）；心智／體能活動與地中海飲食具保護力",
+            "（人格穩定度高，情緒穩定性通常較年輕時提升）",
+            "Carstensen 社會情緒選擇論（朋友變少但更親密）；Cicely Saunders (1967) 安寧療護（常活更久）；Kübler-Ross 五階段非固定順序"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classic_studies_revisions",
+      "titleEn": "Landmark Studies & Modern Critiques / Replications",
+      "titleZh": "經典實驗與「現代批評／複製修正」總檢索",
+      "badge": "Part II 魔鬼題重災區",
+      "summaryZh": "教授出 Part II 最愛考「課本經典發現 vs 現代方法學批評或大樣本複製結果」，務必兩面都背熟！",
+      "columns": ["經典研究", "章節", "原始經典發現", "現代批評／複製修正（必考反轉點！）"],
+      "recallColIndex": 3,
+      "rows": [
+        {
+          "id": "cs-01",
+          "chapters": ["ch12"],
+          "cells": [
+            "Stanford Prison Experiment（Zimbardo, 1971）",
+            "Ch. 12",
+            "24 名經篩檢健康男大生隨機分派獄卒／囚犯，僅 6 天即因虐待與焦慮被迫中止，展現社會角色威力。",
+            "現代批評：招募自選偏誤（Carnahan & McFarland, 2007）、Zimbardo 事前曾給獄卒明確指導語造就期待效應（Bartels, 2019）、無指導語複製失敗（Reicher & Haslam, 2006）。"
+          ]
+        },
+        {
+          "id": "cs-02",
+          "chapters": ["ch12"],
+          "cells": [
+            "Milgram Obedience（1963 / 1965）",
+            "Ch. 12",
+            "耶魯原版 65% 電至 450V；變項數據：校外 48%、同室 40%、手壓電擊板 30%、電話指令 23%。",
+            "現代重檢：Burger (2009) 美國版與 Doliński et al. (2017) 波蘭版部分複製「仍然重現高度服從率」（並非因倫理意識提升就降為 0）！"
+          ]
+        },
+        {
+          "id": "cs-03",
+          "chapters": ["ch11"],
+          "cells": [
+            "Marshmallow Test（Mischel et al., 1972）",
+            "Ch. 11",
+            "學齡前願意延遲滿足等 2 顆棉花糖的幼童，長大後 SAT 分數較高、人際與情緒調節較佳。",
+            "Watts, Duncan, & Quan (2018) 大樣本複製：關聯「弱得多」，且強烈受家庭背景、居家環境與早期認知能力影響！"
+          ]
+        },
+        {
+          "id": "cs-04",
+          "chapters": ["ch12"],
+          "cells": [
+            "Kitty Genovese & Bystander Effect（Latané & Darley, 1968）",
+            "Ch. 12",
+            "旁觀者越多，個別出手相助機率越低（核心為情境性的責任分散 Diffusion of responsibility）。",
+            "Kassin (2017) 史實澄清：當年報紙誇大了 38 人袖手旁觀（實際上有鄰居呼喊介入並報警），但實驗室證實的責任分散效應依然穩健！"
+          ]
+        },
+        {
+          "id": "cs-05",
+          "chapters": ["ch09"],
+          "cells": [
+            "Piaget 物體恆存（5–8 月）vs. Baillargeon（1987）",
+            "Ch. 9",
+            "Piaget 主張嬰兒要到 5–8 個月才逐漸發展出物體恆存概念。",
+            "Baillargeon (1987) 卡車穿實心箱實驗：年僅「3 個月」大嬰兒即對不可能事件凝視更久，證明 Piaget 低估嬰兒早期認知！"
+          ]
+        },
+        {
+          "id": "cs-06",
+          "chapters": ["ch09"],
+          "cells": [
+            "Kohlberg 道德發展 vs. Carol Gilligan（1982）",
+            "Ch. 9",
+            "Kohlberg 依海因茲困境「推理理由」分三層次（前習俗→習俗→後習俗），早期常把女性評為較低階。",
+            "Gilligan 批 Kohlberg 樣本僅限上層白人男性，女性重視人際連結關懷是「不同的聲音」非道德缺陷；另「道德推理 ≠ 道德行為」。"
+          ]
+        },
+        {
+          "id": "cs-07",
+          "chapters": ["ch09"],
+          "cells": [
+            "Baumrind 四大教養風格（1971）",
+            "Ch. 9",
+            "在現代美國社會，權威民主型（Authoritative）效果最佳，專制型（Authoritarian）與放任型（Permissive）較差。",
+            "兩大反直覺實證：(1) 第一代華裔美籍兒在「專制型」下學業與權威型一樣好（Russell et al., 2010）；(2) 放任型雖缺自律但伴隨「高自尊、好社交、低憂鬱」（Darling, 1999）。"
+          ]
+        },
+        {
+          "id": "cs-08",
+          "chapters": ["ch07"],
+          "cells": [
+            "Terman 資優兒童縱貫研究（1921）& Flynn Effect",
+            "Ch. 7",
+            "追蹤 1,500+ 名 IQ > 135 兒童；Flynn 發現每一代人平均 IQ 分數顯著高於上一代。",
+            "Terman 徹底推翻「高智商者體弱或社交怪咖」迷思；Flynn 本人強調 IQ 上升「未必」代表年輕一代基因本質更聰明。"
+          ]
+        },
+        {
+          "id": "cs-09",
+          "chapters": ["ch08"],
+          "cells": [
+            "Loftus & Palmer（1974）車禍語詞與失蹤商場實驗",
+            "Ch. 8",
+            "僅將提問動詞由「hit」換成「smashed」，受試者便估計更高車速且「虛構記得碎玻璃」。",
+            "證明目擊者記憶極具可塑性（Misinformation effect）；即便受試者對虛假記憶「極度有信心」，也不代表記憶正確！"
+          ]
+        },
+        {
+          "id": "cs-10",
+          "chapters": ["ch15"],
+          "cells": [
+            "Rosenhan（1973）假病患精神病院實驗",
+            "Ch. 15",
+            "8 名健康研究者假稱聽到「empty/hollow/thud」全遭收治住院，住院後完全正常卻平均 19 天才獲「緩解」出院。",
+            "揭示精神診斷標籤（Labeling）一旦貼上便會扭曲醫療人員對正常行為的解讀（如把做筆記解讀為病態書寫行為）。"
+          ]
+        },
+        {
+          "id": "cs-11",
+          "chapters": ["ch13"],
+          "cells": [
+            "Hawthorne Studies（1920s–1930s）",
+            "Ch. 13",
+            "最初研究工廠照明亮度對產能影響，卻發現不論調亮或調暗產能都上升。",
+            "催生「霍桑效應（Hawthorne effect）」——受試者因知道自己正被觀察／關注而提升表現，並開啟現代組織心理學對人際與監督風格的重視。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cross_chapter_confusables",
+      "titleEn": "Ultimate Cross-Chapter Lookalike & Confusable Terms",
+      "titleZh": "跨章節終極撞名／易混術語地雷表",
+      "badge": "捉字虱必背",
+      "summaryZh": "專治「字長得超像、但在不同章節意思完全不同」的跨章混搭殺手題！",
+      "columns": ["撞名／易混概念組", "橫跨章節", "精準區辨核心", "考場秒殺防雷口訣"],
+      "recallColIndex": 2,
+      "rows": [
+        {
+          "id": "cc-01",
+          "chapters": ["ch06", "ch15"],
+          "cells": [
+            "Negative Reinforcement vs. Punishment vs. Negative Symptoms",
+            "Ch. 6 × Ch. 15",
+            "Ch. 6 Negative Reinforcement＝「移除討厭刺激」以「增加」行為（繫安全帶停掉嗶嗶聲）；Punishment＝「降低」行為。Ch. 15 Negative Symptoms（思覺失調）＝「缺失正常功能」（情感平淡、無動機、少語），不是「壞脾氣」！",
+            "Ch. 6 的 Positive/Negative＝加／減刺激；Ch. 15 的 Positive/Negative＝多出異常／缺失正常，兩章完全不要混！"
+          ]
+        },
+        {
+          "id": "cc-02",
+          "chapters": ["ch04", "ch05", "ch06"],
+          "cells": [
+            "Sensory Adaptation vs. Habituation vs. Drug Tolerance",
+            "Ch. 4 × Ch. 5 × Ch. 6",
+            "Sensory Adaptation（Ch. 5）：感覺受器對持續不變刺激敏感度下降（戴錶久了沒感覺）。Habituation（Ch. 6）：非聯結學習，對重複無害刺激停止行為反應。Tolerance（Ch. 4）：重複用藥後需更大劑量才能達同等藥效。",
+            "受器層級＝Sensory adaptation；簡單學習層級＝Habituation；藥物劑量升級＝Tolerance！"
+          ]
+        },
+        {
+          "id": "cc-03",
+          "chapters": ["ch08", "ch12"],
+          "cells": [
+            "Implicit / Explicit Memory vs. Implicit / Explicit Attitudes",
+            "Ch. 8 × Ch. 12",
+            "Ch. 8：Explicit memory＝有意識提取之情節／語意記憶（海馬迴）；Implicit memory＝無意識之程序記憶與古典制約（小腦／基底核）。Ch. 12 雙重態度：Explicit attitude＝有意識可控之自我報告；Implicit attitude＝無意識不可控之內隱偏見（IAT）。",
+            "兩章共通核心：Explicit＝有意識可控、Implicit＝無意識自動化，但腦區與測量工具完全不同！"
+          ]
+        },
+        {
+          "id": "cc-04",
+          "chapters": ["ch05", "ch09"],
+          "cells": [
+            "Bottom-Up / Top-Down（Ch. 5）vs. Assimilation / Accommodation（Ch. 9）",
+            "Ch. 5 × Ch. 9",
+            "Ch. 5 知覺：Bottom-up＝由感官細節往上建構；Top-down＝由既有經驗預期往下引導解讀。Ch. 9 Piaget：Assimilation＝把新資訊塞入舊基模；Accommodation＝修改舊基模或建新基模。",
+            "知覺處理方向＝Bottom-up/Top-down；認知基模更新＝Assimilation/Accommodation！"
+          ]
+        },
+        {
+          "id": "cc-05",
+          "chapters": ["ch11", "ch12"],
+          "cells": [
+            "Self-Efficacy vs. Locus of Control vs. Self-Serving Bias",
+            "Ch. 11 × Ch. 12",
+            "Self-efficacy（Bandura, Ch. 11）：對「自身完成特定任務能力」的信心（具領域特定性）。Locus of control（Rotter, Ch. 11）：相信「人生結果由自己還是運氣掌控」。Self-serving bias（Ch. 12）：自己成功歸內在、失敗歸外在以保護自尊。",
+            "一個人可以同時是內控者，但在微積分上低自我效能；考好怪自己聰明考差怪老師才叫 Self-serving bias！"
+          ]
+        },
+        {
+          "id": "cc-06",
+          "chapters": ["ch08"],
+          "cells": [
+            "Proactive / Retroactive Interference vs. Anterograde / Retrograde Amnesia",
+            "Ch. 8",
+            "Interference（正常遺忘）：Proactive＝「舊」干擾「新」（新密碼總打成舊的）；Retroactive＝「新」干擾「舊」。Amnesia（腦傷失憶）：Anterograde＝傷後無法記「新」事（H.M.）；Retrograde＝忘記傷前「舊」事。",
+            "防寫反超強口訣：Pro- / Antero- 影響「未來新資訊」；Retro- 影響「過去舊資訊」！"
+          ]
+        },
+        {
+          "id": "cc-07",
+          "chapters": ["ch02", "ch07", "ch11"],
+          "cells": [
+            "Reliability vs. Validity & Standardization vs. Norming",
+            "Ch. 2 × Ch. 7 × Ch. 11",
+            "Reliability＝重複測量結果的一致性（測得準不穩）；Validity＝是否真的測到目標構念（測得對不對；有信度未必有效度！）。Standardization＝施測計分流程一致；Norming＝大樣本建立「實際表現（does know）」參照常模。",
+            "考題最愛：「高信度保證高效度」→ 錯！壞掉永遠少算 5 公斤的體重計＝高信度、低效度！"
+          ]
+        },
+        {
+          "id": "cc-08",
+          "chapters": ["ch07", "ch15"],
+          "cells": [
+            "Intellectual Disability vs. Specific Learning Disability vs. Autism / ADHD",
+            "Ch. 7 × Ch. 15",
+            "ID（Ch. 7）：IQ ≤70（−2 SD）＋嚴重適應缺損＋18 歲前發病。Learning Disability（Ch. 7：Dyslexia/Dysgraphia/Dyscalculia）：特定神經損傷，常發生於「IQ 平均或高於平均」兒童且 30–70% 共病 ADHD！ASD（Ch. 15）：社交溝通缺損＋侷限重複行為，與疫苗無關。",
+            "見到「Dyslexia 屬輕度智能障礙」或「MMR 疫苗致自閉症」→ 立刻秒刪！"
+          ]
+        },
+        {
+          "id": "cc-09",
+          "chapters": ["ch04", "ch15"],
+          "cells": [
+            "REM Sleep Behavior Disorder (RBD) vs. Narcolepsy / Cataplexy vs. Night Terrors",
+            "Ch. 4",
+            "RBD＝REM 期「該麻痺沒麻痺」把惡夢演成踢打（連帕金森）；Narcolepsy/Cataplexy＝清醒時「不該麻痺突麻痺」（情緒觸發、醒來精神好）；Night Terrors＝「NREM 期」恐慌尖叫安撫無效且事後無記憶。",
+            "一正一反一 NREM：RBD（REM 沒麻痺）vs Cataplexy（清醒突麻痺）vs Night Terrors（NREM 無記憶）！"
+          ]
+        },
+        {
+          "id": "cc-10",
+          "chapters": ["ch10", "ch14"],
+          "cells": [
+            "Primary / Secondary Appraisal（Ch. 14）vs. Schachter-Singer / Lazarus Emotion（Ch. 10）",
+            "Ch. 10 × Ch. 14",
+            "Ch. 14 Lazarus 壓力評估：Primary＝判斷事件是威脅還是挑戰；Secondary＝評估自身因應資源。Ch. 10 情緒理論：James-Lange（先反應後情緒）、Cannon-Bard（同時發生）、Schachter-Singer（生理喚起＋認知標籤）、Lazarus 認知中介論（認知評估先於情緒）。",
+            "看到「同時發生」＝Cannon-Bard；「生理喚起＋環境找理由貼標籤」＝Schachter-Singer 二因子！"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,541 @@
+{
+  "chapterId": "ch06",
+  "number": 6,
+  "titleEn": "Learning",
+  "titleZh": "學習心理學",
+  "overview": "本章探討有機體如何透過經驗產生相對持久的行為或知識改變（學習），先區分先天反射、本能與學習，再深入剖析三大核心學習歷程：古典制約（Pavlov 狗實驗、高階制約、味覺厭惡生物限制、Rescorla–Wagner 預測性、習得／消弱／自發恢復、類化與辨別、Watson 小艾伯特實驗）、操作制約（Thorndike 效果律、Skinner 正負增強與正負懲罰四象限、塑造、初級／次級增強物與代幣制度、四大間歇增強時程、賭博成癮神經機制與 Tolman 認知地圖／潛伏學習），以及 Bandura 社會學習論與觀察學習（鏡像神經元、三類楷模、模仿四步驟、替代增強／懲罰與波波玩偶實驗）。",
+  "examWeightHint": "超高頻核心考點：Reflex vs. Instinct vs. Learning、UCS/UCR/NS/CS/CR 精準拆解、Second-order conditioning（難逾二階）、Garcia & Koelling（1966）味覺厭惡生物限制、Acquisition/Extinction/Spontaneous recovery 曲線、Generalization vs. Discrimination、Negative reinforcement（移除厭惡刺激以「增加」行為）≠ Punishment（減少行為）、Time-out 屬 Negative punishment 及反效果條件、Primary vs. Secondary reinforcer、四大間歇時程（VR 最強最難消弱、FI 最弱最快消弱呈扇貝型、FR 重數量 vs. FI 重品質）、Tolman 潛伏學習與認知地圖反駁激進行為主義、Bandura 四步驟（Attention→Retention→Reproduction→Motivation）與波波玩偶結果（被稱讚或「被忽略」皆模仿！）。",
+  "coreConcepts": [
+    {
+      "id": "c06-01",
+      "section": "6.1",
+      "termEn": "Reflexes, Instincts, Learning & Three Forms of Learning",
+      "termZh": "反射、本能、學習定義與三大基本學習形式",
+      "definitionZh": "反射（Reflexes）與本能（Instincts）皆為與生俱來的非習得行為（innate/unlearned），但複雜度不同：反射是對特定刺激的簡易動作或神經反應，僅涉局部身體與低階中樞（如脊髓與延腦控制的膝跳反射、瞳孔遇強光收縮、嬰兒吸吮反射）；本能則由較廣事件（如成熟或季節更迭）觸發、牽動全身整體運作與高階腦中樞（如幼海龜奔向大海、候鳥遷徙、蜘蛛織網）。學習（Learning）則是「因經驗而產生的相對持久行為或知識改變」。關聯學習（Associative learning）包含兩大形式：(1) 古典制約（Classical conditioning：偏潛意識歷程，刺激出現在反應「之前」，學會連結兩事件並預測）；(2) 操作制約（Operant conditioning：偏意識歷程，結果出現在行為「之後」，學會連結行為與獎懲後果）。第三大形式為觀察學習（Observational learning），不須親身試誤即可透過觀察模仿他人，為關聯學習加入社會與認知層次。",
+      "definitionEn": "Reflexes (simple, localized, spinal/medullary reactions like knee-jerk or infant sucking) and instincts (complex, whole-organism, higher-brain innate patterns like migration) are unlearned, whereas learning is a relatively permanent change in behavior or knowledge from experience. Associative learning includes classical conditioning (stimulus before response, largely unconscious) and operant conditioning (consequence after behavior, largely conscious), extended socially and cognitively by observational learning.",
+      "example": "海龜破殼不學自會奔向大海（instinct）、閃電後預期雷聲而先抖一下（classical）、狗坐下得到零食（operant）、兒子看爸爸衝浪後模仿起身（observational）。",
+      "examTip": "區辨 Reflex vs. Instinct：看到「knee-jerk / pupil contraction / sucking reflex（局部＋脊髓/延腦）」選 Reflex；看到「migration / sea turtles / sexual activity（全身＋高階腦中樞）」選 Instinct！",
+      "pageRef": "pp. 193–194"
+    },
+    {
+      "id": "c06-02",
+      "section": "6.2",
+      "termEn": "Classical Conditioning Mechanics (UCS, UCR, NS, CS, CR) & Higher-Order Conditioning",
+      "termZh": "古典制約核心要素與高階（二階）制約",
+      "definitionZh": "俄國生理學家 Ivan Pavlov 研究狗的消化系統時意外發現「心理分泌（psychic secretions）」——狗還沒吃到肉粉，光聽見實驗助手腳步聲就流口水。核心要素：非制約刺激（UCS，如肉粉、化療藥、雷聲）自然引發非制約反應（UCR，如流口水、嘔吐、驚跳）；原本不引發該反應的中性刺激（NS，如鈴聲、診所、開罐器聲、遊船馬達聲）在「緊接於 UCS 之前」反覆配對後，轉變為制約刺激（CS），單獨出現即可誘發制約反應（CR）。高階制約（Higher-order / second-order conditioning）指用已建立的 CS（如開罐器聲「zzhzhz」或腫瘤科診所）再去配對一個新的 NS（如櫥櫃「吱呀聲」或針筒），使新刺激也引發 CR；惟課文明確強調「很難達到二階以上（hard to achieve anything above second-order conditioning）」！",
+      "definitionEn": "Pavlov discovered classical conditioning by pairing a neutral stimulus (NS, e.g., tone) immediately before an unconditioned stimulus (UCS, e.g., meat powder) that naturally elicits an unconditioned response (UCR, salivation), turning the NS into a conditioned stimulus (CS) eliciting a conditioned response (CR). In higher-order (second-order) conditioning, an established CS conditions a new NS (e.g., squeaky cabinet paired with can opener), though conditioning rarely succeeds beyond second-order.",
+      "example": "化療藥（UCS）致嘔吐（UCR）→ 腫瘤診所（CS）致噁心（CR）→ 在診所看見針筒（二階 CS）也致噁心，但若再加鈴聲（三階）通常無法制約成功。",
+      "examTip": "解題鐵律：先找天生會引發反射的東西＝UCS；再找原本無關後來能引發同類反應的東西＝CS！高階制約幾乎不可能超過「二階（second-order）」。",
+      "pageRef": "pp. 195–203"
+    },
+    {
+      "id": "c06-03",
+      "section": "6.2",
+      "termEn": "Acquisition, Taste Aversion (Biological Constraints) & Rescorla–Wagner Model",
+      "termZh": "習得、味覺厭惡（生物限制）與 Rescorla–Wagner 預測模型",
+      "definitionZh": "習得（Acquisition）是初期將 NS 與 UCS 連結起來的階段，通常兩者間隔須極短（有時短至 5 秒）。然而「味覺厭惡（Taste aversion）」是一大例外：即使吃下棉花糖與深夜嘔吐相隔「數小時」且僅發生「單一次（single instance）」，仍能強烈建立厭惡。Garcia & Koelling（1966）證實學習存在「生物限制（biological constraints）」：大鼠極易將「味道」與生病連結，卻「完全無法」將「光線或聲音」與生病連結，反映幫助避開毒物的演化適應。此外，Robert Rescorla 與 Allan Wagner（1972）提出 Rescorla–Wagner 模型，證明古典制約的關鍵在於 CS「可靠預測」UCS 的機率（例如 Ari 爸爸天天準時 6 點開飯→6 點變強 CS；Soraya 媽媽每天在 5、6、7 點隨機開飯→6 點難以形成強烈制約）。",
+      "definitionEn": "Acquisition normally requires a brief NS–UCS interval, except in taste aversion, which forms in a single trial across hours. Garcia and Koelling (1966) showed biological constraints: rats readily associate flavors—but not lights or sounds—with illness. The Rescorla–Wagner model (1972) quantifies conditioning strength based on how reliably the CS predicts the UCS.",
+      "example": "癌症化療病人吃某種食物後數小時噁心嘔吐，日後光聞到該食物味道便作嘔，但不會對當時聽到的音樂產生噁心。",
+      "examTip": "Garcia & Koelling（1966）必記：所有大鼠都學會「味道—生病」，「零隻（none）」大鼠學會「聲光—生病」——證明並非任意刺激都能同等被制約！",
+      "pageRef": "pp. 195–203"
+    },
+    {
+      "id": "c06-04",
+      "section": "6.2",
+      "termEn": "Extinction, Spontaneous Recovery, Generalization, Discrimination & Little Albert",
+      "termZh": "消弱、自發恢復、刺激類化與辨別及小艾伯特實驗",
+      "definitionZh": "消弱（Extinction）指反覆單獨呈現 CS 卻不再伴隨 UCS（如天天聽冰淇淋車音樂卻沒買冰），導致 CR 漸弱消失；然而經過一段休息暫停（如週末兩天沒聽見音樂），週一再聽到 CS 時 CR 竟再度浮現，稱為自發恢復（Spontaneous recovery）。刺激辨別（Stimulus discrimination）指只對真正預告 UCS 的 CS 反應、忽略相似刺激（如貓 Tiger 跑向開罐器卻不理電動攪拌器、Moisha 只在腫瘤科噁心而看一般健檢醫師沒事）；刺激類化（Stimulus generalization）則對與 CS 相似的刺激也產生 CR。John B. Watson 與研究生 Rosalie Rayner（1920）在小艾伯特（Little Albert）實驗中將白鼠（NS）配對鐵棒巨響（UCS）成功制約出恐懼，且小艾伯特對兔子、毛皮大衣與聖誕老人面具出現明顯「刺激類化」（惟課文註明並無證據顯示小艾伯特日後患永久恐懼症，且該研究依現代標準極不道德）。商業廣告亦大量運用古典制約（如 Cialdini 2008 顯示配美女模特的汽車廣告使男性評分更高，而運動員爆醜聞則遭品牌火速解約）。",
+      "definitionEn": "Extinction weakens a CR when the CS is repeatedly presented without the UCS, whereas spontaneous recovery is the reappearance of an extinguished CR after a rest period. Stimulus discrimination restricts the CR to the exact CS, while stimulus generalization extends it to similar stimuli—famously seen when Watson and Rayner's (1920) Little Albert generalized conditioned fear from a white rat to rabbits, fur coats, and a Santa mask.",
+      "example": "冰淇淋車音樂聽了一週沒買冰不再流口水（extinction），週末沒聽見，週一再聽到音樂口水又流出來（spontaneous recovery）。",
+      "examTip": "小艾伯特（1920）兩處易錯點：(1) 實驗者是 Watson & Rosalie Rayner；(2) 對兔子/毛大衣/聖誕老人面具害怕是 **Stimulus generalization**（不是高階制約），且「沒有證據」顯示他長大後罹患恐懼症！",
+      "pageRef": "pp. 195–203"
+    },
+    {
+      "id": "c06-05",
+      "section": "6.3",
+      "termEn": "Operant Conditioning, Thorndike's Law of Effect & The 2×2 Reinforcement/Punishment Matrix",
+      "termZh": "操作制約、桑代克效果律與正負增強／懲罰四象限",
+      "definitionZh": "B. F. Skinner 基於 Edward Thorndike（1911）的效果律（Law of effect：獲滿意後果的行為較易重複、獲不快後果者較不易重複）建立操作制約，解釋古典制約無法涵蓋的主動新行為（如騎腳踏車）。核心定義絕非日常「好／壞」：**Positive ＝ 加入（add）某刺激；Negative ＝ 移除（remove）某刺激；Reinforcement ＝ 增加（increase）行為頻率；Punishment ＝ 減少（decrease）行為頻率**。組合出四象限：(1) 正向增強（PR）：加入愉悅刺激增行為（讀書拿 $2 獎金，Fryer 2010；Skinner 1961 教學機器）；(2) 負向增強（NR）：移除厭惡刺激增行為（繫安全帶讓刺耳提示音停止、馬術鬆開韁繩壓力）；(3) 正向懲罰（PP）：加入厭惡刺激減行為（上課傳簡訊被責罵、罰寫 100 遍）；(4) 負向懲罰（NP）：移除愉悅刺激減行為（沒收心愛玩具、暫停隔離 time-out）。體罰（spanking）有兩大副作用（Gershoff, 2002/2010）：教會孩子恐懼施罰者與逃避學校，且誘發更多攻擊與反社會行為，故專家優先主張增強而非懲罰。",
+      "definitionEn": "Built on Thorndike's (1911) law of effect, Skinner's operant conditioning associates voluntary behavior with consequences. Positive adds a stimulus; negative removes a stimulus; reinforcement always increases behavior; punishment always decreases behavior. Physical punishment risks inducing fear/avoidance and increasing aggression (Gershoff, 2002, 2010).",
+      "example": "繫上安全帶讓吵人「嗶嗶聲」停止，使日後更常繫安全帶＝移除厭惡刺激以增加行為＝Negative reinforcement（絕非懲罰！）。",
+      "examTip": "全章最常考失分題：判斷四象限先看「行為變多（Reinforcement）還是變少（Punishment）」，再看「加上東西（Positive）還是拿走東西（Negative）」！",
+      "pageRef": "pp. 204–214"
+    },
+    {
+      "id": "c06-06",
+      "section": "6.3",
+      "termEn": "Shaping, Primary vs. Secondary Reinforcers, Token Economies & Time-Out Rules",
+      "termZh": "塑造、初級／次級增強物、代幣制度與暫停隔離守則",
+      "definitionZh": "塑造（Shaping）是逐步增強「趨近目標行為的連續近似動作（successive approximations）」，且當個體進步到更接近的步驟時就「不再增強」先前的舊步驟（如 Skinner 教鴿子打桌球、家長分五步教孩子收房間），過程中高度仰賴刺激辨別。初級增強物（Primary reinforcers）具天生滿足生理需求的價值（食物、水、睡眠、庇護、性、觸摸、愉悅感、酷熱天跳進涼湖）；次級增強物（Secondary reinforcers）本身無內在價值，須與初級增強物連結才有效（讚美、金錢——流落荒島便無用、貼紙、代幣 tokens）。代幣經濟（Token economies，如貼紙表或課堂「安靜雙手」代幣換遊戲時間；Adibsereshki & Abkenar, 2014）在學校、監獄與精神病院皆極有效。暫停隔離（Time-out）屬「負向懲罰」，有效執行守則：(1) 必須從「愉悅活動」移至較無聊處（若原活動令孩子討厭則反成負向增強而適得其反！）；(2) 時長通則為「每 1 歲＝1 分鐘」（5 歲坐 5 分鐘）；(3) 保持冷靜、隔離期間「完全忽視」孩子（以免關注變成增強）、結束後給擁抱或溫和話語。",
+      "definitionEn": "Shaping reinforces successive approximations toward a complex target behavior while ceasing reinforcement of earlier steps. Primary reinforcers are innately reinforcing (food, water, sleep, pleasure), whereas secondary reinforcers gain value through association (praise, money, stickers, tokens in token economies). Time-out (negative punishment) requires removing a child from a desirable activity for roughly one minute per year of age while ignoring them during time-out and offering warmth afterward.",
+      "example": "孩子討厭寫數學功課，老師卻把他趕出教室坐走廊「time-out」——結果移除了討厭的功課，反而變成負向增強使他更常搗蛋！",
+      "examTip": "記清楚 Time-out 四大細節：屬 Negative punishment、1 歲＝1 分鐘、期間不理會、結束給擁抱，且若從「討厭的活動」移開會徹底適得其反！",
+      "pageRef": "pp. 204–214"
+    },
+    {
+      "id": "c06-07",
+      "section": "6.3",
+      "termEn": "Continuous vs. Four Partial Reinforcement Schedules",
+      "termZh": "連續增強與四大間歇（部分）增強時程",
+      "definitionZh": "連續增強（Continuous reinforcement：每次行為都立刻給獎）是教會「全新行為」最快的方式；行為學會後轉為部分／間歇增強（Partial/intermittent reinforcement），依「固定 Fixed／變動 Variable」與「時間 Interval／次數 Ratio」分為四種（Table 6.3）：(1) 固定時距（Fixed interval, FI）：每固定時間給獎（如手術後每小時限按一次自控止痛藥）→ 中等反應率、獎後明顯停頓呈「扇貝型（scallop-shaped）」，產出最低、最容易消弱，但利於追求「品質」；(2) 變動時距（Variable interval, VI）：不可預測時間給獎（如快餐店經理不知稽核員何時突襲檢查、刷社群媒體）→ 中等但平穩反應率；(3) 固定比率（Fixed ratio, FR）：每固定次數給獎（計件工、眼鏡行按賣出副數抽成）→ 高反應率、獎後短暫停頓，最適合衝刺「數量」；(4) 變動比率（Variable ratio, VR）：不可預測次數給獎（拉霸賭博）→ 最強大時程，高且平穩無停頓、產出最高且「最抗拒消弱（most resistant to extinction）」。",
+      "definitionEn": "Continuous reinforcement teaches new behaviors fastest, while partial reinforcement maintains them across four schedules: Fixed Interval (FI: predictable time, scalloped pauses, easiest to extinguish, supports quality), Variable Interval (VI: unpredictable time, moderate steady rate), Fixed Ratio (FR: predictable response count, high rate with brief pause, optimizes quantity), and Variable Ratio (VR: unpredictable response count, highest steady rate, most resistant to extinction—e.g., gambling).",
+      "example": "偶爾因孩子哭鬧太久而妥協買糖一次，形同建立極難消弱的 Variable ratio 時程，會讓哭鬧變得幾乎無法根除。",
+      "examTip": "四大時程雙極端必背：**VR ＝ 產出最高＋最難消弱**（拉霸）；**FI ＝ 產出最低＋最快消弱＋扇貝曲線**（每小時止痛藥）；**FR 衝數量 vs. FI 重品質**！",
+      "pageRef": "pp. 204–214"
+    },
+    {
+      "id": "c06-08",
+      "section": "6.3",
+      "termEn": "Gambling Addiction, Near Misses & Brain Neurochemistry",
+      "termZh": "賭博成癮、差點中獎效應與大腦神經化學",
+      "definitionZh": "Skinner（1953）曾主張僅靠變動比率時程即可造就病態賭徒，但近期大鼠研究（Laskowski et al., 2019）並未支持單靠 VR 時程就能引發病態賭博，顯示行為時程須與大腦化學交互作用。現代神經科學顯示賭博激活與古柯鹼、海洛因幾乎相同的多巴胺獎賞中樞（腹側紋狀體 ventral striatum；Murch & Clark, 2016），甚至「差點中獎（near misses）」不必真贏就能激發多巴胺飆升（Chase & Clark, 2010）。基於此神經證據，DSM-5 已將賭博由舊版的衝動控制障礙改歸類為「成癮（addiction）」。除多巴胺外，正腎上腺素（刺激與亢奮感，賭徒可能藉賭博彌補偏低水準）與血清素不足（強迫行為）亦參與其中（Potenza, 2013）。惟因倫理禁止把人隨機分派成病態賭徒，目前無法靠真實驗斷言究竟是腦化學差異導致賭博，抑或長期賭博改變腦化學。",
+      "definitionEn": "Although Skinner blamed variable-ratio schedules alone, rat studies (Laskowski et al., 2019) suggest neurochemistry interacts with schedules. Gambling—even 'near misses'—triggers dopamine surges in the ventral striatum resembling cocaine/heroin (Chase & Clark, 2010; Murch & Clark, 2016), leading DSM-5 to reclassify gambling as an addiction; norepinephrine and serotonin also play roles (Potenza, 2013), though causation remains hard to prove ethically.",
+      "example": "拉霸機轉出兩個 7 加一個差半格的 7（near miss），雖然完全沒贏錢，仍刺激腹側紋狀體多巴胺飆升驅使賭徒繼續投幣。",
+      "examTip": "高階細節防雷：(1) 連「沒贏錢的 Near miss」都激發多巴胺；(2) DSM-5 歸類為 Addiction（不再只是衝動控制障礙）；(3) Laskowski（2019）未支持單靠 VR 就能造出病態賭博！",
+      "pageRef": "pp. 204–214"
+    },
+    {
+      "id": "c06-09",
+      "section": "6.3",
+      "termEn": "Radical Behaviorism vs. Tolman's Cognitive Maps & Latent Learning",
+      "termZh": "激進行為主義 vs. 托爾曼認知地圖與潛伏學習",
+      "definitionZh": "Skinner 主張激進行為主義（radical behaviorism），視心智為不可知且無須研究的「黑盒子（black box）」，認定必須有立即增強才能發生學習。然而行為主義者 Edward C. Tolman（Tolman & Honzik, 1930）進行經典迷宮實驗：將飢餓大鼠置入無食物獎勵的迷宮探索 10 次，第 11 次一放食物，這群原本無獎賞的大鼠立刻跑得和全程有獎賞的對照組一樣快！這證明大鼠在無增強期間已在腦中建構出迷宮空間的心理表徵——「認知地圖（cognitive map）」，展現「潛伏學習（latent learning）」：學習早已發生，只是直到有動機或需要時才外顯於行為（如每天坐爸爸車上學的 Ravi 改騎腳踏車時立刻能照路線騎到學校）。Laura Carlson（2010）亦指出進入陌生建築時留意畫作、噴泉、雕像或手扶梯等鮮明地標能大幅強化認知地圖。",
+      "definitionEn": "Challenging Skinner's radical behaviorism ('black box' view requiring immediate reinforcement), Edward Tolman (1930) showed that unreinforced rats exploring a maze for 10 sessions immediately matched rewarded rats once food appeared—demonstrating cognitive maps (mental spatial layouts) and latent learning (learning that stays unexpressed until motivated).",
+      "example": "從未自己騎車去過學校的學生，因平常坐家長車早已在腦中形成路線認知地圖，某天臨時必須自騎單車時立刻順利抵達（latent learning）。",
+      "examTip": "看到「學習早已悄悄發生、缺乏立即獎賞、直到出現動機或需要時才突然展現」→ 必選 Tolman 的 Latent learning 與 Cognitive map！",
+      "pageRef": "pp. 204–214"
+    },
+    {
+      "id": "c06-10",
+      "section": "6.4",
+      "termEn": "Observational Learning, Mirror Neurons & Bandura's Three Types of Models",
+      "termZh": "觀察學習、鏡像神經元與班杜拉三類楷模",
+      "definitionZh": "觀察學習（Observational learning / modeling）是透過觀察他人（models）並模仿或歸納規則來學習，神經層面涉及鏡像神經元（mirror neurons；Rizzolatti et al., 2002/2006），且跨物種普遍存在（如 Yamamoto et al., 2013 黑猩猩原本用吸管沾果汁，看見另一組直接吸飲後全體改採更有效率的直接吸飲法）。Albert Bandura 提出社會學習論（social learning theory），納入內在認知歷程並指出觀察學習超越單純複製（可學會新反應、依楷模後果決定是否模仿、歸納通則應用至新情境；Lefrançois, 2012）。Bandura 區分三類楷模：(1) 真人楷模（Live model）：現場親身示範（如瑜伽老師現場示範體式）；(2) 口語指導楷模（Verbal instructional model）：不親自動作而用語言講解（如足球教練口頭指導用腳內側踢球）；(3) 象徵楷模（Symbolic model）：透過書籍、電影、電視、電玩或網路示範的真實或虛構人物。",
+      "definitionEn": "Observational learning (supported by mirror neurons and seen in animals like straw-sucking chimpanzees, Yamamoto et al., 2013) forms the core of Bandura's cognitive social learning theory. Bandura identified three model types: live (in-person demonstration), verbal instructional (explaining without performing), and symbolic (real or fictional figures in books, TV, games, or online media).",
+      "example": "看 YouTube 教學影片學打領帶＝Symbolic model；教練在場邊口頭叮嚀「用腳內側踢球」＝Verbal instructional model；瑜伽老師在前面做動作＝Live model。",
+      "examTip": "最易誤判的是「YouTube／電視裡的真人示範」——只要透過螢幕、書本或網路呈現，無論真人或虛構角色都屬於 **Symbolic model**，不是 Live model！",
+      "pageRef": "pp. 215–218"
+    },
+    {
+      "id": "c06-11",
+      "section": "6.4",
+      "termEn": "Four Steps of Modeling, Vicarious Consequences & Bandura's Bobo Doll Experiment",
+      "termZh": "模仿學習四步驟、替代獎懲與波波玩偶實驗",
+      "definitionZh": "Bandura 指出成功觀察學習須依序通過四步驟：(1) 注意（Attention：專注觀察楷模行為）；(2) 保留（Retention：將所見記住於記憶）；(3) 再生（Reproduction：具備能力實際做出該行為）；(4) 動機（Motivation：願意模仿與否取決於楷模的遭遇）。看見楷模獲獎而更想模仿稱替代增強（vicarious reinforcement）；看見楷模受罰而降低模仿意願稱替代懲罰（vicarious punishment，如妹妹見姊姊偷玩媽媽化妝品被罰 time-out 而忍住不動）。在經典波波玩偶實驗（Bandura, Ross, & Ross, 1961）中，幼兒觀看成人拳打腳踢並辱罵五英尺充氣玩偶：當該成人「受懲罰」時，兒童模仿攻擊的傾向下降；但當該成人「受稱讚或被忽略（未受罰）」時，兒童便大幅模仿其暴力動作與言語！",
+      "definitionEn": "Successful modeling requires attention, retention, reproduction, and motivation—the last shaped by vicarious reinforcement (model rewarded) and vicarious punishment (model punished). In Bandura, Ross, and Ross's (1961) Bobo doll study, children imitated an adult's aggression when the adult was praised OR ignored (unpunished), but imitated less when the adult was punished.",
+      "example": "弟弟看見哥哥把碗收進水槽獲得稱讚，隔天自己也主動收碗（vicarious reinforcement）；妹妹見姊姊玩化妝品被罰站，便不敢碰化妝品（vicarious punishment）。",
+      "examTip": "波波玩偶實驗魔鬼細節：不是只有楷模被「稱讚」小孩才模仿——楷模被「忽略（ignored / not punished）」時，小孩同樣會大幅模仿攻擊行為！",
+      "pageRef": "pp. 215–218"
+    },
+    {
+      "id": "c06-12",
+      "section": "6.4",
+      "termEn": "Prosocial vs. Antisocial Modeling Effects & Violent Media Debate",
+      "termZh": "親社會與反社會模仿效應及暴力媒體爭議",
+      "definitionZh": "觀察學習兼具親社會（prosocial）與反社會（antisocial）力量：親社會楷模（如以身作則閱讀運動的家長、馬丁路德金恩、甘地）能促進正向品格——孩子會模仿大人「所做（do）」而非「所說（say）」。反社會面向上，如母親 Claire 用皮帶抽打兒子後，4 歲女兒 Anna 竟拿皮帶抽打泰迪熊；統計顯示約 30% 的受虐兒長大後成為施虐父母（U.S. HHS, 2013）。媒體暴力方面，美國孩子高中畢業前平均經各類媒體接觸約 200,000 次暴力行為（Huston et al., 1992），可能同時教導攻擊腳本並造成去敏感化（desensitization）。學術界對此仍有論戰：Craig Anderson 與 Bushman 等人（2010, 2015, 2016）主張大量證據支持暴力媒體與攻擊思考／行為間的「因果連結」；而 Christopher Ferguson（2011）與 Gentile（2016）等則提醒現有研究尚未充分控制心理健康與家庭環境等其他風險因子。",
+      "definitionEn": "Modeling produces prosocial outcomes (parents practicing what they preach; MLK Jr., Gandhi) and antisocial outcomes (~30% of child abuse victims become abusive parents, U.S. HHS, 2013; youth see ~200,000 violent media acts by graduation, Huston et al., 1992). While Anderson et al. (2015) report causal links between violent media and aggression, Ferguson (2011) contends other risk factors like mental health and family life must be accounted for.",
+      "example": "父親一邊抽菸一邊嚴厲訓斥兒子「絕對不准抽菸」，依 Bandura 觀察學習原則，兒子極可能模仿父親的實際行為而非聽從口頭禁令。",
+      "examTip": "記憶兩組數字與一場論戰：30% 受虐兒成施虐父母、高中畢業前接觸 ~200,000 暴力畫面；媒體暴力論戰＝Anderson（支持因果連結）vs. Ferguson（強調忽略心理健康與家庭風險因子）。",
+      "pageRef": "pp. 215–218"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair06-01",
+      "category": "Innate vs. Learned",
+      "left": {
+        "termEn": "Reflex",
+        "termZh": "反射",
+        "keyPoint": "對特定環境刺激的簡易、局部身體反應，由脊髓或延腦等較原始中樞控制（膝跳、瞳孔收縮、吸吮）。"
+      },
+      "right": {
+        "termEn": "Instinct",
+        "termZh": "本能",
+        "keyPoint": "由成熟或季節變化等廣泛線索觸發的複雜全身模式，涉及高階腦中樞（候鳥遷徙、海龜入海、蜘蛛織網）。"
+      },
+      "trapWarning": "兩者都是先天非習得行為（unlearned），差別在於簡易局部低中樞（Reflex）vs. 複雜全身高中樞（Instinct）。"
+    },
+    {
+      "id": "pair06-02",
+      "category": "Associative Paradigms",
+      "left": {
+        "termEn": "Classical Conditioning (Pavlov)",
+        "termZh": "古典制約",
+        "keyPoint": "刺激出現在反應「之前」，偏潛意識與既有非自主反射配對（如雷聲／閃電、開罐器／流口水）。"
+      },
+      "right": {
+        "termEn": "Operant Conditioning (Skinner)",
+        "termZh": "操作制約",
+        "keyPoint": "結果（增強或懲罰）出現在主動行為「之後」，偏意識歷程，能習得全新複雜行為（如騎車、海豚翻滾）。"
+      },
+      "trapWarning": "關鍵時間線對照（Table 6.1）：刺激在反應「前」→ Classical；獎懲刺激在行為「後」→ Operant！"
+    },
+    {
+      "id": "pair06-03",
+      "category": "Classical Extensions",
+      "left": {
+        "termEn": "Higher-Order (Second-Order) Conditioning",
+        "termZh": "高階（二階）制約",
+        "keyPoint": "用已確立的 CS（開罐器聲）去配對一個全新的無關刺激（櫥櫃吱呀聲），使新刺激也引發 CR。"
+      },
+      "right": {
+        "termEn": "Stimulus Generalization",
+        "termZh": "刺激類化",
+        "keyPoint": "未經額外配對，有機體直接對外觀或聲音「相似於原 CS」的刺激產生 CR（如小艾伯特怕白鼠也怕毛大衣）。"
+      },
+      "trapWarning": "分辨關鍵：是否經過「新刺激＋舊 CS 配對訓練」（Higher-order），還是僅憑「相似特徵」自動擴散（Generalization）！"
+    },
+    {
+      "id": "pair06-04",
+      "category": "Classical Dynamics",
+      "left": {
+        "termEn": "Extinction",
+        "termZh": "消弱",
+        "keyPoint": "反覆單獨呈現 CS 不再給 UCS，使 CR 逐漸減弱至消失。"
+      },
+      "right": {
+        "termEn": "Spontaneous Recovery",
+        "termZh": "自發恢復",
+        "keyPoint": "消弱後經過一段「休息間隔（rest period）」，再次呈現 CS 時原已消失的 CR 自動重現。"
+      },
+      "trapWarning": "自發恢復證明「消弱並未從大腦中徹底抹除原始記憶」，只是抑制了反應，休息後一遇 CS 便會死灰復燃！"
+    },
+    {
+      "id": "pair06-05",
+      "category": "Most Tested Operant Trap",
+      "left": {
+        "termEn": "Negative Reinforcement",
+        "termZh": "負向增強",
+        "keyPoint": "「移除」令人不悅的刺激，結果使目標行為頻率「增加」（如繫安全帶關掉吵人嗶嗶聲、吃止痛藥消頭痛）。"
+      },
+      "right": {
+        "termEn": "Positive Punishment",
+        "termZh": "正向懲罰",
+        "keyPoint": "「加入」令人不悅的刺激，結果使目標行為頻率「減少」（如超速開罰單、上課玩手機被責罵、罰寫 100 遍）。"
+      },
+      "trapWarning": "全書頭號大陷阱！絕對不要把「Negative」當成「懲罰」——任何 Reinforcement 必定讓行為「變多」，任何 Punishment 必定讓行為「變少」！"
+    },
+    {
+      "id": "pair06-06",
+      "category": "Punishment Types",
+      "left": {
+        "termEn": "Positive Punishment",
+        "termZh": "正向懲罰",
+        "keyPoint": "加上討厭的東西以減少行為（責罵、體罰、罰抄 100 遍）。"
+      },
+      "right": {
+        "termEn": "Negative Punishment",
+        "termZh": "負向懲罰",
+        "keyPoint": "奪走喜歡的東西或活動以減少行為（沒收玩具、禁足、Time-out 離開遊戲室）。"
+      },
+      "trapWarning": "Time-out 屬「負向懲罰（移除喜愛活動）」，若把討厭寫作業的孩子趕出教室反而變成「負向增強」！"
+    },
+    {
+      "id": "pair06-07",
+      "category": "Reinforcer Value",
+      "left": {
+        "termEn": "Primary Reinforcer",
+        "termZh": "初級增強物",
+        "keyPoint": "天生即具滿足生物本能或愉悅的增強價值，無須學習（食物、水、睡眠、庇護、性、觸摸、愉悅）。"
+      },
+      "right": {
+        "termEn": "Secondary Reinforcer",
+        "termZh": "次級增強物",
+        "keyPoint": "本身毫無內在價值，必須與初級增強物連結才具效力（讚美、金錢、貼紙、籌碼代幣）。"
+      },
+      "trapWarning": "小心「讚美（Praise）」與「金錢（Money）」皆屬 Secondary reinforcers，而「觸摸（Touch）」與「愉悅（Pleasure）」依課文屬 Primary reinforcers！"
+    },
+    {
+      "id": "pair06-08",
+      "category": "Ratio Schedules",
+      "left": {
+        "termEn": "Fixed Ratio (FR)",
+        "termZh": "固定比率時程",
+        "keyPoint": "每完成「固定次數」反應給獎（每賣 1 副眼鏡抽成、計件工）；反應率高但獎後有短暫停頓，適合衝刺數量。"
+      },
+      "right": {
+        "termEn": "Variable Ratio (VR)",
+        "termZh": "變動比率時程",
+        "keyPoint": "經過「不可預測次數」反應後給獎（拉霸賭博）；反應率最高且平穩無停頓，最難消弱。"
+      },
+      "trapWarning": "判別關鍵：看獲得獎賞取決於「做了幾次（Ratio）」還是「過了多久（Interval）」，再看次數是「固定（Fixed）」還是「隨機（Variable）」。"
+    },
+    {
+      "id": "pair06-09",
+      "category": "Interval Schedules",
+      "left": {
+        "termEn": "Fixed Interval (FI)",
+        "termZh": "固定時距時程",
+        "keyPoint": "每過「固定時間」給獎（每小時按一次止痛藥）；呈扇貝型停頓曲線、產出最低最易消弱，但有助提升品質。"
+      },
+      "right": {
+        "termEn": "Variable Interval (VI)",
+        "termZh": "變動時距時程",
+        "keyPoint": "經過「不可預測時間」給獎（快餐店突襲品質稽查、刷社群通知）；呈中等且平穩的持續反應率。"
+      },
+      "trapWarning": "經理不知稽核員「哪天何時」來訪＝時間不可預測（VI）；員工每完成 10 件領獎＝次數固定（FR）！"
+    },
+    {
+      "id": "pair06-10",
+      "category": "Behaviorist Traditions",
+      "left": {
+        "termEn": "Radical Behaviorism (Skinner)",
+        "termZh": "激進行為主義",
+        "keyPoint": "視心智為不可知「黑盒子」，認為連語言等高階功能都只是刺激—結果聯結，且學習須仰賴立即增強。"
+      },
+      "right": {
+        "termEn": "Cognitive Behaviorism / Latent Learning (Tolman)",
+        "termZh": "認知地圖與潛伏學習",
+        "keyPoint": "透過無獎賞迷宮大鼠實驗證明無立即增強時大腦仍建立認知地圖，學習可潛伏至有動機時才外顯。"
+      },
+      "trapWarning": "Tolman 與 Bandura 兩人都反駁激進行為主義，把「認知歷程（cognitive maps / internal mental states）」帶回學習理論！"
+    },
+    {
+      "id": "pair06-11",
+      "category": "Observational Model Types",
+      "left": {
+        "termEn": "Live vs. Verbal Instructional Model",
+        "termZh": "真人楷模 vs. 口語指導楷模",
+        "keyPoint": "Live model 現場親身示範動作（瑜伽老師）；Verbal instructional model 不示範動作而只以口語解說（足球教練口頭指導）。"
+      },
+      "right": {
+        "termEn": "Symbolic Model",
+        "termZh": "象徵楷模",
+        "keyPoint": "透過書本、電影、電視、電玩或網路影片呈現的「真人或虛構角色」（例如電視上的廚師或電玩主角）。"
+      },
+      "trapWarning": "別因電視或 YouTube 裡出現的是「真人」就誤選 Live model——只要隔著媒體螢幕皆屬 Symbolic model！"
+    },
+    {
+      "id": "pair06-12",
+      "category": "Vicarious Consequences",
+      "left": {
+        "termEn": "Vicarious Reinforcement",
+        "termZh": "替代增強",
+        "keyPoint": "觀察者看見楷模因某行為獲得「獎賞」，因而提高自己模仿該行為的動機。"
+      },
+      "right": {
+        "termEn": "Vicarious Punishment",
+        "termZh": "替代懲罰",
+        "keyPoint": "觀察者看見楷模因某行為遭受「懲罰」，因而降低自己模仿該行為的動機。"
+      },
+      "trapWarning": "這兩者都作用於 Bandura 模仿四步驟的最後一步「Motivation（動機）」，且觀察者本人並未直接受到獎懲！"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study06-01",
+      "researcher": "Ivan Pavlov",
+      "year": "1927",
+      "nameEn": "Classical Conditioning of Salivary Reflexes in Dogs",
+      "nameZh": "巴夫洛夫狗唾液古典制約實驗",
+      "section": "6.2",
+      "paradigm": "原為研究犬類消化系統的俄國生理學家，發現狗光聽見助手腳步聲就分泌「心理唾液」，遂系統性將鈴聲（NS）緊接於肉粉（UCS）之前反覆配對。",
+      "keyFindings": "建立習得、消弱、自發恢復、刺激辨別與類化五大古典制約核心原則，揭示生物如何藉連結環境刺激來預測即將發生的事件。",
+      "examAngle": "必辨 Pavlov 原本是「生理學家（physiologist）」而非心理學家，且完全是研究消化時意外發現古典制約。",
+      "pageRef": "pp. 195–203"
+    },
+    {
+      "id": "study06-02",
+      "researcher": "John Garcia & Robert Koelling",
+      "year": "1966",
+      "nameEn": "Biological Constraints in Conditioned Taste Aversion",
+      "nameZh": "加西亞味覺厭惡與學習之生物限制實驗",
+      "section": "6.2",
+      "paradigm": "將不同組大鼠分別暴露於「味道—生病」配對或「光線與聲音—生病」配對，檢驗所有刺激是否能同等與噁心不適建立古典制約。",
+      "keyFindings": "所有「味道—生病」組大鼠皆迅速學會避開該味道（即便僅一次且間隔數小時），但「沒有任何一隻」大鼠學會避開與生病配對的光線或聲音，證實演化形塑了學習的生物限制。",
+      "examAngle": "推翻早期行為主義「任何中性刺激皆可同等配對任何 UCS」的假設，亦應用於協助化療患者應對噁心。",
+      "pageRef": "pp. 195–203"
+    },
+    {
+      "id": "study06-03",
+      "researcher": "Robert Rescorla & Allan Wagner",
+      "year": "1972",
+      "nameEn": "The Rescorla–Wagner Predictive Model of Conditioning",
+      "nameZh": "雷斯科拉—華格納古典制約預測模型",
+      "section": "6.2",
+      "paradigm": "在耶魯大學建立數學模型檢驗 CS 與 UCS 的條件關聯強度，分析 CS 可靠預測 UCS 的程度如何決定學習成效。",
+      "keyFindings": "古典制約不只取決於刺激同時出現的次數，更關鍵的是 CS 能否「一致可靠地預測」UCS 的到來（對比天天 6 點開飯的 Ari 與時間不定的 Soraya）。",
+      "examAngle": "將認知預測性引入古典制約，解釋為何時間不固定的線索難以形成強烈制約。",
+      "pageRef": "pp. 195–203"
+    },
+    {
+      "id": "study06-04",
+      "researcher": "John B. Watson & Rosalie Rayner",
+      "year": "1920",
+      "nameEn": "Little Albert Conditioned Fear Experiment",
+      "nameZh": "華生與雷納「小艾伯特」恐懼制約實驗",
+      "section": "6.2",
+      "paradigm": "在約翰霍普金斯大學向原本不怕白鼠、兔子與面具的嬰兒小艾伯特呈遞白鼠，每次小艾伯特觸摸白鼠時即在他腦後猛敲金屬棒發出巨響（UCS）。",
+      "keyFindings": "小艾伯特迅速對白鼠產生制約恐懼，並「類化（stimulus generalization）」至兔子、毛皮大衣與聖誕老人面具，證明情緒可經古典制約習得（反駁 Freud 恐懼源於深層潛意識衝突）；惟無證據顯示其成年後有恐懼症，且該實驗依今日標準嚴重違背倫理。",
+      "examAngle": "拆解 UCS（巨響）、UCR（驚嚇哭泣）、CS（白鼠）、CR（怕白鼠）與 Generalization（怕毛大衣/聖誕老人面具）。",
+      "pageRef": "pp. 195–203"
+    },
+    {
+      "id": "study06-05",
+      "researcher": "Robert Cialdini",
+      "year": "2008",
+      "nameEn": "Associative Learning in Attractive-Model Car Advertisements",
+      "nameZh": "美女車模廣告與關聯學習效應",
+      "section": "6.2",
+      "paradigm": "比較男性受試者觀看附有迷人模特兒的汽車廣告，與觀看同一款汽車但沒有模特兒之廣告後的產品評價。",
+      "keyFindings": "看過含迷人模特兒（UCS）配對汽車（CS）廣告的男性，顯著將該車評為更快、更具吸引力且設計更佳；同理亦解釋運動員爆醜聞時品牌火速解約以防負面情緒轉移至產品。",
+      "examAngle": "古典制約在現代行銷廣告中的日常應用實例。",
+      "pageRef": "pp. 195–203"
+    },
+    {
+      "id": "study06-06",
+      "researcher": "Edward Thorndike / B. F. Skinner",
+      "year": "1911 / 1938 / 1961",
+      "nameEn": "Law of Effect, Operant Chamber & Teaching Machine",
+      "nameZh": "桑代克效果律、史金納箱與教學機器",
+      "section": "6.3",
+      "paradigm": "Thorndike 提出行為受滿意或不快後果塑造之效果律；Skinner 以操作制約箱系統研究大鼠與鴿子的增強時程與塑造，並於 1961 年發明分步即時正增強的教學機器（電腦輔助學習先驅）。",
+      "keyFindings": "確立操作制約四大象限、連續與四種間歇增強時程的典型反應曲線，並奠定現代教育科技與行為矯治基礎（如 Fryer 2010 達拉斯小二生讀書領 $2 顯著提升閱讀理解）。",
+      "examAngle": "區分 Thorndike（1911 效果律）與 Skinner（操作制約箱＋1961 教學機器＋激進行為主義）。",
+      "pageRef": "pp. 204–214"
+    },
+    {
+      "id": "study06-07",
+      "researcher": "Elizabeth Gershoff / Adibsereshki & Abkenar",
+      "year": "2002, 2010 / 2014",
+      "nameEn": "Drawbacks of Physical Punishment vs. Efficacy of Token Economies",
+      "nameZh": "體罰負面效應與代幣經濟正向成效對照",
+      "section": "6.3",
+      "paradigm": "Gershoff 檢視兒童遭受體罰（如打屁股）後的長期情緒與行為後果；Adibsereshki & Abkenar（2014）在八年級學生中實施代幣經濟系統。",
+      "keyFindings": "體罰會誘發兒童恐懼父母／師長與逃避上學，並提高攻擊性、反社會行為與犯罪風險；相反地，代幣經濟（如貼紙表或「安靜雙手」代幣換遊戲時間）顯著增加正向社會行為並減少不當行為。",
+      "examAngle": "解釋為何當代心理學家一致建議「抓孩子做好事來增強（reinforce）」，而非訴諸體罰。",
+      "pageRef": "pp. 204–214"
+    },
+    {
+      "id": "study06-08",
+      "researcher": "Chase & Clark / Murch & Clark / Laskowski et al.",
+      "year": "2010 / 2016 / 2019",
+      "nameEn": "Near-Miss Dopamine Surge & Limits of Pure Variable-Ratio Gambling Models",
+      "nameZh": "賭博差點中獎多巴胺效應與單純變動比率假說檢驗",
+      "section": "6.3",
+      "paradigm": "神經造影檢驗賭徒遇「差點中獎（near misses）」時的腹側紋狀體活動（Chase & Clark）；Laskowski 等人（2019）檢驗大鼠單靠 VR 訓練是否足以成為病態賭徒。",
+      "keyFindings": "差點中獎不必真贏錢就能激發類比古柯鹼／海洛因的多巴胺獎賞中樞反應，促成 DSM-5 將賭博列為成癮；但大鼠實驗未支持單靠 VR 時程即致病態賭博，凸顯神經化學與時程交互作用。",
+      "examAngle": "高難度整合題：破除「只有贏錢才分泌多巴胺」與「單靠 VR 時程就足以造成病態賭博」兩大誤解。",
+      "pageRef": "pp. 204–214"
+    },
+    {
+      "id": "study06-09",
+      "researcher": "Edward C. Tolman & Charles Honzik / Laura Carlson",
+      "year": "1930 / 2010",
+      "nameEn": "Latent Learning & Cognitive Maps in Mazes and Buildings",
+      "nameZh": "托爾曼迷宮潛伏學習實驗與建築認知地圖研究",
+      "section": "6.3",
+      "paradigm": "Tolman 讓飢餓大鼠在無食物獎賞下探索迷宮 10 回合，第 11 回合才放食物並比較其與全程獲賞組的通關速度；Carlson（2010）研究人類在複雜建築物內如何建構有效認知地圖。",
+      "keyFindings": "無獎賞組大鼠一旦獲知有食物便立刻追上全程獲賞組的速度，證明無立即增強也能形成認知地圖並進行潛伏學習；Carlson 建議進入陌生建物時留意壁畫、噴泉、雕像或手扶梯等鮮明地標以利導航。",
+      "examAngle": "行為主義史上打破「無立即增強即無學習」教條的最關鍵實驗。",
+      "pageRef": "pp. 204–214"
+    },
+    {
+      "id": "study06-10",
+      "researcher": "Yamamoto, Humle, & Tanaka / Rizzolatti et al.",
+      "year": "2013 / 2002–2006",
+      "nameEn": "Observational Straw-Sucking in Chimpanzees & Mirror Neurons",
+      "nameZh": "黑猩猩觀察吸管喝果汁實驗與鏡像神經元",
+      "section": "6.4",
+      "paradigm": "Yamamoto 等人讓習慣用吸管沾果汁的「沾飲組」圈養黑猩猩觀看另一組直接用吸管吸飲的「吸飲組」；Rizzolatti 團隊探索模仿學習背後的鏡像神經元機制。",
+      "keyFindings": "所有原本效率較差的「沾飲組」黑猩猩僅靠觀察同類後，全數改採直接吸飲法，證實靈長類動物具備高效社會觀察學習，且神經基礎涉及鏡像神經元。",
+      "examAngle": "證明觀察學習不限人類，且神經機制與 mirror neurons 密切相關。",
+      "pageRef": "pp. 215–218"
+    },
+    {
+      "id": "study06-11",
+      "researcher": "Albert Bandura, Dorothea Ross, & Sheila Ross",
+      "year": "1961",
+      "nameEn": "The Bobo Doll Observational Aggression Experiment",
+      "nameZh": "班杜拉波波玩偶觀察攻擊實驗",
+      "section": "6.4",
+      "paradigm": "讓幼兒觀看成人教師對五英尺充氣波波玩偶拳打腳踢並怒罵，且將成人後果操弄為「受懲罰」、「受稱讚」或「被忽略（未受罰）」，再觀察幼兒獨處時的行為。",
+      "keyFindings": "當成人楷模受懲罰時，幼兒模仿攻擊的傾向下降（替代懲罰）；但當成人受稱讚或「被忽略未受罰」時，幼兒便大幅模仿其暴力動作與言語，證實無須直接增強也能經由觀察習得攻擊行為。",
+      "examAngle": "必考「稱讚或被忽略（praised or ignored）」皆引發模仿，以及 Attention→Retention→Reproduction→Motivation 四步驟。",
+      "pageRef": "pp. 215–218"
+    },
+    {
+      "id": "study06-12",
+      "researcher": "Craig Anderson et al. vs. Christopher Ferguson",
+      "year": "2010–2016 / 2011",
+      "nameEn": "Debate Over Violent Media, Desensitization & Aggression",
+      "nameZh": "暴力媒體、去敏感化與攻擊行為因果論戰",
+      "section": "6.4",
+      "paradigm": "統計青少年媒體暴力接觸量（Huston et al., 1992 估計高中畢業前約 200,000 次暴力行為），並對照 Anderson/Bushman 團隊與 Ferguson 團隊對媒體暴力與攻擊因果關係之實證評估。",
+      "keyFindings": "Anderson 等人（2010, 2015, 2016）認為大量證據支持暴力媒體時數與攻擊念頭及行為的因果連結（且恐致去敏感化）；Ferguson（2011）等則指出既有研究未能充分排除心理健康與家庭生活等混淆風險因子。",
+      "examAngle": "平衡掌握正反雙方學者立場，避免掉入「科學界已 100% 毫無爭議定論」的絕對化錯誤選項。",
+      "pageRef": "pp. 215–218"
+    }
+  ],
+  "pdfPages": "pp. 193–224",
+  "theoryEvidence": [
+    {
+      "id": "te06-01",
+      "section": "§6.2",
+      "theoryEn": "Classical Conditioning & Biological Preparedness (Garcia Effect)",
+      "theoryZh": "古典制約與生物準備性（味覺嫌惡）",
+      "claim": "Pavlov 與 Watson 主張任意中性刺激與非制約刺激配對皆可制約；Garcia & Koelling (1966) 則提出演化「生物準備性」限制。",
+      "supportingEvidence": "大鼠在飲用甜水數小時後受輻射噁心仍迅速產生味覺嫌惡，卻極難將「聲光」與「噁心」或將「甜水」與「電擊」配對，證明大腦演化出特定聯結偏好。",
+      "limitsChallenges": "純聯結主義（僅靠時間緊鄰 contiguity）無法解釋單次長延遲味覺嫌惡，促使現代古典制約納入認知預期（Rescorla-Wagner 預測誤差模型）。"
+    },
+    {
+      "id": "te06-02",
+      "section": "§6.3",
+      "theoryEn": "Operant Conditioning: Reinforcement vs. Punishment & Schedules",
+      "theoryZh": "操作制約：增強 vs. 懲罰與部分增強時程",
+      "claim": "Skinner 提出行為由後果塑形，且變動比率（VR）時程產出最高反應率與最強抗消弱力。",
+      "supportingEvidence": "賭博機與手遊抽卡機制高度印證 VR 時程的成癮力量；塑形（shaping）與代幣經濟在臨床與特教成效卓著。",
+      "limitsChallenges": "實證顯示體罰等懲罰易引發恐懼、攻擊模仿與逃避行為（Gershoff 2002），長期效果遠不如正向增強；此外「過度合理化效應」顯示濫用外在獎賞可能削弱原本的內在動機。"
+    },
+    {
+      "id": "te06-03",
+      "section": "§6.3",
+      "theoryEn": "Latent Learning & Cognitive Maps (Tolman)",
+      "theoryZh": "潛伏學習與認知地圖（挑戰嚴格行為主義）",
+      "claim": "Edward Tolman (1930) 主張學習可在沒有即時增強下默默發生，動物會在腦中建構空間「認知地圖」。",
+      "supportingEvidence": "未受獎賞的大鼠在迷宮探索 10 天後，第 11 天一旦放上食物，犯錯率立刻驟降並追上甚至超越每天領獎的組別。",
+      "limitsChallenges": "此實驗直接推翻「沒有強化就沒有學習」的嚴格行為主義教條，確立「學習（習得）」與「表現（外顯行為）」的關鍵區別。"
+    },
+    {
+      "id": "te06-04",
+      "section": "§6.4",
+      "theoryEn": "Observational Learning & Media Violence (Bandura)",
+      "theoryZh": "觀察學習與媒體暴力爭論",
+      "claim": "Bandura 透過 Bobo 玩偶實驗證明兒童不需親身受強化，僅觀察榜樣行為與替代性後果即會習得攻擊或親社會行為。",
+      "supportingEvidence": "見過成人攻擊玩偶受獎賞或未受罰的兒童，不僅模仿既定暴力動作，還自創新攻擊方式；反社會與親社會模型皆有顯著示範效應。",
+      "limitsChallenges": "實驗室中對充氣玩偶的短期模仿能否直接推論到現實長期暴力犯罪（尤其是暴力電玩的長期因果效應）至今仍具激烈學術爭論。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr06-01",
+      "section": "§6.2",
+      "authors": "John Garcia & Robert A. Koelling",
+      "year": "1966",
+      "title": "Relation of cue to consequence in avoidance learning",
+      "venue": "Psychonomic Science, 4(1), 123–124",
+      "takeawayZh": "味覺嫌惡（Garcia effect）原典，徹底改寫行為主義「所有刺激等價可配對」的假設，展現演化對學習的制約。",
+      "url": "https://scholar.google.com/scholar?q=Garcia+Koelling+1966+Relation+of+cue+to+consequence+in+avoidance+learning"
+    },
+    {
+      "id": "fr06-02",
+      "section": "§6.3",
+      "authors": "Edward C. Tolman",
+      "year": "1948",
+      "title": "Cognitive maps in rats and men",
+      "venue": "Psychological Review, 55(4), 189–208",
+      "takeawayZh": "透過潛伏學習迷宮實驗證明內在表徵（認知地圖）的存在，為認知心理學埋下火種。",
+      "url": "https://scholar.google.com/scholar?q=Tolman+1948+Cognitive+maps+in+rats+and+men+Psychological+Review"
+    },
+    {
+      "id": "fr06-03",
+      "section": "§6.4",
+      "authors": "Albert Bandura, Dorothea Ross, & Sheila A. Ross",
+      "year": "1961",
+      "title": "Transmission of aggression through imitation of aggressive models",
+      "venue": "Journal of Abnormal and Social Psychology, 63(3), 575–582",
+      "takeawayZh": "著名的 Bobo 玩偶原論文，奠定社會學習理論與觀察學習四步驟（注意、保留、再現、動機）。",
+      "url": "https://scholar.google.com/scholar?q=Bandura+Ross+Ross+1961+Transmission+of+aggression+through+imitation+Bobo"
+    }
+  ]
+}

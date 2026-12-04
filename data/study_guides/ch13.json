@@ -1,0 +1,541 @@
+{
+  "chapterId": "ch13",
+  "number": 13,
+  "titleEn": "Industrial-Organizational Psychology",
+  "titleZh": "工業與組織心理學",
+  "overview": "本章探討心理學原理在現代職場與組織中的系統性應用，涵蓋工業心理學（工作分析、招募測驗、結構化面試、培訓與績效評估、反歧視法規與 BFOQ）、組織心理學（工作滿意度、合併與收購、工作與家庭平衡、Theory X/Y 與轉換型領導、團隊迷思、組織文化、性騷擾與職場暴力），以及人因心理學（人體工學、安全清單與認知工程）。考試極常考反直覺實證結果（如遠距工作反而加劇家庭衝突、高薪與工作滿意度僅弱相關、異性/跨族裔導師帶來更高晉升與薪資、BFOQ 絕不適用於種族，以及高決策負荷下 False Alarms 上升但 Misses 未升）。",
+  "examWeightHint": "極高頻考點：三大領域區分（Industrial vs. Organizational vs. Human Factors）、Hawthorne Effect、Taylor vs. Gilbreth、Job Analysis（Task vs. Worker / KSAs）與在職者描述最不可靠（Dierdorff & Wilson）、Structured vs. Unstructured Interview、360-degree feedback 盲點、Title VII / Griggs v. Duke Power / ADA / BFOQ 三要件（種族無豁免）、Job Satisfaction（Work Content > Pay）、Lapierre & Allen 遠距工作反效果、Theory X vs. Y 與 Transactional vs. Transformational Leadership、Team Halo Effect 與團隊三類型、Quid Pro Quo vs. Hostile Environment、Procedural Justice 與 Bruno & Abrahão（2012）警訊誤報實驗。",
+  "coreConcepts": [
+    {
+      "id": "c13-01",
+      "section": "13.1",
+      "termEn": "Three Broad Areas of I-O Psychology & Emerging Subfields (OHP, HWP)",
+      "termZh": "I-O 心理學三大核心領域與新興分支（OHP、HWP）",
+      "definitionZh": "I-O 心理學分為三大領域：(1) 工業心理學（Industrial）聚焦職位需求描述、候選人篩選與測驗、培訓、績效評估及僱傭合法性；(2) 組織心理學（Organizational）聚焦員工關係、工作滿意度、激勵、領導與管理、組織文化、騷擾與職場暴力；(3) 人因心理學（Human Factors，歐洲稱 Ergonomics）聚焦個別員工與工具、機器、軟體及環境的互動介面，以提升生產力、安全與健康。兩大新興領域為職業健康心理學（OHP，研究職場壓力疾病與工作生活外溢）與人道主義工作心理學（HWP，協助弱勢低收入群體建立永久 KSAs 與災難人道援助）。",
+      "definitionEn": "I-O psychology comprises Industrial psychology (job analysis, selection, training, appraisal, legal compliance), Organizational psychology (relationships, job satisfaction, motivation, leadership, culture, harassment/violence), and Human Factors psychology / ergonomics (worker-machine/software/environment interface for productivity, safety, and health). Newer subfields include Occupational Health Psychology (OHP) and Humanitarian Work Psychology (HWP).",
+      "example": "設計客觀的結構化面試評分表屬 Industrial；研究公司合併後員工士氣與領導風格屬 Organizational；重新設計醫院手術室儀表板與 WHO 安全核對清單屬 Human Factors。",
+      "examTip": "考題常給出一個職場介入情境要你判斷歸屬哪一領域：看到「招募、甄選、績效評核、反歧視法」選 Industrial；看到「士氣、領導、團隊、文化、性騷擾」選 Organizational；看到「介面設計、核對清單、人機安全、疲勞工時」選 Human Factors。",
+      "pageRef": "pp. 458–465"
+    },
+    {
+      "id": "c13-02",
+      "section": "13.1",
+      "termEn": "Historical Pioneers, Scientific Management & the Hawthorne Effect",
+      "termZh": "早期先驅、科學管理與霍桑效應",
+      "definitionZh": "早期先驅包括 James Cattell（成立 Psychological Corporation）、Hugo Münsterberg（1913《Psychology and Industrial Efficiency》）、Walter Dill Scott（首位將心理學應用於廣告，1903）與 Robert Yerkes（一戰陸軍測驗：Army Alpha 測語文心智能力、Army Beta 測不識字或非英語徵兵者的非語文能力）。Frederick Taylor（1911）首創時間與動作研究（time and motion studies）與休息安排提升搬運效率，但遭工會批評視勞工為懶惰；Lillian Gilbreth 被譽為「現代管理之母」，同時重視金錢與工作滿意度，並發明冰箱門架與腳踏式垃圾桶。Elton Mayo（1929–1932）在 Hawthorne Works 意外發現霍桑效應（Hawthorne effect）：員工知道自己正被觀察或關注時表現就會提升（即使照明變差亦然），一旦關注消失效果隨即消退。",
+      "definitionEn": "Early pioneers included Cattell, Münsterberg (1913), Scott (first to apply psychology to advertising), and Yerkes (WWI Army Alpha verbal and Army Beta non-verbal tests). Taylor pioneered time-and-motion studies (criticized as exploitative), whereas Lillian Gilbreth ('mother of modern management') emphasized fatigue, job satisfaction, and practical ergonomics. Elton Mayo's Hawthorne studies uncovered the Hawthorne effect: productivity improves simply because workers know they are being observed and attended to.",
+      "example": "工廠研究員將車間照明調暗後，產量竟然不降反升，因為員工意識到自己正受到研究團隊的高度關注。",
+      "examTip": "注意人物對應陷阱：首位應用於廣告的是 Walter Dill Scott（不是 Münsterberg）；發明冰箱門架與「現代管理之母」是 Lillian Gilbreth（不是 Taylor）；Army Alpha 是文字測驗、Army Beta 才是非文字測驗。",
+      "pageRef": "pp. 458–465"
+    },
+    {
+      "id": "c13-03",
+      "section": "13.2",
+      "termEn": "Job Analysis (Task-Oriented vs. Worker-Oriented / KSAs) & Cutoff Scores",
+      "termZh": "工作分析（任務導向 vs. 工作者導向 / KSAs）與錄取分數線",
+      "definitionZh": "工作分析透過觀察、訪談與問卷精準界定職位，分為兩類：(1) 任務導向（Task-oriented）詳列工作任務並評估其頻率、難度與重要性；(2) 工作者導向（Worker-oriented，又稱工作規範 Job specification）界定成功勝任該職位所需的 KSAs——即知識（Knowledge）、技能（Skills）與能力（Abilities）。美國勞工部維護線上資料庫 O*Net 供查詢。值得注意的是，Dierdorff & Wilson（2003）發現由「目前在職者（incumbents）」自我描述所得的工作分析最不可靠。甄選測驗（性格、IQ、誠信、體能）須驗證與績效的相關性，且須留意性格特質過高反而可能有害（如客服人員過高宜人性可能過度迎合顧客錯誤認知）；企業亦可設分數線（cutoff scores），包括設定上限（如 Jordan v. New London）。",
+      "definitionEn": "Job analysis defines a role via task-oriented approaches (rating tasks on frequency, difficulty, and importance) or worker-oriented approaches / job specifications (identifying required KSAs: Knowledge, Skills, and Abilities, cataloged in O*Net). Dierdorff & Wilson (2003) found job analyses based on incumbent descriptions were the least reliable. Selection tests (personality, IQ, integrity) must predict job performance and may employ cutoff scores, even upper cutoffs if applied uniformly (Jordan v. New London).",
+      "example": "警方對所有應徵者統一採用 Wonderlic 人事測驗分數線（超過上限 27 分不予錄取，擔心過度聰明導致工作倦怠），聯邦第二巡迴法院裁定只要對所有應徵者一視同仁即不構成歧視。",
+      "examTip": "必考縮寫陷阱：KSAs 是 Knowledge, Skills, Abilities——選項若混入 Attitude、Aptitude 或 Aspiration 皆為錯！另外，切記「直接問現任員工自己做什麼」反而最不可靠（Dierdorff & Wilson, 2003）。",
+      "pageRef": "pp. 466–476"
+    },
+    {
+      "id": "c13-04",
+      "section": "13.2",
+      "termEn": "Structured vs. Unstructured Interviews & Impression Management",
+      "termZh": "結構化 vs. 非結構化面試與印象管理線索",
+      "definitionZh": "非結構化面試（Unstructured interview）對不同應徵者提出不同且未預先規範的問題，缺乏標準評分系統；結構化面試（Structured interview）對每位候選人提出完全相同的預擬問題，並以標準化量表評分。McDaniel 等人（1994）的統合分析證實結構化面試更能準確預測未來工作績效。面試中非語言與印象管理行為（眼神接觸、微笑、自我推銷）雖能提升評分並透過「勝任力判斷」影響錄取，但在資深面試官面前過度表現可能適得其反（Howard & Ferris, 1996）；Levine & Feldman（2002）在同性模擬面試中更發現性別差異——高眼神接觸讓女性更討喜，卻讓男性顯得較不討喜。",
+      "definitionEn": "Unstructured interviews ask varied, unstandardized questions without a formal scoring rubric, whereas structured interviews ask every candidate identical pre-prepared questions rated on a standardized scale—and are significantly better predictors of job performance (McDaniel et al., 1994). Nonverbal cues and self-promotion boost perceived fit and competence, though overdoing them backfires with experienced interviewers, and eye contact showed opposite likability effects by gender in same-sex mock interviews (Levine & Feldman, 2002).",
+      "example": "面試小組改為對每位應徵者問相同的 8 題情境行為題，並用 1–5 分行為錨定量表打分，使新進員工一年後的績效預測準確度大幅上升。",
+      "examTip": "若題目稱「非結構化面試因彈性高而更能預測績效」必錯！記住 McDaniel et al.（1994）結論：Structured > Unstructured；且高眼神接觸在同性面試中對男性反而不利（Levine & Feldman, 2002）。",
+      "pageRef": "pp. 466–476"
+    },
+    {
+      "id": "c13-05",
+      "section": "13.2",
+      "termEn": "Training Evaluation, Mentoring Paradox & 360-Degree Feedback",
+      "termZh": "培訓評估四指標、導師制度性別/種族悖論與 360 度回饋",
+      "definitionZh": "Arthur 等人（2003）提出衡量培訓成效的四大指標：(1) 學員立即反應、(2) 培訓結束時的學習測驗、(3) 主管對工作行為改變的評量、(4) 組織結果（生產力與利潤）。導師制度（Mentoring）對受指導者（薪資、晉升、滿意度）與導師雙方皆有顯著正向效益；在性別與種族面向上，女性與少數族裔並非「缺乏導師」，而是缺乏「同性別/同種族」導師，且研究出現有趣分化：同性別/同種族配對提供較佳心理社會支持（Koberg et al., 1998），而跨性別/跨種族配對（通常為白人男性高階主管）反而帶來更大職涯晉升與更高薪資（Parks-Yancy, 2012）。績效評估常採用 360 度回饋（整合主管、同儕、下屬、自評與顧客評價），但 Atkins & Wood（2002）指出自評與同儕評分不可靠，且主管傾向低估自評謙虛的員工；不過 Tornow（1993b）認為評分落差本身具學習價值。",
+      "definitionEn": "Arthur et al. (2003) identify four training outcomes: immediate reaction, learning tests, supervisor behavioral ratings, and organizational results (productivity/profits). Mentoring benefits both protégés and mentors; while same-gender/race mentoring yields stronger psychosocial support (Koberg et al., 1998), cross-gender/race mentoring predicts greater career advancement and higher pay (Parks-Yancy, 2012). In 360-degree feedback, self and peer ratings can be unreliable and supervisors may underrate modest self-raters (Atkins & Wood, 2002), though discrepancies can spark learning (Tornow, 1993b).",
+      "example": "一位女性工程師由資深女性導師獲得高度情緒與歸屬支持，但另一位由資深男性副總指導的女同事卻獲得更快的職等晉升與加薪。",
+      "examTip": "高頻反直覺考點：同性別/同種族導師 → 較好心理社會支持（psychosocial support）；跨性別/跨種族導師 → 較高薪資與晉升（career advancement & pay）。兩者絕不可互換！",
+      "pageRef": "pp. 466–476"
+    },
+    {
+      "id": "c13-06",
+      "section": "13.2",
+      "termEn": "Anti-Discrimination Laws (EEOC, Title VII, Griggs, ADA) & BFOQs",
+      "termZh": "反歧視法規（EEOC、Title VII、Griggs、ADA）與 BFOQ 例外",
+      "definitionZh": "美國平等就業機會委員會（EEOC）執法保護受保護群體免受歧視與報復：種族、膚色、宗教、性別（含懷孕）、性傾向與性別認同（2020 最高法院裁決納入 Title VII）、國籍、年齡（40 歲及以上）、身心障礙與基因資訊。面試中詢問年齡、婚姻狀況、美國公民身分、殘疾、宗教、出生地或同住者均屬違法。核心判例 Griggs v. Duke Power Co. 確立：若學歷要求（如高中畢業證書）對特定種族造成不成比例影響且與工作績效無直接關聯即屬違法。1990 年 ADA 要求雇主為身心障礙者（含酗酒、曾有藥癮、肥胖與精神障礙）提供合理調整（reasonable accommodations）。真實職業資格（BFOQs）僅允許在宗教、國籍、年齡或性別上設限（須通過「本質業務測試」等三要件，顧客偏好本身不能當理由，如 Pan Am 案），且對「種族」完全不適用任何 BFOQ 例外。",
+      "definitionEn": "The EEOC enforces federal anti-discrimination and anti-retaliation laws covering race, color, religion, sex (including pregnancy, sexual orientation, and gender identity per the 2020 Supreme Court ruling), national origin, age (40+), disability, and genetic information. Griggs v. Duke Power Co. outlawed non-job-related credentials with disparate racial impact. The ADA (1990) mandates reasonable accommodations and covers alcoholism, former drug use, obesity, and psychiatric disabilities. Bona Fide Occupational Qualifications (BFOQs) permit narrow exceptions for religion, national origin, age, or sex (subject to a three-part test excluding mere customer preference, as in Pan Am), but NO BFOQ exception ever applies to race.",
+      "example": "航空公司辯稱乘客偏好女性空服員而拒絕錄用男性（Pan Am 案），法院認定提供安全航空運輸的「企業本質」無須限定女性，故不構成有效性別 BFOQ。",
+      "examTip": "三大送分又易錯細節：(1) 年齡歧視保護門檻是 40 歲及以上（不是 60 或 65 歲）；(2) ADA 涵蓋肥胖、酗酒、曾有藥癮與精神障礙；(3) 種族沒有 BFOQ 例外（電影選角靠的是第一修正案藝術表現自由，而非 BFOQ）！",
+      "pageRef": "pp. 466–476"
+    },
+    {
+      "id": "c13-07",
+      "section": "13.3",
+      "termEn": "Job Satisfaction, Work Content vs. Pay, Mergers & Acquisitions",
+      "termZh": "工作滿意度（工作內容 vs. 薪資）、裁員與併購",
+      "definitionZh": "Edwin Locke（1976）將工作滿意度定義為評估自身工作經驗所產生的感受狀態，包含認知與情感成分，通常以整體或面向（facet）Likert 量表測量。研究發現最強的預測因子是「工作內容」（work content：多樣性、挑戰性/難度、角色清晰度；Saari & Judge, 2004），而「薪資水準」與工作滿意度僅呈現弱相關（Judge et al., 2010），因為人們很快適應更高薪資。工作滿意度與生活滿意度呈雙向互動關係（reciprocal），亦與組織公民行為及低缺勤率相關（但與實際離職率僅弱相關）。組織變動方面，裁員會顯著打擊留任員工的承諾與安全感；合併（Merger）指兩個權力地位相當的組織結合，而收購（Acquisition）則是一家公司買下另一家成為主導方，兩者皆會引發重複部門縮編與文化衝擊。",
+      "definitionEn": "Locke (1976) defined job satisfaction as the feeling state resulting from appraising one's job experiences. The strongest predictor of job satisfaction is work content (variety, difficulty level, role clarity; Saari & Judge, 2004), whereas pay level correlates only weakly because workers adapt to higher pay (Judge et al., 2010). Job satisfaction relates reciprocally to life satisfaction and negatively to absenteeism. In organizational restructuring, a merger joins two organizations of equal power/status, whereas an acquisition occurs when one organization purchases and dominates another.",
+      "example": "兩位年薪相同的工程師中，任務多元且目標明確者滿意度遠高於每天重複單調輸入者；加薪 20% 後的快樂往往在幾個月內適應消退。",
+      "examTip": "考生最常落入常識陷阱以為「薪資」是工作滿意度最強預測因子——錯！Work content（工作內容）才是最強預測因子，Pay level 僅為弱相關（Judge et al., 2010）。",
+      "pageRef": "pp. 477–486"
+    },
+    {
+      "id": "c13-08",
+      "section": "13.3",
+      "termEn": "Work–Family Balance & Counterintuitive Coping Findings",
+      "termZh": "工作與家庭平衡及反直覺因應實證",
+      "definitionZh": "工作與家庭衝突具雙向性（工作干擾家庭，家庭亦干擾工作），Greenhaus & Beutell（1985）歸納三大衝突來源：時間需求（time）、壓力緊張（strain）與特定角色行為要求（specific behaviors）。女性通常回報較高的工作—家庭衝突壓力。Lapierre & Allen（2006）的研究揭露多項高度反直覺發現：(1) 家庭中的「實際分擔（如做家事）」比單純「情緒支持」更能有效降低衝突；(2) 直屬主管（immediate supervisor）的支持能顯著減輕衝突；(3) 彈性工時（flextime）並未顯著幫助因應衝突；(4) 遠距辦公（telecommuting）反而讓情況更糟，因為待在家中使家庭雜務與需求更顯眼、界線更模糊！",
+      "definitionEn": "Work–family conflict is bidirectional and stems from time, strain, and specific behavior demands (Greenhaus & Beutell, 1985). Counterintuitively, Lapierre & Allen (2006) found that practical home support (e.g., chores) outperformed emotional support, immediate-supervisor support significantly reduced conflict, flextime did NOT improve coping, and telecommuting actually made work–family conflict WORSE because being at home makes family demands more salient.",
+      "example": "一名在家遠距工作的專案經理一邊開會一邊看到待洗碗盤與孩子作業，結果比進辦公室時感受到更強烈的工作與家庭拉扯。",
+      "examTip": "必考反直覺題！看到 Lapierre & Allen（2006），切記：Practical support > Emotional support；Supervisor support 有效；Flextime 無效；Telecommuting 反而惡化衝突！",
+      "pageRef": "pp. 477–486"
+    },
+    {
+      "id": "c13-09",
+      "section": "13.3",
+      "termEn": "Management Styles (Theory X/Y, Strengths-Based), Leadership (Transactional/Transformational) & Followership",
+      "termZh": "管理理論（X/Y 理論、優勢管理）、領導風格與追隨者適配",
+      "definitionZh": "Douglas McGregor（1960）提出兩種管理假設：Theory X 假設員工天性討厭工作、逃避責任，須靠打卡監控、威脅懲罰與嚴格控制（出錯怪個人）；Theory Y 假設員工熱愛工作並追求成就，採目標參與、授權與獎勵誘因（如豐田生產線允許任何員工發現瑕疵即可拉線停產）。Donald Clifton 提倡優勢管理（strengths-based management），但 Kaiser & Overfield（2011）警告主管若忽略弱點並過度使用優勢反而損害績效。Bernard Bass（1985）區分交易型領導（Transactional：靠獎懲監督維持現狀 status quo）與轉換型領導（Transformational：具魅力 charismatic、啟發性 inspirational、知性刺激 intellectually stimulating、個別關懷 considerate，推動變革，整體較有效）。Eagly 研究發現女性略偏向人際/民主/轉換型（且比男性更常用「績效獎勵」這一交易型策略），男性略偏向任務/威權型，但實際職場差距甚小。追隨者特質（Followership）決定適配：對低成長需求員工強推成長會降低滿意度（Schyns, 2008），高自主性員工反感嚴密指揮（Felfe & Schyns, 2006）。",
+      "definitionEn": "McGregor's (1960) Theory X assumes workers dislike work and require strict control and punishment, whereas Theory Y assumes workers seek fulfillment and thrive with participation and empowerment (e.g., Toyota assembly line). Clifton's strengths-based management can backfire if managers neglect weaknesses and overuse strengths (Kaiser & Overfield, 2011). Bass (1985) contrasted transactional leadership (rewards/punishments to maintain the status quo) with transformational leadership (charismatic, inspirational, intellectually stimulating, considerate; generally more effective). Leader effectiveness also depends on followership traits such as need for growth and need for leadership.",
+      "example": "豐田工廠賦予每位裝配線作業員拉動停線繩的權力以即刻解決品質問題，體現高度信任員工主動性的 Theory Y 管理哲學。",
+      "examTip": "小心兩個極細陷阱：(1) 轉換型領導的四大特質為 Charismatic, Inspirational, Intellectually stimulating, Considerate；(2) Eagly et al.（2003）發現女性不只較偏轉換型，而且比男性「更常」使用交易型中的「獎勵績效（rewards for performance）」！",
+      "pageRef": "pp. 477–486"
+    },
+    {
+      "id": "c13-10",
+      "section": "13.3",
+      "termEn": "Work Teams, Team Halo Effect & Three Core Team Types",
+      "termZh": "工作團隊、團隊光環效應與三大核心團隊類型",
+      "definitionZh": "工作團隊並非總是優於個人工作（可能出現社會懈怠 social loafing、溝通不良、從眾壓力與衝突）。Naquin & Tynan（2003）發現「團隊光環效應（Team halo effect）」：當團隊成功時功勞歸於整個團隊，但當團隊失敗時卻往往把責任歸咎於個別成員！Hoogendoorn 等人（2013）的實地實驗則發現性別均衡（gender-balanced）的商業團隊在銷售與利潤上顯著優於以男性為主的團隊。Larson & LaFasto（1989）區分三種基本團隊類型：(1) 問題解決團隊（Problem resolution，如 CDC 疫調診斷小組）、(2) 創意團隊（Creative，如新車造型設計團隊）、(3) 戰術團隊（Tactical，執行明確既定計畫，如 SWAT 特警隊或外科手術團隊）；另加上透過數位科技跨地理協作的虛擬團隊（Virtual teams）。",
+      "definitionEn": "Work teams do not automatically outperform individuals due to social loafing, conformity, and conflict. The team halo effect (Naquin & Tynan, 2003) means teams receive credit for successes while individuals are blamed for team failures. Hoogendoorn et al. (2013) found gender-balanced business teams outperformed male-dominated teams in sales and profits. Larson & LaFasto (1989) classify teams as problem resolution (e.g., CDC), creative (e.g., car design), or tactical (executing well-defined plans, e.g., SWAT or surgical teams), alongside geographically dispersed virtual teams.",
+      "example": "一家醫院外科手術團隊按精準標準程序完成心臟移植屬於 Tactical team；若手術成功媒體稱讚整個團隊，但若出錯院方卻只開除一名住院醫師，則呈現 Team halo effect。",
+      "examTip": "容易記反 Team Halo Effect：不是「團隊出錯大家一起扛」，而是「成功歸團隊，失敗怪個人」！另外 SWAT 與手術團隊都是執行既定高精準計畫的 Tactical team，不是 Problem resolution team。",
+      "pageRef": "pp. 477–486"
+    },
+    {
+      "id": "c13-11",
+      "section": "13.3",
+      "termEn": "Organizational Culture, Diversity, Harassment & Workplace Violence",
+      "termZh": "組織文化三層次、多元接觸、性騷擾與職場暴力",
+      "definitionZh": "Ostroff、Kinicki & Tamkins（2003）將組織文化分為三層：(1) 可觀察的人造物（Observable artifacts：標誌、行話、幽默、故事、儀式）、(2) 宣稱的價值觀（Espoused values：組織公開認可的規範與理念）、(3) 基本假設（Basic assumptions：不可觀察且不被質疑的深層預設）。在多元培訓中，Pettigrew & Tropp（2006）統合分析證實接觸假說（contact hypothesis）能中度降低偏見，尤其在地位平等、共同目標、合作與「機構權威支持」下效果最強。EEOC 界定兩種違法性騷擾：交換條件型（Quid pro quo：以職場利益交換性好處，多含權力落差）與敵意環境型（Hostile environment：冒犯言論、黃色笑話或色情影像營造敵意環境，但單一孤立事件不構成，須為重複模式）。職場暴力方面，謀殺是美國整體職場第二大死因，更是「女性職場第一大死因」（多由親密伴侶所為）；程序正義（Procedural justice）至關重要（Greenberg, 1993 發現草率解釋減薪導致偷竊行為暴增）；Greenberg & Barling（1999）指出不同攻擊對象有不同預測因子。",
+      "definitionEn": "Organizational culture has three layers (Ostroff et al., 2003): observable artifacts, espoused values, and unobservable, unquestioned basic assumptions. Intergroup contact moderately reduces prejudice, especially with institutional support (Pettigrew & Tropp, 2006). Sexual harassment takes two forms: quid pro quo (trading workplace rewards for sexual favors) and hostile environment (a repeated pattern—not an isolated occurrence—of offensive conduct). Murder is the #2 cause of workplace death overall and the #1 cause for women. Procedural justice curbs theft/retaliation (Greenberg, 1993), and aggression predictors vary by target (Greenberg & Barling, 1999).",
+      "example": "公司牆上貼著「人人平等」口號（espoused value），員工穿連帽衫並用內部縮寫溝通（observable artifacts），但私下無人質疑「加班越晚越忠誠」（basic assumption）。",
+      "examTip": "高頻細節陷阱：(1) Hostile environment 必須是「重複出現的模式（repeated pattern）」，單一孤立事件不構成；(2) 謀殺是女性職場 #1 死因、整體職場 #2 死因；(3) 世代留才：Gen X 重「有意義的工作」，Millennials 重「頻繁回饋讚美與選擇權」，且 Reverse mentoring 指年輕員工教導資深主管數位技能。",
+      "pageRef": "pp. 477–486"
+    },
+    {
+      "id": "c13-12",
+      "section": "13.4",
+      "termEn": "Human Factors Psychology, Safety Checklists & Cognitive Engineering",
+      "termZh": "人因心理學、安全核對清單與認知工程",
+      "definitionZh": "人因心理學（歐洲稱 Ergonomics）專注於個別員工與機器、顯示器、軟體及工作站的物理或認知互動，軟體業多在設計初期即納入人因專家，傳統產業則常在末期測試才介入（Howell, 2003）。三哩島（Three Mile Island）核電事故後，NRC 強制改善儀表設計與訓練；航空業、太空總署與 WHO 外科手術廣泛使用核對清單（checklists），FAA 亦限制機師未經隔夜休息的連續飛行時數。Howell（2003）列舉四大研究領域：(1) 注意力（Attention：警戒監控、從雜訊中偵測訊號、分散注意）、(2) 認知工程（Cognitive engineering：複雜自動化系統中的人機軟體互動與決策設計，如搜尋引擎）、(3) 任務分析（Task analysis：拆解任務步驟提升效率安全）、(4) 認知任務分析（Cognitive task analysis：拆解決策背後的認知步驟）。Bruno & Abrahão（2012）分析巴西銀行資安中心 60 天約 45,000 次決策，發現隨每日認知負荷上升，「誤報（false alarms：把安全事件誤判為入侵）」顯著增加，但「漏報（misses：把真實入侵誤判為安全）」並未增加！",
+      "definitionEn": "Human factors psychology (ergonomics in Europe) optimizes individual worker-machine/software/environment interfaces; it enters early in software design but often late (testing) in traditional industries. Major safety applications include NRC post-Three Mile Island instrumentation rules, ANSI standards, WHO surgical checklists, and FAA pilot hour limits. Howell's (2003) four study areas are attention, cognitive engineering, task analysis, and cognitive task analysis. Bruno & Abrahão (2012) analyzed ~45,000 banking security decisions and found higher daily cognitive effort increased false alarms (flagging safe events as breaches) without increasing misses.",
+      "example": "WHO 推動手術安全核對清單（確認病人身分、手術部位與器械清點），大幅降低人為疏失造成的術後併發症與死亡率。",
+      "examTip": "極易搞混的兩點：(1) 區分 Task analysis（拆解外顯任務步驟）vs. Cognitive task analysis（拆解思考與決策的認知步驟）vs. Cognitive engineering（設計複雜自動化/軟體互動系統）；(2) Bruno & Abrahão（2012）是 False Alarms 上升、Misses 沒變（許多人會直覺猜成漏報變多，結果正好相反）！",
+      "pageRef": "pp. 487–489"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair13-01",
+      "category": "I-O Subfields",
+      "left": {
+        "termEn": "Industrial Psychology",
+        "termZh": "工業心理學",
+        "keyPoint": "聚焦「職位與選才制度」：工作分析（KSAs）、招募測驗、面試甄選、員工培訓、績效評估與僱傭法規合規。"
+      },
+      "right": {
+        "termEn": "Organizational Psychology",
+        "termZh": "組織心理學",
+        "keyPoint": "聚焦「職場人際與社會互動」：工作滿意度、激勵承諾、管理與領導風格、工作團隊、組織文化、騷擾與職場暴力。"
+      },
+      "trapWarning": "考試常把「設計員工滿意度問卷或改善團隊文化」混稱 Industrial，或把「驗證面試評分表效度」混稱 Organizational；凡涉「選育用評法規」屬 Industrial，涉「人際文化領導士氣」屬 Organizational。"
+    },
+    {
+      "id": "pair13-02",
+      "category": "Historical Pioneers",
+      "left": {
+        "termEn": "Frederick Taylor (Scientific Management)",
+        "termZh": "泰勒（科學管理）",
+        "keyPoint": "1911《科學管理原理》；以時間與動作研究及休息排程大幅提升鋼鐵搬運產量（12.5→47 噸/日），但遭工會批為剝削、假設勞工懶惰且只有主管懂最佳方法。"
+      },
+      "right": {
+        "termEn": "Lillian Gilbreth (Mother of Modern Management)",
+        "termZh": "莉莉安·吉爾布雷斯（現代管理之母）",
+        "keyPoint": "1914《管理心理學》；兼顧效率、疲勞壓力與「員工工作滿意度」，提出勞工不只為錢工作，並發明冰箱門架與腳踏垃圾桶。"
+      },
+      "trapWarning": "兩人都做時間與動作研究，但考題若提到「重視員工滿意度、疲勞與廚房家電人因設計（冰箱門架/腳踏垃圾桶）」，必選 Lillian Gilbreth 而非 Taylor！"
+    },
+    {
+      "id": "pair13-03",
+      "category": "WWI Psychological Testing",
+      "left": {
+        "termEn": "Army Alpha Test",
+        "termZh": "陸軍甲種測驗",
+        "keyPoint": "一戰由 Robert Yerkes 團隊開發，針對「識字且懂英語」徵兵者的語文心智能力測驗。"
+      },
+      "right": {
+        "termEn": "Army Beta Test",
+        "termZh": "陸軍乙種測驗",
+        "keyPoint": "同由 Yerkes 團隊開發，針對「不識字或非英語母語」徵兵者的非語文（圖像/操作）心智能力測驗。"
+      },
+      "trapWarning": "切勿顛倒 Alpha 與 Beta！記法：Alpha（A）= Alphabet（字母/識字語文）；Beta（B）= 非語文。"
+    },
+    {
+      "id": "pair13-04",
+      "category": "Job Analysis Approaches",
+      "left": {
+        "termEn": "Task-Oriented Job Analysis",
+        "termZh": "任務導向工作分析",
+        "keyPoint": "詳列該職位執行的各項具體任務，並依「頻率、難度與重要性」逐一評分。"
+      },
+      "right": {
+        "termEn": "Worker-Oriented Job Analysis (Job Specification)",
+        "termZh": "工作者導向工作分析（工作規範）",
+        "keyPoint": "界定勝任該職位所需的人員特質——KSAs（Knowledge 知識、Skills 技能、Abilities 能力）。"
+      },
+      "trapWarning": "看到「列出每項動作的頻率與難度」是 Task-oriented；看到「界定 KSAs」是 Worker-oriented（Job specification）。另外別忘記 KSAs 不含 Attitude 或 Aspiration！"
+    },
+    {
+      "id": "pair13-05",
+      "category": "Selection Interviews",
+      "left": {
+        "termEn": "Structured Interview",
+        "termZh": "結構化面試",
+        "keyPoint": "每位候選人回答完全相同的預先設計問題，並使用標準化評分系統；McDaniel et al.（1994）證實對未來工作績效預測力較高。"
+      },
+      "right": {
+        "termEn": "Unstructured Interview",
+        "termZh": "非結構化面試",
+        "keyPoint": "不同候選人被問到不同且即興的問題，缺乏標準評分尺規，較易受個人偏見與印象管理干擾，績效預測力較低。"
+      },
+      "trapWarning": "誘答常辯稱「非結構化面試能深入追問個性故更能預測績效」，這是與實證完全相反的錯誤說法。"
+    },
+    {
+      "id": "pair13-06",
+      "category": "Mentoring Outcomes",
+      "left": {
+        "termEn": "Same-Gender / Same-Race Mentoring",
+        "termZh": "同性別／同種族導師配對",
+        "keyPoint": "Koberg et al.（1998）發現能為受指導者帶來較佳的「心理社會支持」（psychosocial support，如歸屬感、情緒理解與角色認同）。"
+      },
+      "right": {
+        "termEn": "Cross-Gender / Cross-Race Mentoring",
+        "termZh": "跨性別／跨種族導師配對",
+        "keyPoint": "Parks-Yancy（2012）發現往往帶來更高的「職涯晉升與薪資回報」（因組織高層多由白人男性擔任，握有較多權力人脈）。"
+      },
+      "trapWarning": "極易互換！記住：同質配對給「情感與心理支持（psychosocial）」，異質配對（連結掌權高層）給「升遷與加薪（career advancement & pay）」。"
+    },
+    {
+      "id": "pair13-07",
+      "category": "Employment Law & Exceptions",
+      "left": {
+        "termEn": "Valid BFOQ (Religion, Sex, Age, National Origin)",
+        "termZh": "合法真實職業資格（BFOQ）",
+        "keyPoint": "僅在符合「企業本質（essence of the business）」且無合理替代方案時允許極少數例外（如牧師宗教要求、航空機師強制退休年齡、男監守衛或隱私護理）。"
+      },
+      "right": {
+        "termEn": "Invalid BFOQ / Race (NO BFOQ Exception)",
+        "termZh": "無效 BFOQ 與種族絕對無例外",
+        "keyPoint": "單憑「顧客偏好」（如 Pan Am 案限招女空服員）或一般體能假設（搬 30 磅）皆不構成 BFOQ；且「種族」完全沒有任何 BFOQ 例外（影視選角屬第一修正案而非 BFOQ）。"
+      },
+      "trapWarning": "陷阱題常把「電影為歷史真實性限定演員種族」說成「種族 BFOQ」——大錯！法律上種族零 BFOQ 例外，影視選角是受 First Amendment 藝術言論自由保護。"
+    },
+    {
+      "id": "pair13-08",
+      "category": "Organizational Restructuring",
+      "left": {
+        "termEn": "Merger",
+        "termZh": "合併",
+        "keyPoint": "兩個權力與地位「大體相當（approximately equal）」的組織結合成單一新組織，常伴隨重複部門整併與文化整合。"
+      },
+      "right": {
+        "termEn": "Acquisition",
+        "termZh": "收購",
+        "keyPoint": "一個組織直接「買下（purchases）」另一個組織，買方成為主導夥伴，被收購方通常須順應買方架構與文化。"
+      },
+      "trapWarning": "題目若強調「一家大公司收買小型競爭對手並主導整合」是 Acquisition；若強調「兩家規模實力相當的公司對等結盟」才是 Merger。"
+    },
+    {
+      "id": "pair13-09",
+      "category": "Management Assumptions",
+      "left": {
+        "termEn": "Theory X (McGregor, 1960)",
+        "termZh": "X 理論",
+        "keyPoint": "假設員工天性排斥工作、迴避責任，因此主管須嚴密監控（打卡、鍵盤監測）、以懲罰威脅驅動，且出錯歸咎個人。"
+      },
+      "right": {
+        "termEn": "Theory Y (McGregor, 1960)",
+        "termZh": "Y 理論",
+        "keyPoint": "假設員工天生喜愛工作、主動尋求成就，主管採共同訂定目標、授權參與與正向獎勵（如豐田允許員工停線修錯）。"
+      },
+      "trapWarning": "別把 Theory X/Y 和 Bass 的 Transactional/Transformational 混為一談！Theory X/Y 是 McGregor 對「員工本性的管理假設」；Transactional/Transformational 是 Bass 的「領導風格」。"
+    },
+    {
+      "id": "pair13-10",
+      "category": "Leadership Styles (Bass, 1985)",
+      "left": {
+        "termEn": "Transactional Leadership",
+        "termZh": "交易型領導",
+        "keyPoint": "透過明確監督、達標獎勵與違規懲罰來管理部屬，核心目標在於「維持組織現狀（status quo）」。"
+      },
+      "right": {
+        "termEn": "Transformational Leadership",
+        "termZh": "轉換型領導",
+        "keyPoint": "具備魅力（charismatic）、啟發性（inspirational）、知性刺激（intellectually stimulating）與關懷（considerate）四特質，激勵員工超越自我並推動變革，整體績效較佳。"
+      },
+      "trapWarning": "注意單字陷阱：選項若稱「轉換型領導者完全不使用任何交易型手段」屬絕對化錯誤——課文明確指出領導者通常會混用兩種風格！"
+    },
+    {
+      "id": "pair13-11",
+      "category": "Workplace Sexual Harassment",
+      "left": {
+        "termEn": "Quid Pro Quo Harassment",
+        "termZh": "交換條件型性騷擾",
+        "keyPoint": "拉丁語意為「以物易物」：以組織利益（加薪、升遷、免遭解僱）作為交換性好處的條件，通常涉及上下級權力落差。"
+      },
+      "right": {
+        "termEn": "Hostile Environment Harassment",
+        "termZh": "敵意環境型性騷擾",
+        "keyPoint": "透過冒犯性言語、黃色笑話或色情影像製造令人畏懼或敵意的工作氛圍；關鍵要件是「重複出現的模式（pattern）」，單一孤立事件不構成。"
+      },
+      "trapWarning": "高頻法律考點：同事講了一次不得體笑話屬「孤立事件（isolated occurrence）」，尚不構成 Hostile environment；但主管一次明示「陪我過夜才給你升遷」已構成 Quid pro quo！"
+    },
+    {
+      "id": "pair13-12",
+      "category": "Human Factors Analysis",
+      "left": {
+        "termEn": "Task Analysis",
+        "termZh": "任務分析",
+        "keyPoint": "將工作任務拆解為具體步驟與操作元素，以改善效率與作業安全（偏重外顯流程與人機互動步驟）。"
+      },
+      "right": {
+        "termEn": "Cognitive Task Analysis & Cognitive Engineering",
+        "termZh": "認知任務分析與認知工程",
+        "keyPoint": "認知任務分析專注拆解任務中的「心智與決策歷程」（如何做判斷）；認知工程則聚焦設計「複雜自動化系統與軟體」的人機決策介面（如搜尋引擎與資安監控台）。"
+      },
+      "trapWarning": "區分三者：看外顯步驟拆解 → Task analysis；看「如何思考與做決定」的拆解 → Cognitive task analysis；看「軟體/自動化系統介面設計」→ Cognitive engineering。"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study13-01",
+      "researcher": "Elton Mayo (Roethlisberg & Dickson)",
+      "year": "1929–1932 / 1939",
+      "nameEn": "Hawthorne Works Studies (The Hawthorne Effect)",
+      "nameZh": "霍桑工廠研究（霍桑效應）",
+      "section": "13.1",
+      "paradigm": "在芝加哥近郊 Western Electric 霍桑工廠原擬研究工廠照明等物理環境對產量的影響，系統性調亮甚至大幅調暗燈光並觀察員工產出變化。",
+      "keyFindings": "不論照明調亮或調暗，受觀察組的產量皆上升；研究者發現驅動績效的並非物理照明，而是社會與心理因素——員工知道自己正被研究者觀察與重視（Hawthorne effect），且當關注撤離後效應隨即消退。",
+      "examAngle": "組織心理學的誕生起點；考題常以「改變環境後短期產量提升、即使條件變差也提升，但觀察結束即回落」來考 Hawthorne effect。",
+      "pageRef": "pp. 458–465"
+    },
+    {
+      "id": "study13-02",
+      "researcher": "Frederick Taylor vs. Lillian Gilbreth",
+      "year": "1911 / 1914",
+      "nameEn": "Time-and-Motion Studies & Human-Centered Management",
+      "nameZh": "時間與動作研究及人本管理對照",
+      "section": "13.1",
+      "paradigm": "Taylor 在鋼鐵廠針對搬運生鐵錠工人進行動作拆解與定時休息排程；Gilbreth 夫婦則將動作研究擴展至疲勞、職場壓力與家庭廚房工具的人因設計。",
+      "keyFindings": "Taylor 讓每日搬運量由 12.5 噸躍升至 47.0 噸、每噸成本由 9.2 美分降至 3.9 美分，但被批忽視勞工尊嚴；Lillian Gilbreth 證明員工同時受金錢與工作滿意度激勵，並發明冰箱門架與腳踏垃圾桶。",
+      "examAngle": "常考兩者對比：Taylor 強調純效率且假設只有管理層懂最佳方法，Gilbreth 兼顧效率、疲勞與員工滿意度並開創現代人因設計。",
+      "pageRef": "pp. 458–465"
+    },
+    {
+      "id": "study13-03",
+      "researcher": "Dierdorff & Wilson / Jordan v. New London",
+      "year": "2003 / 2000",
+      "nameEn": "Job Analysis Reliability & Upper Cutoff Score Ruling",
+      "nameZh": "工作分析信度研究與錄取分數上限判例",
+      "section": "13.2",
+      "paradigm": "Dierdorff & Wilson（2003）比較不同來源所得工作分析的信度；Jordan v. New London（2000）審理警局因申請人 Robert Jordan 在 Wonderlic 測驗考 33 分（IQ 約 125，高於上限 27 分）而拒錄是否違法。",
+      "keyFindings": "Dierdorff & Wilson 發現以「現任在職者（incumbents）」自我描述為基礎的工作分析信度最低；聯邦第二巡迴法院裁定警局設定分數上限不構成違法歧視，因同一標準平等適用於所有應徵者。",
+      "examAngle": "雙重反直覺考點：(1) 問現任員工自己做什麼反而最不可靠；(2) 因分數「過高」刷掉申請人只要全體一視同仁即合法。",
+      "pageRef": "pp. 466–476"
+    },
+    {
+      "id": "study13-04",
+      "researcher": "McDaniel et al. / Levine & Feldman / Agerström & Rooth",
+      "year": "1994 / 2002 / 2011",
+      "nameEn": "Interview Validity, Eye Contact Gender Effect & Implicit Weight Bias",
+      "nameZh": "面試效度、眼神接觸性別差異與隱性體重偏見",
+      "section": "13.2",
+      "paradigm": "McDaniel et al.（1994）統合分析結構化與非結構化面試效度；Levine & Feldman（2002）分析同性模擬面試中的非語言線索；Agerström & Rooth（2011）向人資發送附正常體重或肥胖照片之相同履歷。",
+      "keyFindings": "結構化面試顯著更準確預測工作績效；同性面試中高眼神接觸使女性更討喜，卻使男性較不討喜；帶有內隱體重偏見的招募主管顯著較少邀約肥胖求職者面試（且體重偏見與外貌吸引力皆屬非 KSA 干擾因子）。",
+      "examAngle": "考題常把 McDaniel（結構化勝出）、Levine & Feldman（同性面試高眼神接觸對男性反效果）與 Agerström & Rooth（照片隱性體重歧視）寫成情境題。",
+      "pageRef": "pp. 466–476"
+    },
+    {
+      "id": "study13-05",
+      "researcher": "Atkins & Wood / Koberg et al. / Parks-Yancy",
+      "year": "2002 / 1998 / 2012",
+      "nameEn": "360-Degree Feedback Pitfalls & Mentoring Pairing Paradox",
+      "nameZh": "360 度回饋盲點與導師配對效果分化",
+      "section": "13.2",
+      "paradigm": "Atkins & Wood（2002）檢驗 360 度評量中自評、同儕評與主管評的準確度；Koberg et al.（1998）與 Parks-Yancy（2012）分別檢視同性別/同種族與跨性別/跨種族導師配對對心理支持與職涯晉升的影響。",
+      "keyFindings": "360 度回饋中自評與同儕評分不可靠，且主管傾向低估自評較謙虛的員工；導師制度中，同性別/同種族配對帶來較高心理社會支持，而跨性別/跨種族配對反而帶來更大晉升與更高薪資。",
+      "examAngle": "必考數據解讀或配對題：看到「謙虛自評被主管低估」找 Atkins & Wood；看到「心理支持 vs. 升遷加薪」分離現象找同質 vs. 異質導師配對。",
+      "pageRef": "pp. 466–476"
+    },
+    {
+      "id": "study13-06",
+      "researcher": "Griggs v. Duke Power Co. / Corbett & Hill / Lips",
+      "year": "1971 / 2012 / 2013",
+      "nameEn": "Disparate Impact Ruling & Gender Pay Gap Debate",
+      "nameZh": "不成比例影響判例與性別薪資差距論戰",
+      "section": "13.2",
+      "paradigm": "最高法院審理 Duke Power 要求搬運工須具高中學歷之合法性；Corbett & Hill（2012）比較大學畢業第一年男女薪資並以人力資本模型控制主修與職業，Lips（2013）提出批評。",
+      "keyFindings": "Griggs 案確立即使表面中立的學歷門檻，只要對特定種族產生不成比例排除效果且與工作無直接關聯即違反 Title VII；女性畢業首年平均賺男性 82%，控制變數後仍有約 7% 無法解釋，而 Lips 指出人力資本模型低估差距，因女性選擇科系與職位本身已受歧視限制。",
+      "examAngle": "考題常設計「倉庫清潔工要求大學學歷導致某族裔錄取率驟降」考 Griggs 案原則，以及考 Lips（2013）對 Human Capital Model 的核心批判。",
+      "pageRef": "pp. 466–476"
+    },
+    {
+      "id": "study13-07",
+      "researcher": "Saari & Judge / Judge et al.",
+      "year": "2004 / 2010",
+      "nameEn": "Work Content vs. Pay Level in Predicting Job Satisfaction",
+      "nameZh": "工作內容與薪資對工作滿意度預測力比較",
+      "section": "13.3",
+      "paradigm": "統合分析各項工作特徵（工作內容、多樣性、難度、角色清晰度、薪資水準、人際關係等）與員工整體工作滿意度之間的關聯強度。",
+      "keyFindings": "工作內容（variety, difficulty, role clarity）是工作滿意度最強的預測因子；薪資水準與工作滿意度的相關性非常微弱，因為員工會快速適應較高薪資水準。",
+      "examAngle": "高頻反常識題：主管想靠「大幅加薪而不改變單調無聊的工作設計」來長期提升滿意度，依 Judge et al.（2010）效果有限，應優先重新設計 Work content。",
+      "pageRef": "pp. 477–486"
+    },
+    {
+      "id": "study13-08",
+      "researcher": "Lapierre & Allen",
+      "year": "2006",
+      "nameEn": "Family Support, Supervisor Support, Flextime & Telecommuting",
+      "nameZh": "家庭與主管支持、彈性工時與遠距辦公研究",
+      "section": "13.3",
+      "paradigm": "調查全職員工面對工作—家庭衝突時，不同家庭支持形式（實際協助 vs. 情緒安慰）與公司政策（主管支持、彈性工時、遠距辦公）對減輕衝突的效果。",
+      "keyFindings": "家人實際分擔家務比情緒支持更有效；直屬主管支持顯著減少衝突；彈性工時（flextime）無助於因應衝突；遠距辦公（telecommuting）反而惡化衝突，因待在家中讓家庭需求更顯眼且難以切割。",
+      "examAngle": "本章最經典的反直覺研究之一！幾乎必考「為何遠距工作反而加劇工作—家庭衝突」以及「實際家務支持 > 情緒支持」。",
+      "pageRef": "pp. 477–486"
+    },
+    {
+      "id": "study13-09",
+      "researcher": "Eagly et al. / Felfe & Schyns / Schyns et al.",
+      "year": "2003 / 2006 / 2008",
+      "nameEn": "Gender & Leadership Meta-Analysis and Followership Fit",
+      "nameZh": "性別與領導風格統合分析及追隨者適配研究",
+      "section": "13.3",
+      "paradigm": "Eagly 等人統合分析男女在轉換型與交易型領導風格的差異；Schyns 與 Felfe 研究追隨者的「成長需求」與「領導需求」如何調節領導風格對工作滿意度的影響。",
+      "keyFindings": "女性略偏向轉換型與民主風格，且比男性更常使用「獎勵績效」的交易型做法，但真實組織中的性別差異極小；低成長需求的追隨者被強迫成長反而滿意度下降，高領導需求的追隨者在結構明確的領導下表現更佳，而高自主員工反感嚴密監管。",
+      "examAngle": "破除「同一種領導風格適用所有員工」以及「女性只用轉換型、不用交易型」兩大迷思。",
+      "pageRef": "pp. 477–486"
+    },
+    {
+      "id": "study13-10",
+      "researcher": "Naquin & Tynan / Hoogendoorn et al. / Pettigrew & Tropp",
+      "year": "2003 / 2013 / 2006",
+      "nameEn": "Team Halo Effect, Gender-Balanced Teams & Contact Hypothesis",
+      "nameZh": "團隊光環效應、性別均衡團隊與群際接觸統合分析",
+      "section": "13.3",
+      "paradigm": "Naquin & Tynan 分析團隊成敗歸因偏誤；Hoogendoorn et al. 追蹤大學生創業團隊實際銷售與利潤；Pettigrew & Tropp 統合分析數百篇接觸假說研究。",
+      "keyFindings": "團隊成功歸功團隊、失敗卻怪罪個人（team halo effect）；性別均衡團隊的銷售與利潤顯著勝過男性為主團隊（但女性為主團隊樣本不足且機制未明）；群際接觸具中度降偏見效果，尤以具「機構/權威支持」時最顯著。",
+      "examAngle": "留意 Hoogendoorn et al. 的限制細節（缺乏足夠「女性為主」團隊資料且未能確定具體因果機制），極常出現在 Part II 多選題陷阱中！",
+      "pageRef": "pp. 477–486"
+    },
+    {
+      "id": "study13-11",
+      "researcher": "Greenberg / Greenberg & Barling",
+      "year": "1993 / 1999",
+      "nameEn": "Procedural Justice Theft Study & Target-Specific Workplace Aggression",
+      "nameZh": "程序正義偷竊實驗與職場暴力目標特定預測因子",
+      "section": "13.3",
+      "paradigm": "Greenberg（1993）讓被告知薪資調降的大學生分別收到「草率簡短解釋」或「充分尊重解釋」，觀察其私自多拿酬勞的偷竊行為；Greenberg & Barling（1999）分析對同事、主管與下屬施暴的不同個人與職場預測因子。",
+      "keyFindings": "僅獲得草率不充分解釋者偷走顯著更多薪資，證實程序正義能抑制報復性違規；針對「同事」的攻擊與過去攻擊史及飲酒有關，針對「主管」則與覺得受不公對待或不獲信任有關，針對「下屬」則與工作不安全感及飲酒有關。",
+      "examAngle": "Greenberg & Barling（1999）的三組目標預測因子（Coworker / Supervisor / Subordinate）非常適合做成數據表格題考跨概念配對！",
+      "pageRef": "pp. 477–486"
+    },
+    {
+      "id": "study13-12",
+      "researcher": "Bruno & Abrahão",
+      "year": "2012",
+      "nameEn": "Cognitive Effort & False Alarms in a Banking Security Center",
+      "nameZh": "銀行資安監控中心認知負荷與誤報研究",
+      "section": "13.4",
+      "paradigm": "追蹤巴西大型銀行資訊安全監控中心 35 名操作員與 4 名主管在 60 天內所做的約 45,000 次安全警報判斷（區分真實入侵與無害誤訊）。",
+      "keyFindings": "隨著每日需處理的決策數量（認知負荷）增加，操作員把無害事件誤判為真實入侵的「誤報（false alarms）」顯著上升，但把真實入侵漏掉的「漏報（misses）」並未隨之增加；課文亦將此與 2013 年 Target 百貨長達兩週誤解真實入侵警訊直至 FBI 通知的資料外洩事件做對照。",
+      "examAngle": "極高頻考點！考生常誤以為疲勞負荷上升會導致 Misses 上升——實證結果是 False alarms 上升而 Misses 沒變，務必牢記！",
+      "pageRef": "pp. 487–489"
+    }
+  ],
+  "pdfPages": "pp. 457–494",
+  "theoryEvidence": [
+    {
+      "id": "te13-01",
+      "section": "§13.1 & §13.3",
+      "theoryEn": "Scientific Management (Taylor) vs. Human Relations & Hawthorne Effect",
+      "theoryZh": "科學管理（泰勒）vs. 霍桑效應與組織人性觀",
+      "claim": "Taylor 主張透過工時動作標準化極大化效率；霍桑研究則揭示員工被關注與群體互動大幅影響生產力。",
+      "supportingEvidence": "工作分析（job analysis）成為現代招聘與培訓基石；霍桑效應提醒所有組織與行為實驗必須控制「被觀察效應」。",
+      "limitsChallenges": "早期泰勒制將工人機械化導致士氣低落；而後續統計重檢霍桑原始數據（Levitt & List, 2011）亦發現原先照明實驗的「霍桑效應」幅度可能被誇大。"
+    },
+    {
+      "id": "te13-02",
+      "section": "§13.2",
+      "theoryEn": "Structured vs. Unstructured Interviews & Cutoffs / Legal Fairness",
+      "theoryZh": "結構化 vs. 非結構化面試效度與職場反歧視法規",
+      "claim": "結構化面試（固定題目＋標準評分尺）比自由聊天的非結構化面試更能有效預測未來工作績效。",
+      "supportingEvidence": "統合分析一貫顯示結構化面試信效度遠高於非結構化面試；結合認知能力、工作樣本與嚴格工作分析可降低偏誤並符合 EEOC 反歧視規範。",
+      "limitsChallenges": "實務上許多主管仍偏好直覺式非結構化面試（過度自信偏誤）；且即使客觀測驗若未驗證與職務相關（BFOQ），仍可能造成對少數族群或身障者的不當排除。"
+    },
+    {
+      "id": "te13-03",
+      "section": "§13.3",
+      "theoryEn": "Theory X vs. Theory Y & Transactional vs. Transformational Leadership",
+      "theoryZh": "X/Y 理論與交易型 vs. 轉型領導",
+      "claim": "McGregor 區分悲觀監控（Theory X）與信任賦權（Theory Y）；Bass 區分靠獎懲交換的交易型領導與靠願景啟發的轉型領導。",
+      "supportingEvidence": "轉型領導與員工工作滿意度、組織承諾及團隊績效呈強正相關；360 度回饋若執行得當可彌補單一主管評核盲點。",
+      "limitsChallenges": "情境領導與 LMX 理論提醒不存在萬用領導風格（高度危機或例行作業仍需清楚的交易型指令）；此外「玻璃天花板」與性別角色期待仍使女性轉型領導者面臨雙重標準。"
+    },
+    {
+      "id": "te13-04",
+      "section": "§13.3–13.4",
+      "theoryEn": "Job Satisfaction vs. Pay & Human Factors Engineering",
+      "theoryZh": "工作滿意度決定因素 ＆ 人因工程（從人為疏失到系統設計）",
+      "claim": "工作內容本身（自主性、意義感、挑戰）比單純薪資更能預測工作滿意度；人因心理學主張透過改進介面設計而非責怪操作者來預防災難。",
+      "supportingEvidence": "Judge et al. (2010) 統合分析顯示薪資與工作滿意度相關度僅偏弱（r ≈ 0.15）；航空檢核表（checklists）與直覺儀表設計大幅降低飛安與醫療事故。",
+      "limitsChallenges": "雖強調內在工作特質，但在基本生活溫飽未達標的低薪族群中，財務安全與公平待遇仍是滿意度的必要底線。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr13-01",
+      "section": "§13.2",
+      "authors": "Frank L. Schmidt & John E. Hunter",
+      "year": "1998",
+      "title": "The validity and utility of selection methods in personnel psychology: Practical and theoretical implications of 85 years of research findings",
+      "venue": "Psychological Bulletin, 124(2), 262–274",
+      "takeawayZh": "整合 85 年人才甄選研究的世紀統合分析，實證證明一般心智能力＋結構化面試／工作樣本是預測工作績效的最強組合。",
+      "url": "https://scholar.google.com/scholar?q=Schmidt+Hunter+1998+The+validity+and+utility+of+selection+methods+Psychological+Bulletin"
+    },
+    {
+      "id": "fr13-02",
+      "section": "§13.3",
+      "authors": "Timothy A. Judge, Ronald F. Piccolo, Nathan P. Podsakoff, John C. Shaw, & Bruce L. Rich",
+      "year": "2010",
+      "title": "The relationship between pay and job satisfaction: A meta-analysis of the literature",
+      "venue": "Journal of Vocational Behavior, 77(2), 157–167",
+      "takeawayZh": "涵蓋 120 年資料的統合分析，證實薪水與工作滿意度雖有正相關但幅度很弱，顛覆「加薪就能解決離職」迷思。",
+      "url": "https://scholar.google.com/scholar?q=Judge+Piccolo+Podsakoff+2010+The+relationship+between+pay+and+job+satisfaction"
+    },
+    {
+      "id": "fr13-03",
+      "section": "§13.4",
+      "authors": "Donald A. Norman",
+      "year": "2013",
+      "title": "The Design of Everyday Things (Revised & Expanded Edition)",
+      "venue": "Basic Books",
+      "takeawayZh": "人因工程與設計心理學經典，闡述為何所謂「人為錯誤」多半源自違反人類認知直覺的介面設計。",
+      "url": "https://scholar.google.com/scholar?q=Don+Norman+The+Design+of+Everyday+Things+human+factors"
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "chapterId": "ch12",
+  "number": 12,
+  "titleEn": "Social Psychology",
+  "titleZh": "社會心理學",
+  "overview": "社會心理學聚焦「情境的力量（the power of the situation）」，探討個體內在歷程（歸因偏誤、自我呈現、認知失調、說服）與群體互動歷程（從眾、服從、團體迷思、偏見歧視、攻擊、旁觀者效應與親社會／愛情關係）。本章概念對比極多，是 Final Part I 情境辨析與 Part II 多選陷阱的超級大熱門。",
+  "examWeightHint": "高頻必考章節：歸因四大偏誤、Asch/Milgram 實驗變項、ELM 中央/周邊路徑、Stereotype/Prejudice/Discrimination 三層區分、Groupthink vs Group Polarization、Sternberg 愛情三角論皆極易出現在 Part I 情境題與 Part II 混詞題。",
+  "coreConcepts": [
+    {
+      "id": "c12-01",
+      "section": "12.1 What Is Social Psychology?",
+      "termEn": "Situationism vs. Dispositionism",
+      "termZh": "情境論 vs. 特質論（內在取向）",
+      "definitionZh": "情境論（Situationism）認為行為主要由當下環境與社會情境決定（社會心理學主流）；特質論（Dispositionism）認為行為由人格特質、氣質等內在因素決定（人格心理學主流）。現代取向整合兩者互動。",
+      "definitionEn": "Situationism holds that behavior is determined by immediate surroundings; dispositionism holds that behavior is determined by internal attributes like personality traits.",
+      "example": "員工對同事大吼：情境論會看他是否剛被裁員或處於高壓環境；特質論會直接認定他天生脾氣暴躁。",
+      "examTip": "注意現代社會心理學（social-personality psychology）並不否定特質，而是強調情境與個體的交互作用（interaction）。",
+      "pageRef": "pp. 412–417"
+    },
+    {
+      "id": "c12-02",
+      "section": "12.1 What Is Social Psychology?",
+      "termEn": "Fundamental Attribution Error (FAE)",
+      "termZh": "基本歸因謬誤",
+      "definitionZh": "解釋「他人行為」時，過度高估內在特質因素（dispositional/internal），同時低估外在情境力量（situational/external）的傾向。在個人主義文化（如美、加、英）較顯著，在集體主義文化（如東亞）較弱。",
+      "definitionEn": "Tendency to overemphasize internal factors and underestimate situational power when explaining others' behavior.",
+      "example": "Quizmaster 實驗中，明知出題者是隨機指派且自己出題，參賽者與旁觀者仍誤認出題者比參賽者更聰明。",
+      "examTip": "考題常搭配跨文化研究（Masuda & Nisbett 2001 魚缸實驗）：集體主義偏向 Holistic thinking 與情境歸因，較不易犯 FAE。",
+      "pageRef": "pp. 412–417"
+    },
+    {
+      "id": "c12-03",
+      "section": "12.1 What Is Social Psychology?",
+      "termEn": "Actor-Observer Bias & Self-Serving Bias",
+      "termZh": "行動者—觀察者偏誤 ＆ 自我服務偏誤",
+      "definitionZh": "行動者—觀察者偏誤（Actor-Observer Bias）：解釋他人行為偏內在歸因，解釋自己行為偏情境歸因（因為我們對自己情境掌握更多資訊）。自我服務偏誤（Self-Serving Bias）：成功歸因內在（穩定、可控），失敗歸因外在（不穩定、不可控），以保護自尊。",
+      "definitionEn": "Actor-observer bias attributes others' behavior internally and our own situationally; self-serving bias attributes our successes internally and failures externally.",
+      "example": "自己考試高分＝「我夠聰明用功」（內在）；自己考差＝「題目出太偏」（外在）→ 這是 Self-serving bias！",
+      "examTip": "區分關鍵：只比「自己成功 vs 自己失敗」＝Self-serving bias；比「自己行為 vs 他人行為（且強調資訊落差）」＝Actor-observer bias。",
+      "pageRef": "pp. 412–417"
+    },
+    {
+      "id": "c12-04",
+      "section": "12.1 What Is Social Psychology?",
+      "termEn": "Just-World Hypothesis & Halo Effect",
+      "termZh": "公正世界假設 ＆ 光環效應",
+      "definitionZh": "公正世界假設（Just-World Hypothesis）：相信世界公平、人會得到應得的結果（好人有好報），副作用是導致「檢討受害者（victim blaming）」，例如怪窮人懶惰。光環效應（Halo Effect）：讓對某人的整體正面印象（如長相好看、健談）渲染其道德或品格評價。",
+      "definitionEn": "Just-world hypothesis is the belief that people get what they deserve (fueling victim blame); halo effect lets an overall impression color character judgments.",
+      "example": "認為失業或受暴者「一定自己也有問題」，以維持世界可預測、可控的心理安全感。",
+      "examTip": "Just-world hypothesis 與 FAE 緊密相連：責怪貧窮者「懶惰」同時是內在歸因與公正世界信念的產物。",
+      "pageRef": "pp. 412–417"
+    },
+    {
+      "id": "c12-05",
+      "section": "12.2 Self-presentation",
+      "termEn": "Social Role, Social Norm, and Script",
+      "termZh": "社會角色、社會規範與腳本",
+      "definitionZh": "社會角色（Social Role）是特定群體對某身分的行為模式預期（如學生、獄卒）；社會規範（Social Norm）是群體對成員何謂合適思想與行為的共識標準；腳本（Script）則是對特定情境中「事件發生順序」的知識（如餐廳點餐流程）。",
+      "definitionEn": "Social role = expected behavior pattern for a position; social norm = group's standard of appropriate thoughts/behaviors; script = knowledge of expected sequence of events in a setting.",
+      "example": "在美國餐廳要與服務生眼神接觸、在巴西則發出「psst」聲，這反映不同文化下的餐廳腳本（Script）。",
+      "examTip": "看到「sequence of events（事件順序）」立刻選 Script；看到「expected of a person in a given role/position」選 Social Role。",
+      "pageRef": "pp. 418–420"
+    },
+    {
+      "id": "c12-06",
+      "section": "12.3 Attitudes and Persuasion",
+      "termEn": "ABC Model of Attitude & Cognitive Dissonance",
+      "termZh": "態度三成分（ABC）與認知失調",
+      "definitionZh": "態度是對人、事、物的正負評價，包含情感（Affective）、行為（Behavioral）、認知（Cognitive）三成分。認知失調（Festinger, 1957）是當態度、信念與行為互相矛盾且威脅正面自我形象時產生的心理與生理不適。降低失調的三種方式：改變行為、合理化/否認原有認知、或加入新認知。",
+      "definitionEn": "Attitude has affective, behavioral, and cognitive components. Cognitive dissonance is psychological discomfort from inconsistent attitudes/behaviors threatening positive self-image.",
+      "example": "知道抽菸傷身卻繼續抽 → 加入新認知：「抽菸能抑制食慾避免發胖，對健康也有好處。」",
+      "examTip": "延伸概念「努力合理化（Justification of Effort, Aronson & Mills 1959）」：入會門檻越痛苦困難，成員越傾向高估該無聊團體的價值以消除失調。",
+      "pageRef": "pp. 421–426"
+    },
+    {
+      "id": "c12-07",
+      "section": "12.3 Attitudes and Persuasion",
+      "termEn": "Elaboration Likelihood Model (Central vs. Peripheral) & Foot-in-the-Door",
+      "termZh": "推敲可能性模式（中央 vs. 周邊路徑）與登門檻效應",
+      "definitionZh": "ELM（Petty & Cacioppo, 1986）提出兩條說服路徑：中央路徑（Central Route）靠邏輯、數據與論點品質，適合具分析力且有動機的受眾，態度改變更持久；周邊路徑（Peripheral Route）靠名人代言、正面情緒、置入性行銷等線索，省力但改變較短暫。登門檻效應（Foot-in-the-Door）利用「一致性原則」，先讓人答應小請求，再提出大請求。",
+      "definitionEn": "Central route uses logic/facts for lasting change in analytical, motivated audiences; peripheral route uses cues (celebrities, emotions) for less permanent change. Foot-in-the-door escalates from a small to large request.",
+      "example": "Freedman & Fraser (1966)：先答應在窗戶貼小標語的屋主，之後更可能答應在草坪豎立醜陋的大看板。",
+      "examTip": "Yale 態度改變取向（Hovland）三大變項：來源（可信度、吸引力）、訊息（含蓄、雙面論證、呈現時機：連續呈現首因較強，延遲後決策近因較強）、受眾（專注度、中等自尊最易被說服、18–25 歲較易受影響）。",
+      "pageRef": "pp. 421–426"
+    },
+    {
+      "id": "c12-08",
+      "section": "12.4 Conformity, Compliance, and Obedience",
+      "termEn": "Normative vs. Informational Social Influence",
+      "termZh": "規範性社會影響 vs. 資訊性社會影響",
+      "definitionZh": "規範性社會影響（Normative）：為了融入群體、被接納、避免嘲笑而從眾（即使內心不同意，如 Asch 顯而易見的線段判斷）。資訊性社會影響（Informational）：在情境模糊不確定時，相信群體擁有正確資訊而跟從（如電影院冒煙時看別人反應）。",
+      "definitionEn": "Normative influence = conforming to fit in and be accepted; Informational influence = conforming because we believe the group has accurate information in ambiguous situations.",
+      "example": "Asch 實驗答案一目了然卻仍有 76% 至少從眾一次 → 規範性影響；未知緊急狀況觀察群眾 → 資訊性影響。",
+      "examTip": "Asch 三大影響因子：(1) 多數人數增加至 7 人後趨平並略降；(2) 只要有 1 位異議者（dissenter），從眾率驟降至趨近 0；(3) 私下作答（如秘密投票）顯著降低從眾。",
+      "pageRef": "pp. 427–433"
+    },
+    {
+      "id": "c12-09",
+      "section": "12.4 Conformity, Compliance, and Obedience",
+      "termEn": "Groupthink, Group Polarization, Social Loafing & Deindividuation",
+      "termZh": "團體迷思、團體極化、社會懈怠與去個人化",
+      "definitionZh": "團體迷思（Groupthink）：高凝聚力群體為了維持表面和諧與共識而壓抑異議、自我審查，導致糟糕決策（預防法：尋求外部意見、秘密投票、領導者最後表態）。團體極化（Group Polarization）：討論後使群體原本立場變得更極端。社會懈怠（Social Loafing）：在無法單獨評估的簡單集體任務中出力減少（但在複雜困難任務會出現相反效果！）。去個人化（Deindividuation）：在群眾中因匿名感導致自我意識與責任感下降。",
+      "definitionEn": "Groupthink prioritizes harmony over critical thinking; group polarization strengthens initial attitudes after discussion; social loafing reduces effort on easy pooled tasks; deindividuation lowers accountability via anonymity.",
+      "example": "社會懈怠可用個別評估、自我評估或 Flocking 分組法（Harding, 2018）減少；女性與集體主義文化較少社會懈怠。",
+      "examTip": "超高頻陷阱：Social loafing 主要發生在「簡單且無法個別評估」的任務；若任務「複雜困難」，反而較不易懈怠甚至因焦慮降低而表現更好！",
+      "pageRef": "pp. 427–433"
+    },
+    {
+      "id": "c12-10",
+      "section": "12.5 Prejudice and Discrimination",
+      "termEn": "Stereotype, Prejudice, Discrimination & Dual Attitudes",
+      "termZh": "刻板印象、偏見、歧視與雙重態度模型",
+      "definitionZh": "三者精準對應 ABC：刻板印象（Stereotype）＝認知信念（過度類化的想法）；偏見（Prejudice）＝情感態度（對群體成員的好惡感受）；歧視（Discrimination）＝實際行為（基於群體身分的差別對待）。雙重態度模型（Wilson et al., 2000）區分外顯態度（Explicit，有意識可控）與內隱態度（Implicit，無意識不可控）。",
+      "definitionEn": "Stereotype = cognitive belief; Prejudice = affective feeling; Discrimination = behavioral action. Dual attitudes distinguish conscious explicit vs. unconscious implicit attitudes.",
+      "example": "女求職者自我推銷時雖被視為有能力卻因違反溫順性別角色而遭討厭、較難受僱（Rudman, 1998 Double Bind）。",
+      "examTip": "減少偏見的兩大實證策略：超序目標（Superordinate goals，Sherif 強盜洞實驗）與拼圖教室（Jigsaw Classroom，Aronson & Bridgeman），以及正向想像跨群互動（Crisp & Turner, 2009）。",
+      "pageRef": "pp. 434–439"
+    },
+    {
+      "id": "c12-11",
+      "section": "12.5–12.6 Prejudice & Aggression",
+      "termEn": "Self-Fulfilling Prophecy, Confirmation Bias & Scapegoating",
+      "termZh": "自我實現預言、確認偏誤與代罪羔羊",
+      "definitionZh": "自我實現預言（Self-Fulfilling Prophecy）：持有刻板預期 → 以差別態度對待對方 → 引發對方真的表現出符合預期的行為（如 Rosenthal & Jacobson 1968 教師期待效應）。確認偏誤（Confirmation Bias）：只搜尋與注意支持既有刻板印象的證據、忽略反證。代罪羔羊（Scapegoating）：內群體受挫時把怒氣與責任推給外群體。",
+      "definitionEn": "Self-fulfilling prophecy alters behavior so an expectation comes true; confirmation bias selectively notices stereotype-consistent evidence; scapegoating blames an out-group for in-group frustration.",
+      "example": "面試官對同志求職者態度冷淡，導致對方緊張答得簡短，面試官便自認「果然能力不佳」（Hebl et al., 2002）。",
+      "examTip": "區分要點：Self-fulfilling prophecy 一定包含「改變了對方實際行為」的互動循環；Confirmation bias 則是「選擇性注意與解讀資訊」。",
+      "pageRef": "pp. 434–442"
+    },
+    {
+      "id": "c12-12",
+      "section": "12.6 Aggression",
+      "termEn": "Hostile vs. Instrumental Aggression, Bullying & Bystander Effect",
+      "termZh": "敵意性 vs. 工具性攻擊、霸凌與旁觀者效應",
+      "definitionZh": "敵意性攻擊（Hostile）：源於憤怒、意圖造成痛苦（如酒吧鬥毆）；工具性攻擊（Instrumental）：為達成特定目標而非以施加痛苦為目的（如職業殺手）。霸凌（Bullying）必須是「長期重複」且具權力不對等；男生偏直接身體攻擊，女生偏間接社會排擠；網路霸凌（Cyberbullying）因匿名與隱蔽性讓受害者無處可逃。旁觀者效應（Bystander Effect）：旁觀者越多，個別出手機率越低，主因是責任分散（Diffusion of Responsibility）。",
+      "definitionEn": "Hostile aggression is anger-driven to cause pain; instrumental aggression aims to achieve a goal. Bullying is repeated over time with power imbalance. Bystander effect stems from diffusion of responsibility.",
+      "example": "Frustration-Aggression Theory（Dollard et al., 1939）：目標受阻產生挫折進而引發攻擊。",
+      "examTip": "單次打人「不是」霸凌！此外網路霸凌中女生更常同時成為加害者與受害者（且加害者常曾是受害者）。",
+      "pageRef": "pp. 440–442"
+    },
+    {
+      "id": "c12-13",
+      "section": "12.7 Prosocial Behavior",
+      "termEn": "Altruism, Attraction Factors, Triangular Theory of Love & Social Exchange",
+      "termZh": "利他主義、人際吸引、愛情三角論與社會交換理論",
+      "definitionZh": "利他主義（Altruism）是即使代價大於利益仍出於同理心（Empathy）助人，但純利他 vs 利己（Egoism）之爭仍在持續。人際關係形成首要因子是接近性（Proximity），其次為相似性／同質性（Similarity / Homophily，無證據支持異性相吸），維繫靠互惠（Reciprocity）與自我揭露（Self-disclosure）。匹配假設（Matching Hypothesis）指出人們傾向選擇吸引力與自己相當的伴侶。社會交換理論（Social Exchange Theory）視人類為「素樸經濟學家」，權衡關係成本與收益。",
+      "definitionEn": "Proximity is the #1 factor in forming relationships, followed by similarity (homophily). Matching hypothesis predicts choosing equals in attractiveness. Social exchange theory tracks cost-benefit ratios.",
+      "example": "Sternberg (1986) 愛情三成分：親密（Intimacy）、激情（Passion）、承諾（Commitment）組合出 7 種愛，三者兼具為完美之愛（Consummate love）。",
+      "examTip": "必背愛情三角組合：Liking（僅親密）、Infatuation（僅激情）、Empty（僅承諾）、Romantic（親密+激情）、Companionate（親密+承諾）、Fatuous（激情+承諾）、Consummate（三者皆有）。",
+      "pageRef": "pp. 443–447"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair-01",
+      "category": "12.1 歸因偏誤三巨頭",
+      "left": {
+        "termEn": "Fundamental Attribution Error (FAE)",
+        "termZh": "基本歸因謬誤",
+        "keyPoint": "只看「解釋他人行為」：高估他人內在特質、低估外在情境（如覺得吼人的同事天生刻薄，忽略他剛被裁員）。"
+      },
+      "right": {
+        "termEn": "Actor-Observer Bias vs. Self-Serving Bias",
+        "termZh": "行動者—觀察者偏誤 vs. 自我服務偏誤",
+        "keyPoint": "Actor-Observer 對比「他人內在 vs 自己情境」（因對自己情境資訊多）；Self-Serving 對比「自己成功內在 vs 自己失敗外在」（為了保護自尊）。"
+      },
+      "trapWarning": "考題若同時出現「自己考好怪自己聰明、考差怪考題爛」，必選 Self-serving bias，不可誤選 Actor-observer bias！"
+    },
+    {
+      "id": "pair-02",
+      "category": "12.2 情境線索三層次",
+      "left": {
+        "termEn": "Social Role vs. Social Norm",
+        "termZh": "社會角色 vs. 社會規範",
+        "keyPoint": "Social Role 綁定特定「身分位置」（學生、員工、獄卒應有的行為模式）；Social Norm 是群體對全體成員「何謂適當思想與行為」的共同標準。"
+      },
+      "right": {
+        "termEn": "Script",
+        "termZh": "腳本",
+        "keyPoint": "專指對特定熟悉場所中「事件先後順序（sequence of events）」的認知知識（如進電梯面對門、餐廳招呼服務生）。"
+      },
+      "trapWarning": "Zimbardo 實驗中教授自己入戲當典獄長＝Social role 的威力；不同文化點餐方式不同＝Script。"
+    },
+    {
+      "id": "pair-03",
+      "category": "12.3 說服雙路徑（ELM）",
+      "left": {
+        "termEn": "Central Route Persuasion",
+        "termZh": "中央路徑說服",
+        "keyPoint": "靠邏輯、數據與強論證；受眾須具分析力與高動機（如買電腦看規格）；若說服成功，態度改變「持久穩定」。"
+      },
+      "right": {
+        "termEn": "Peripheral Route Persuasion",
+        "termZh": "周邊路徑說服",
+        "keyPoint": "靠名人代言、正面情緒、高顏值、置入性行銷；無需費力思考；態度改變通常「較短暫、不穩固」。"
+      },
+      "trapWarning": "注意陷阱：題幹若說「受眾分心、沒動機」，走周邊路徑；若說「專家數據但論點薄弱」，中央路徑反而會失敗！"
+    },
+    {
+      "id": "pair-04",
+      "category": "12.4 從眾兩大動機",
+      "left": {
+        "termEn": "Normative Social Influence",
+        "termZh": "規範性社會影響",
+        "keyPoint": "動機＝想融入、被喜愛、避免尷尬嘲笑。即使答案顯而易見仍表面配合（Asch 線段實驗＝典型規範性影響）。"
+      },
+      "right": {
+        "termEn": "Informational Social Influence",
+        "termZh": "資訊性社會影響",
+        "keyPoint": "動機＝想做對判斷。發生在「情境模糊不明」且認為群體更有專業資訊時（如戲院冒煙看周圍人反應）。"
+      },
+      "trapWarning": "Part II 常把 Asch 實驗錯標為 Informational influence——記住 Asch 線段任務毫無模糊性，純粹是 Normative！"
+    },
+    {
+      "id": "pair-05",
+      "category": "12.4 三種社會影響行為",
+      "left": {
+        "termEn": "Conformity vs. Compliance",
+        "termZh": "從眾 vs. 順從",
+        "keyPoint": "Conformity 是為配合群體多數而改變行為（無明文命令）；Compliance 是答應他人的「請求或要求（request）」（如 Foot-in-the-door 或公開投票配合）。"
+      },
+      "right": {
+        "termEn": "Obedience",
+        "termZh": "服從",
+        "keyPoint": "專指因「權威人物（authority figure）」下達命令或為避免懲罰後果而改變行為（Milgram 電擊實驗）。"
+      },
+      "trapWarning": "有無「權威人物下令」是區分 Obedience 與 Conformity 的黃金準則。"
+    },
+    {
+      "id": "pair-06",
+      "category": "12.4 群體決策兩大現象",
+      "left": {
+        "termEn": "Groupthink",
+        "termZh": "團體迷思",
+        "keyPoint": "為了維持群體和諧共識而「壓抑異議、自我審查」，把一致感置於批判思考之上（常因高凝聚力＋強勢領導先表態＋缺乏外援）。"
+      },
+      "right": {
+        "termEn": "Group Polarization",
+        "termZh": "團體極化",
+        "keyPoint": "成員討論後，群體原本的態度傾向變得「比討論前更極端」（原本贊成→更激進贊成；原本反對→更強烈反對）。"
+      },
+      "trapWarning": "Groupthink 強調「不願唱反調導致糟糕決策」；Group polarization 強調「討論後立場往原方向極端化」。"
+    },
+    {
+      "id": "pair-07",
+      "category": "12.5 偏見三層次（ABC）",
+      "left": {
+        "termEn": "Stereotype (Cognitive) vs. Prejudice (Affective)",
+        "termZh": "刻板印象（認知） vs. 偏見（情感）",
+        "keyPoint": "Stereotype 是過度類化的「信念/想法」（例：老年人反應慢）；Prejudice 是針對群體的負面「情緒/態度」（例：討厭、憤怒）。"
+      },
+      "right": {
+        "termEn": "Discrimination (Behavioral)",
+        "termZh": "歧視（行為）",
+        "keyPoint": "必須涉及實際的「差別對待行為」（例：拒絕錄用、拒絕授與學位、刻意排擠）。"
+      },
+      "trapWarning": "若某人內心討厭某群體，但「並未在行為上不公平對待」，這屬於 Prejudice 而「不是」Discrimination！"
+    },
+    {
+      "id": "pair-08",
+      "category": "12.5 刻板印象強化機制",
+      "left": {
+        "termEn": "Self-Fulfilling Prophecy",
+        "termZh": "自我實現預言",
+        "keyPoint": "你的偏見改變了「你對對方的互動方式」，進而真的誘發對方做出符合你偏見的表現（雙向互動改變事實）。"
+      },
+      "right": {
+        "termEn": "Confirmation Bias",
+        "termZh": "確認偏誤",
+        "keyPoint": "資訊處理偏誤：只注意、尋找支持既有刻板印象的證據，無視對方表現良好的反證（單向選擇性濾鏡）。"
+      },
+      "trapWarning": "面試官冷漠導致求職者變冷淡＝Self-fulfilling prophecy；面試官忽略前半段好表現只記住後半段＝Confirmation bias。"
+    },
+    {
+      "id": "pair-09",
+      "category": "12.6 攻擊動機二分法",
+      "left": {
+        "termEn": "Hostile Aggression",
+        "termZh": "敵意性攻擊",
+        "keyPoint": "核心動機是「憤怒（anger）」＋「意圖讓對方痛苦」（例：酒吧起衝突揮拳、路怒打人）。"
+      },
+      "right": {
+        "termEn": "Instrumental Aggression",
+        "termZh": "工具性攻擊",
+        "keyPoint": "核心動機是「達成某個目標（goal）」，未必以造成痛苦為樂（例：職業殺手為錢殺人、為搶劫而傷人）。"
+      },
+      "trapWarning": "判斷關鍵不在「傷害多嚴重」，而在「動機是洩憤致痛，還是達成手段目標」。"
+    },
+    {
+      "id": "pair-10",
+      "category": "12.7 Sternberg 愛情三角易混型",
+      "left": {
+        "termEn": "Companionate Love vs. Romantic Love",
+        "termZh": "伴侶之愛 vs. 浪漫之愛",
+        "keyPoint": "Companionate＝親密＋承諾（無激情，典型為摯友與家人）；Romantic＝親密＋激情（無承諾，典型為熱戀尚未定終身）。"
+      },
+      "right": {
+        "termEn": "Fatuous Love vs. Consummate Love",
+        "termZh": "愚蠢之愛 vs. 完美之愛",
+        "keyPoint": "Fatuous＝激情＋承諾（無親密，如閃婚或長期性關係）；Consummate＝親密＋激情＋承諾三者兼具。"
+      },
+      "trapWarning": "Part II 最愛把 Companionate（親密+承諾）與 Fatuous（激情+承諾）的成分偷偷對調！"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study-01",
+      "researcher": "Ross, Amabile, & Steinmetz",
+      "year": "1977",
+      "nameEn": "The Quizmaster Study",
+      "nameZh": "益智節目出題者實驗",
+      "section": "12.1",
+      "paradigm": "學生隨機分派為出題者（自擬難題）或參賽者（僅答對 4/10 題），事後評估彼此常識智力。",
+      "keyFindings": "儘管明顯是角色情境優勢（出題者自選題目），參賽者與旁觀者仍評定出題者比參賽者更聰明 → 經典展現基本歸因謬誤（FAE）。",
+      "examAngle": "證明即使情境優勢明擺在眼前，人們仍過度做內在特質歸因。",
+      "pageRef": "pp. 412–417"
+    },
+    {
+      "id": "study-02",
+      "researcher": "Masuda & Nisbett",
+      "year": "2001",
+      "nameEn": "Cultural Differences in Visual Context (Aquarium Study)",
+      "nameZh": "跨文化魚缸情境視覺實驗",
+      "section": "12.1",
+      "paradigm": "讓日本（集體主義）與美國（個人主義）受試者觀看水底魚缸場景，之後在原背景或新背景下測試物體再認。",
+      "keyFindings": "日本受試者在原背景保留時再認顯著較佳（整體性思維 Holistic thinking）；美國受試者不受背景改變影響（分析性思維 Analytic thinking）。",
+      "examAngle": "搭配 Table 12.1 考個人主義 vs 集體主義為何對 FAE 的易感性不同。",
+      "pageRef": "pp. 412–417"
+    },
+    {
+      "id": "study-03",
+      "researcher": "Philip Zimbardo et al.",
+      "year": "1971",
+      "nameEn": "Stanford Prison Experiment (SPE)",
+      "nameZh": "史丹佛監獄實驗",
+      "section": "12.2",
+      "paradigm": "70+ 名男志願者經心理篩檢剩 24 名健康男大生，隨機分派為獄卒與囚犯，置於地下室模擬監獄（原定數週，僅 6 天即中止）。",
+      "keyFindings": "獄卒迅速展現虐待行為、囚犯陷入嚴重焦慮無助、連 Zimbardo 本人都入戲充當典獄長，展示社會角色、規範與腳本的巨大力量。",
+      "examAngle": "必考現代批評：招募偏誤（Carnahan & McFarland, 2007）、Zimbardo 事前曾給獄卒具體指導語造成期待效應（Bartels, 2019）、無指導語之複製實驗失敗（Reicher & Haslam, 2006）。",
+      "pageRef": "pp. 418–420"
+    },
+    {
+      "id": "study-04",
+      "researcher": "Aronson & Mills",
+      "year": "1959",
+      "nameEn": "Severity of Initiation Study (Justification of Effort)",
+      "nameZh": "入會考驗難度實驗（努力合理化）",
+      "section": "12.3",
+      "paradigm": "女大生隨機分派至無考驗、簡單考驗、困難尷尬考驗後加入一場刻意安排得極無聊的性心理討論小組。",
+      "keyFindings": "經歷「困難入會考驗」的組別給該無聊團體的評價顯著高於簡單或無考驗組 → 透過提高評價消除認知失調（Justification of effort）。",
+      "examAngle": "延伸實證：Heckert et al. (2006) 發現大學生越花力氣的課，不論成績高低，評價越有價值。",
+      "pageRef": "pp. 421–426"
+    },
+    {
+      "id": "study-05",
+      "researcher": "Freedman & Fraser",
+      "year": "1966",
+      "nameEn": "Drive Carefully Lawn Sign Study",
+      "nameZh": "草坪標語實驗（登門檻效應）",
+      "section": "12.3",
+      "paradigm": "先請求部分住戶在窗戶貼「小心駕駛」小貼紙或簽連署，兩週後再請求在庭院豎立巨大難看的看板。",
+      "keyFindings": "先答應小請求的屋主，之後同意豎立大看板的比例遠高於直接被提大請求的對照組 → 展現登門檻效應（Foot-in-the-door）與一致性原則。",
+      "examAngle": "與銷售話術（先買手機方案→再加購三年保固）結合出應用題。",
+      "pageRef": "pp. 421–426"
+    },
+    {
+      "id": "study-06",
+      "researcher": "Solomon Asch",
+      "year": "1955",
+      "nameEn": "Asch Line Judgment Conformity Studies",
+      "nameZh": "Asch 線段從眾實驗",
+      "section": "12.4",
+      "paradigm": "1 名真正受試者與多名研究暗樁（confederates）公開判斷標準線 x 與 a/b/c 哪條等長，暗樁故意一致答錯。",
+      "keyFindings": "76% 受試者至少從眾一次。多數人數增至 7 人時達上限後略降；只要出現 1 位異議者從眾率趨近於 0；私下寫答案時從眾大幅下降。",
+      "examAngle": "關鍵必考：Asch 屬於「規範性社會影響（Normative）」而非資訊性影響；且表面從眾但內心不認同（Compliance）。",
+      "pageRef": "pp. 427–433"
+    },
+    {
+      "id": "study-07",
+      "researcher": "Stanley Milgram",
+      "year": "1963 / 1965",
+      "nameEn": "Obedience to Authority Shock Experiments",
+      "nameZh": "Milgram 權威服從電擊實驗",
+      "section": "12.4",
+      "paradigm": "受試者（老師）以為自己在做記憶學習實驗，對答錯的暗樁（學生）每次加 15V 電擊最高至 450V，實驗者以權威指令要求繼續。",
+      "keyFindings": "耶魯原版 65% 電至最高 450V。變項數據：移至校外辦公樓 48%、同室 40%、手壓電擊板 30%、電話指令 23%。Burger (2009) 與 Doliński (2017) 部分複製仍重現高服從率。",
+      "examAngle": "兩大調節規律：增加受害者人性／距離拉近 → 服從下降；削弱實驗者權威／遠離權威 → 服從下降。",
+      "pageRef": "pp. 427–433"
+    },
+    {
+      "id": "study-08",
+      "researcher": "Sherif et al. (1961) & Aronson & Bridgeman",
+      "year": "1961 / 1979",
+      "nameEn": "Robbers Cave Experiment & Jigsaw Classroom",
+      "nameZh": "強盜洞夏令營實驗 ＆ 拼圖教室",
+      "section": "12.6",
+      "paradigm": "Sherif 讓夏令營兩個對立男童群體合作解決共同危機；Aronson 讓不同族裔學生在課堂各負責部分拼圖再互相教學。",
+      "keyFindings": "唯有透過需要共同合作才能達成的「超序目標（Superordinate goals）」，才能有效消弭群體對立與偏見。",
+      "examAngle": "常考如何降低偏見（與 Crisp & Turner 2009 想像正向互動一起記憶）。",
+      "pageRef": "pp. 440–442"
+    },
+    {
+      "id": "study-09",
+      "researcher": "Latané & Darley",
+      "year": "1968",
+      "nameEn": "Bystander Effect & Kitty Genovese Case",
+      "nameZh": "旁觀者效應與責任分散研究",
+      "section": "12.6",
+      "paradigm": "受 1964 年 Kitty Genovese 謀殺案啟發（註：Kassin 2017 指出當年媒體誇大了無人施救，其實確有鄰居介入與報警），系統研究旁觀者人數對施救的影響。",
+      "keyFindings": "旁觀者人數越多，單一個體挺身相助的機率越低，核心機制是責任分散（Diffusion of responsibility）。",
+      "examAngle": "歸因於「情境因素（旁觀者數量與責任分散）」而非個人冷血特質。",
+      "pageRef": "pp. 440–442"
+    },
+    {
+      "id": "study-10",
+      "researcher": "Robert Sternberg",
+      "year": "1986",
+      "nameEn": "Triangular Theory of Love",
+      "nameZh": "愛情三角理論",
+      "section": "12.7",
+      "paradigm": "將愛情拆解為三大核心成分：親密（Intimacy）、激情（Passion）、承諾（Commitment），排列組合出 7 種愛情型態。",
+      "keyFindings": "完美之愛（Consummate）＝三者兼具；伴侶之愛（Companionate）＝親密+承諾；浪漫之愛（Romantic）＝親密+激情；愚蠢之愛（Fatuous）＝激情+承諾；空洞之愛（Empty）＝僅承諾；迷戀（Infatuation）＝僅激情；喜歡（Liking）＝僅親密。",
+      "examAngle": "極適合出成 Part I 多組關係配對題（仿 Midterm Q17）或 Part II 定義判斷題。",
+      "pageRef": "pp. 443–447"
+    }
+  ],
+  "pdfPages": "pp. 411–456",
+  "theoryEvidence": [
+    {
+      "id": "te12-01",
+      "section": "§12.1",
+      "theoryEn": "Fundamental Attribution Error (FAE) & Cultural Universality",
+      "theoryZh": "基本歸因謬誤與跨文化普適性爭議",
+      "claim": "人們解釋他人行為時系統性高估內在特質、低估外在情境（如 Quizmaster 實驗）。",
+      "supportingEvidence": "大量西方實驗證實即使情境角色優勢明擺眼前，旁觀者仍歸因於個人能力或性格。",
+      "limitsChallenges": "跨文化研究（Markus & Kitayama, 1991; Masuda & Nisbett, 2001）顯示集體主義文化具整體性思維，較不易犯 FAE；Malle (2006) 統合 173 篇研究亦指 FAE 效應量不如傳統教科書宣稱般無條件巨大。"
+    },
+    {
+      "id": "te12-02",
+      "section": "§12.2",
+      "theoryEn": "Stanford Prison Experiment: Situational Role Power vs. Demand Characteristics",
+      "theoryZh": "史丹佛監獄實驗：情境角色威力 vs. 實驗者期待批評",
+      "claim": "Zimbardo (1971) 宣稱單純置身監獄社會角色與腳本即足以讓健康大學生迅速變得殘暴或病理性無助。",
+      "supportingEvidence": "與美軍 Abu Ghraib 虐囚事件等現實機構濫權形成強烈呼應，提醒制度與角色對人性的巨大壓力。",
+      "limitsChallenges": "現代檔案考證與複製研究提出嚴厲批評：自願招募偏誤（Carnahan & McFarland, 2007）、Zimbardo 事前曾給獄卒具體指導語製造期待效應（Bartels, 2019），且 Reicher & Haslam (2006) 在不給指導語下複製失敗！"
+    },
+    {
+      "id": "te12-03",
+      "section": "§12.4",
+      "theoryEn": "Asch Conformity & Milgram Obedience: Historical Durability",
+      "theoryZh": "Asch 從眾與 Milgram 權威服從之現代複製檢驗",
+      "claim": "群體規範壓力（Asch, 76%）與權威命令（Milgram, 65% 電至 450V）可壓倒個人判斷與道德良知。",
+      "supportingEvidence": "Burger (2009) 美國跨文化樣本與 Doliński et al. (2017) 波蘭複製實驗均重現接近 Milgram 原版的高服從率；Milgram 變項亦清楚揭示「權威距離」與「受害者人性」兩大調節機制。",
+      "limitsChallenges": "Asch 從眾率隨時代與文化背景有所下降（Bond & Smith, 1996）；Milgram 實驗則因嚴重心理壓力與欺瞞引發研究倫理革命，現代僅能採 150V 截斷版部分複製。"
+    },
+    {
+      "id": "te12-04",
+      "section": "§12.6–12.7",
+      "theoryEn": "Bystander Effect (Kitty Genovese Correction) & Pure Altruism vs. Egoism",
+      "theoryZh": "旁觀者效應歷史修正 ＆ 純利他 vs. 利己動機之爭",
+      "claim": "旁觀者越多因責任分散越無人施救（Latané & Darley, 1968）；Batson 主張同理心可驅動無私純利他，Cialdini 則主張助人終歸利己。",
+      "supportingEvidence": "無數實驗證實旁觀者人數增加顯著延遲或降低施救機率；高同理心確實提升高成本助人意願。",
+      "limitsChallenges": "Kassin (2017) 澄清 1964 年 Kitty Genovese 案當年媒體報導失實（實際確有鄰居大喊、報警與陪伴）；此外實驗上極難完全排除「減輕自身愧疚或感覺良好」的自我動機，純利他之爭至今未歇。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr12-01",
+      "section": "§12.2",
+      "authors": "S. Alexander Haslam, Stephen D. Reicher, & Jay J. Van Bavel",
+      "year": "2019",
+      "title": "Rethinking the nature of cruelty: The role of identity leadership in the Stanford Prison Experiment",
+      "venue": "American Psychologist, 74(7), 809–822",
+      "takeawayZh": "檢視史丹佛監獄實驗檔案錄音，指出獄卒暴行並非自動服從角色，而是受到實驗者主動引導與身分認同促成。",
+      "url": "https://scholar.google.com/scholar?q=Haslam+Reicher+Van+Bavel+2019+Rethinking+the+nature+of+cruelty+Stanford+Prison+Experiment"
+    },
+    {
+      "id": "fr12-02",
+      "section": "§12.4",
+      "authors": "Jerry M. Burger",
+      "year": "2009",
+      "title": "Replicating Milgram: Would people still obey today?",
+      "venue": "American Psychologist, 64(1), 1–11",
+      "takeawayZh": "在符合現代倫理審查（150V 停止）下成功部分複製 Milgram 實驗，證明半世紀後人們對權威的服從度依然驚人。",
+      "url": "https://scholar.google.com/scholar?q=Jerry+Burger+2009+Replicating+Milgram+Would+people+still+obey+today"
+    },
+    {
+      "id": "fr12-03",
+      "section": "§12.5",
+      "authors": "Timothy D. Wilson, Samuel Lindsey, & Tonya Y. Schooler",
+      "year": "2000",
+      "title": "A model of dual attitudes",
+      "venue": "Psychological Review, 107(1), 101–126",
+      "takeawayZh": "提出「雙重態度模型（外顯可控 vs 內隱自動）」，解釋為何現代種族與性別偏見常隱身於平等宣言之下。",
+      "url": "https://scholar.google.com/scholar?q=Wilson+Lindsey+Schooler+2000+A+model+of+dual+attitudes+Psychological+Review"
+    }
+  ]
+}

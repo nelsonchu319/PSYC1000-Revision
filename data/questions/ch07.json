@@ -1,0 +1,959 @@
+{
+  "chapterId": "ch07",
+  "titleEn": "Thinking and Intelligence",
+  "titleZh": "思維與智力",
+  "styleGuideVersion": "CUHK-Midterm-Aligned-v2-Expanded21",
+  "questions": [
+    {
+      "id": "ch07-p1-01",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.1 What Is Cognition?",
+      "trapTypes": ["concept_swap"],
+      "difficulty": "hard",
+      "stem": "Consider three cognitive examples: (1) Having lived his entire life in tropical Hong Kong without ever touching real snow, Tsz Hin understands what snow is purely through watching films and reading novels; (2) A geometry student defines a square as any closed figure with exactly four equal sides and four right angles; (3) Upon hearing her smartphone chime while driving, Mei automatically reaches toward her bag without thinking, even though she knows texting while driving is dangerous. Which sequence best classifies (1), (2), and (3), respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Artificial concept; (2) Natural concept; (3) Role schema",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三重概念全數踩坑！(1) 雖然只靠電影與書籍（間接經驗）認識雪，但課本 7.1 明確指出自然概念可透過「直接或間接經驗」形成，因此雪依然是「自然概念（natural concept）」；(2) 由固定幾何特徵定義的正方形才是人造概念；(3) 聽到手機響就反射伸手是自動化行為常規，屬於「事件基模（event schema）」。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Artificial concept; (2) Prototype; (3) Mental set",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1) 與 (2) 皆誤：正方形的精確幾何定義屬於人造概念而非原型；雪屬於自然概念。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Prototype; (2) Event schema; (3) Role schema",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "概念錯置：原型（prototype）指某類別的最佳代表範例（如黃金獵犬之於狗）；角色基模（role schema）指對某職業身分的特質假設（如消防員必勇敢），非開車滑手機的自動化步驟。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Natural concept; (2) Artificial concept; (3) Event schema (cognitive script)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 如同課本加勒比海居民透過電影認識雪的實例，自然概念包含直接觀察與間接經驗；(2) 正方形以固定不變的屬性集合定義，為典型人造概念（artificial concept）；(3) 聽到手機響不自覺伸手查看屬於難以戒除的自動化行為常規（event schema / cognitive script, Bayer & Campbell 2012）。"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "極易誤踩的定義細節：Natural concept 涵蓋「直接與間接經驗」（看電影懂雪仍是自然概念）；只有靠「嚴格固定特徵集合或公式」定義的才叫 Artificial concept！"
+    },
+    {
+      "id": "ch07-p1-02",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.2 Language",
+      "trapTypes": ["concept_swap", "direction_reversal", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about language structure, language acquisition, and the relationship between language and thought is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When a young child says 'those two gooses' or 'three mouses,' this overgeneralization indicates that the child has failed to grasp basic English grammatical rules.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "解讀方向完全反轉！7.2 明確指出過度類化（overgeneralization，把加 -s 表複數的規則套用到不規則例外詞）恰恰「證明兒童已經理解語言的語法規則（rules of the language are understood）」，只是尚未熟記例外。"
+        },
+        {
+          "id": "B",
+          "text": "Rescued at age 13, Genie built a large vocabulary yet never mastered grammar; meanwhile, the Dani people (with only two color terms) distinguished colors as well as English speakers.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！兩處精細史實皆與 7.2 完全吻合：(1) Genie 錯過關鍵期後仍習得大量詞彙，但始終無法掌握語法（Curtiss, 1981）；(2) 巴布亞紐幾內亞的 Dani 族僅有「亮、暗」兩色詞，辨色能力卻與有 11 個色詞的英語者相同（Berlin & Kay, 1969），反駁強版語言決定論。"
+        },
+        {
+          "id": "C",
+          "text": "A phoneme is the smallest unit of language that conveys meaning, whereas a morpheme is a basic sound unit without independent meaning.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "定義互換！基本「發音」單位是音素（phoneme）；最小「帶意義」單位才是語素（morpheme）。"
+        },
+        {
+          "id": "D",
+          "text": "Because the Dani people had only two color terms, Berlin and Kay (1969) confirmed Sapir and Whorf's absolute claim that language strictly determines color perception equally across both hemispheres.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重反轉！Dani 族實驗結果是「反駁」而非證實色詞決定辨色力；此外 Regier & Kay (2009) 指出語言對知覺的影響集中於「左腦（語言半球）」，右腦較不受影響，並非兩半球均等。"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "語言章節三大必殺考點：(1) Overgeneralization＝懂規則的證據；(2) Genie＝學會詞彙、學不會語法；(3) Dani 族僅 2 色詞卻與英語者辨色力相同。"
+    },
+    {
+      "id": "ch07-p1-03",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.3 Problem Solving",
+      "trapTypes": ["concept_swap"],
+      "difficulty": "medium",
+      "stem": "Consider three decision-making errors: (1) An urgent care nurse rapidly detects a heart attack in a male patient yet initially overlooks similar warning signs in a female patient because her mental prototype of heart attack victims is male; (2) Immediately after watching viral news coverage of a rare plane crash, a student cancels her flight and takes a train because the crash imagery comes effortlessly to mind; (3) While apartment-hunting in Shatin, a student fixates so rigidly on her initial HK$4,500 rent figure that she fails to evaluate far superior flats priced at HK$4,800. Which sequence best identifies (1), (2), and (3), respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Availability heuristic; (2) Representative bias; (3) Confirmation bias",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "最常見的三重混淆！(1) 依據與刻板印象／典型原型的相似度做判斷（男性心臟病刻板印象）是「代表性偏誤（representative bias）」；(2) 受到最近鮮明易提取的新聞案例左右是「可得性捷思（availability heuristic）」；(3) 死盯單一價格資訊點是「定錨偏誤（anchoring bias）」。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Confirmation bias; (2) Hindsight bias; (3) Representative bias",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "全數錯置：確認偏誤指刻意搜尋支持既有信念的資訊並忽略反證；後見之明偏誤（hindsight bias）是事後認為「早知如此」，皆不符本題三例。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Representative bias; (2) Availability heuristic; (3) Anchoring bias",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 課本 7.3 原生急診護士實例——依賴既定刻板原型判斷 ＝ Representative bias；(2) 憑藉腦中最近、最鮮明易回想的空難實例做決定 ＝ Availability heuristic；(3) 過度鎖定單一初始數字資訊（租金目標）＝ Anchoring bias。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Representative bias; (2) Anchoring bias; (3) Availability heuristic",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2) 與 (3) 互換！剛看空難新聞就覺得搭飛機危險＝Availability；死盯單一租金數字＝Anchoring。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "五大偏誤一秒切分：比對刻板原型＝Representative；腦中最鮮明最近案例＝Availability；死盯單一數字／條件＝Anchoring；只看支持己見證據＝Confirmation；事後諸葛＝Hindsight。"
+    },
+    {
+      "id": "ch07-p1-04",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.3 Problem Solving",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "medium",
+      "stem": "A student keeps trying to open a jammed dorm locker using the exact key-jiggling method that worked last semester instead of testing the spare latch; meanwhile, while camping, her friend cannot figure out how to hang a lantern because he fails to realize a metal coat hanger can be bent into a hook. Based on Duncker (1945) and German and Barrett (2005), which statement is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The locker example illustrates functional fixedness, whereas the coat-hanger example illustrates a mental set restricted to industrialized societies with specialized tools.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "雙重錯誤！固守過去有效但現已失效的方法是「心向（mental set）」；無法想到物體（衣架）除原設計外的其他用途才是「功能固著（functional fixedness）」，且跨文化研究反駁了「僅限工業社會」的說法。"
+        },
+        {
+          "id": "B",
+          "text": "The locker example illustrates a mental set, whereas the coat-hanger example illustrates functional fixedness—a subtype of mental set demonstrated in both industrialized and nonindustrialized cultures.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！一直沿用舊解法＝Mental set；看不出衣架可改裝成掛鉤＝Functional fixedness（Mental set 的子類，如 Duncker 蠟燭問題）；German & Barrett (2005) 對厄瓜多非工業化 Shuar 族群的湯匙跨河實驗證實，功能固著存在於「工業與非工業文化」。"
+        },
+        {
+          "id": "C",
+          "text": "Both examples illustrate trial-and-error algorithms, because heuristics never introduce bias or roadblocks into problem solving.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "概念混雜且絕對化：嘗試錯誤與演算法是不同策略，且捷思法（heuristics）雖省時，卻常衍生各種決策偏誤與非理性判斷。"
+        },
+        {
+          "id": "D",
+          "text": "German and Barrett (2005) found that nonindustrialized Shuar participants were completely immune to functional fixedness when a spoon was presented in its usual eating context.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "實驗結論完全反轉！當湯匙以正常日常用途呈現時，Shuar 受試者「花更長時間（took longer）」才想到拿湯匙當跨河橋，證實非工業化族群同樣會受功能固著影響。"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "層級關係必記：Functional fixedness 是 Mental set 的一種子類（針對「物體用途」僵化），且跨文化普遍存在於工業與非工業社會！"
+    },
+    {
+      "id": "ch07-p1-05",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.4 What Are Intelligence and Creativity?",
+      "trapTypes": ["concept_swap", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Match four cognitive tasks or constructs to their precise intelligence theory terms: (1) Retrieving previously learned psychology definitions on an exam; (2) Finding a new route home after an unexpected road detour by grasping unfamiliar spatial relationships; (3) Inventing a makeshift way to brew coffee at camp after forgetting the coffee pot; (4) Testing working memory capacity as a directly measurable component inside the most comprehensive hierarchical intelligence model. Which mapping is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Fluid intelligence; (2) Crystallized intelligence; (3) Gardner's creative intelligence; (4) CHC general ability level",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "四重連環陷阱！(1) 與 (2) 把流動／晶體智力寫反；(3) Gardner 八大智力「不包含」creative intelligence（創造智力屬於 Sternberg 三元論！）；(4) CHC 理論中唯有最底層「狹窄能力（narrow abilities）」可直接測量，非頂層一般智力！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Crystallized intelligence; (2) Fluid intelligence; (3) Sternberg's creative intelligence; (4) CHC narrow (specific) ability level",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 提取已習得知識 ＝ Crystallized intelligence（Cattell）；(2) 面對陌生施工改道洞察複雜關係解決新問題 ＝ Fluid intelligence（Cattell）；(3) 沒咖啡壺仍想出新奇辦法煮咖啡 ＝ Sternberg 三元論之 Creative intelligence；(4) Cattell-Horn-Carroll (CHC) 階層模型中，工作記憶容量屬於「唯獨可直接測量」的最底層狹窄能力（narrow abilities）！"
+        },
+        {
+          "id": "C",
+          "text": "(1) Practical intelligence; (2) Analytical intelligence; (3) Convergent thinking; (4) CHC broad ability level (the only directly measurable level)",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "多處錯誤！沒咖啡壺想出新點子是創造智力與擴散性思維（divergent thinking）而非聚斂性思維；且 CHC 中可直接測量的是最底層「narrow abilities」，不是中層 broad abilities（如 short-term memory 須再細分為 memory span 與 working memory capacity）。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Crystallized intelligence; (2) Emotional intelligence; (3) Gardner's creative intelligence; (4) Spearman's g factor",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2) 遇改道找路是流動智力而非情感智力；(3) 再強調一次：Gardner 的 8 種智力「沒有」Creative intelligence！"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "智力理論兩大終極防雷：(1) Creative intelligence 屬於 Sternberg 三元論，不屬於 Gardner 八大智力；(2) CHC 三層架構（General → Broad → Narrow）中，唯獨最底層「Narrow」可直接測量！"
+    },
+    {
+      "id": "ch07-p1-06",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.5–7.6 Measures of Intelligence & Learning Disabilities",
+      "trapTypes": ["concept_swap", "direction_reversal", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Four individuals receive Full Scale IQ scores on a modern standardized intelligence test (Mean = 100, SD = 15), summarized below. Based on DSM-5 criteria and Chapter 7 psychometric principles, which conclusion is best supported?",
+      "table": {
+        "headers": ["Individual", "Age", "IQ Score", "Adaptive Functioning & Clinical Notes"],
+        "rows": [
+          ["Alex", "16", "68", "Major deficits in self-care and daily communication present since age 6"],
+          ["Bella", "24", "69", "Works full-time, manages finances independently, no childhood adaptive delays"],
+          ["Caleb", "10", "112", "Strong oral reasoning and math, but severe difficulty matching letters to sounds"],
+          ["Diana", "19", "133", "Considering applying to Mensa"]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Alex meets DSM-5 criteria for intellectual disability; Caleb's profile reflects a specific neurological learning disability (dyslexia) within the average IQ range; Diana scores more than 2 SD above the mean (superior/gifted range, top ~2%).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Alex 同時符合 ID 三條件（IQ 68 約低於平均 2 SD ＋ 重大適應功能缺損 ＋ 18 歲前發病）；Caleb 的 IQ 112 落在平均範圍（85–115），純屬音字對應神經障礙（Dyslexia）而非智能障礙；Diana 的 IQ 133 超過 130（+2 SD，前 2% Mensa 門檻）。"
+        },
+        {
+          "id": "B",
+          "text": "Both Alex and Bella automatically qualify for an intellectual disability diagnosis solely because their IQ scores are below 70, while Caleb's reading problem indicates mild intellectual disability.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "雙重臨床診斷錯誤！Bella 雖 IQ 69，但生活完全獨立、缺乏重大適應功能缺損與 18 歲前發展延遲，故「不符合」智能障礙診斷；Caleb 的 IQ 112 為正常平均智商，屬於特定學習障礙（Dyslexia）而非智能障礙！"
+        },
+        {
+          "id": "C",
+          "text": "Caleb's score of 112 falls above the average range (which spans 70 to 130 and includes 68% of the population), whereas Bella's score lies one standard deviation below the mean.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "標準差計算全面錯亂！現代 IQ 平均 100、1 SD = 15 分，因此 ±1 SD（涵蓋 68% 人口的平均範圍）是「85 至 115」（Caleb 112 仍在平均範圍內）；69 則是低於平均「約 2 個標準差（70 = −2 SD）」而非 1 SD！"
+        },
+        {
+          "id": "D",
+          "text": "Diana's score of 133 lies within one standard deviation of the mean, and Lewis Terman's longitudinal study predicts she is more likely than peers to be socially maladjusted.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重錯誤！133 超過平均逾 2 個標準差（+2 SD = 130）；且 Terman (1921, 1947) 追蹤逾 1,500 名高智商兒童的結果正好「推翻」了高智商者適應不良的迷思。"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "鐘形曲線必背數字：Mean = 100、SD = 15 → ±1 SD (85–115) = 68% 平均；≥130 (+2 SD) = 前 2% 資優；<70 (−2 SD) = 2.2%，且診斷 ID 必須「低 IQ ＋ 適應缺損 ＋ 18 歲前」三者俱全！"
+    },
+    {
+      "id": "ch07-p1-07",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.5 Measures of Intelligence",
+      "trapTypes": ["double_negative", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about intelligence testing, standardization, and legal rulings is NOT accurate according to Chapter 7?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Standardization ensures consistent administration, scoring, and interpretation, whereas norming collects referential scores from a large representative sample showing what a group does know rather than what it should know.",
+          "isCorrect": false,
+          "trapType": null,
+          "explanationZh": "此項陳述完全正確（7.5 原文對 standardization 與 norming 的精確定義），故不符合本題 NOT 的要求。"
+        },
+        {
+          "id": "B",
+          "text": "In Hall v. Florida (2014), the U.S. Supreme Court ruled that IQ scores alone cannot be used as the final determination of a prisoner's eligibility for the death penalty.",
+          "isCorrect": false,
+          "trapType": null,
+          "explanationZh": "此項陳述正確（繼 2002 年 Atkins v. Virginia 之後的 2014 年重要補充判例），故不符合 NOT 的要求。"
+        },
+        {
+          "id": "C",
+          "text": "Because psychiatrists and clinical social workers hold advanced healthcare credentials, they are permitted to purchase and administer standardized IQ tests such as the WAIS-IV and WISC-V.",
+          "isCorrect": true,
+          "trapType": "double_negative",
+          "explanationZh": "正確！本題選「不正確（NOT accurate）」的敘述——課本 7.5 明確提醒：「只有受過心理學專業訓練（具心理學進階學位）者才能購買與施測 IQ 測驗；其他專業人員如社工師與精神科醫師（social workers and psychiatrists）皆不得施測 IQ 測驗！」"
+        },
+        {
+          "id": "D",
+          "text": "The Flynn effect refers to the observation that each generation obtains significantly higher IQ scores than the previous generation, though James Flynn himself argues this does not necessarily mean younger generations are inherently more intelligent.",
+          "isCorrect": false,
+          "trapType": null,
+          "explanationZh": "此項陳述正確（精準保留 Flynn 本人的審慎論點），故不符合 NOT 的要求。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "容易靠常識猜錯的冷門細節：在美國實務規定中，精神科醫師（psychiatrists）與社工師「不能」施測 IQ 測驗，唯有具心理學進階學位的受訓心理專業人員才能施測！"
+    },
+    {
+      "id": "ch07-p1-08",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.6 The Source of Intelligence",
+      "trapTypes": ["concept_swap"],
+      "difficulty": "medium",
+      "stem": "Three elementary school students all have average to above-average IQ scores: (1) Sam struggles with sound-letter correspondence, reverses letters when writing, and skips whole words while reading; (2) Nora speaks articulately and excels on oral quizzes, yet physically struggles to write legibly on paper; (3) Leo cannot easily tell how many objects are in a small group without counting them one by one and struggles to connect the numeral '3' with the written word 'three.' Which sequence of diagnoses and broader classification is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Dysgraphia; (2) Dyslexia; (3) Dyscalculia — all classified as mild subtypes of intellectual disability.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "雙重錯誤：(1) 與 (2) 互換了閱讀障礙與書寫障礙，且三者屬於「特定神經性學習障礙」，絕非智能障礙（intellectual disability）的亞型！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Dyslexia; (2) Dysgraphia; (3) Dyscalculia — all classified as specific neurological learning disabilities that frequently co-occur with ADHD.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 最常見的閱讀障礙（Dyslexia，大腦語音處理與音字對應失調、字母反寫）；(2) 書寫障礙（Dysgraphia，難以工整寫字且與 IQ 不符，適合口試調整）；(3) 數學障礙（Dyscalculia，算術與數量直覺困難）。三者皆屬特定神經損傷，且 30–70% ADHD 患者共病學習障礙。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Dyslexia; (2) Dyscalculia; (3) Dysgraphia — all classified as global developmental disabilities caused by low IQ.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2) 與 (3) 互換，且學習障礙並非由低 IQ 引起的全面性發展障礙。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Dyscalculia; (2) Dysgraphia; (3) Dyslexia — all classified as cultural test biases rather than neurological conditions.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1) 與 (3) 互換，且三者皆有明確的特定神經性損傷基礎。"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "三大特定學習障礙辨識：音字對應／閱讀反字＝Dyslexia；工整書寫困難／宜口試＝Dysgraphia；小群數量直覺與算術符號困難＝Dyscalculia。"
+    },
+    {
+      "id": "ch07-p1-09",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.1 What Is Cognition? (Prototypes & Schemata)",
+      "trapTypes": ["concept_swap"],
+      "difficulty": "medium",
+      "stem": "When asked to picture a 'dog,' Jason immediately imagines a Golden Retriever rather than a Chihuahua; when he meets a firefighter at a community fair, he assumes she must be brave and selfless; and whenever he enters a crowded campus elevator, he automatically turns to face the doors without conscious thought. Which sequence accurately labels these three cognitive phenomena?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Artificial concept; Event schema; Role schema",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三項全錯！腦中對「狗」最具代表性的範例是「原型（prototype）」而非人造概念；且後兩項將角色基模與事件基模對調了。"
+        },
+        {
+          "id": "B",
+          "text": "Algorithm; Prototype; Functional fixedness",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "跨節概念混搭！演算法與功能固著屬 7.3 解題策略與障礙，並非 7.1 的類別表徵與社會基模。"
+        },
+        {
+          "id": "C",
+          "text": "Prototype; Event schema; Natural concept",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "後兩項錯誤！對「消防員必然勇敢」的職業特質假設是「角色基模（role schema）」，進電梯自動面朝門的行為常規才是「事件基模（event schema）」。"
+        },
+        {
+          "id": "D",
+          "text": "Prototype; Role schema; Event schema (cognitive script)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 腦中該類別的最佳代表實例（黃金獵犬之於狗）＝ Prototype；(2) 對特定職業身分行為與特質的假設（消防員＝勇敢無私）＝ Role schema；(3) 特定情境下自動執行的行為常規（進電梯面朝門）＝ Event schema（cognitive script）。"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "7.1 認知組織三兄弟：最佳代表範例＝Prototype；對身分職業的假設＝Role schema；自動化情境步驟＝Event schema（cognitive script）。"
+    },
+    {
+      "id": "ch07-p1-10",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.2 Language (Structure & Acquisition Theories)",
+      "trapTypes": ["concept_swap", "one_word_poison"],
+      "difficulty": "medium",
+      "stem": "A linguistics review table pairs four language concepts or developmental findings with their descriptions, as shown below. Which row is completely accurate according to Section 7.2?",
+      "table": {
+        "headers": ["Row", "Concept / Researcher", "Key Definition or Empirical Finding"],
+        "rows": [
+          ["Row 1", "Morpheme vs. Syntax", "Morphemes are smallest units of meaning (e.g., 'I', '-ed'); syntax governs word order in sentences"],
+          ["Row 2", "B. F. Skinner vs. Noam Chomsky", "Skinner proposed an innate biological predisposition; Chomsky claimed language is learned purely via reinforcement"],
+          ["Row 3", "Werker & Tees (1984)", "Newborns initially hear only native phonemes and gain universal phoneme discrimination around age 1"],
+          ["Row 4", "Petitto et al. (2004)", "Deaf infants exposed to sign language skip the babbling stage entirely until they produce full words"]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Row 1 is completely accurate.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！語素（morpheme）是最小帶意義單位（如 'I' 或過去式 '-ed'），句法（syntax）則是把字詞組織成合語法句子的詞序規則（與推導意義的 semantics 並列為 grammar 的兩大組成）。"
+        },
+        {
+          "id": "B",
+          "text": "Row 2 is completely accurate.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "人物立場完全對調！主張語言透過後天「增強（reinforcement）」習得的是行為學派 Skinner (1957)；反駁並提出天生生物語言傾向的是 Chomsky (1965)！"
+        },
+        {
+          "id": "C",
+          "text": "Row 3 is completely accurate.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "發展方向完全反轉！Werker & Tees 發現嬰兒最初能分辨「全球所有語言」的音素，直到約 1 歲時才縮窄為只分辨周遭母語音素。"
+        },
+        {
+          "id": "D",
+          "text": "Row 4 is completely accurate.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "研究結果相反！Petitto et al. (2004) 證實暴露在手語環境中的嬰兒一樣會經歷牙牙學語期，只是以「手勢（hand gestures）」形式展現！"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "7.2 四大核心速核：Morpheme＝最小意義單位、Syntax＝詞序；Chomsky＝天生生物傾向 vs Skinner＝後天增強；1 歲音素縮窄；手語嬰兒也會「手勢牙牙學語」。"
+    },
+    {
+      "id": "ch07-p1-11",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.2 Language (Language and Thought)",
+      "trapTypes": ["direction_reversal", "absolute_wording"],
+      "difficulty": "medium",
+      "stem": "Portuguese speakers use the single word 'saudade' to describe a blend of nostalgia, longing, and loss that lacks a one-word English equivalent; meanwhile, Mandarin speakers often describe earlier and later months vertically ('up' and 'down') whereas English speakers describe time horizontally. Based on Section 7.2, which conclusion best represents current psychological consensus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because English lacks a single word for 'saudade,' English speakers are psychologically incapable of feeling or conceptualizing that emotion, confirming strong Sapir-Whorf determinism.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "過度絕對化！7.2 明確指出即使英文沒有單一對應詞彙，英語者依然能體驗並理解 saudade 所描述的失落與懷舊感受，現代學界認為強版語言決定論過於絕對。"
+        },
+        {
+          "id": "B",
+          "text": "Boroditsky (2001) found that Mandarin speakers were slower than English speakers after vertical priming, proving that linguistic metaphors never influence habits of thought.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "實驗結果完全反轉！Boroditsky (2001) 發現中文母語者在垂直促發後辨識月份時間關係比英語者「更快（faster）」，支持語言習慣能影響思維習慣。"
+        },
+        {
+          "id": "C",
+          "text": "Strong linguistic determinism is viewed as too absolute, yet language shapes habitual thought—seen in Boroditsky's (2001) Mandarin vertical-time priming and Regier and Kay's (2009) left-hemisphere color effect.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準呈現現代溫和觀點：強版 Sapir-Whorf 語言決定論過於絕對（如 Dani 辨色研究與 saudade 皆能跨語言體驗），但語言確實會塑形思維習慣（Boroditsky 垂直時間促發）並在掌管語言的「左半球」影響色彩知覺（Regier & Kay, 2009）。"
+        },
+        {
+          "id": "D",
+          "text": "Regier and Kay (2009) demonstrated that language exerts its strongest effect on color perception inside the right hemisphere, where vocabulary rules are exclusively stored.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "左右半球顛倒！多數人的語言中樞位於「左半球（left hemisphere）」，因此 Regier & Kay 發現語言對色彩知覺的影響主要集中在左半球，右半球反而較不受影響。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "語言與思維黃金立場：否定「強版語言決定論」（沒詞就無法感受/辨色），但承認語言能影響「思維習慣」（Boroditsky 中文垂直時間）及「左腦」知覺（Regier & Kay）。"
+    },
+    {
+      "id": "ch07-p1-12",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.3 Problem Solving (Strategies & Biases)",
+      "trapTypes": ["concept_swap"],
+      "difficulty": "medium",
+      "stem": "To arrive on time for a 4:00 p.m. wedding that requires a 2.5-hour drive, Elena starts from 3:30 p.m. and subtracts travel time to decide she must leave by 1:00 p.m. After the ceremony, her cousin—who had previously searched online exclusively for articles praising outdoor weddings while ignoring weather warnings—says after an unexpected downpour, 'I knew all along it was going to rain!' Which sequence correctly identifies Elena's strategy and her cousin's two biases?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Working backwards heuristic; Confirmation bias; Hindsight bias",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 從目標時間倒推起點的省時大原則 ＝ Working backwards heuristic（7.3 原生婚禮車程實例）；(2) 只搜尋支持自己原有立場的文章、忽略反證 ＝ Confirmation bias；(3) 事情發生後堅稱「我早就知道會下雨」＝ Hindsight bias。"
+        },
+        {
+          "id": "B",
+          "text": "Step-by-step algorithm; Anchoring bias; Availability heuristic",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三項全數錯置！從終點倒推屬於常見的捷思法（working backwards heuristic）；只找支持己見證據為確認偏誤；事後諸葛為後見之明偏誤。"
+        },
+        {
+          "id": "C",
+          "text": "Trial-and-error strategy; Representative bias; Confirmation bias",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三項皆錯！Elena 是有系統地從終點往回推算而非盲目試誤；後兩項也未能準確對應確認偏誤與後見之明偏誤。"
+        },
+        {
+          "id": "D",
+          "text": "Working backwards heuristic; Hindsight bias; Confirmation bias",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "順序陷阱！後兩個偏誤剛好寫反：先「只找支持戶外婚禮的文章（Confirmation bias）」，再於下雨後「宣稱早就知道（Hindsight bias）」。"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "7.3 實務秒辨：倒推時間／拆解子目標＝Heuristic（Working backwards）；只找支持己見證據＝Confirmation bias；事後說早知如此＝Hindsight bias。"
+    },
+    {
+      "id": "ch07-p1-13",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.4 What Are Intelligence and Creativity? (Theories Comparison)",
+      "trapTypes": ["concept_swap", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "A student summarizes four major constructs from Section 7.4 in the comparison table below. Which row matches the theorist, core construct, and Chapter 7 evaluation accurately?",
+      "table": {
+        "headers": ["Row", "Theorist / Construct", "Core Claim", "Chapter 7 Evaluation / Detail"],
+        "rows": [
+          ["Row 1", "Charles Spearman", "Proposed eight independent intelligences", "Rejected any single general intelligence factor"],
+          ["Row 2", "Howard Gardner", "Includes analytical, creative, and practical subtypes", "Widely praised by cognitive psychologists for robust lab evidence"],
+          ["Row 3", "Emotional Intelligence", "Identical to convergent academic reasoning", "Has a single universal definition and measurement scale"],
+          ["Row 4", "Divergent vs. Convergent Thinking", "Divergent generates multiple novel solutions; convergent finds one established answer", "Divergent thinking is closely linked to creativity across arts and sciences"]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Row 1 is completely accurate.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "人物張冠李戴！Spearman 正是主張「單一一般智力因子 g（general factor）」的學者；提出八種獨立智力的是 Gardner！"
+        },
+        {
+          "id": "B",
+          "text": "Row 2 is completely accurate.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "雙重錯置！分析／創造／實用三元智力屬於 Sternberg 而非 Gardner；且 Gardner 理論在認知心理學界是被嚴厲批評「缺乏實證證據（lacks empirical evidence）」。"
+        },
+        {
+          "id": "C",
+          "text": "Row 3 is completely accurate.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "完全相反！7.4 指出情感智力（Emotional intelligence）常連結 Gardner 的人際與內省智力，在學界「因定義不一致且難測量而備受爭議（controversial）」，並非具單一統一量表。"
+        },
+        {
+          "id": "D",
+          "text": "Row 4 is completely accurate.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！擴散性思維（divergent thinking）跳脫框架產生多元獨特解法，聚斂性思維（convergent thinking）聚焦單一既定正解，而創造力不只限藝術，更涵蓋科學突破（如諾貝爾獎得主 Tom Steitz）。"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "7.4 表格快篩：Spearman＝單一 g；Sternberg＝三元；Gardner＝八元（缺實證）；情感智力＝定義與測量仍具爭議；Divergent＝創造力（涵蓋藝術與科學）。"
+    },
+    {
+      "id": "ch07-p1-14",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.5 Measures of Intelligence (History & Legal Milestones)",
+      "trapTypes": ["concept_swap", "one_word_poison"],
+      "difficulty": "medium",
+      "stem": "Arrange or match four historical milestones in intelligence testing and policy: (1) first broad intelligence testing pioneered by a non-psychologist in the late 1800s; (2) first reliable verbally based school screening test commissioned by the French government; (3) most widely used modern verbal-plus-nonverbal IQ test series (WAIS/WISC/WPPSI); (4) 2002 U.S. Supreme Court ruling banning execution of individuals with intellectual disabilities. Which sequence accurately matches (1)–(4)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Alfred Binet; (2) Francis Galton; (3) Louis Terman; (4) Buck v. Bell",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "四項全數錯置！19 世紀末首創廣義測驗的非心理學家是 Galton；法國學童篩檢是 Binet；現代最廣泛使用的語文＋非語文測驗是 Wechsler；Buck v. Bell (1927) 是優生學強制絕育污點判例而非禁止處決！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Francis Galton; (2) David Wechsler; (3) Alfred Binet; (4) Hall v. Florida",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2)、(3)、(4) 皆錯：法國政府委託的是 Binet；現代最常用的是 Wechsler；2002 年禁止處決智能障礙者的判例是 Atkins v. Virginia（Hall v. Florida 是 2014 年「不可單憑 IQ 判定」）。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Francis Galton; (2) Alfred Binet; (3) David Wechsler; (4) Atkins v. Virginia",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) Francis Galton（19 世紀末非心理學家先驅）；(2) Alfred Binet（受法國政府委託開發語文取向學童篩檢）；(3) David Wechsler（開發當今最常用的 WAIS/WISC/WPPSI）；(4) Atkins v. Virginia (2002) 禁止對智能障礙者執行死刑（另 2010 年 Rosa's Law 將術語改為 intellectual disability）。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Louis Terman; (2) Alfred Binet; (3) David Wechsler; (4) Larry P. v. Riles",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1) 與 (4) 錯置：Terman 是將 Binet 測驗標準化為 Stanford-Binet 的史丹佛教授；Larry P. v. Riles (1979) 則是加州特教安置 IQ 測驗文化偏誤訴訟案。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "7.5 史實與判例速記：Galton（先驅）→ Binet（法國語文）→ Terman（Stanford-Binet）→ Wechsler（現今最常用）；判例：Buck v. Bell (1927 絕育) vs Atkins (2002 禁處決 ID) vs Hall (2014 禁單憑 IQ)。"
+    },
+    {
+      "id": "ch07-p1-15",
+      "chapterId": "ch07",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "7.6 The Source of Intelligence (Genetics, Environment & Poverty)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "medium",
+      "stem": "Two genetically identical twins inherit identical intellectual potential, yet Twin A grows up in an enriched, stable home with strong schooling while Twin B experiences chronic severe poverty and daily survival stress, resulting in a 15-point IQ gap by adolescence. Which theoretical framework and empirical finding from Section 7.6 best explain this outcome?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Range of Reaction theory—fixed genetic potential whose realized level depends on environmental stimulation—paired with Kishiyama et al.'s (2009) finding that childhood poverty impairs lateral prefrontal cortex functioning.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！反應幅度理論（Range of reaction）指出遺傳決定智力潛能的固定範圍，但能否充分發揮取決於環境刺激；而 Kishiyama et al. (2009) 正好提供神經證據——貧窮帶來的慢性生存壓力會削弱兒童外側前額葉皮質功能，壓低 IQ 表現。"
+        },
+        {
+          "id": "B",
+          "text": "Arthur Jensen's (1969) genetic determinism model, which argued that poverty has zero effect on prefrontal development and that IQ differences are 100% genetically fixed regardless of upbringing.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "與題意完全矛盾！相同基因的同卵雙胞胎因環境懸殊產生 15 分落差，恰恰展現環境對潛能實現的巨大影響，反駁純遺傳決定論。"
+        },
+        {
+          "id": "C",
+          "text": "The Flynn effect, which demonstrates that identical twins reared apart always show lower IQ correlations than unrelated strangers raised in separate neighborhoods.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "雙重錯誤！Flynn 效應指世代間平均 IQ 上升；且明尼蘇達雙胞胎研究證實分養同卵雙胞胎的 IQ 相關性仍高於同養的異卵雙胞胎與一般手足（遠高於無血緣者）。"
+        },
+        {
+          "id": "D",
+          "text": "The Larry P. v. Riles principle, which established that poverty enhances hippocampal and prefrontal plasticity enough to offset nutritional and stress deficits.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "概念錯置且方向反轉！Larry P. v. Riles (1979) 針對的是單一族群常模的文化偏誤訴訟；且貧窮是損害（而非強化）前額葉功能。"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "遺傳×環境黃金答案：Range of reaction（基因定潛能範圍、環境定發揮程度）＋ Kishiyama et al. (2009)（貧窮慢性壓力損害外側前額葉皮質）。"
+    },
+    {
+      "id": "ch07-p2-01",
+      "chapterId": "ch07",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "7.2 Language",
+      "trapTypes": ["direction_reversal", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about language development and the link between language and cognition are supported by research in Chapter 7? (Select all that apply; there may be more than one or no correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Infants raised in signing households exhibit babbling through hand gestures during the babbling stage, and babies are just as likely to babble when alone as when interacting with caregivers.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Petitto et al. (2004) 證實手語環境嬰兒會以手勢牙牙學語；Fernández & Cairns (2011) 指出牙牙學語期嬰兒獨處時與有照顧者在場時一樣頻繁發聲。"
+        },
+        {
+          "id": "B",
+          "text": "Very young infants can initially discriminate only the phonemes of their parents' native language, and gradually gain the ability to distinguish foreign phonemes by age 1.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（發展方向完全反轉）！Werker & Tees 的研究結果剛好相反：年幼嬰兒最初能分辨「全世界所有人類語言的音素」，直到約 1 歲時才縮窄為只分辨周遭母語環境的音素！"
+        },
+        {
+          "id": "C",
+          "text": "Boroditsky (2001) demonstrated that Mandarin Chinese speakers—who frequently talk about time using vertical metaphors—recognized temporal relationships between months faster after vertical priming than English speakers.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！中文習慣以「上／下」談論時間（上個月、下個月），在垂直促發測驗下辨識月份關係較快，支持「語言習慣促成思維習慣」。"
+        },
+        {
+          "id": "D",
+          "text": "Regier and Kay (2009) concluded that linguistic influences on color perception operate primarily in the right hemisphere of the brain while leaving the left hemisphere largely unaffected.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（左右腦寫反）！語言主要位於大多數人的「左半球（left hemisphere）」，因此語言對色彩知覺的影響特別顯著於左半球，右半球（較非語言）反而較不受影響！"
+        },
+        {
+          "id": "E",
+          "text": "While language is a form of communication involving words and systematic rules, not all animal communication qualifies as language.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！7.2 開宗明義指出動物雖透過氣味、姿勢與鳴叫溝通，但「並非所有溝通都是語言（not all communication is language）」。"
+        }
+      ],
+      "correctAnswers": ["A", "C", "E"],
+      "takeawayZh": "雙重方向感防雷：(1) 嬰兒辨音是由「全人類音素 → 1 歲縮窄至母語」；(2) 語言影響色彩知覺主要發生在「左腦（語言半球）」。"
+    },
+    {
+      "id": "ch07-p2-02",
+      "chapterId": "ch07",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "7.4–7.5 Intelligence Theories, Creativity & IQ Tests",
+      "trapTypes": ["direction_reversal", "absolute_wording"],
+      "difficulty": "medium",
+      "stem": "Which of the following statements accurately evaluate theories of intelligence, creativity, and IQ measurement? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Although Howard Gardner's Multiple Intelligences Theory remains widely discussed by educators, cognitive psychologists have heavily criticized it for lacking empirical evidence.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！7.4 明確指出 Gardner 理論在教育界受歡迎（符合民主社會「人人各有長才」理念），但遭認知心理學界嚴厲批評缺乏實證證據。"
+        },
+        {
+          "id": "B",
+          "text": "Creativity is closely linked to divergent thinking ('thinking outside the box' to generate multiple unique solutions), whereas convergent thinking focuses on providing a single correct or established answer.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！擴散性思維（divergent）產出多元獨特解法；聚斂性思維（convergent）聚焦唯一正確答案。"
+        },
+        {
+          "id": "C",
+          "text": "In Robert Sternberg's triarchic theory, practical intelligence ('street smarts') correlates so closely with traditional academic IQ that individuals high in practical intelligence necessarily score equally high in analytical intelligence.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（定義反轉＋絕對字眼 necessarily）！Sternberg (1988) 明確指出實用智力（street smarts）「獨立於傳統 IQ（separate from traditional understanding of IQ）」，高實用智力者未必在分析或創造智力有同等高分。"
+        },
+        {
+          "id": "D",
+          "text": "David Wechsler's WISC-V assesses both verbal and nonverbal abilities through 14 subtests grouped into five indices—Verbal Comprehension, Visual Spatial, Fluid Reasoning, Working Memory, and Processing Speed—plus a Full Scale IQ.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！7.5 詳列 WISC-V 的 14 個分測驗與五大指數，展現現代智力測驗重視多元認知歷程。"
+        },
+        {
+          "id": "E",
+          "text": "In Lewis Terman's longitudinal study of over 1,500 children with IQs above 135, the gifted participants grew up to be socially maladjusted and below average in physical build.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（結論完全相反）！Terman (1925, 1947) 的研究正是「推翻」了高智商者適應不良或體弱（weaklings）的刻板印象——受試者長大後教育程度高、成功、心理適應良好，且體格與外貌均高於平均！"
+        }
+      ],
+      "correctAnswers": ["A", "B", "D"],
+      "takeawayZh": "記牢三個反直覺常考點：Gardner 遭批缺實證、Sternberg Practical intelligence 獨立於傳統 IQ、Terman 資優追蹤推翻「高智商體弱怪咖」迷思！"
+    },
+    {
+      "id": "ch07-p2-03",
+      "chapterId": "ch07",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "7.5–7.6 Genetic/Environmental Sources & Fairness",
+      "trapTypes": ["direction_reversal"],
+      "difficulty": "medium",
+      "stem": "Which of the following statements accurately reflect research and legal findings on the origins and fairness of intelligence assessment? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In the Minnesota Study of Twins Reared Apart, identical twins raised apart showed higher IQ correlations than fraternal twins or siblings raised together, supporting a genetic component to intelligence.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Bouchard et al. (1990) 發現即使分開撫養，同卵雙胞胎的 IQ 相關性仍高於同養的異卵雙胞胎與一般手足（Figure 7.16）。"
+        },
+        {
+          "id": "B",
+          "text": "According to the Range of Reaction theory, genetic intellectual potential is a fixed quantity, while whether an individual reaches their full potential depends on environmental stimulation, especially in childhood.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！反應幅度理論（Range of reaction）精準整合遺傳上限與環境刺激的交互影響。"
+        },
+        {
+          "id": "C",
+          "text": "In the 1979 court case Larry P. v. Riles, a California court ruled that standardized IQ tests normed solely on White children were culturally fair and legally valid for placing Black students into special EMR classes.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（判決結果完全相反）！法院裁定這些標準化測驗具「種族與文化偏誤（racially and culturally biased）」，對非裔學童造成歧視性影響並違反多項聯邦民權法案！"
+        },
+        {
+          "id": "D",
+          "text": "Kishiyama et al. (2009) found that children living in poverty exhibited reduced prefrontal brain functioning comparable to children with damage to the lateral prefrontal cortex.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！貧窮帶來的長期日常生存壓力會直接影響大腦前額葉發展，進而壓低 IQ 表現。"
+        },
+        {
+          "id": "E",
+          "text": "Among individuals diagnosed with an intellectual disability, the mild subtype accounts for roughly 85% of cases, and many individuals in this group can be employed and live independently.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全吻合 Table 7.4（Mild 85%、Moderate 10%、Severe 5%、Profound <1%）。"
+        }
+      ],
+      "correctAnswers": ["A", "B", "D", "E"],
+      "takeawayZh": "快速檢核：Range of reaction＝遺傳定潛能上限、環境定發揮程度；Larry P. v. Riles＝推翻具文化偏誤的常模測驗；貧窮衝擊外側前額葉皮質。"
+    },
+    {
+      "id": "ch07-p2-04",
+      "chapterId": "ch07",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "7.3–7.6 Comprehensive High-Vigilance Review",
+      "trapTypes": ["none_true_trap", "concept_swap", "direction_reversal", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Which of the following statement(s) is true according to Chapter 7 on problem solving, intelligence theories, IQ history, and learning disabilities? (Note: There may be more than one correct answer, or NO correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "An algorithm is a quick mental shortcut ('rule of thumb') that saves time without guaranteeing a consistent outcome, whereas a heuristic is an exact step-by-step formula that produces the same result every time.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（定義完全對調）！逐步精確保證相同結果的是「演算法（algorithm）」；省時但不保證最優的心理捷徑才是「捷思法（heuristic）」。"
+        },
+        {
+          "id": "B",
+          "text": "Hindsight bias occurs when a decision-maker fixates excessively on one initial piece of information, whereas anchoring bias occurs when a person believes after an event that the outcome was predictable all along.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩大偏誤互換）！死盯單一初始資訊點是「定錨偏誤（anchoring bias）」；事後諸葛覺得早就可預測才是「後見之明偏誤（hindsight bias）」。"
+        },
+        {
+          "id": "C",
+          "text": "Howard Gardner's Multiple Intelligences Theory includes creative intelligence among its eight intelligences, and in the Cattell-Horn-Carroll (CHC) model, the general intelligence level at the top is the only level that can be directly measured.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重精細陷阱）！(1) Gardner 的八大智力不含 creative intelligence（創造智力在 Sternberg 三元論）；(2) CHC 模型中唯有最底層「狹窄能力（narrow abilities）」可直接測量，頂層一般智力無法直接測量！"
+        },
+        {
+          "id": "D",
+          "text": "Alfred Binet originally created the Wechsler Adult Intelligence Scale (WAIS) for World War I veterans by combining verbal and nonverbal subtests, whereas David Wechsler created the first French verbally based school screening test.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（人物與貢獻對調）！受法國政府委託開發語文取向學童篩檢測驗的是 Alfred Binet；曾與一戰退伍軍人共事並整合語文與非語文分測驗開發 WAIS 的是 David Wechsler！"
+        },
+        {
+          "id": "E",
+          "text": "Because specific learning disabilities such as dyslexia and dysgraphia are mild variants of intellectual disability, affected children almost always score below 70 on standardized IQ tests.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（核心觀念反轉）！課本 7.6 明確強調學習障礙「不是」智能障礙，而是特定神經性損傷，且最常影響「智商平均或高於平均（average to above-average intelligence）」的兒童！"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "⚠️ 高戒心「全不選（None are true）」綜合陷阱題！A/B/D 皆將成對專有名詞偷換，C 踩中 Gardner 與 CHC 最細微的雙重盲點，E 混淆學習障礙與智能障礙，五項全錯（答案 0 項）！"
+    },
+    {
+      "id": "ch07-p2-05",
+      "chapterId": "ch07",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "7.1 & 7.3 Cognition, Schemata & Heuristics",
+      "trapTypes": ["direction_reversal", "absolute_wording", "one_word_poison"],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about concepts, schemata, and problem-solving strategies are accurate according to Sections 7.1 and 7.3? (Select all that apply; there may be more than one or no correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Event schemata (cognitive scripts) can become so deeply automated—such as reflexively checking a chiming smartphone while driving—that they are very difficult to change even when people know they are risky.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！7.1 引述 Bayer & Campbell (2012) 指出事件基模（如開車聽見手機響就自動伸手查看）具高度自動化，極難靠單純意念打破。"
+        },
+        {
+          "id": "B",
+          "text": "A natural concept can only be acquired through direct physical contact with an object, so a concept learned solely through films or books automatically becomes an artificial concept.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（經典定義陷阱）！7.1 明確強調自然概念可透過「直接或間接經驗（direct or indirect experiences）」形成（如透過電影認識雪依然是自然概念）。"
+        },
+        {
+          "id": "C",
+          "text": "According to Pratkanis (1989), people are more likely to rely on heuristics when faced with too much information, limited time, unimportant decisions, very little information, or when a convenient heuristic immediately comes to mind.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完整對應 7.3 課本列出的 Pratkanis (1989) 五大啟動捷思法情境。"
+        },
+        {
+          "id": "D",
+          "text": "Because heuristics follow strict step-by-step formulas, they always guarantee a mathematically optimal answer, whereas algorithms are rough rules of thumb that frequently misfire.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（演算法與捷思法定義對調）！嚴格逐步保證一致正解的是 Algorithm；省時但可能失準的大原則才是 Heuristic。"
+        },
+        {
+          "id": "E",
+          "text": "Functional fixedness occurs exclusively in highly industrialized nations where tools are manufactured for single specialized uses.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（跨文化實證反轉）！German & Barrett (2005) 對厄瓜多非工業化 Shuar 族群的湯匙跨河實驗證實，功能固著普遍存在於工業與非工業社會。"
+        }
+      ],
+      "correctAnswers": ["A", "C"],
+      "takeawayZh": "快速鎖定 2 正解：A（事件基模高度自動化難改）與 C（Pratkanis 五大捷思情境）；其餘三項分別踩中自然概念間接經驗、演算法／捷思法對調與 Shuar 跨文化陷阱！"
+    },
+    {
+      "id": "ch07-p2-06",
+      "chapterId": "ch07",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "7.5–7.6 High-Precision Psychometrics & Learning Disabilities",
+      "trapTypes": ["one_word_poison", "concept_swap", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "Evaluate each of the five statements below with high precision. Which statement(s) accurately match Chapter 7? (Select all that apply; there may be only one, several, or no correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In IQ test construction, norming indicates what a specific age group ideally ought to know rather than what a representative sample actually knows.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（should vs. does 反轉）！7.5 明確指出常模反映該群體「實際知道什麼（what a group does know）」，而不是「應該知道什麼（not what it should know）」。"
+        },
+        {
+          "id": "B",
+          "text": "On modern intelligence scales with a mean of 100 and a standard deviation of 15, roughly 68% of the population scores between 70 and 130.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（標準差範圍算錯）！±1 SD（佔 68% 人口的平均範圍）是「85 至 115」；70 至 130 則是 ±2 SD（涵蓋約 95% 人口）！"
+        },
+        {
+          "id": "C",
+          "text": "Between 30% and 70% of individuals diagnosed with ADHD also have a specific learning disability, and dyslexia—the most common learning disability—stems from neurological difficulties in sound-letter correspondence rather than low overall intelligence.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全吻合 7.6 數據與定義（Riccio et al., 1994; Berninger, 2008）：30–70% ADHD 患者共病學習障礙；最常見的 Dyslexia 源於大腦語音—字母對應處理的神經障礙，並非低智商。"
+        },
+        {
+          "id": "D",
+          "text": "Dyscalculia refers primarily to physical difficulty writing legibly on paper despite strong oral skills, whereas dysgraphia refers to difficulty grasping small quantities without counting them one by one.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（書寫障礙與數學障礙對調）！難以工整書寫的是「Dysgraphia（書寫障礙）」；難以辨識小群數量與算術符號的是「Dyscalculia（數學障礙）」。"
+        },
+        {
+          "id": "E",
+          "text": "Because Rosa's Law (2010) eliminated IQ thresholds from DSM-5, an individual with major adaptive deficits since age 25 and an IQ of 105 still qualifies for an intellectual disability diagnosis.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重診斷條件違背）！Rosa's Law 只是把聯邦用語 mental retardation 改為 intellectual disability；DSM-5 診斷 ID 仍必須同時符合「IQ ≈ ≤70（−2 SD）＋ 重大適應缺損 ＋ 18 歲前發病」。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "精準單選型 Part II（僅 1 項正確）：A 錯在 does/should 反轉；B 把 ±1 SD (85–115) 誤寫成 70–130；D 互換 dysgraphia 與 dyscalculia；E 違反 ID 三大診斷條件——唯有 C 精準無誤！"
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "chapterId": "ch04",
+  "number": 4,
+  "titleEn": "States of Consciousness",
+  "titleZh": "意識狀態",
+  "overview": "本章探討人類從清醒、睡眠、做夢到藥物、催眠與冥想的各類意識狀態。核心考點高度集中於「生理結構與荷爾蒙配對（SCN/松果體/腦垂腺/橋腦）」、「EEG 腦波頻率與振幅光譜（Beta→Alpha→Theta→Delta→REM）」、「NREM 與 REM 睡眠障礙細辨（RBD vs 夢遊 vs 夜驚 vs 猝睡症）」、「四大精神活性藥物對應之神經傳導物質與戒斷致死陷阱」，以及「催眠的解離論 vs 社會認知論」。",
+  "examWeightHint": "超高頻混肴區：(1) SCN（下視丘）vs 松果體（褪黑激素）vs 腦垂腺（生長激素/FSH/LH）；(2) 橋腦控 REM vs 丘腦＋下視丘控慢波睡眠；(3) 夢遊/夜驚屬 NREM vs RBD/猝睡症屬 REM 特徵；(4) 咖啡因（腺苷拮抗劑）、尼古丁（乙醯膽鹼）、LSD（血清素致效劑）、Ketamine/PCP（NMDA 麩胺酸拮抗劑）；(5) 酒精戒斷「會致死」vs 鴉片類戒斷「極痛苦但不會致死」！",
+  "coreConcepts": [
+    {
+      "id": "c04-01",
+      "section": "4.1 What Is Consciousness?",
+      "termEn": "Consciousness, Circadian Rhythm, SCN, Melatonin & Chronotype",
+      "termZh": "意識、晝夜節律、視交叉上核（SCN）、褪黑激素與時型",
+      "definitionZh": "意識（Consciousness）是對內在刺激（痛、餓、情緒）與外在刺激（光、聲音）的覺察。晝夜節律（Circadian rhythm）為約 24 小時的生理週期（如睡醒週期、體溫：高體溫對應警覺，低體溫對應嗜睡）。大腦的生理時鐘位於下視丘的視交叉上核（SCN），直接接收視網膜感光神經元訊號以與外界同步。松果體（Pineal gland）分泌褪黑激素（Melatonin）：黑暗刺激分泌、光線抑制分泌。個人作息偏好（早鳥 vs 夜貓子）稱為時型（Chronotype）。",
+      "definitionEn": "Circadian rhythms (~24h) are regulated by the suprachiasmatic nucleus (SCN) in the hypothalamus via retinal light cues. The pineal gland secretes melatonin (stimulated by darkness, inhibited by light).",
+      "example": "輪班工作者（Rotating shift work）與時差（Jet lag）會讓內在 SCN 與外界脫節，可透過工作時照強光（Bright light therapy）、休息時處於黑暗來重新校準。",
+      "examTip": "務必分清兩大腺體：松果體（Pineal）＝褪黑激素；腦垂腺（Pituitary）＝睡眠時分泌 FSH、LH 與生長激素（Growth hormone）！",
+      "pageRef": "pp. 122–125"
+    },
+    {
+      "id": "c04-02",
+      "section": "4.1–4.2 Insufficient Sleep & Why We Sleep",
+      "termEn": "Sleep Debt, Sleep Rebound, Brain Areas & Theories of Sleep",
+      "termZh": "睡眠債、睡眠反彈、睡眠腦區與睡眠功能理論",
+      "definitionZh": "長期睡眠不足會累積睡眠債（Sleep debt），導致認知與動作表現受損（可與酒駕同等甚至更糟）、免疫下降、血壓與壓力荷爾蒙升高、肥胖；連續 48 小時不睡可能出現幻覺。睡眠受晝夜節律與恆定機制（Homeostatic regulation）共同調節，後者表現為睡眠反彈（Sleep rebound，缺眠後下次入睡更快）。腦區分工：下視丘＋丘腦調控慢波睡眠（Slow-wave sleep）；橋腦（Pons）調控 REM 睡眠。演化假說（節能冬眠說、避天敵說）實證支持薄弱甚至矛盾；相反地，認知與記憶鞏固理論（慢波與 REM 睡眠強化學習、創意、情緒處理）具強力實證支持。",
+      "definitionEn": "Sleep debt impairs cognition and health; homeostatic sleep rebound shortens sleep latency after deprivation. Hypothalamus + thalamus regulate slow-wave sleep; pons regulates REM. Cognitive/memory theories have stronger support than evolutionary energy/predation hypotheses.",
+      "example": "考前通宵死背反而適得其反，因學完新任務後的慢波睡眠對記憶鞏固至關重要（Huber et al., 2004; Stickgold, 2005）。",
+      "examTip": "演化假說陷阱：高天敵風險物種實際上往往睡得「更少」，且能量需求與睡眠時間甚至出現「負相關」（Capellini et al., 2008）！",
+      "pageRef": "pp. 122–128"
+    },
+    {
+      "id": "c04-03",
+      "section": "4.3 Stages of Sleep",
+      "termEn": "EEG Brain Waves & NREM Stages 1–3",
+      "termZh": "腦電波光譜與非快速動眼期（NREM 1–3 期）",
+      "definitionZh": "隨入睡加深，腦波呈現「頻率（Hz）下降、振幅（高度）上升」規律：清醒時為 Beta 波（13–30 Hz，最高頻、最低振幅、高變異）。NREM Stage 1（過渡期，易叫醒，常自認沒睡）：初期出現 Alpha 波（8–12 Hz，放鬆同步），後期轉為 Theta 波（4–7 Hz）。NREM Stage 2（深度放鬆）：以 Theta 波為主，穿插高頻突發的「睡眠紡錘波（Sleep spindles，關乎學習記憶）」與極高振幅的「K-複合波（K-complexes，對外界環境刺激的警覺橋樑）」。NREM Stage 3（深睡／慢波睡眠）：由低頻（< 3 Hz）、最高振幅的 Delta 波主導，最難叫醒。",
+      "definitionEn": "From wakefulness to deep sleep, EEG waves decrease in frequency and increase in amplitude: Beta (13–30 Hz) → Alpha (8–12 Hz) → Theta (4–7 Hz) + spindles/K-complexes (Stage 2) → Delta (<3 Hz, Stage 3).",
+      "example": "若在 Stage 3 深睡中出現過多 Alpha 波活動，受試者就算睡很久醒來仍會覺得沒睡飽（Stone et al., 2008）。",
+      "examTip": "必背順序口訣：B-A-T-D（Beta 13–30 → Alpha 8–12 → Theta 4–7 → Delta <3），頻率遞減、振幅遞增；Spindles & K-complexes 只在 Stage 2！",
+      "pageRef": "pp. 129–132"
+    },
+    {
+      "id": "c04-04",
+      "section": "4.3 Stages of Sleep",
+      "termEn": "REM Sleep ('Paradoxical Sleep') & REM Rebound",
+      "termZh": "快速動眼期（矛盾睡眠）與 REM 反彈",
+      "definitionZh": "REM 睡眠以閉眼下眼球快速轉動、生動做夢、極似清醒狀態的高活躍腦波，以及「隨意肌麻痺（僅保留呼吸與循環肌）」為特徵。因大腦高度活躍但身體完全無張力，故稱「矛盾睡眠（Paradoxical sleep）」。若被剝奪 REM 睡眠，之後補眠會增加 REM 比例（REM rebound），顯示 REM 亦受恆定機制調節，且有助於學習記憶與降低負面事件的情緒負荷。",
+      "definitionEn": "REM sleep combines wake-like brain waves and dreaming with voluntary muscle paralysis ('paradoxical sleep'). REM rebound after deprivation reflects homeostatic regulation and emotional processing.",
+      "example": "熬夜或睡前喝酒抑制 REM 睡眠後，隔晚補眠往往會做特別多、特別生動的夢（REM rebound）。",
+      "examTip": "注意：不僅慢波睡眠（NREM 3），REM 睡眠同樣對學習與記憶扮演重要角色！",
+      "pageRef": "pp. 129–132"
+    },
+    {
+      "id": "c04-05",
+      "section": "4.3 Stages of Sleep",
+      "termEn": "Four Theories of Dreaming & Lucid Dreams",
+      "termZh": "四大做夢理論與清醒夢",
+      "definitionZh": "(1) Freud：夢是通往潛意識之窗，區分外顯內容（Manifest content，夢的表面情節）與潛隱內容（Latent content，隱藏象徵意義，如蛇象徵男性生殖器）。(2) Jung：夢連結全人類共享的集體潛意識與普遍原型（Archetypes）。(3) Rosalind Cartwright：夢反映做夢者清醒時在意的重要生活事件（具實證支持：離婚女性白天越常想前夫，REM 夢中前夫出現越頻繁）。(4) Alan Hobson 激活—統整理論（Activation-synthesis theory）：大腦試圖替 REM 期的神經隨機激活編織意義，新版更提出「原意識（Protoconsciousness）」觀點，視夢為協助清醒適應的腦內虛擬實境。清醒夢（Lucid dream, LaBerge 1990）指做夢時意識到自己在做夢並能控制夢境。",
+      "definitionEn": "Dream theories include Freud's manifest/latent content, Jung's collective unconscious, Cartwright's empirically supported life-events view, and Hobson's activation-synthesis / protoconsciousness theory.",
+      "example": "夢見被蛇追逐：表面情節（被蛇追）＝Manifest content；佛洛伊德解讀為對親密關係的恐懼＝Latent content。",
+      "examTip": "考題愛考誰的做夢理論「具實證研究支持（empirical support）」：Rosalind Cartwright（離婚研究）與 Hobson（神經生物證據），對比缺乏實證的 Freud/Jung！",
+      "pageRef": "pp. 129–132"
+    },
+    {
+      "id": "c04-06",
+      "section": "4.4 Sleep Problems and Disorders",
+      "termEn": "Insomnia & Parasomnias (Sleepwalking, RBD, RLS, Night Terrors)",
+      "termZh": "失眠與異睡症（夢遊、RBD、不寧腿、夜驚）",
+      "definitionZh": "失眠（Insomnia）最常見，診斷標準為「每週至少 3 晚、持續至少 1 個月」難以入睡或維持睡眠，易陷入「焦慮→亢奮→更睡不著」的惡性循環；認知行為治療（CBT）高度有效，安眠藥則易致依賴並長期惡化失眠。異睡症（Parasomnias）指睡眠中出現干擾性動作或體驗，可發生於 NREM 或 REM：夢遊（Somnambulism，主要在 NREM 慢波睡眠，張眼但無回應，治好呼吸問題比苯二氮平類有效）；REM 睡眠行為障礙（RBD，REM 肌肉麻痺失效而把噩夢演成踢打，醒來無記憶，與帕金森氏症等神經退化疾病強相關，用 Clonazepam ± Melatonin 治療）；不寧腿（RLS，靜止時腿部不適、動腿可緩解，與腎病/糖尿病相關）；夜驚（Night terrors，發生於 NREM 期，恐慌尖叫似清醒但安撫無效且事後無記憶）。",
+      "definitionEn": "Insomnia (≥3 nights/wk for ≥1 month) responds well to CBT. Parasomnias include NREM disorders (sleepwalking, night terrors), RLS, and REM Sleep Behavior Disorder (RBD, linked to Parkinson's).",
+      "example": "老先生睡夢中拳打腳踢、誤傷枕邊人，醒來卻完全不記得自己動手 → REM Sleep Behavior Disorder (RBD)。",
+      "examTip": "超級陷阱：夜驚（Night terrors）發生在「NREM 期」且無記憶；一般噩夢（Nightmares）才在 REM 期！而 RBD 發生在「REM 期」，是麻痺機制壞掉！",
+      "pageRef": "pp. 133–137"
+    },
+    {
+      "id": "c04-07",
+      "section": "4.4 Sleep Problems and Disorders",
+      "termEn": "Sleep Apnea (Obstructive vs. Central), SIDS & Narcolepsy",
+      "termZh": "睡眠呼吸中止症（阻塞型 vs. 中樞型）、SIDS 與猝睡症",
+      "definitionZh": "睡眠呼吸中止症（Sleep apnea）表現為睡眠中呼吸暫停 10–20 秒以上、鼾聲大、日間極度疲倦且會加劇心血管疾病：阻塞型（Obstructive）為氣道物理堵塞；中樞型（Central）為大腦發給呼吸肌的訊號中斷。主要以 CPAP（持續氣道正壓呼吸器）或新型 EPAP 治療。嬰兒猝死症（SIDS）好發於 1 歲以下（男嬰高於女嬰），風險因子含早產、家中吸菸、過熱（戴帽）、俯睡與鬆軟寢具，應「仰睡（on their backs）」。猝睡症（Narcolepsy）為無法抗拒的突發入睡，常伴隨猝倒（Cataplexy，類似 REM 麻痺的肌張力喪失）與約 1/3 患者出現生動幻覺，常由「強烈情緒喚起或壓力」觸發，醒後感到精神煥發！與下視丘泌素（Hypocretin）不足有關，目前以中樞興奮劑（如安非他命類）治療。",
+      "definitionEn": "Sleep apnea is obstructive (blocked airway) or central (disrupted brain signals), treated with CPAP. SIDS prevention requires back-sleeping. Narcolepsy involves irresistible sleep attacks, cataplexy, reduced hypocretin, and stimulant therapy.",
+      "example": "大笑或激動時突然全身無力癱軟並睡著，10 分鐘醒來卻覺得精神很好 → Narcolepsy with cataplexy！",
+      "examTip": "兩大反直覺細節：(1) 猝睡症發作常由「高情緒喚起/壓力」誘發，且醒後感覺「神清氣爽（refreshed）」；(2) 用「興奮劑（amphetamines）」治猝睡症但現有藥物尚未直接作用於 hypocretin 系統。",
+      "pageRef": "pp. 133–137"
+    },
+    {
+      "id": "c04-08",
+      "section": "4.5 Substance Use and Abuse",
+      "termEn": "DSM-5 Substance Use Disorder: Physical vs. Psychological Dependence, Tolerance & Withdrawal",
+      "termZh": "物質使用障礙：生理 vs. 心理依賴、耐受性與戒斷",
+      "definitionZh": "DSM-5 定義物質使用障礙為明知嚴重不良後果仍強迫用藥。生理依賴（Physical dependence）涉及身體機能改變，停藥會產生戒斷症狀（Withdrawal，通常與藥物原本效果相反）並伴隨耐受性（Tolerance，需不斷加量才達同等效果）。心理依賴（Psychological dependence / 渴求 craving）是對藥物的情緒需求，DSM-5 特別將其納入標準，因為單憑生理依賴（耐受性與戒斷）不足以診斷濫用——病人規律服用合法處方藥也可能出現生理耐受與戒斷。",
+      "definitionEn": "Physical dependence involves tolerance and withdrawal (typically opposite to drug effects); psychological dependence is emotional craving (added in DSM-5 because physical dependence alone occurs with non-abused medications).",
+      "example": "長期服用鎮靜劑者停藥後會出現強烈煩躁與過度亢奮（與鎮靜效果相反）。",
+      "examTip": "必考致死區別：長期高劑量「酒精與巴比妥酸鹽（中樞抑制劑）」的戒斷「可能致命（life-threatening）」，必須醫療監護；但「鴉片類（Opioids）」戒斷雖如重感冒般極度痛苦，卻「不會致命（not life-threatening）」！",
+      "pageRef": "pp. 138–145"
+    },
+    {
+      "id": "c04-09",
+      "section": "4.5 Substance Use and Abuse",
+      "termEn": "Depressants & Stimulants (Neurotransmitter Mechanisms)",
+      "termZh": "中樞抑制劑與中樞興奮劑之神經傳導機制",
+      "definitionZh": "抑制劑（Depressants：酒精、巴比妥酸鹽 Barbiturates、苯二氮平類 Benzodiazepines）：皆作為 GABA 致效劑（Agonists），開啟氯離子通道讓負電荷 Cl⁻ 流入神經元、抑制神經放電；孕期飲酒會導致胎兒酒精症候群（FASD/FAS）。興奮劑（Stimulants）提升神經活動：(1) 古柯鹼（Cocaine）阻斷多巴胺再回收；(2) 安非他命／甲基安非他命（Amphetamines/Meth）既阻斷多巴胺再回收又促進釋放（反直覺地可用於治療 ADHD，因提升前額葉與基底核的衝動控制）；(3) MDMA（搖頭丸）具輕度興奮＋改變知覺；長期濫用興奮劑會耗竭單胺類（DA、NE、5-HT）；(4) 咖啡因（Caffeine）是「腺苷拮抗劑（Adenosine antagonist）」，阻斷促眠的腺苷受體；(5) 尼古丁（Nicotine）作用於「乙醯膽鹼受體（Acetylcholine receptors）」。",
+      "definitionEn": "Depressants are GABA agonists (opening Cl- channels). Stimulants include cocaine (DA reuptake blocker), amphetamines (DA reuptake blocker + release; treat ADHD via PFC/basal ganglia), caffeine (adenosine antagonist), and nicotine (ACh receptors).",
+      "example": "為什麼用興奮劑 Adderall 治療過動症（ADHD）？因為它增強前額葉皮質（PFC）與基底核中掌管衝動控制的神經傳導活性。",
+      "examTip": "高頻神經傳導物質陷阱：咖啡因不是直接多巴胺致效劑，主機制是「腺苷拮抗劑」；尼古丁作用於「乙醯膽鹼（ACh）」受體！",
+      "pageRef": "pp. 138–145"
+    },
+    {
+      "id": "c04-10",
+      "section": "4.5 Substance Use and Abuse",
+      "termEn": "Opioids / Opiates & Hallucinogens",
+      "termZh": "鴉片類藥物（天然 vs. 合成）與迷幻劑",
+      "definitionZh": "鴉片類（Opioids）具強效止痛（Analgesic）效果，模擬人體內生性鴉片系統，濫用潛力極高。天然衍生自罌粟者稱 Opiates（如嗎啡、可待因）；合成版本稱 Opioids（如美沙酮 Methadone、羥考酮 Oxycodone、芬太尼 Fentanyl）。海洛因過量可致呼吸抑制死亡，可用 Naloxone 逆轉過量；戒斷治療常使用較低欣快感的合成鴉片美沙酮（Methadone）或 Buprenorphine。迷幻劑（Hallucinogens）引發劇烈感覺、體感與時間扭曲：LSD 與 Mescaline 為「血清素致效劑（Serotonin agonists）」；PCP（天使塵）與 Ketamine 為「NMDA 麩胺酸受體拮抗劑（NMDA glutamate antagonists）」。一般而言，迷幻劑的濫用潛力低於前述三類藥物。",
+      "definitionEn": "Opioids mimic endogenous painkillers (natural opiates vs. synthetic opioids; methadone eases withdrawal, naloxone reverses overdose). Hallucinogens include LSD/mescaline (serotonin agonists) and PCP/ketamine (NMDA glutamate antagonists), with lower abuse potential.",
+      "example": "使用止痛處方鴉片類不到一週即可能產生生理成癮，停藥時的疼痛反彈常被病患誤以為原病灶復發而持續用藥。",
+      "examTip": "記牢迷幻劑兩派受體：LSD/Mescaline ＝ Serotonin AGONIST；PCP/Ketamine ＝ NMDA Glutamate ANTAGONIST！",
+      "pageRef": "pp. 138–145"
+    },
+    {
+      "id": "c04-11",
+      "section": "4.6 Other States of Consciousness",
+      "termEn": "Hypnosis (Dissociation vs. Social-Cognitive) & Meditation",
+      "termZh": "催眠（解離論 vs. 社會認知論）與冥想",
+      "definitionZh": "催眠（Hypnosis）為極度專注於自我、對外界刺激注意力降至最低的狀態，具四大步驟（單一專注、放鬆、開放信任、想像力）；多數人至少具中度可催眠性，對疼痛管理、焦慮、戒菸等具一定輔助療效，但提升記憶或技能的效果「非常有限（very modest, Raz 2011）」。兩大理論：(1) 解離論（Dissociation theory，Ernest Hilgard 冰水實驗：受催眠者口頭報告不痛，卻仍按下表示疼痛的按鈕，顯示意識解離）；(2) 社會認知論（Social-cognitive theory，Coe & Sarbin：並非真正意識解離，而是扮演「被催眠者」的社會角色期待）。冥想（Meditation）源於宗教傳統、可獨自進行（不同於催眠通常需治療師引導），透過清空思緒達放鬆專注，正念冥想（Mindfulness）聚焦內在歷程或外在對象，有助減壓、改善睡眠與止痛。",
+      "definitionEn": "Hypnosis is explained by dissociation theory (Hilgard's ice-water study) vs. social-cognitive role theory (Coe & Sarbin). Meditation can be practiced alone, has religious roots, and aids stress, sleep, and pain.",
+      "example": "Hilgard 冰水實驗中，受試者一方面說「手不痛」，另一隻手卻誠實按按鈕回報疼痛 → 支持意識解離論。",
+      "examTip": "美國心臟協會（AHA）立場陷阱：AHA 認為冥想「可搭配傳統療法」管理高血壓，但「目前數據仍不足以做出正式推薦（not sufficient data for a recommendation）」！",
+      "pageRef": "pp. 146–148"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair04-01",
+      "category": "4.1–4.2 睡眠腦區與內分泌腺體",
+      "left": {
+        "termEn": "SCN (Hypothalamus) vs. Pineal Gland vs. Pituitary Gland",
+        "termZh": "視交叉上核 vs. 松果體 vs. 腦垂腺",
+        "keyPoint": "SCN 在「下視丘」是生理時鐘；「松果體」分泌褪黑激素（Melatonin）；「腦垂腺」在睡眠時分泌 FSH、LH 與生長激素（Growth hormone）。"
+      },
+      "right": {
+        "termEn": "Thalamus + Hypothalamus vs. Pons",
+        "termZh": "丘腦＋下視丘 vs. 橋腦",
+        "keyPoint": "丘腦與下視丘合力調控「慢波睡眠（Slow-wave sleep / Stage 3）」；橋腦（Pons）負責調控「REM 睡眠」。"
+      },
+      "trapWarning": "考題極愛把「分泌生長激素」錯配給松果體，或把「調控 REM 睡眠」錯配給丘腦／海馬迴！"
+    },
+    {
+      "id": "pair04-02",
+      "category": "4.3 腦波頻率與睡眠階段",
+      "left": {
+        "termEn": "Stage 1 (Alpha → Theta) vs. Stage 2 (Spindles & K-Complexes)",
+        "termZh": "NREM 1 期 vs. NREM 2 期",
+        "keyPoint": "Stage 1 早期為 Alpha（8–12 Hz）轉 Theta（4–7 Hz），極易醒且常覺得自己沒睡；Stage 2 仍以 Theta 為主但出現「睡眠紡錘波」與「K-複合波」。"
+      },
+      "right": {
+        "termEn": "Stage 3 (Delta / Slow-Wave) vs. REM (Paradoxical)",
+        "termZh": "NREM 3 期（慢波深睡）vs. REM 期（矛盾睡眠）",
+        "keyPoint": "Stage 3＝最低頻（<3 Hz）最高振幅 Delta 波、最難叫醒；REM＝腦波酷似清醒 Beta 波＋眼球快動＋隨意肌麻痺＋生動做夢。"
+      },
+      "trapWarning": "小心頻率與振幅方向反轉：越深睡（Beta→Delta）頻率越「低（Hz 變小）」、振幅越「高（波峰變大）」！"
+    },
+    {
+      "id": "pair04-03",
+      "category": "4.3 做夢四大理論對照",
+      "left": {
+        "termEn": "Freud (Manifest vs. Latent) & Jung (Collective Unconscious)",
+        "termZh": "佛洛伊德 vs. 榮格",
+        "keyPoint": "Freud 區分表面情節（Manifest）與潛藏象徵（Latent）；Jung 認為夢反映跨文化共通的集體潛意識與原型（Archetypes）。兩者皆缺乏現代實證支持。"
+      },
+      "right": {
+        "termEn": "Cartwright (Life Events) vs. Hobson (Activation-Synthesis)",
+        "termZh": "Cartwright vs. Hobson",
+        "keyPoint": "Cartwright（離婚研究實證）：夢反映清醒時在意的重要生活事件；Hobson：大腦統整 REM 隨機神經激活，並視夢為「原意識（Protoconsciousness）」虛擬實境。"
+      },
+      "trapWarning": "別把 Manifest（表面劇情）與 Latent（潛藏真義）搞反，也別把具實證支持的 Cartwright 誤當成 Freud！"
+    },
+    {
+      "id": "pair04-04",
+      "category": "4.4 異睡症最易混雙胞胎（NREM vs. REM）",
+      "left": {
+        "termEn": "Sleepwalking & Night Terrors (NREM)",
+        "termZh": "夢遊與夜驚（皆屬 NREM 期）",
+        "keyPoint": "夢遊主要發生在 NREM 慢波深睡；夜驚亦發生在 NREM 期（尖叫恐慌、安撫無效、醒後無記憶、迅速回睡），與 REM 噩夢完全不同！"
+      },
+      "right": {
+        "termEn": "REM Sleep Behavior Disorder (RBD, REM)",
+        "termZh": "REM 睡眠行為障礙（屬 REM 期）",
+        "keyPoint": "REM 正常的肌肉麻痺失效，導致患者在惡夢中拳打腳踢、傷害自己或伴侶（事後亦無記憶），與帕金森氏症等神經退化疾病高度相關。"
+      },
+      "trapWarning": "超高頻陷阱：看到「夢中恐慌尖叫＋醒來不記得＋NREM」＝Night terrors；看到「夢中揮拳踢打＋REM 肌肉未麻痺＋帕金森風險」＝RBD！"
+    },
+    {
+      "id": "pair04-05",
+      "category": "4.4 呼吸中止症二分法",
+      "left": {
+        "termEn": "Obstructive Sleep Apnea",
+        "termZh": "阻塞型睡眠呼吸中止症",
+        "keyPoint": "睡眠時「氣道物理性堵塞（blocked airway）」使空氣無法進入肺部，常見於體重過重與嚴重打鼾者。"
+      },
+      "right": {
+        "termEn": "Central Sleep Apnea",
+        "termZh": "中樞型睡眠呼吸中止症",
+        "keyPoint": "氣道未必堵塞，問題出在「大腦傳給呼吸肌肉的調控訊號中斷（disruption in brain signals）」。"
+      },
+      "trapWarning": "考題常把「大腦訊號中斷」錯標成 Obstructive，記住 Central＝中樞神經（大腦）訊號問題！"
+    },
+    {
+      "id": "pair04-06",
+      "category": "4.4 猝睡症 vs. RBD（肌肉張力方向剛好相反！）",
+      "left": {
+        "termEn": "Narcolepsy & Cataplexy",
+        "termZh": "猝睡症與猝倒",
+        "keyPoint": "在「清醒時」不當觸發 REM 特徵——突發睡眠與「突然失去肌肉張力（癱軟）」，常由情緒激動誘發，醒來精神煥發，用興奮劑治療。"
+      },
+      "right": {
+        "termEn": "REM Sleep Behavior Disorder (RBD)",
+        "termZh": "REM 睡眠行為障礙",
+        "keyPoint": "在「REM 睡眠時」該有的肌肉麻痺「反而沒有發生」，導致過度肢體暴力動作，用鎮靜劑 Clonazepam 治療。"
+      },
+      "trapWarning": "一正一反神對照：Cataplexy＝不該麻痺（清醒）時突然麻痺；RBD＝該麻痺（REM）時沒有麻痺！"
+    },
+    {
+      "id": "pair04-07",
+      "category": "4.5 依賴類型與戒斷致死陷阱",
+      "left": {
+        "termEn": "Physical Dependence (Tolerance & Withdrawal)",
+        "termZh": "生理依賴（耐受性與戒斷）",
+        "keyPoint": "身體機能改變導致停藥出現相反戒斷症狀；單有生理依賴不足以診斷物質使用障礙（合法處方藥也會出現）。"
+      },
+      "right": {
+        "termEn": "Psychological Dependence (Craving) & Withdrawal Lethality",
+        "termZh": "心理依賴（渴求）與戒斷致死區別",
+        "keyPoint": "心理依賴是情緒需求與渴求（DSM-5 新增關鍵指標）。切記：「酒精／巴比妥酸鹽」戒斷可致死；「鴉片類」戒斷極痛苦（類重感冒）但不致死！"
+      },
+      "trapWarning": "90% 學生會猜海洛因戒斷比酒精更容易致死——錯！課本明確指出酒精／巴比妥酸鹽戒斷才可能危及生命（life-threatening），鴉片類戒斷「not life-threatening」（致死的是過量 overdose）！"
+    },
+    {
+      "id": "pair04-08",
+      "category": "4.5 興奮劑三巨頭之不同受體機制",
+      "left": {
+        "termEn": "Cocaine vs. Amphetamines",
+        "termZh": "古柯鹼 vs. 安非他命",
+        "keyPoint": "古柯鹼「阻斷多巴胺再回收」；安非他命（含冰毒、Adderall）則是「既阻斷多巴胺再回收，又促進多巴胺釋放」。"
+      },
+      "right": {
+        "termEn": "Caffeine vs. Nicotine",
+        "termZh": "咖啡因 vs. 尼古丁",
+        "keyPoint": "雖同屬興奮劑，但主機制完全不是多巴胺：咖啡因＝「腺苷拮抗劑（Adenosine antagonist）」；尼古丁＝作用於「乙醯膽鹼（ACh）受體」。"
+      },
+      "trapWarning": "Part II 經典混毒句：「古柯鹼、安非他命、咖啡因與尼古丁都主要靠阻斷多巴胺再回收運作」→ 錯！"
+    },
+    {
+      "id": "pair04-09",
+      "category": "4.5 鴉片類解毒與替代藥物",
+      "left": {
+        "termEn": "Methadone & Buprenorphine",
+        "termZh": "美沙酮與丁基原啡因",
+        "keyPoint": "較低欣快感的合成鴉片類藥物，用於「長期減緩鴉片戒斷症狀（manage withdrawal）」。"
+      },
+      "right": {
+        "termEn": "Naloxone",
+        "termZh": "納洛酮",
+        "keyPoint": "用於緊急「逆轉鴉片類藥物過量（overdose-reversal drug）」以挽救呼吸抑制死亡。"
+      },
+      "trapWarning": "別把減緩戒斷的 Methadone 跟緊急逆轉過量的 Naloxone 搞混！同時區分 Opiate（天然罌粟）vs Opioid（含合成）。"
+    },
+    {
+      "id": "pair04-10",
+      "category": "4.5 迷幻劑兩大受體系統",
+      "left": {
+        "termEn": "LSD & Mescaline",
+        "termZh": "LSD 與麥司卡林",
+        "keyPoint": "作為「血清素致效劑（Serotonin agonists）」產生強烈視覺與感官幻覺。"
+      },
+      "right": {
+        "termEn": "PCP & Ketamine",
+        "termZh": "天使塵與氯胺酮",
+        "keyPoint": "屬解離性麻醉劑，作為「NMDA 麩胺酸受體拮抗劑（NMDA glutamate antagonists）」運作。"
+      },
+      "trapWarning": "一為致效劑（Serotonin agonist），一為拮抗劑（NMDA glutamate antagonist），考題超愛把受體與作用方向對調！"
+    },
+    {
+      "id": "pair04-11",
+      "category": "4.6 催眠兩大理論對決",
+      "left": {
+        "termEn": "Dissociation Theory (Hilgard)",
+        "termZh": "意識解離論（希爾加德）",
+        "keyPoint": "催眠是真正的意識分離／解離狀態（如邊開車邊放空）。證據：冰水實驗中受試者口說不痛卻仍按鈕回報疼痛。"
+      },
+      "right": {
+        "termEn": "Social-Cognitive Theory (Coe & Sarbin)",
+        "termZh": "社會認知角色論",
+        "keyPoint": "否認催眠是特殊解離狀態，主張受試者只是在「扮演符合社會期待的『被催眠者角色』」。"
+      },
+      "trapWarning": "注意區分兩派核心分歧：是否承認催眠為「獨立的解離意識狀態」。"
+    },
+    {
+      "id": "pair04-12",
+      "category": "4.6 催眠 vs. 冥想",
+      "left": {
+        "termEn": "Hypnosis",
+        "termZh": "催眠",
+        "keyPoint": "通常透過「治療師與個案互動」引導暗示，仰賴高度受暗示性（suggestibility）；對記憶增強的效果非常有限（modest）。"
+      },
+      "right": {
+        "termEn": "Meditation (incl. Mindfulness)",
+        "termZh": "冥想（含正念冥想）",
+        "keyPoint": "源於「宗教傳統」，個人可「獨自進行（alone）」，核心為清空思緒、專注當下單一目標以達放鬆覺察。"
+      },
+      "trapWarning": "兩者皆有助於止痛、焦慮與壓力管理，但「源於宗教＋可獨自執行」專指 Meditation！"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study04-01",
+      "researcher": "Williamson & Feyer (2000) / Killgore et al. (2007, 2014)",
+      "year": "2000 / 2014",
+      "nameEn": "Sleep Deprivation vs. Alcohol Intoxication & 24–48h Effects",
+      "nameZh": "睡眠剝奪與酒駕同等損害研究",
+      "section": "4.1",
+      "paradigm": "比較長期睡眠剝奪與酒精中毒對認知與動作表現之影響，並觀察連續 24–48 小時不睡的症狀。",
+      "keyFindings": "睡眠剝奪對認知與動作的傷害可等於甚至超過酒精中毒；連續清醒逾 24 小時或多晚少於 4 小時即損害認知與道德判斷，連續 48 小時不睡甚至可能產生幻覺。",
+      "examAngle": "說明睡眠債不只是「覺得累」，而是具體的生理與道德判斷受損。",
+      "pageRef": "pp. 122–125"
+    },
+    {
+      "id": "study04-02",
+      "researcher": "Capellini et al. (2008) & Lesku et al. (2006)",
+      "year": "2006 / 2008",
+      "nameEn": "Comparative Evolutionary Studies of Sleep Across Species",
+      "nameZh": "跨物種演化睡眠假說檢驗",
+      "section": "4.2",
+      "paradigm": "跨物種比較能量消耗、天敵捕食風險與睡眠時數／深度之關聯。",
+      "keyFindings": "反駁簡單的節能說與避敵說：能量需求與睡眠時間呈負相關，高天敵風險物種反倒睡得更少，且深睡時數與捕食風險無明顯關聯。",
+      "examAngle": "極易在 Part II 出現「演化節能說獲得跨物種研究強烈證實」的錯誤陷阱！",
+      "pageRef": "pp. 126–128"
+    },
+    {
+      "id": "study04-03",
+      "researcher": "Huber et al. (2004) & Stickgold (2005) & Stone et al. (2008)",
+      "year": "2004–2008",
+      "nameEn": "Slow-Wave Sleep Memory Consolidation & Alpha Intrusion",
+      "nameZh": "慢波睡眠記憶鞏固與 Stage 3 Alpha 波干擾研究",
+      "section": "4.2–4.3",
+      "paradigm": "檢驗學習新任務後的慢波睡眠表現，以及 Stage 3 中出現 Alpha 波對主觀清醒感的影響。",
+      "keyFindings": "學習後經歷慢波睡眠可顯著提升作業表現與記憶形成；相反地，若 Stage 3 出現較多 Alpha 波，即使睡足時數醒來仍不覺提神。",
+      "examAngle": "Stage 3 出現 Alpha 波導致睡不飽（Stone et al., 2008）是超細膩的高難度考點。",
+      "pageRef": "pp. 126–132"
+    },
+    {
+      "id": "study04-04",
+      "researcher": "Rosalind Cartwright et al. (2006)",
+      "year": "2006",
+      "nameEn": "Divorce & REM Dream Content Study",
+      "nameZh": "離婚女性 REM 夢境內容實證研究",
+      "section": "4.3",
+      "paradigm": "五個月內多次詢問正經歷離婚的女性白天想起前夫的頻率，並在睡眠實驗室於 REM 期喚醒記錄夢境內容。",
+      "keyFindings": "白天想念前夫的程度與前夫出現在 REM 夢境中的次數呈顯著正相關，為「夢境反映重要清醒生活事件」提供實證支持。",
+      "examAngle": "與 Freud（潛隱象徵）及 Hobson（激活統整／原意識）並列考區辨。",
+      "pageRef": "pp. 129–132"
+    },
+    {
+      "id": "study04-05",
+      "researcher": "Alan Hobson (2002, 2009) & Stephen LaBerge (1990)",
+      "year": "1990 / 2009",
+      "nameEn": "Activation-Synthesis, Protoconsciousness & Lucid Dreaming",
+      "nameZh": "激活—統整理論、原意識與清醒夢",
+      "section": "4.3",
+      "paradigm": "從神經科學分析 REM 期腦活動與做夢者覺察夢境的現象。",
+      "keyFindings": "早期主張夢是編織 REM 隨機神經訊號的產物；更新版提出「原意識（protoconsciousness）」視夢為幫助清醒功能的腦內虛擬實境，並引用清醒夢研究作為支持。",
+      "examAngle": "區分早期與更新版 Hobson 理論（Protoconsciousness）。",
+      "pageRef": "pp. 129–132"
+    },
+    {
+      "id": "study04-06",
+      "researcher": "Guilleminault et al. (2005)",
+      "year": "2005",
+      "nameEn": "Pharmacotherapy vs. Breathing Treatment for Sleepwalking",
+      "nameZh": "夢遊治療：苯二氮平類 vs. 呼吸障礙治療",
+      "section": "4.4",
+      "paradigm": "追蹤同時有夢遊（Somnambulism）與睡眠呼吸問題的患者接受不同治療之效果。",
+      "keyFindings": "苯二氮平類（Benzodiazepines）未能緩解夢遊；但當伴隨的睡眠呼吸問題獲得有效治療後，所有患者的夢遊均顯著減少。",
+      "examAngle": "破除「安眠鎮靜藥最能治夢遊」的直覺誤區！",
+      "pageRef": "pp. 133–137"
+    },
+    {
+      "id": "study04-07",
+      "researcher": "McCarty (2010) & Mignot (2012)",
+      "year": "2010 / 2012",
+      "nameEn": "Narcolepsy Case Study & Hypocretin Research",
+      "nameZh": "猝睡症個案研究與下視丘泌素（Hypocretin）",
+      "section": "4.4",
+      "paradigm": "追蹤一名 50 歲女性單側右側猝倒（cataplexy）且無幻覺的猝睡症患者，並檢視神經傳導機制。",
+      "keyFindings": "展現猝睡症症狀與療效的高度個別差異：單用興奮劑無效，改採「興奮劑＋抗憂鬱劑」後顯著改善；猝睡症與腦內 hypocretin 不足相關。",
+      "examAngle": "證明猝睡症不一定同時出現幻覺或全身癱軟，且對單一藥物反應因人而異。",
+      "pageRef": "pp. 133–137"
+    },
+    {
+      "id": "study04-08",
+      "researcher": "Kromann & Nielson (2012)",
+      "year": "2012",
+      "nameEn": "First Clinical Case of Severe Soda/Caffeine Dependence",
+      "nameZh": "首例重度汽水咖啡因依賴臨床個案",
+      "section": "4.5",
+      "paradigm": "報告一名 40 歲女性每日飲用 3 公升含咖啡因汽水、同時服用抗憂鬱劑但憂鬱惡化且出現心血管與糖尿病警訊。",
+      "keyFindings": "符合所有物質依賴診斷標準；將汽水減量至每日少於 12 盎司後，身心健康逐步改善。",
+      "examAngle": "證明即使是合法、相對安全的咖啡因，過量仍會造成嚴重依賴與身心病變。",
+      "pageRef": "pp. 138–145"
+    },
+    {
+      "id": "study04-09",
+      "researcher": "Ernest Hilgard & Josephine Hilgard (1994)",
+      "year": "1994",
+      "nameEn": "Hypnosis Ice-Water Pain Dissociation Experiment",
+      "nameZh": "催眠冰水止痛解離實驗",
+      "section": "4.6",
+      "paradigm": "將受催眠者手臂浸入冰水，暗示他們不會感到痛，但同時告知若覺得痛可按下按鈕。",
+      "keyFindings": "受試者口頭宣稱完全不痛，卻實際按下了代表疼痛的按鈕 → 支持催眠為「意識解離（dissociation）」狀態。",
+      "examAngle": "與 Coe & Sarbin 的「社會認知角色論」構成經典對比考題。",
+      "pageRef": "pp. 146–148"
+    },
+    {
+      "id": "study04-10",
+      "researcher": "Brook et al. / American Heart Association (2013)",
+      "year": "2013",
+      "nameEn": "AHA Evaluation of Meditation for Hypertension",
+      "nameZh": "美國心臟協會對冥想降血壓之科學評估",
+      "section": "4.6",
+      "paradigm": "系統評估冥想作為高血壓管理輔助手段之實證強度。",
+      "keyFindings": "研究顯示冥想有助降低血壓，AHA 認為可「配合傳統治療」使用，但強調目前尚無足夠證據做出正式臨床推薦。",
+      "examAngle": "Part II 避免把「可輔助使用」過度推論成「可取代藥物／AHA 正式推薦首選」！ ",
+      "pageRef": "pp. 146–148"
+    }
+  ],
+  "pdfPages": "pp. 121–156",
+  "theoryEvidence": [
+    {
+      "id": "te04-01",
+      "section": "§4.2",
+      "theoryEn": "Evolutionary (Energy/Predation) vs. Cognitive Function of Sleep",
+      "theoryZh": "睡眠的演化節能／避敵說 vs. 認知記憶鞏固理論",
+      "claim": "演化說主張睡眠為節省能量或躲避夜間天敵；認知說則主張睡眠核心功能為記憶鞏固、學習與情緒調節。",
+      "supportingEvidence": "慢波睡眠與 REM 睡眠確實顯著提升新技能表現、創意推理與情緒處理（Huber et al., 2004; Stickgold, 2005; Walker, 2009）。",
+      "limitsChallenges": "跨物種比較研究（Capellini et al., 2008; Lesku et al., 2006）反駁單純節能與避敵說：高能量需求物種反而睡較少、高天敵風險物種亦睡較少，顯示睡眠並無單一普世演化功能。"
+    },
+    {
+      "id": "te04-02",
+      "section": "§4.3",
+      "theoryEn": "Psychodynamic Dream Theory vs. Cartwright & Hobson",
+      "theoryZh": "精神分析釋夢 vs. 清醒生活事件論＆激活統整／原意識論",
+      "claim": "Freud 與 Jung 視夢為潛意識願望偽裝或集體原型；Cartwright 認為夢反映清醒在意事件；Hobson 主張大腦編織 REM 神經激活形成原意識虛擬實境。",
+      "supportingEvidence": "Cartwright et al. (2006) 離婚女性追蹤研究證實清醒掛念與夢中出現呈顯著正相關；Horikawa et al. (2013) 以 fMRI 解碼夢境視覺意象支持神經基礎。",
+      "limitsChallenges": "Freud 的潛隱象徵詮釋缺乏客觀檢驗標準與實證支持；早期激活統整理論因過度否定夢境與清醒情緒的連貫性，促使 Hobson (2009) 修正為 protoconsciousness。"
+    },
+    {
+      "id": "te04-03",
+      "section": "§4.5",
+      "theoryEn": "DSM-5 Substance Use Disorder: Physical vs. Psychological Dependence",
+      "theoryZh": "物質使用障礙：生理依賴 vs. 心理渴求",
+      "claim": "現代診斷強調明知負面後果仍強迫用藥，將「心理依賴／渴求（craving）」納入 DSM-5 核心準則。",
+      "supportingEvidence": "神經藥理學闡明多巴胺獎賞迴路、GABA 抑制、腺苷拮抗等機制，並區分出酒精／巴比妥酸鹽戒斷可致死 vs 鴉片類戒斷不致死的臨床風險。",
+      "limitsChallenges": "單憑耐受性與戒斷（生理依賴）不足以診斷成癮，因規律使用合法處方藥（如止痛藥、抗憂鬱劑）者亦會出現生理依賴。"
+    },
+    {
+      "id": "te04-04",
+      "section": "§4.6",
+      "theoryEn": "Hypnosis: Dissociation Theory vs. Social-Cognitive Role Theory",
+      "theoryZh": "催眠雙理論：意識解離論 vs. 社會認知角色論",
+      "claim": "Hilgard 主張催眠是真正的意識解離狀態；Coe & Sarbin 則認為受催眠者僅是在扮演符合社會期待的角色。",
+      "supportingEvidence": "Hilgard 冰水止痛實驗中受試者口頭稱不痛卻按下疼痛按鈕，加上腦造影顯示催眠伴隨全腦功能變化，支持解離觀點；暗示期待操弄則支持社會認知觀點。",
+      "limitsChallenges": "兩派至今尚無單一實驗可徹底排斥對方；此外臨床檢驗顯示催眠提升記憶或技能的效果非常有限（Raz, 2011），遠不如大眾媒體誇大。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr04-01",
+      "section": "§4.2–4.3",
+      "authors": "Matthew P. Walker",
+      "year": "2009",
+      "title": "The role of sleep in cognition and emotion",
+      "venue": "Annals of the New York Academy of Sciences, 1156(1), 168–197",
+      "takeawayZh": "系統整合 NREM 慢波睡眠於記憶鞏固、以及 REM 睡眠於情緒記憶處理之關鍵神經科學證據。",
+      "url": "https://scholar.google.com/scholar?q=Matthew+Walker+2009+The+role+of+sleep+in+cognition+and+emotion"
+    },
+    {
+      "id": "fr04-02",
+      "section": "§4.3",
+      "authors": "J. Allan Hobson",
+      "year": "2009",
+      "title": "REM sleep and dreaming: Towards a theory of protoconsciousness",
+      "venue": "Nature Reviews Neuroscience, 10(11), 803–813",
+      "takeawayZh": "Hobson 更新經典激活—統整理論的代表作，提出 REM 做夢如同協助清醒適應的「原意識」虛擬實境。",
+      "url": "https://scholar.google.com/scholar?q=Hobson+2009+REM+sleep+and+dreaming+Towards+a+theory+of+protoconsciousness"
+    },
+    {
+      "id": "fr04-03",
+      "section": "§4.6",
+      "authors": "Ernest R. Hilgard",
+      "year": "1977",
+      "title": "Divided Consciousness: Multiple Controls in Human Thought and Action",
+      "venue": "John Wiley & Sons",
+      "takeawayZh": "闡述催眠「隱藏觀察者（hidden observer）」與意識解離理論的經典專著。",
+      "url": "https://scholar.google.com/scholar?q=Ernest+Hilgard+1977+Divided+Consciousness+Multiple+Controls+in+Human+Thought"
+    }
+  ]
+}

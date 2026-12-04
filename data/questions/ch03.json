@@ -1,0 +1,1126 @@
+{
+  "chapterId": "ch03",
+  "titleEn": "Biopsychology",
+  "titleZh": "生物心理學",
+  "styleGuideVersion": "CUHK-Midterm-Aligned-v2-Expanded21",
+  "questions": [
+    {
+      "id": "ch03-p1-01",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.1",
+      "trapTypes": [
+        "one_word_poison",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "In rural Zambia where malaria is prevalent, Luwi carries one copy of the sickle-cell gene (heterozygous), her sister Sena carries no copies, and their cousin carries two copies (homozygous). Based on Darwin's theory of natural selection and Chapter 3, which statement accurately predicts their outcomes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Luwi and her homozygous cousin enjoy complete immunity to malaria, which explains why sickle-cell anemia is equally advantageous in the United States.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重錯誤）。第一，課文明確指出帶兩份基因的純合子（full-blown sickle-cell anemia）「不具（does not provide）」瘧疾免疫力；第二，美國極少瘧疾，故該基因在美國無任何生存優勢。"
+        },
+        {
+          "id": "B",
+          "text": "Luwi gains malaria resistance in Zambia, whereas homozygous sickle-cell anemia offers no malaria immunity and provides no benefit where malaria is rare.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！異合子（1 份基因）的血球與免疫變化能抵抗瘧疾寄生蟲，因此在非洲瘧疾區具高度適應優勢；反之，純合子（2 份基因）罹患嚴重貧血且不具瘧疾保護，而在無瘧疾的美國此基因對任何人都無益處。"
+        },
+        {
+          "id": "C",
+          "text": "Sena is the most protected from malaria because carrying zero mutated alleles guarantees superior immune functioning across all environments.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（案例反轉）。課文案例中正是未帶基因的 Sena 感染瘧疾兩週內身亡，而帶有一份突變基因的 Luwi 存活下來。"
+        },
+        {
+          "id": "D",
+          "text": "Because sickle-cell anemia is a dominant single-gene trait, Luwi suffers full-blown sickle-cell symptoms daily regardless of hydration or oxygen levels.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（顯隱性錯誤）。鐮刀型貧血是「隱性（recessive）」遺傳疾病，單份基因帶因者僅在嚴重脫水或高山缺氧時才會出現症狀。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "自然選擇完全看「環境脈絡」：鐮刀型貧血 1 份異合子在非洲防瘧疾、在美國無好處；2 份純合子既發病又不防瘧疾！"
+    },
+    {
+      "id": "ch03-p1-02",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.1",
+      "trapTypes": [
+        "direction_reversal",
+        "absolute_wording"
+      ],
+      "difficulty": "hard",
+      "stem": "Tienari and colleagues (2004) tracked the probability of developing schizophrenia or a psychotic disorder among adoptees grouped by genetic risk (biological mother's diagnosis) and adoptive family environment. Based on the data table below, which conclusion is best supported?",
+      "table": {
+        "headers": [
+          "Genetic Risk (Biological Mother)",
+          "Adoptive Family Environment",
+          "Probability of Schizophrenia / Psychotic Disorder"
+        ],
+        "rows": [
+          [
+            "High genetic risk",
+            "Disturbed family environment",
+            "36.8%"
+          ],
+          [
+            "High genetic risk",
+            "Healthy family environment",
+            "5.8%"
+          ],
+          [
+            "Low genetic risk",
+            "Disturbed family environment",
+            "5.3%"
+          ],
+          [
+            "Low genetic risk",
+            "Healthy family environment",
+            "4.8%"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both genetic vulnerability and environmental stress are critical: high genetic risk dramatically increases schizophrenia rates only when paired with a disturbed family environment.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！表格數據顯示僅在「高遺傳風險＋混亂家庭」同時存在時發病率才暴增至 36.8%；若高遺傳風險者在健康家庭長大，發病率僅 5.8%（與低風險組的 4.8%–5.3% 相近），證明基因單獨不足以決定結果。"
+        },
+        {
+          "id": "B",
+          "text": "Schizophrenia is caused almost entirely by a disturbed family environment regardless of whether a child inherits any biological risk from parents.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（與數據矛盾）。低遺傳風險卻在混亂家庭長大者發病率僅 5.3%，與健康家庭的 4.8% 幾乎無差，證明單靠混亂環境不會大幅推高風險。"
+        },
+        {
+          "id": "C",
+          "text": "Schizophrenia is determined solely by a single dominant gene, because adoptees with high genetic risk develop the disorder at nearly identical rates in all homes.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（與數據矛盾）。同樣高遺傳風險下，混亂家庭（36.8%）與健康家庭（5.8%）相差超過六倍，徹底否證單純基因決定論。"
+        },
+        {
+          "id": "D",
+          "text": "Being raised in a healthy adoptive family completely eliminates all genetic risk and lowers schizophrenia probability to 0%.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（絕對化錯誤）。健康家庭大幅緩衝了風險（由 36.8% 降至 5.8%），但並未降至 0%。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "Tienari et al.（2004）2×2 收養表黃金法則：36.8% 只出現在「高基因風險 × 混亂家庭」交會處，完美證實基因與環境交互作用（基因獨木難支）。"
+    },
+    {
+      "id": "ch03-p1-03",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.1",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Identical twins Aliya and Maya developed from a single fertilized egg and therefore share an identical genotype. Yet Aliya died of cancer at age 7 while Maya remained completely cancer-free at age 19, reflecting how unique environmental interactions shaped how their identical DNA was expressed over time. Which perspective on gene–environment interaction best accounts for this difference?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Range of reaction, because it proposes that fixed genetic boundaries permanently prevent identical twins from developing divergent phenotypes.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Range of reaction 主張基因設定固定潛能界限，且課文正是用 Aliya 的案例指出「表觀遺傳學不同於反應範圍，因基因型並非固定且受限」。"
+        },
+        {
+          "id": "B",
+          "text": "Genetic-environmental correlation, because the child of an NBA player inherits athletic genes and is raised in a basketball-rich home.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。基因—環境相關強調基因塑造環境、環境反饋基因的雙向互動（如 NBA 親子例），而非解釋同一基因型開關出截然不同的疾病表現型。"
+        },
+        {
+          "id": "C",
+          "text": "Epigenetics, which studies how the exact same genotype can be expressed differently to yield distinct phenotypes without treating the genotype as fixed and limited.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 3.1 正是以單卵雙胞胎 Aliya（7 歲罹癌亡，手足 19 歲健康）為例說明 Epigenetics：研究相同基因型如何在環境脈絡下展開迥異的基因表現與表現型。"
+        },
+        {
+          "id": "D",
+          "text": "Polygenic recessive inheritance, because fraternal twins who share identical DNA only express cancer when both parents carry dominant alleles.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重錯誤）。由單一受精卵分裂且 DNA 相同的是同卵雙胞胎（identical twins），不是異卵雙胞胎（fraternal twins）。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "基因環境三模型秒辨：固定潛能上下限 ＝ Range of reaction；基因與環境雙向互塑（NBA 親子）＝ Genetic-environmental correlation；同卵雙胞胎同基因不同病 ＝ Epigenetics！"
+    },
+    {
+      "id": "ch03-p1-04",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.2",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "A 34-year-old patient develops progressive dizziness, severe fatigue, and loss of motor coordination caused by an autoimmune attack that strips the fatty insulating layer formed by glial cells off axons throughout her nervous system. Which diagnosis, structure, and modern finding on glial cells apply to this case?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Parkinson's disease; loss of synaptic vesicles in the dendrites; glia outnumber neurons by a proven 10:1 ratio.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（三項皆錯）。帕金森氏症源於中腦多巴胺神經元退化；突觸囊泡位於軸突終端鈕（非樹突）；且膠細胞與神經元比例接近 1:1。"
+        },
+        {
+          "id": "B",
+          "text": "Phenylketonuria (PKU); enlargement of the corpus callosum; glia are responsible solely for firing action potentials.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念錯誤）。PKU 是隱性遺傳酵素缺乏而非自體免疫疾病，且動作電位由神經元（非膠細胞）發放。"
+        },
+        {
+          "id": "C",
+          "text": "Multiple sclerosis (MS); destruction of neurotransmitter receptors; the disorder is easily cured with standard SSRI medication.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（機制與療效錯誤）。MS 破壞的是軸突上的髓鞘（myelin sheath）而非受體，且課文明確指出 MS 目前尚無治癒方法（no known cure）。"
+        },
+        {
+          "id": "D",
+          "text": "Multiple sclerosis (MS); loss of the myelin sheath disrupting saltatory conduction across Nodes of Ranvier; recent research indicates a nearly 1:1 glia-to-neuron ratio.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！自體免疫大規模破壞軸突髓鞘即為多發性硬化症（MS），阻礙訊號沿蘭氏結快速傳導；且 Herculano-Houzel 團隊證實人腦膠細胞與神經元比例接近 1:1。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "多發性硬化症（MS）＝ 自體免疫攻擊膠細胞形成的「髓鞘（myelin sheath）」，阻礙訊號跳過 Nodes of Ranvier；人腦膠細胞與神經元比例約 1:1！"
+    },
+    {
+      "id": "ch03-p1-05",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.2",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Even though sensory axons from your big toe travel several feet up to your spinal cord while those from your nose travel only inches, stubbing your toe feels just as intensely painful as bumping your nose. Which physiological mechanism of neuronal firing best explains why the signal does not fade over distance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The action potential is an all-or-none phenomenon triggered by Na+ influx past threshold and regenerated at full strength at each Node of Ranvier along the axon.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 3.2 正是用「腳趾與鼻子一樣痛」與「鞭炮引信」比喻說明動作電位的全有全無原則（all-or-none）：達閾值後由 Na+ 湧入觸發，並在沿途每個蘭氏結以完整強度重建，絕不隨距離衰減。"
+        },
+        {
+          "id": "B",
+          "text": "Potassium ions (K+) rush into the cell during depolarization, creating a graded voltage wave that grows proportionally larger along longer axons.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（離子與機制反轉）。去極化尖峰是「Na+ 湧入」，K+ 是隨後「流出」造成再極化；且動作電位是全有全無而非漸進式放大。"
+        },
+        {
+          "id": "C",
+          "text": "Reuptake pumps rapidly push neurotransmitters inside the axon from the toe directly to the brain without using electrical potentials.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（機制錯誤）。Reuptake 是在突觸間隙回收多餘神經傳導物質，而軸突內部長距離傳導靠的是電訊號（動作電位）。"
+        },
+        {
+          "id": "D",
+          "text": "Because neurons fire exclusively through electrical synapses via gap junctions in the legs, pain signals skip the resting potential phase altogether.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（絕對化錯誤）。人體絕大多數神經傳導屬電化學歷程（僅少數為電突觸），且訊號不衰減的關鍵在於全有全無的動作電位重建。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "腳趾與鼻子一樣痛的原因 ＝ Action potential 的 All-or-none 特性（Na+ 湧入觸發，在每個 Node of Ranvier 全強度再生不衰減）！"
+    },
+    {
+      "id": "ch03-p1-06",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.2",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Three patients take different psychotropic medications: Patient 1 (Parkinson's disease) takes a drug that mimics dopamine at receptor sites; Patient 2 (schizophrenia) takes an antipsychotic that binds dopamine receptors without activating them; Patient 3 (depression) takes Prozac (an SSRI) to keep serotonin in the synaptic cleft longer. Respectively, these three drugs act as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "An antagonist, an agonist, and a synaptic vesicle blocker.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（促效與拮抗互換）。帕金森氏症（缺多巴胺）用 Agonist 模擬啟動受體；思覺失調症（多巴胺過活）用 Antagonist 阻斷受體。"
+        },
+        {
+          "id": "B",
+          "text": "An agonist, an antagonist, and a reuptake inhibitor.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！模擬傳導物質啟動受體＝Agonist（帕金森氏症）；結合受體卻不激活以阻斷傳導＝Antagonist（思覺失調症抗精神病藥）；阻止未使用傳導物質被回收以延長突觸間隙作用＝Reuptake inhibitor（SSRI：Prozac/Paxil/Zoloft）。"
+        },
+        {
+          "id": "C",
+          "text": "A reuptake inhibitor, an agonist, and an antagonist.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（三者順序全錯）。SSRI（Prozac）才是第三位的 Reuptake inhibitor。"
+        },
+        {
+          "id": "D",
+          "text": "An agonist, a reuptake inhibitor, and an antagonist.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（後兩者互換）。抗精神病藥阻斷多巴胺受體屬 Antagonist，Prozac 阻斷血清素回收屬 Reuptake inhibitor。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "藥物三機制必背：帕金森氏症（低多巴胺）→ Dopamine Agonist；思覺失調症（高多巴胺）→ Dopamine Antagonist；憂鬱症（低血清素）→ SSRI（Reuptake inhibitor）。"
+    },
+    {
+      "id": "ch03-p1-07",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.3",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "While hiking alone, Elena startles a mother bear and her cubs. Instantly, her pupils dilate, her heart rate spikes, her bladder relaxes, and her liver releases glucose. Twenty minutes later, safe inside her cabin, her pupils constrict, her bladder control returns, and her liver stores glucose as glycogen. Which divisions drove her initial response and her subsequent recovery, and what type of somatic fibers carried motor commands to her running legs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Parasympathetic then sympathetic; afferent sensory fibers carried motor commands to her legs.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩對皆顛倒）。遇險啟動戰或逃是 Sympathetic、安全恢復是 Parasympathetic；將運動指令由 CNS 傳出至腿部肌肉是 Efferent（exit）纖維。"
+        },
+        {
+          "id": "B",
+          "text": "Sympathetic then somatic; afferent fibers exited the CNS to activate her leg muscles.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（恢復分支與纖維方向錯誤）。危機解除後讓瞳孔縮小與儲存肝醣的是 Parasympathetic，且離開 CNS 的是 Efferent（不是 Afferent）。"
+        },
+        {
+          "id": "C",
+          "text": "Sympathetic (fight-or-flight) then parasympathetic (restorative homeostasis); efferent motor fibers carried commands from the CNS to her legs.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！遇熊時啟動交感神經（Sympathetic：瞳孔放大、心跳升、膀胱放鬆、肝臟釋糖）；脫險後由副交感神經接手（Parasympathetic：瞳孔縮小、恢復膀胱控制、肝臟存肝醣）；腿部奔跑指令則由體神經系統的傳出運動纖維（efferent = exit）送出。"
+        },
+        {
+          "id": "D",
+          "text": "Central then endocrine; efferent sensory fibers carried the visual sight of the bear into the spinal cord.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（多重概念錯置）。感官訊息傳入 CNS 屬 Afferent（arrive），且題幹明確描述交感與副交感神經的互補恆定作用。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "遇險交感（瞳孔大、膀胱鬆、釋葡萄糖）→ 脫險副交感（瞳孔小、控膀胱、存肝醣）；腿部奔跑運動指令 ＝ Efferent（Exit）！"
+    },
+    {
+      "id": "ch03-p1-08",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.4",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "A split-brain patient whose corpus callosum was surgically severed to control severe epilepsy fixates on the center of a screen while a picture of a coffee mug flashes briefly in his LEFT visual field. According to Gazzaniga's lateralization research, what will the patient most likely do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immediately name 'coffee mug' aloud, because the left visual field sends information directly to the verbal left hemisphere.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（左右交叉反轉）。左視野的視覺資訊交叉送往「右腦（大多非語言半球）」，由於胼胝體已切斷無法傳至左腦，故患者無法直接說出名稱。"
+        },
+        {
+          "id": "B",
+          "text": "Neither name the mug nor draw it with either hand, because severing the corpus callosum destroys the occipital lobe's primary visual cortex.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（機制錯誤）。切斷胼胝體僅阻斷兩半球間溝通，並未破壞視覺皮質；右腦仍看見杯子並能指揮左手把它畫出來。"
+        },
+        {
+          "id": "C",
+          "text": "Be unable to name the mug aloud, draw it with his right hand, and still remain unable to recognize it even after staring at his own drawing.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（手別與後續辨識皆錯）。右腦控制的是「左手」（不是右手）；且課文明確指出一旦左腦看見左手畫出的圖案，患者便能說出名稱！"
+        },
+        {
+          "id": "D",
+          "text": "Be unable to name the mug aloud (nonverbal right hemisphere), yet draw it with his left hand and then name it once his left hemisphere sees the drawing.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全精準對應課文 3.4 裂腦人實驗：左視野 → 右腦（非語言，無法口說）→ 控制左手畫出圖案 → 語言左腦看見左手成品後即可命名！"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "裂腦人必考路徑：左視野 → 右腦（不能說）→ 左手（能畫／能拿）→ 雙眼看到左手畫的圖 → 左腦終於認出並說出來！"
+    },
+    {
+      "id": "ch03-p1-09",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.4",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "After a localized stroke in the anterior portion of her RIGHT cerebral hemisphere, 62-year-old Theona struggles to move her LEFT leg and begins casually eating unpaid grapes and strawberries straight from supermarket bins—behavior that would have deeply embarrassed her before the stroke. Which brain regions were most likely affected?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The right frontal lobe's motor cortex (contralateral leg control) and prefrontal cortex (judgment, reasoning, and impulse control).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 3.4 原案 Theona：右半球額葉前端中風，因對側控制導致左腿移動困難（右運動皮質受損），並因右前額葉皮質（prefrontal cortex）受損而喪失判斷與衝動控制。"
+        },
+        {
+          "id": "B",
+          "text": "The right occipital lobe's primary visual cortex and the hindbrain's medulla, impairing fruit recognition and digestion.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（腦區錯置）。枕葉掌管視覺、延腦掌管呼吸與心跳，均非對側腿部運動控制與社會衝動抑制中樞。"
+        },
+        {
+          "id": "C",
+          "text": "The left parietal lobe's somatosensory cortex and left temporal lobe's Wernicke's area, causing sensory neglect and aphasia.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（半球與腦葉皆錯）。題幹明確指出中風在「右半球前端」，且症狀是左腿無力與衝動控制失調，對應右額葉而非左頂／顳葉。"
+        },
+        {
+          "id": "D",
+          "text": "The hippocampus and cerebellum, causing an inability to form new explicit memories of grocery store rules.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（功能混淆）。Theona 的問題並非忘記規則（海馬迴）或動作不協調（小腦），而是前額葉受損導致的去抑制與衝動控制喪失。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "右額葉前端中風（Theona 案）＝ 左側肢體動作障礙（對側 Motor cortex）＋ 不顧尷尬偷吃超市水果（Prefrontal cortex 衝動控制受損）。"
+    },
+    {
+      "id": "ch03-p1-10",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.4",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Patient A suffered a stroke that left her unable to speak or write meaningful words despite normal vocal cords, yet she accurately follows spoken directions and reads books. Patient B speaks smoothly in long grammatical sentences, yet cannot comprehend questions asked by doctors or grasp the meaning of speech. Which brain regions and lobes were damaged in Patient A and Patient B, respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wernicke's area (temporal lobe) in Patient A; Broca's area (frontal lobe) in Patient B.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩者完全對調）。能理解卻說不出／寫不出（如 Padma）是額葉的 Broca's area 受損；能流暢發聲卻聽不懂才是顳葉的 Wernicke's area 受損。"
+        },
+        {
+          "id": "B",
+          "text": "Broca's area (frontal lobe) in Patient A; Wernicke's area (temporal lobe) in Patient B.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Patient A（對應課文 Padma 案例）理解與閱讀完好但無法產出語言，為左額葉 Broca's area 受損；Patient B 說話流暢但無法理解語言，為左顳葉 Wernicke's area 受損。"
+        },
+        {
+          "id": "C",
+          "text": "Broca's area (parietal lobe) in Patient A; Wernicke's area (occipital lobe) in Patient B.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（腦葉定位錯誤）。Broca's area 位於「額葉（frontal）」，Wernicke's area 位於「顳葉（temporal）」，絕非頂葉或枕葉！"
+        },
+        {
+          "id": "D",
+          "text": "Somatosensory cortex (parietal lobe) in Patient A; primary auditory cortex (frontal lobe) in Patient B.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（結構與腦葉皆錯）。語言產出與理解分屬額葉 Broca 區與顳葉 Wernicke 區，且聽覺皮質位於顳葉而非額葉。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "Broca（額葉 Frontal）＝ 語言產出（說寫困難、理解佳）；Wernicke（顳葉 Temporal）＝ 語言理解（發聲流暢、理解差）！"
+    },
+    {
+      "id": "ch03-p1-11",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.4",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "In 1953, 27-year-old Henry Molaison (H.M.) underwent brain surgery removing his hippocampus and amygdala to curb severe seizures. Afterward, he could never learn new facts or recall new faces, yet he successfully learned new motor skills—without remembering ever practicing them. Separately, why do familiar odors often trigger vivid emotional memories more directly than sights or sounds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "H.M. lost explicit memory because his cerebellum was removed, and smell triggers strong emotion because it is relayed twice through the thalamus.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（雙重反轉）。H.M. 切除的是海馬迴與杏仁核（小腦完好故仍能學新技能）；且「嗅覺」是唯一繞過丘腦（不經丘腦）直達邊緣系統的感覺！"
+        },
+        {
+          "id": "B",
+          "text": "H.M. kept procedural learning because his thalamus consolidated new facts, and smell reaches the occipital cortex before any limbic area.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（結構功能錯置）。程序記憶歸小腦而非丘腦，嗅覺直達邊緣系統而非枕葉視覺皮質。"
+        },
+        {
+          "id": "C",
+          "text": "H.M. lost explicit-memory consolidation due to hippocampal removal while preserving procedural learning via his intact cerebellum; smell bypasses the thalamus and projects directly to the limbic system.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！兩大前腦／後腦經典考點一次命中：(1) H.M. 海馬迴受損喪失新外顯記憶鞏固，但完好的小腦保有程序記憶學習；(2) 除嗅覺外所有感覺皆經丘腦中繼，唯獨嗅覺直達處理情緒與記憶的邊緣系統！"
+        },
+        {
+          "id": "D",
+          "text": "H.M. lost all memory of how to perform tasks because his pons was damaged, and all five senses—including smell—must pass through the thalamus first.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重事實錯誤）。H.M. 仍能學會操作新任務（小腦完好），且嗅覺（smell）正是唯一不經丘腦中繼的例外感官！"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "雙核心結論：H.M.＝海馬迴（外顯記憶沒了）vs. 小腦（程序技能還在）；丘腦中繼所有感覺——唯獨「嗅覺（smell）」直達邊緣系統！"
+    },
+    {
+      "id": "ch03-p1-12",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.4",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "After prolonged oxygen deprivation left Terri Schiavo in a persistent vegetative state with complete cerebral cortex atrophy and no capacity for conscious thought or voluntary action, she still breathed on her own and occasionally moved her eyes or groaned. Which brain structures remained intact to sustain these automatic functions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The frontal and parietal lobes of the forebrain, which control voluntary reasoning and touch sensation.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（與題幹矛盾）。題幹已明言其大腦皮質完全萎縮且喪失意識與自主動作能力，不可能靠額葉與頂葉維持。"
+        },
+        {
+          "id": "B",
+          "text": "The hippocampus and amygdala of the limbic system, which control conscious emotional communication with family.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（結構功能錯誤）。海馬迴與杏仁核掌管記憶與情緒，並非掌管自動呼吸與非自主動眼／呻吟的維生中樞。"
+        },
+        {
+          "id": "C",
+          "text": "The substantia nigra and ventral tegmental area (VTA), which exclusively control autonomic breathing and blood pressure.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（功能錯置）。中腦黑質與 VTA 產生多巴胺，主要涉及動作控制（帕金森氏症）、獎賞、情緒與成癮，非呼吸中樞。"
+        },
+        {
+          "id": "D",
+          "text": "Her brainstem—specifically the hindbrain's medulla and pons—which sustained breathing and produced involuntary eye movements and occasional groans.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 3.4 Terri Schiavo 案例明確解釋：雖然大腦皮質已全毀，但其腦幹（延腦 medulla 維持呼吸、心率與血壓，加上橋腦 pons）仍完好無損，因而維持呼吸並產生非自主的動眼與呻吟。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "Terri Schiavo 案核心腦解剖：皮質全毀失去意識，但後腦／腦幹的 **Medulla 與 Pons** 仍可獨立維持呼吸與非自主反射動作！"
+    },
+    {
+      "id": "ch03-p1-13",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.4",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "A neuroimaging lab compares four brain-scanning techniques in the table below. Which option correctly identifies Techniques W, X, Y, and Z?",
+      "table": {
+        "headers": [
+          "Technique",
+          "Physical Signal / Mechanism",
+          "Key Clinical or Research Application"
+        ],
+        "rows": [
+          [
+            "Technique W",
+            "Integrates multiple X-rays passing through tissues of varying density",
+            "Detects structural abnormalities such as brain tumors or severe atrophy"
+          ],
+          [
+            "Technique X",
+            "Tracks a mildly radioactive tracer in bloodstream; low detail and timing precision",
+            "Produces rough activity maps; combined with CT to image neurotransmitter receptors"
+          ],
+          [
+            "Technique Y",
+            "Strong magnetic field tracks blood flow and oxygen levels over time without radiation",
+            "Offers sharper structural detail and better temporal accuracy than PET"
+          ],
+          [
+            "Technique Z",
+            "Scalp electrode array records brainwave frequency and amplitude within milliseconds",
+            "Ideal for sleep-disorder studies when exact spatial localization is unnecessary"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W = CT scan; X = PET scan; Y = fMRI; Z = EEG.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！W＝CT（X 光看結構腫瘤萎縮）；X＝PET（微放射性示蹤劑，常與 CT 併用看受體活性）；Y＝fMRI（強磁場無輻射追蹤血流血氧，細節與時間精度皆勝 PET）；Z＝EEG（頭皮電極毫秒級記錄腦波頻率振幅，專長睡眠研究）。"
+        },
+        {
+          "id": "B",
+          "text": "W = MRI; X = fMRI; Y = PET scan; Z = CT scan.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（全部錯置）。用 X 光的是 CT（MRI 用磁場）、用放射性示蹤劑的是 PET、頭皮電極毫秒測腦波的是 EEG。"
+        },
+        {
+          "id": "C",
+          "text": "W = CT scan; X = EEG; Y = MRI; Z = PET scan.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（X/Y/Z 均錯置）。放射性示蹤劑為 PET，追蹤隨時間變化血氧活動為 fMRI（非靜態 MRI），頭皮電極為 EEG。"
+        },
+        {
+          "id": "D",
+          "text": "W = PET scan; X = CT scan; Y = fMRI; Z = EEG.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（W 與 X 互換）。X 光看結構的是 CT，注射放射性示蹤劑看活動的是 PET。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "五大腦造影快查表：CT（X 光結構）、PET（放射示蹤劑活動／配 CT 看受體）、MRI（磁場靜態結構）、fMRI（磁場血氧動態，勝 PET）、EEG（電極毫秒級腦波／睡眠）。"
+    },
+    {
+      "id": "ch03-p1-14",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.5",
+      "trapTypes": [
+        "double_negative",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about the endocrine system and hormones is NOT accurate according to Chapter 3?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both hormones and neurotransmitters act as chemical messengers that must bind to matching receptors in order to transmit their signals.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。荷爾蒙與神經傳導物質同屬化學信使，且皆須結合對應受體才能發送訊號。"
+        },
+        {
+          "id": "B",
+          "text": "Compared with neurotransmitters, hormones produce highly localized effects, take effect much faster, and wear off far more quickly.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確答案（此陳述為「錯誤」）！三個特性完全說反了！荷爾蒙經由血液循環傳送至全身，因此作用「廣泛（widespread）」、「起效較慢（slower）」且「持續更久（longer lasting）」。"
+        },
+        {
+          "id": "C",
+          "text": "Although the pituitary gland is nicknamed the 'master gland' for directing other endocrine glands, it largely carries out instructions from the hypothalamus.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。腦垂腺雖為主腺，但懸掛於下視丘下方並主要執行中樞下視丘的指令。"
+        },
+        {
+          "id": "D",
+          "text": "In addition to controlling other glands, the pituitary secretes growth hormone, endorphins for pain relief, and hormones regulating bodily fluid levels.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。課文 3.5 原文明確列出腦垂腺除信使荷爾蒙外，亦分泌生長激素、止痛腦內啡及體液調節荷爾蒙。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "荷爾蒙 vs. 神經傳導物質三大相反特徵：荷爾蒙走血液 ＝ 廣泛（Widespread）、較慢（Slower）、更持久（Longer lasting）！"
+    },
+    {
+      "id": "ch03-p1-15",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "3.5",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "An endocrinology clinic reviews four patient profiles summarized in the table below. Based on Table 3.2 and Section 3.5, which option correctly identifies Glands W, X, Y, and Z?",
+      "table": {
+        "headers": [
+          "Gland",
+          "Key Hormones Secreted",
+          "Associated Function or Clinical Imbalance"
+        ],
+        "rows": [
+          [
+            "Gland W",
+            "Thyroxine, triiodothyronine",
+            "Regulates metabolism/appetite; excess in Graves' disease causes agitation, bulging eyes, and weight loss"
+          ],
+          [
+            "Gland X",
+            "Insulin, glucagon",
+            "Lowers or raises blood glucose; insufficient insulin causes diabetes"
+          ],
+          [
+            "Gland Y",
+            "Epinephrine, norepinephrine",
+            "Sits atop kidneys; drives physiological stress response and metabolic activity"
+          ],
+          [
+            "Gland Z",
+            "Melatonin",
+            "Regulates biological rhythms including sleep–wake cycles"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W = Pituitary; X = Adrenal; Y = Pancreas; Z = Thyroid.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（全部錯置）。分泌甲狀腺素且引發 Graves' disease 的是 Thyroid，分泌胰島素的是 Pancreas。"
+        },
+        {
+          "id": "B",
+          "text": "W = Thyroid; X = Pancreas; Y = Pineal; Z = Adrenal.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（Y 與 Z 互換）。位於腎臟上方分泌腎上腺素的是 Adrenal；分泌褪黑激素調控睡眠節律的是 Pineal。"
+        },
+        {
+          "id": "C",
+          "text": "W = Thyroid; X = Pancreas; Y = Adrenal; Z = Pineal.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！W＝甲狀腺（Thyroid：甲狀腺素、Graves' disease 亢進）；X＝胰臟（Pancreas：胰島素/升糖素、糖尿病）；Y＝腎上腺（Adrenal：腎上腺素/正腎上腺素、壓力反應）；Z＝松果體（Pineal：褪黑激素、睡眠節律）。"
+        },
+        {
+          "id": "D",
+          "text": "W = Adrenal; X = Thyroid; Y = Gonads; Z = Pineal.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（W/X/Y 錯置）。性腺（Gonads）分泌雌激素／黃體素與睪固酮，與腎上腺素及壓力反應不同。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "內分泌四大核心腺體速配：Thyroid（代謝／Graves' disease）、Pancreas（胰島素降糖／升糖素升糖）、Adrenal（腎上腺壓力）、Pineal（褪黑激素睡眠）。"
+    },
+    {
+      "id": "ch03-p2-01",
+      "chapterId": "ch03",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "3.1",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about human genetics, inheritance, and biological diversity are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "If two parents are both heterozygous carriers (Np) for the recessive PKU allele, their offspring has a 25% chance of expressing the PKU phenotype (pp).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！依 Figure 3.6 龐氏表（Punnett square），Np × Np 的基因型比例為 25% NN、50% Np、25% pp，僅純合隱性 pp（25%）表現 PKU。"
+        },
+        {
+          "id": "B",
+          "text": "Because human racial categories reflect deep genetic divisions, there is far more genetic variation between different racial categories than within any single racial category.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向完全反轉）。人類基因組定序顯示「同一種族類別內部」的遺傳變異大於「不同種族之間」，因此 Yudell 等人（2016）主張醫學遺傳應聚焦祖源（ancestry）而非種族。"
+        },
+        {
+          "id": "C",
+          "text": "Most human physical characteristics—such as height, skin color, and weight—are polygenic, meaning they are controlled by more than one gene.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 3.1 指出極少人類特質僅由單一基因控制，多數特質（如身高、膚色、體重）皆為多基因（polygenic）遺傳。"
+        },
+        {
+          "id": "D",
+          "text": "Evolutionary psychologists use twin and adoption studies primarily to measure present-day individual differences, whereas behavioral geneticists study only universal human adaptations.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念互換）。探討普遍演化適應的是 Evolutionary psychology；用雙胞胎與收養研究檢驗當下個體差異的才是 Behavioral genetics！"
+        },
+        {
+          "id": "E",
+          "text": "When a person heterozygous for dominant cleft chin (Bb) mates with a person with a smooth chin (bb), each offspring has a 50% chance of having a cleft chin and a 50% chance of having a smooth chin.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！依 Figure 3.5，Bb × bb 產生 50% Bb（美人溝下巴）與 50% bb（平滑下巴）。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "E"
+      ],
+      "takeawayZh": "遺傳必拿分數：Np×Np 隱性發病 25%、Bb×bb 顯隱各 50%、多數特質屬 Polygenic，且種族「內部」遺傳差異大於種族「之間」！"
+    },
+    {
+      "id": "ch03-p2-02",
+      "chapterId": "ch03",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "3.2",
+      "trapTypes": [
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about neuronal communication, synapses, and psychotropic medications are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "The sodium-potassium pump actively transports three Na+ ions out of the neuron for every two K+ ions it moves in, helping create a net negative charge inside the cell at rest.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！鈉鉀幫浦主動以「3 個 Na+ 出、2 個 K+ 進」的比例運作，維持靜止電位時細胞內部略帶負電的狀態。"
+        },
+        {
+          "id": "B",
+          "text": "Although electrical synapses connected by gap junctions are far less numerous in the brain than chemical synapses, they transmit signals much faster.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Connors & Long（2004）指出腦中透過間隙連接（gap junctions）直接傳電流的電突觸數量遠少於化學突觸，但傳導速度快得多。"
+        },
+        {
+          "id": "C",
+          "text": "Psychotropic medications such as SSRIs immediately eliminate psychiatric symptoms within hours of the first dose with virtually no side effects.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（臨床事實相反）。課文 3.2 明確指出精神藥物並非速效解藥，常須連續服用「數週（several weeks）」才見改善，且常伴隨顯著副作用與個體反應差異。"
+        },
+        {
+          "id": "D",
+          "text": "The hallucinogen LSD is structurally very similar to serotonin and acts on the same neurons and receptor sites as serotonin.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 3.2 原文特別指出 LSD 在分子結構上與血清素高度相似，作用於相同的血清素神經元與受體。"
+        },
+        {
+          "id": "E",
+          "text": "Research such as March et al. (2007) suggests that combining psychotropic drug therapy with psychological or behavioral therapy tends to be more effective than either treatment alone.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！合併藥物治療與心理／行為治療通常優於單一療法（March et al., 2007）。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "takeawayZh": "本題 4 項皆真（A、B、D、E），唯一陷阱在 C：精神藥物通常需數週才顯效且具副作用，絕非數小時即痊癒！"
+    },
+    {
+      "id": "ch03-p2-03",
+      "chapterId": "ch03",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "3.3–3.4",
+      "trapTypes": [
+        "one_word_poison",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about the spinal cord, neuroplasticity, and cortical anatomy are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "The human spinal cord extends all the way down to the very base of the spine, and the lower a spinal cord injury occurs, the more bodily functions the individual loses.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（雙重反轉）。第一，課文明確指出脊髓止於「肋骨正下方（just below the ribs）」，未達脊椎最底端；第二，受傷位置越低、斷連的下方節段越少，喪失的功能反而「越少（fewer）」！"
+        },
+        {
+          "id": "B",
+          "text": "Automatic spinal reflexes—such as pulling your hand away from a hot surface or the knee-jerk reflex—are executed by the spinal cord without waiting for input from the brain.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！脊髓反射直接由感覺神經經脊髓簡易處理中樞發出運動指令，不須上傳大腦再下傳，為求生節省關鍵時間。"
+        },
+        {
+          "id": "C",
+          "text": "Neuroplasticity occurs only during infancy and early childhood, making meaningful cognitive or language recovery after adult traumatic brain injury impossible.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（絕對化錯誤）。雖然神經可塑性在年幼時最強，但 ABC 記者 Bob Woodruff 腦傷後經復健大幅復原正是成年大腦仍具顯著可塑性的明證。"
+        },
+        {
+          "id": "D",
+          "text": "On the cerebral cortex, bumps or ridges are called gyri, grooves are called sulci, and the deep groove separating the left and right hemispheres is the longitudinal fissure.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！腦回（gyri）＝隆起、腦溝（sulci）＝凹槽、分隔左右半球的深裂＝縱裂（longitudinal fissure）。"
+        },
+        {
+          "id": "E",
+          "text": "Chronic activation of the sympathetic fight-or-flight response by modern psychological stressors protects against heart disease and boosts immune functioning.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。長期心理壓力反覆啟動交感神經反而「增加」心臟病易感性（Chandola et al., 2006）並「損害」免疫功能（Glaser & Kiecolt-Glaser, 2005）。"
+        }
+      ],
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "takeawayZh": "雙真題（B、D）：牢記脊髓兩大冷門真相——止於「肋骨正下方」、且受傷越低喪失功能「越少」！"
+    },
+    {
+      "id": "ch03-p2-04",
+      "chapterId": "ch03",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "3.4",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about brain localization, cortical maps, and midbrain/hindbrain structures are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In the somatosensory cortex of the parietal lobe, the toes occupy significantly more cortical surface area than the fingers because feet carry the entire weight of the body.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（比例反轉）。體感覺皮質空間取決於該部位表面積與「神經密度」，因此「手指（fingers）」佔據的皮質空間遠大於腳趾（toes）！"
+        },
+        {
+          "id": "B",
+          "text": "Because hemispheric dominance studies have produced completely uniform findings across all behaviors, neuroscientists conclude that each psychological task is controlled exclusively by one isolated hemisphere.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（與課文相反）。Banich & Heller（1998）明確指出半球優勢研究結果並不一致，應著重理解「兩半球如何協同互動」產生行為。"
+        },
+        {
+          "id": "C",
+          "text": "The midbrain's substantia nigra and ventral tegmental area (VTA) contain dopamine-producing cell bodies involved in movement, mood, reward, and addiction, and their degeneration is implicated in Parkinson's disease.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！中腦黑質（substantia nigra）與腹側被蓋區（VTA）皆產生多巴胺，掌管動作、情緒、獎賞與成癮，且其退化與帕金森氏症密切相關。"
+        },
+        {
+          "id": "D",
+          "text": "Although the reticular formation is centered in the midbrain, it stays strictly confined to the midbrain and never extends into the forebrain or hindbrain.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（解剖範圍錯誤）。課文 3.4 原文明確寫道：網狀結構雖以中腦為中心，但實際上「向上延伸入前腦、向下延伸入後腦（extends up into the forebrain and down into the hindbrain）」。"
+        },
+        {
+          "id": "E",
+          "text": "Because Phineas Gage's 1848 medical records were extraordinarily detailed, historians universally agree that none of the dramatic stories of his personality change were ever exaggerated.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（史料反轉）。Macmillan（1999）明確指出關於 Gage 受傷前後的原始紀錄極度有限，19 世紀定位論戰雙方傾向各取所需，其性格劇變確有被誇大渲染之嫌。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "高精準度單真題（僅 C 正確）：小心四個課文細坑——手指皮質 > 腳趾、兩半球互動（Banich & Heller）、網狀結構跨前/中/後腦、Gage 傳說曾被誇大（Macmillan, 1999）。"
+    },
+    {
+      "id": "ch03-p2-05",
+      "chapterId": "ch03",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "3.5",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about endocrine glands, blood-sugar regulation, and anabolic steroids are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Graves' disease is an autoimmune cause of hyperthyroidism in which excess thyroxine produces symptoms such as agitation, bulging eyes, and weight loss, whereas hypothyroidism causes fatigue and feeling cold.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Graves' disease 為自體免疫誘發之甲狀腺機能亢進（thyroxine 過高→躁動、突眼、體重減輕）；反之甲狀腺低下（hypothyroidism）導致疲倦與怕冷。"
+        },
+        {
+          "id": "B",
+          "text": "Within the pancreas, insulin raises blood glucose levels while glucagon lowers them, so diabetes develops when the body produces excessive amounts of insulin.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（完全反轉）。胰島素（insulin）負責「降低」血糖，升糖素（glucagon）負責「提高」血糖；糖尿病是因為胰島素分泌「不足（do not produce enough）」！"
+        },
+        {
+          "id": "C",
+          "text": "Female gonads (ovaries) secrete estrogens and progesterone, whereas male gonads (testes) secrete androgens such as testosterone, mediating sexual motivation, behavior, and reproduction.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！卵巢分泌雌激素與黃體素，睪丸分泌睪固酮等雄性素，共同調控生殖與性動機行為。"
+        },
+        {
+          "id": "D",
+          "text": "Anabolic steroids mimic endogenous steroid hormones like testosterone and are linked to risks ranging from acne and profound mood swings to increased aggression and heart attacks.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！合成代謝類固醇模擬睪固酮，雖可能增加肌肉量但伴隨痤瘡、情緒劇變、攻擊行為上升甚至致命心臟病風險（NIDA, 2001）。"
+        },
+        {
+          "id": "E",
+          "text": "Because the hypothalamus is located inside the endocrine pancreas, it regulates hormones independently of the central nervous system.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（解剖位置錯誤）。下視丘位於中樞神經系統（前腦邊緣系統），擔任神經系統與內分泌腦垂腺之間的介面，絕非位於胰臟中。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "takeawayZh": "內分泌考點總檢：Graves' disease＝亢進、Hypothyroidism＝疲倦怕冷；Insulin 降糖／Glucagon 升糖；下視丘（CNS）指揮腦垂腺（內分泌主腺）。"
+    },
+    {
+      "id": "ch03-p2-06",
+      "chapterId": "ch03",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "3.1–3.5",
+      "trapTypes": [
+        "none_true_trap",
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about biopsychology concepts from Chapter 3 are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "A person's genotype refers to their observable physical traits shaped by environment, whereas their phenotype refers solely to their inherited DNA sequence.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念互換）。Genotype 是遺傳 DNA 組成，Phenotype 才是基因與環境共同呈現的可觀察表現型。"
+        },
+        {
+          "id": "B",
+          "text": "During an action potential, repolarization occurs when sodium (Na+) gates open wide to let positively charged sodium ions rush into the cell.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（階段與離子錯置）。Na+ 湧入引發的是「去極化／動作電位尖峰」；「再極化（repolarization）」靠的是 Na+ 通道關閉、**K+ 通道開啟讓鉀離子流出**！"
+        },
+        {
+          "id": "C",
+          "text": "Because EEG provides pinpoint three-dimensional spatial maps of deep subcortical structures while lacking millisecond timing accuracy, it is rarely used in sleep research.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（優缺點完全反轉）。EEG 的強項正是「毫秒級時間精度」且特適用於睡眠研究，缺點反而是無法精準空間定位深層腦區！"
+        },
+        {
+          "id": "D",
+          "text": "In the major neurotransmitter table (Table 3.1), GABA primarily heightens anxiety and tension while glutamate mainly inhibits learning and memory.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（作用完全反轉）。GABA 是主要抑制性傳導物質，作用為「降低焦慮與緊張（decreased anxiety, decreased tension）」；Glutamate 則「促進學習與記憶（increased learning, enhanced memory）」！"
+        },
+        {
+          "id": "E",
+          "text": "The occipital lobe is located at the very front of the cerebral cortex and houses Broca's area, whereas the frontal lobe sits at the back of the head and processes primary vision.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（腦葉前後完全對調）。額葉（Frontal）在最前端含 Broca's area，枕葉（Occipital）在腦後最底含初級視覺皮質。"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "本題為仿 Midterm Q30「全不選（None are true）」高階陷阱題！五個選項各自暗藏一處核心對調（Genotype/Phenotype、Na+/K+ 再極化、EEG 時空特性、GABA/Glutamate 功能、額葉/枕葉前後位置）。"
+    }
+  ]
+}

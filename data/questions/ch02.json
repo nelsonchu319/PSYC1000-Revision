@@ -1,0 +1,1120 @@
+{
+  "chapterId": "ch02",
+  "titleEn": "Psychological Research",
+  "titleZh": "心理學研究方法",
+  "styleGuideVersion": "CUHK-Midterm-Aligned-v2-Expanded21",
+  "questions": [
+    {
+      "id": "ch02-p1-01",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.1",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Starting from the James–Lange theory of emotion, a researcher predicts that if emotion requires bodily arousal, then patients with spinal cord injuries who cannot feel bodily changes will experience no fear—and then tests this prediction experimentally. Conversely, another researcher collects dozens of clinical interviews and spots a new behavioral pattern to propose a broad theory. Respectively, these researchers are emphasizing:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deductive reasoning (testing a falsifiable hypothesis) and inductive reasoning (building a generalization from observations).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！從 James–Lange 理論推演出具體可證偽的「若……則……」假設再檢驗（Chwalisz et al., 1988）屬於演繹推理（deductive reasoning）；從大量臨床觀察歸納新模式建構理論屬於歸納推理（inductive reasoning）。"
+        },
+        {
+          "id": "B",
+          "text": "Inductive reasoning (testing a falsifiable hypothesis) and deductive reasoning (building a generalization from observations).",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念互換）。由大理論推演預測並實證檢驗是 Deductive，由個別觀察歸納成廣泛理論才是 Inductive。"
+        },
+        {
+          "id": "C",
+          "text": "Archival reasoning (using existing records) and illusory correlation (assuming a link where none exists).",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。兩者分別對應演繹與歸納推理，並非檔案研究或錯覺相關。"
+        },
+        {
+          "id": "D",
+          "text": "Unfalsifiable theorizing (similar to Freud's id and ego) and random assignment (splitting participants into equal groups).",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。James–Lange 理論衍生的脊髓損傷假設正是課文舉出的「可證偽（falsifiable）」典範，而非不可證偽。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "科學循環兩大推理：Deductive（理論→可證偽假設→實驗檢驗）；Inductive（大量觀察／個案研究→歸納新理論）。"
+    },
+    {
+      "id": "ch02-p1-02",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.2",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Neuroscientists spend more than a decade closely studying Krista and Tatiana Hogan, rare craniopagus conjoined twins whose brains appear connected at the thalamus, documenting shared sensory experiences and motor control in extraordinary detail. Which statement accurately evaluates this research method?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is a naturalistic survey whose primary strength is high generalizability to the broader population of twins.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念與方向雙錯）。這是臨床個案研究（case study），且因個案極為罕見，推論力（generalizability）反而是最大弱點。"
+        },
+        {
+          "id": "B",
+          "text": "It is a true experiment whose primary strength is proving that thalamic connections cause identical personalities.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念錯誤）。研究者並未操弄自變項或隨機分派，且課文明確指出兩姊妹雖共享部分感官但仍是「兩名獨立個體（two distinct individuals）」。"
+        },
+        {
+          "id": "C",
+          "text": "It is a clinical case study providing unmatched depth at the cost of limited population generalizability.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！針對單一或極少數罕見個體（如丘腦相連的 Hogan 連體姊妹）進行深度追蹤屬於 Case study，優點是資料豐富深度無可比擬，主要缺點是難以推論（generalize）至一般大眾。"
+        },
+        {
+          "id": "D",
+          "text": "It is an archival study whose primary limitation is high participant attrition across three separate age cohorts.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。檔案研究使用既有紀錄、不接觸受試者；attrition 是縱貫研究痛點、cohort 是橫斷研究概念。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "個案研究（Case study）的核心權衡：極致深度（unmatched richness）換取極低推論力（limited generalizability），代表案例即 Hogan 連體雙胞胎。"
+    },
+    {
+      "id": "ch02-p1-03",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.2",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "To study peer exclusion on a preschool playground, researchers fit children with tiny wireless microphones they quickly forget about and record interactions from afar, using strict coding rules checked across two independent coders. Why do the researchers remain inconspicuous and compare two independent coders?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To eliminate all confounding variables and establish a definitive cause-and-effect relationship between age and exclusion.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。自然觀察屬於描述／相關研究，無法消除所有混淆變項或證明因果關係。"
+        },
+        {
+          "id": "B",
+          "text": "To preserve ecological validity by preventing unnatural behavior while guarding against observer bias through inter-rater reliability.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！在自然觀察（如 Fanger et al., 2012）中，保持低調不引人注目可確保受試者自然表現以維護生態效度（ecological validity），而比較兩名獨立評分者則可檢驗跨評分者信度（inter-rater reliability）以防範觀察者偏誤（observer bias）。"
+        },
+        {
+          "id": "C",
+          "text": "To convert a naturalistic observation into a double-blind randomized experiment using placebo playground equipment.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。低調觀察與雙評分者校對並不會將自然觀察轉變為雙盲安慰劑實驗。"
+        },
+        {
+          "id": "D",
+          "text": "To mimic the production style of reality television shows, which provide the highest standard of unobtrusive scientific realism.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（與課文相反）。課文 2.2 明確指出實境節目因攝影團隊緊跟與對鏡頭自白而違反隱蔽原則，不能視為真實自然行為。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "自然觀察雙防護：低調不打擾（inconspicuous）→ 守護 Ecological validity；明確編碼＋雙人核對（inter-rater reliability）→ 防範 Observer bias！"
+    },
+    {
+      "id": "ch02-p1-04",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.2",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "In a survey of 140 adults modeled after Jenkins et al. (2012), respondents deny holding any overt prejudice against Arab-Americans on direct questions, yet report significantly lower willingness to introduce themselves to an Arab-American peer on indirect questions. Separately, one respondent reports an extreme outlier score that dramatically pulls up the sample's arithmetic average. Which statement correctly interprets both findings?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Direct survey items always yield completely honest self-reports, and the median is far more sensitive to extreme outliers than the mean.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（雙重反轉）。受試者在直接問卷題常因社會期許而不願坦承偏見；且對離群值最敏感的是平均數（mean），不是中位數（median）。"
+        },
+        {
+          "id": "B",
+          "text": "The discrepancy proves surveys cannot collect data from large samples, and the mode is calculated by averaging every score.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念錯誤）。問卷最大優勢正是容易向大樣本收資料；眾數（mode）是出現最頻繁的值，算術平均才是平均數（mean）。"
+        },
+        {
+          "id": "C",
+          "text": "The indirect items confirm participants hold zero prejudice, because self-report surveys are immune to social-desirability distortions.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（結論反轉）。Jenkins 等人（2012）正是由間接題目推論受試者懷有隱微偏見（subtle prejudice），顯示自陳問卷易受「想讓自己看起來不錯」影響。"
+        },
+        {
+          "id": "D",
+          "text": "Participants may mask subtle prejudice on direct survey items to look good, and the mean—unlike the median—is highly sensitive to extreme outliers.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全吻合 Jenkins et al.（2012）與集中趨勢概念：自陳問卷易因受試者想呈現正面形象而掩飾隱微偏見，而平均數（mean）雖最常用於後續分析，卻極易受極端離群值（outliers）拉動。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "問卷兩大要點：(1) 受試者常因想看起來得體而在直接題掩飾偏見（Jenkins et al., 2012）；(2) Mean 對離群值最敏感，須對照 Median 與 Mode 解讀。"
+    },
+    {
+      "id": "ch02-p1-05",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.2",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A graduate student compares four non-experimental research approaches in the table below. Which option correctly identifies Methods W, X, Y, and Z?",
+      "table": {
+        "headers": [
+          "Method",
+          "Core Strength",
+          "Key Limitation"
+        ],
+        "rows": [
+          [
+            "Method W",
+            "Unmatched richness and depth of data on rare individuals",
+            "Very difficult to generalize findings to the larger population"
+          ],
+          [
+            "Method X",
+            "High ecological validity (realism) in everyday settings",
+            "Difficult to control when behavior occurs; time- and money-intensive"
+          ],
+          [
+            "Method Y",
+            "Low cost and no direct participant interaction using existing records",
+            "No control over how data were originally collected or record consistency"
+          ],
+          [
+            "Method Z",
+            "Quickly gathers data from large, diverse samples for better generalizability",
+            "Limited depth per person and vulnerability to dishonest self-reports"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W = Case study; X = Naturalistic observation; Y = Archival research; Z = Survey.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！W＝個案研究（極高深度／難推論）；X＝自然觀察（高生態效度／缺控制）；Y＝檔案研究（用既有紀錄不互動／無法控制原資料收集）；Z＝問卷調查（大樣本推論力／缺深度且自陳易失真）。"
+        },
+        {
+          "id": "B",
+          "text": "W = Naturalistic observation; X = Case study; Y = Survey; Z = Archival research.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（全部錯置）。高深度罕見個案為 Case study，運用既有紀錄不互動的是 Archival research。"
+        },
+        {
+          "id": "C",
+          "text": "W = Case study; X = Archival research; Y = Naturalistic observation; Z = Survey.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（X 與 Y 互換）。高生態效度、難控制行為何時出現的是 Naturalistic observation；低成本使用既有紀錄的是 Archival research。"
+        },
+        {
+          "id": "D",
+          "text": "W = Survey; X = Naturalistic observation; Y = Archival research; Z = Case study.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（W 與 Z 互換）。Survey 是大樣本但深度有限，Case study 才是小樣本但深度無匹。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "四大非實驗法優缺點矩陣一次背清：Case study（深／難推論）、Naturalistic（真實／難控制）、Archival（省錢不互動／難控紀錄品質）、Survey（大樣本／淺且自陳易偏）。"
+    },
+    {
+      "id": "ch02-p1-06",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.2",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A sociologist compares 20-year-olds, 45-year-olds, and 70-year-olds in a single 2026 survey and finds that 20-year-olds strongly favor same-sex marriage while 70-year-olds largely oppose it. A colleague argues this does not prove people become more conservative as they age, and suggests tracking one group of 20-year-olds for 50 years instead. What limitation affects the original 2026 study, and what major obstacle would threaten the colleague's 50-year alternative?",
+      "options": [
+        {
+          "id": "A",
+          "text": "High attrition in the 2026 cross-sectional study; severe cohort effects in the 50-year longitudinal study.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念互換）。單次橫斷研究不會面臨長期流失率（attrition），而追蹤同一批人的縱貫研究正可降低世代效應（cohort effects）。"
+        },
+        {
+          "id": "B",
+          "text": "Cohort effects in the 2026 cross-sectional study; high attrition, time, and financial cost in the 50-year longitudinal study.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！橫斷研究（cross-sectional）同時比較不同年齡組，易受不同世代成長社會文化背景（cohort effects）混淆；縱貫研究（longitudinal）追蹤同一群人雖可克服世代效應，但耗時耗資且面臨搬家、生病、退出造成的高流失率（attrition）。"
+        },
+        {
+          "id": "C",
+          "text": "Experimenter bias in the 2026 archival study; placebo effects in the 50-year case study.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（研究法辨識錯誤）。這兩項設計分別為 Cross-sectional 與 Longitudinal 研究，並非檔案研究或安慰劑個案。"
+        },
+        {
+          "id": "D",
+          "text": "Lack of random assignment in the 2026 longitudinal study; low ecological validity in the 50-year cross-sectional study.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（設計名稱顛倒）。2026 年單次跨齡調查是 Cross-sectional，追蹤 50 年同一群人才是 Longitudinal。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "橫斷（Cross-sectional）怕 Cohort effects；縱貫（Longitudinal）怕 Attrition（流失）＋時間與經費成本！"
+    },
+    {
+      "id": "ch02-p1-07",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.3",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Four correlational studies report the correlation coefficients shown in the table below. Based on Chapter 2, which conclusion about these correlation coefficients is scientifically accurate?",
+      "table": {
+        "headers": [
+          "Study",
+          "Variables Measured",
+          "Correlation Coefficient (r)"
+        ],
+        "rows": [
+          [
+            "Study 1",
+            "Daily hours of sleep vs. daytime fatigue score",
+            "r = -0.84"
+          ],
+          [
+            "Study 2",
+            "Monthly ice cream sales vs. city crime rate",
+            "r = +0.62"
+          ],
+          [
+            "Study 3",
+            "Days/week with <5 hours sleep vs. college GPA",
+            "r = -0.29"
+          ],
+          [
+            "Study 4",
+            "Adult shoe size vs. weekly hours of sleep",
+            "r = +0.03"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Study 2 shows the strongest relationship in the table because positive correlations always indicate stronger links than negative correlations.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（規則誤解）。相關強度只看數值絕對值距離 1 的遠近，與正負號無關：Study 1（|-0.84| = 0.84）遠強於 Study 2（|+0.62| = 0.62）。"
+        },
+        {
+          "id": "B",
+          "text": "Study 2 proves that buying ice cream directly causes people to commit crimes, whereas Study 3 shows zero relationship because r is negative.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（雙重謬誤）。第一，相關絕不等於因果（冰淇淋與犯罪受氣溫此一混淆變項影響）；第二，負相關（r = -0.29）代表反向關聯，不等於無相關。"
+        },
+        {
+          "id": "C",
+          "text": "Study 1 represents the strongest relationship (inverse), Study 4 shows virtually no relationship, and none of the four studies alone establishes causation.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！|-0.84| 最接近 1 故 Study 1 關聯最強（且為負相關／反向關係）；Study 4 的 r = +0.03 最接近 0 故幾乎無關聯；且任何純相關研究（不論 r 多大）皆無法單獨證明因果關係。"
+        },
+        {
+          "id": "D",
+          "text": "Study 3 demonstrates a stronger correlation than Study 1 because -0.29 is algebraically larger than -0.84 on a number line.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（數學直覺陷阱）。在相關係數中，r = -0.84 遠比 r = -0.29 接近 -1，因此關聯強度與預測力強得多！"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "相關係數三鐵律：(1) 強度看絕對值（|-0.84| > |+0.62|）；(2) 負相關≠無相關（r≈0 才是無相關）；(3) 再強的相關都≠因果！"
+    },
+    {
+      "id": "ch02-p1-08",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "An emergency-room receptionist insists that patients behave far more erratically during a full moon. Whenever a chaotic night coincides with a full moon, she cites it as proof, while overlooking equally chaotic nights during a crescent moon—even though a meta-analysis of nearly 40 studies (Rotton & Kelly, 1985) found no lunar effect. Which pair of concepts best explains her belief?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Confounding variable and random assignment.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。月相與怪異行為在數據上根本不存在真實相關，因此並非第三個混淆變項所導致，亦與隨機分派無關。"
+        },
+        {
+          "id": "B",
+          "text": "Placebo effect and single-blind experimenter bias.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。這裡並無實驗藥物或受試者期待療效的安慰劑效應，而是對無關聯事件的主觀錯誤連結。"
+        },
+        {
+          "id": "C",
+          "text": "Negative correlation and attrition bias.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Rotton & Kelly（1985）發現的是「無相關」而非負相關，也未涉及長期研究退出流失。"
+        },
+        {
+          "id": "D",
+          "text": "Illusory correlation reinforced by confirmation bias.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！認為滿月與怪異行為有關卻缺乏真實關聯即為「錯覺相關（illusory correlation）」，而只記住支持自己直覺的滿月混亂夜、忽略其他混亂夜正是「確認偏誤（confirmation bias）」。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "滿月迷思（Rotton & Kelly, 1985 近 40 篇統合分析推翻）＝ Illusory correlation ＋ Confirmation bias 的教科書經典代表！"
+    },
+    {
+      "id": "ch02-p1-09",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "To test whether classroom technology lowers math achievement, a researcher randomly assigns 200 students to spend 45 minutes learning algebra either through an interactive computer program or from an in-person teacher, and then measures learning as each student's score on a 25-item algebra test. In this experiment, the instructional format, the 25-item test score, and the explicit rule defining 'learning' as 'score on the 25-item test' are, respectively:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The independent variable, the dependent variable, and an operational definition.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！研究者主動操弄的教學方式（電腦軟體 vs. 教師面授）是自變項（IV）；後續量測的代數成績是依變項（DV）；而將抽象「學習」精準界定為「25 題代數測驗得分」則是操作性定義（operational definition）。"
+        },
+        {
+          "id": "B",
+          "text": "The dependent variable, the independent variable, and a confounding variable.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（IV/DV 互換）。教學方式是被操弄的 IV，測驗成績才是被測量的 DV，精準界定測量方式為 Operational definition。"
+        },
+        {
+          "id": "C",
+          "text": "The control group, the experimental manipulation, and an illusory correlation.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念錯置）。教學方式涵蓋實驗與控制兩水準屬 IV，25 題測驗分數是被測量的 DV。"
+        },
+        {
+          "id": "D",
+          "text": "An operational definition, a placebo effect, and an independent variable.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（順序與概念皆錯）。本實驗不涉及安慰劑，且三者依序應為 IV、DV 與 Operational definition。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "實驗設計三要素定位：操弄的條件 ＝ IV；測量的結果 ＝ DV；把抽象概念寫成精確可測與可複製的步驟 ＝ Operational definition。"
+    },
+    {
+      "id": "ch02-p1-10",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.3",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "A pharmaceutical team tests a new antidepressant by giving the experimental group the active pill and the control group an identical-looking sugar pill. Crucially, neither the patients nor the clinicians rating their mood symptoms know which bottles contain the real medication. Why did the team use this exact design?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is a single-blind design that removes experimenter bias while deliberately allowing the placebo effect to boost patient recovery.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念錯誤）。受試者與評分研究者「雙方」皆不知情屬 Double-blind（非 Single-blind），且使用糖丸正是為了控制而非放任安慰劑效應。"
+        },
+        {
+          "id": "B",
+          "text": "It is a double-blind placebo-controlled design that simultaneously controls for both experimenter bias and participant expectations (placebo effect).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！給予對照組外觀相同的糖丸（placebo）且讓研究者與受試者雙方皆不知情（double-blind），能同時防範研究者主觀偏誤（experimenter bias）與受試者預期造成的安慰劑效應（placebo effect）。"
+        },
+        {
+          "id": "C",
+          "text": "It is a quasi-experimental design required whenever ethical guidelines prohibit giving any medication to depressed patients.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。本研究主動操弄藥物並使用對照組，屬真實驗（true experiment），而非準實驗。"
+        },
+        {
+          "id": "D",
+          "text": "It is an archival control procedure designed mainly to guarantee high inter-rater reliability across historical hospital charts.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。這是前瞻性雙盲隨機臨床實驗，與查閱過去病歷的檔案研究無關。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "黃金實驗防偏組合：Placebo（糖丸控制組）＋ Double-blind（雙方不知分組）＝ 同時隔絕 Experimenter bias 與 Participant expectancy！"
+    },
+    {
+      "id": "ch02-p1-11",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "A psychologist first ensures every high school student in a city has an equal chance of being chosen for her 200-student sample, and then uses software so each chosen student has an equal chance of entering the experimental or control group. Later, she wants to test whether biological sex causes differences in spatial memory. Which statement accurately describes these procedures?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Choosing the 200 students is random assignment; splitting them into groups is random sampling; testing biological sex is a true experiment.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（三項全錯）。從母群選人是 Random sampling、分組才是 Random assignment，且生理性別無法操弄故屬 Quasi-experiment。"
+        },
+        {
+          "id": "B",
+          "text": "Both selecting the 200 students and splitting them into groups are forms of operationalizing, and biological sex allows causal conclusions.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念錯誤）。抽樣與分派皆非操作性定義，且因無法隨機分派受試者的性別，無法作出因果推論。"
+        },
+        {
+          "id": "C",
+          "text": "Choosing the 200 students is random sampling (aiding generalizability), splitting them is random assignment (preventing preexisting group differences), and studying biological sex is quasi-experimental.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！三項精準對應：(1) 人人有相等機會被抽中＝Random sampling（確保代表性與推論力）；(2) 人人有相等機會分入兩組＝Random assignment（消除既有組間差異）；(3) 生理性別無法由實驗者直接操弄＝Quasi-experimental（不可宣稱因果）。"
+        },
+        {
+          "id": "D",
+          "text": "Choosing the 200 students prevents preexisting group differences, splitting them guarantees ecological validity, and studying biological sex requires a placebo.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（功能錯置）。消除既有組間差異靠的是 Random assignment（不是抽樣），而生理性別研究無法也不須使用安慰劑。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "三大實驗關鍵詞一次釐清：Random sampling（選代表樣本→推論母群）、Random assignment（均分兩組→消除既有差異）、Quasi-experiment（如性別/受虐無法操弄→不可推因果）。"
+    },
+    {
+      "id": "ch02-p1-12",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.3",
+      "trapTypes": [
+        "one_word_poison",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "After running an experiment on a memory supplement, a psychologist finds a statistically significant group difference (p < 0.05) and submits the manuscript to a peer-reviewed journal. According to Chapter 2, what do statistical significance, peer review, and subsequent replication mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statistical significance guarantees with 100% certainty that the supplement works, eliminating any need for other laboratories to replicate the study.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（絕對化錯誤）。p < 0.05 只代表將「偽陽性」機率壓低在 5% 以下，並非 100% 絕對保證，仍極須其他實驗室以不同樣本再現（replicate）。"
+        },
+        {
+          "id": "B",
+          "text": "Peer review means journalists at popular magazines such as Psychology Today rewrite the study so general readers can vote on its validity.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。課文特意對比大眾雜誌 Psychology Today 與學術同儕審查期刊：Peer review 是由同領域專業學者（通常匿名）審核稿件品質。"
+        },
+        {
+          "id": "C",
+          "text": "Once a peer-reviewed journal publishes a study, it can never be retracted even if researchers later uncover data fabrication or financial conflicts of interest.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（與事實相反）。若發現數據造假、嚴重設計缺陷或重大利益衝突（如疫苗自閉症研究），已發表論文可被正式撤稿（retracted）。"
+        },
+        {
+          "id": "D",
+          "text": "Statistical significance means less than a 5% chance of observing the difference if the groups do not truly differ, peer review filters study quality, and replication tests reliability across new samples.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！三項核心概念皆精準無誤：p < 0.05 限制偽陽性（false positive）在 5% 以下；同儕審查把關設計、倫理與統計品質；獨立再現（replication）則透過新樣本檢驗發現是否可靠。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "科學把關三道防線：p < 0.05（將偽陽性控制在 5% 以內）→ Peer review（匿名專家品管）→ Replication（新樣本重複驗證；若造假或重大利益衝突則 Retraction）。"
+    },
+    {
+      "id": "ch02-p1-13",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "A methodology instructor presents four measurement scenarios in the table below. Which option accurately identifies the psychometric concept illustrated by Cases W, X, Y, and Z?",
+      "table": {
+        "headers": [
+          "Case",
+          "Measurement Scenario"
+        ],
+        "rows": [
+          [
+            "Case W",
+            "An uncalibrated kitchen scale always reads exactly 15 grams heavier than the true weight of cereal"
+          ],
+          [
+            "Case X",
+            "Two independent observers watching the same playground video agree 94% of the time on bullying codes"
+          ],
+          [
+            "Case Y",
+            "Findings from a sterile memory lab fail to generalize to students studying in noisy real-world dorms"
+          ],
+          [
+            "Case Z",
+            "A new anxiety questionnaire genuinely captures anxiety symptoms rather than general reading speed"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W = High reliability, low validity; X = Inter-rater reliability; Y = Low ecological validity; Z = High construct validity.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！W＝未校準的秤每次都穩定讀出相同錯誤重量（高信度、低效度）；X＝不同觀察者一致性高（跨評分者信度）；Y＝實驗室結果難推廣到真實世界（低生態效度）；Z＝確實測到欲測構念（高構念效度）。"
+        },
+        {
+          "id": "B",
+          "text": "W = High validity, low reliability; X = Test-retest reliability; Y = Low face validity; Z = High predictive validity.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（全部錯置）。第一，任何有效測量必然具信度，故不存在「高效度低信度」；未校準的秤是高信度低效度。"
+        },
+        {
+          "id": "C",
+          "text": "W = High reliability, low validity; X = Internal consistency; Y = Low construct validity; Z = High ecological validity.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（X/Y/Z 錯置）。雙評分者一致為 Inter-rater reliability（內部一致性指同一問卷內各題相關）；推廣至真實世界為 Ecological validity；測對構念為 Construct validity。"
+        },
+        {
+          "id": "D",
+          "text": "W = Low reliability, low validity; X = Inter-rater reliability; Y = Low predictive validity; Z = High face validity.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（W/Y/Z 錯誤）。每次穩定多 15 克代表重複一致性高（高信度、低效度）；推廣至真實生活為 Ecological validity。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "信度與效度四大實例一次掌握：未校準的秤＝高信度低效度；雙評分者一致＝Inter-rater；推廣真實世界＝Ecological validity；真的測到目標概念＝Construct validity！"
+    },
+    {
+      "id": "ch02-p1-14",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.4",
+      "trapTypes": [
+        "double_negative",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about ethical standards for human psychological research is NOT true?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Informed consent must notify participants of expected procedures and potential risks, confirm that participation is voluntary, and guarantee confidentiality of their data.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。IRB 核准的知情同意書須載明流程、風險、自願參與可隨時無罰則退出與資料保密。"
+        },
+        {
+          "id": "B",
+          "text": "When deception is used to protect an experiment's integrity, researchers must keep the true purpose secret forever afterward so participants do not feel embarrassed.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確答案（此陳述為「錯誤」）！凡涉及欺瞞（deception），實驗結束後「必須（must）」進行完整且誠實的事後說明（debriefing），告知真實目的、資料用途與必須使用欺瞞的理由，絕不可永久隱瞞。"
+        },
+        {
+          "id": "C",
+          "text": "When prospective human research participants are under the age of 18, their parents or legal guardians are required to sign the informed consent form.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。課文 2.4 明確規定未滿 18 歲受試者須由父母或法定監護人簽署知情同意書。"
+        },
+        {
+          "id": "D",
+          "text": "Limited deception is permissible only when disclosing the exact research question would skew responses and when the deception will not cause harm.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。課文指出在維護實驗完整性且不致造成傷害的前提下允許適度欺瞞（例如隱瞞正在測試衣著對評價的影響）。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "欺瞞倫理紅線：僅在不造成傷害且為防反應扭曲時才可使用 Deception，且結束後「必須」完整誠實 Debriefing！"
+    },
+    {
+      "id": "ch02-p1-15",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "2.4",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "A university neuroscientist plans to study maze learning in laboratory rats, while a colleague in the same department plans a stress survey with adult human volunteers. Respectively, which oversight committees must approve these two proposals, and what key historical scandal directly led to the National Research Act of 1974?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IRB for the rat study, IACUC for the human survey; catalyzed by Stanley Milgram's 1972 hospital study.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（委員會互換＋史實錯誤）。動物實驗歸 IACUC、人類研究歸 IRB；且直接催生 1974 年《國家研究法》的是 Tuskegee Syphilis Study（1932–1972）。"
+        },
+        {
+          "id": "B",
+          "text": "IACUC for both studies; catalyzed by the 1968 retraction of the vaccine–autism papers.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（雙重錯誤）。IACUC 僅管轄非人動物研究（人類歸 IRB），且 1974 法案源自塔斯基吉梅毒研究醜聞。"
+        },
+        {
+          "id": "C",
+          "text": "IACUC (with veterinarians and semi-annual inspections) for the rats, IRB for humans; catalyzed by the Tuskegee Syphilis Study.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！動物研究由含獸醫並每半年實地檢查設施的 IACUC 審查；人類研究由 IRB 審查；1932–1972 年刻意隱瞞病情並拒給盤尼西林的 Tuskegee Syphilis Study 直接催生 1974 年《國家研究法》。"
+        },
+        {
+          "id": "D",
+          "text": "APA Division 1 for the rat study, EEOC for the human survey; catalyzed by the 1947 penicillin discovery trial.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（機構錯誤）。EEOC 負責職場反歧視執法，非大學研究倫理審查委員會；正確委員會應為 IACUC 與 IRB。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "雙委員會與立法里程碑：動物 → IACUC（含獸醫、每半年檢查）；人類 → IRB；1932–1972 Tuskegee Syphilis Study → 1974 National Research Act！"
+    },
+    {
+      "id": "ch02-p2-01",
+      "chapterId": "ch02",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "2.1",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about scientific knowledge, reasoning, and notable psychological researchers are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Facts are observable realities established through empirical evidence, whereas opinions are personal judgments or conclusions that may or may not be accurate.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 2.1 明確定義事實為可觀察的客觀現實（須以實證研究建立），而意見為可能對也可能錯的個人判斷或態度。"
+        },
+        {
+          "id": "B",
+          "text": "In inductive reasoning, conclusions are guaranteed to be correct as long as the initial real-world observations are completely accurate.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（邏輯錯誤）。課文以水果長在樹上為例指出：即使初始觀察（蘋果、香蕉、橘子）完全正確，歸納出的通則（「所有水果都長在樹上」）依然可能錯誤（草莓長在地上）！"
+        },
+        {
+          "id": "C",
+          "text": "Mary Whiton Calkins was elected the first female president of the APA in 1905, and Francis Sumner is sometimes referred to as the 'Father of Black Psychology.'",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！兩項史實皆出自課文 2.1 Notable Researchers 專欄：1892 年 APA 創立時全為白人男性，1905 年 Calkins 成為首位女性會長；Sumner 因創辦霍華德大學心理系等貢獻被尊稱「黑人心理學之父」。"
+        },
+        {
+          "id": "D",
+          "text": "Experimental psychology laboratories were restricted exclusively to Europe and the United States until the late 1960s, with no early departments in South America or India.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（史實相反）。Horatio Piñero（1869–1919）早在阿根廷布宜諾斯艾利斯設立南美首批實驗室，Boaz 與 Sen Gupta 亦分別在印度馬德拉斯大學與加爾各答大學創辦獨立心理系。"
+        },
+        {
+          "id": "E",
+          "text": "In the scientific method, case studies are closely associated with inductive processes, whereas experimental research places greater emphasis on deductive reasoning.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 2.1 原文明確配對：個案研究透過大量觀察尋找規律故偏向歸納（inductive），實驗研究從理論推演假設並檢驗故偏向演繹（deductive）。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "E"
+      ],
+      "takeawayZh": "記住兩大易錯點：歸納推理即便前提正確、結論仍可能出錯；且 1905 Calkins 為首任 APA 女會長、南美（Piñero）與印度（Boaz/Sen Gupta）早期即建立心理學重鎮。"
+    },
+    {
+      "id": "ch02-p2-02",
+      "chapterId": "ch02",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "2.2",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about descriptive, observational, and developmental research approaches are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mary Ainsworth's Strange Situation procedure for evaluating infant–caregiver attachment is a classic example of structured observation.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！陌生情境實驗（Strange Situation）透過固定階段（陌生人進入、照顧者離開與重聚）觀察嬰兒反應，是結構觀察（structured observation）的教科書典範。"
+        },
+        {
+          "id": "B",
+          "text": "Some scientists criticized Jane Goodall for giving chimpanzees names rather than numbers, worrying that naming could undermine the emotional detachment needed for objectivity.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 2.2 引述 McKie（2010）提及此一經典方法論爭議，說明自然觀察中維持研究者客觀抽離的挑戰。"
+        },
+        {
+          "id": "C",
+          "text": "Archival research requires researchers to interact extensively with every participant in person, making it the most expensive observational method.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（完全反轉）。檔案研究「從不直接接觸受試者（never directly interacts）」，因此時間與金錢成本反而遠低於其他方法！"
+        },
+        {
+          "id": "D",
+          "text": "Earlier longitudinal studies sponsored by the American Cancer Society provided some of the first scientific demonstrations linking smoking to increased cancer rates.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 2.2 介紹 CPS-3 時指出，美國癌症協會早期的縱貫研究率先科學證實吸菸與癌症發生率上升的關聯。"
+        },
+        {
+          "id": "E",
+          "text": "Because longitudinal studies suffer from high attrition rates as participants move, fall ill, or withdraw, researchers typically over-recruit initially and check whether the remaining sample stays representative.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！縱貫研究因時間漫長而流失率（attrition）極高，研究者通常一開始便招募大量參與者並持續檢核留存樣本的代表性。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "takeawayZh": "本題 4 項皆真（A、B、D、E），唯一陷阱在 C：Archival research 絕不直接接觸受試者，且優點正是省時省錢！"
+    },
+    {
+      "id": "ch02-p2-03",
+      "chapterId": "ch02",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "2.3",
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about correlational analysis, sampling pools, and illusory correlations are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because correlational findings can never prove causation, correlation coefficients have zero predictive value for real-world decisions like college admissions.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（推論過度）。相關雖不能證明因果，但課文明確指出相關具有「預測價值（predictive value）」，例如大學招生委員會可利用 SAT 與 GPA 的相關來預測學業表現。"
+        },
+        {
+          "id": "B",
+          "text": "Relying heavily on college student samples limits generalizability because college students tend to be younger, more educated, more liberal, and less diverse than the general population.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 2.3（引述 Sears, 1986; Arnett, 2008）明確指出大學生便利樣本在上述四個維度上偏離一般母群，影響結果推論力。"
+        },
+        {
+          "id": "C",
+          "text": "In Lowry, Dean, and Manders's (2010) study, getting fewer than 5 hours of sleep per night more frequently showed a strong positive correlation (r = +0.79) with college GPA.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向與數值皆錯）。Lowry 等人（2010）測得的是「弱負相關（weak negative correlation, r = -0.29）」，即睡眠不足天數越多、GPA 越低。"
+        },
+        {
+          "id": "D",
+          "text": "Research by Fiedler (2004) suggests that illusory correlations—inaccurately attributing certain behaviors to specific groups—contribute to prejudicial attitudes and discriminatory behavior.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Fiedler（2004）揭示錯覺相關不只是迷信趣聞，更會在社會認知中將特定行為錯誤連結至特定群體，進而促成偏見與歧視。"
+        },
+        {
+          "id": "E",
+          "text": "Finding that eating breakfast cereal correlates with lower heart disease risk (Anderson et al., 2000) proves that cereal directly prevents heart attacks once no obvious confounding variable is named.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（相關當因果）。課文明確警示：即使我們一時「指不出明確的混淆變項（even when we cannot point to clear confounding variables）」，仍絕不可從相關推論因果！"
+        }
+      ],
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "takeawayZh": "精準區隔兩件事：Correlation 無法證明因果（就算想不出混淆變項也不行），但 Correlation 確實具有「預測價值（predictive value）」！"
+    },
+    {
+      "id": "ch02-p2-04",
+      "chapterId": "ch02",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "2.3",
+      "trapTypes": [
+        "direction_reversal",
+        "absolute_wording",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about reliability, validity, standardized testing, and scientific publishing are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "If a psychological test demonstrates high test-retest reliability, it is mathematically guaranteed to possess high construct validity as well.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（邏輯逆轉）。高度可靠（reliable）絕不保證有效（valid）——如未校準的廚房秤再測信度極高卻測不準！正確方向是「有效必然可靠」，反之不成立。"
+        },
+        {
+          "id": "B",
+          "text": "In peer-reviewed journals, submitted manuscripts are most commonly accepted and published immediately in their exact original state without any revisions.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（與課文相反）。課文 2.3 明確括號註記原稿不經修改即獲刊登是「罕見情況（a rare occurrence）」，通常會要求修改後刊登或不予接受。"
+        },
+        {
+          "id": "C",
+          "text": "While College Board research reports high predictive validity for the SAT, critics such as Rothstein (2004) argue its ability to predict freshman GPA may be overestimated by up to 150%, and over 1,000 institutions had relaxed or eliminated SAT/ACT requirements by March 2019.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全精準引用課文 Everyday Connection 專欄數據：Rothstein（2004）估計 SAT 預測效度可能被高估達 150%，且截至 2019 年 3 月已有逾千所大專院校放寬或取消 SAT/ACT 要求（Strauss, 2019）。"
+        },
+        {
+          "id": "D",
+          "text": "A published journal article can be formally retracted only if the lead author voluntarily requests retraction, never by the journal's editorial board or employing institution.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（絕對化限制）。課文指出撤稿可由第一作者、共同研究夥伴、所屬機構或期刊編輯委員會「任何一方」發起。"
+        },
+        {
+          "id": "E",
+          "text": "The recent replication crisis has been limited strictly to social psychology and has never affected Nobel Prize-winning scientists in other scientific disciplines.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（絕對化錯誤）。課文特別舉出諾貝爾獎得主 Frances Arnold 於 2020 年 1 月因難以再現結果而撤稿的案例，說明再現危機橫跨多個科學領域。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "高精準度單真題（僅 C 正確）：牢記 Reliable ⇏ Valid、同儕審查直接刊登極罕見、四類單位皆可發起撤稿、再現危機跨越多門科學。"
+    },
+    {
+      "id": "ch02-p2-05",
+      "chapterId": "ch02",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "2.4",
+      "trapTypes": [
+        "one_word_poison",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about the Tuskegee Syphilis Study and animal research ethics are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because researchers in the Tuskegee Syphilis Study could not randomly assign the 600 men to syphilis-positive and syphilis-free groups, the study was a quasi-experiment.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 2.4 原文特別註明：由於研究者無法將受試者隨機分派至染病組與未染病組，塔斯基吉梅毒研究屬於準實驗（quasi-experiment）。"
+        },
+        {
+          "id": "B",
+          "text": "Once penicillin was recognized in 1947 as an effective cure for syphilis, Tuskegee researchers promptly administered penicillin to all infected participants.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（史實反轉）。儘管 1947 年已確認盤尼西林有效，研究人員仍蓄意不給藥，甚至禁止受試者在其他醫療機構尋求治療，直到 1972 年媒體曝光才終止！"
+        },
+        {
+          "id": "C",
+          "text": "The APA estimates that approximately 90% of all animal research in psychology uses rodents or birds.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 2.4 引用 APA 估計指出，心理學動物研究中約有 90% 使用齧齒類（如大鼠、小鼠）或鳥類。"
+        },
+        {
+          "id": "D",
+          "text": "An Institutional Animal Care and Use Committee (IACUC) includes institutional administrators, scientists, veterinarians, and community members, and conducts semi-annual facility inspections.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！IACUC 組成包含行政人員、科學家、獸醫與社區成員，並每半年（semi-annually）檢查動物設施以確保人道照護。"
+        },
+        {
+          "id": "E",
+          "text": "Unlike human research, animal experiments may begin immediately without committee approval as long as researchers promise to minimize pain.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（規定相反）。課文明確寫道「No animal research project can proceed without the committee's approval」，未經 IACUC 核准絕不可展開。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "takeawayZh": "倫理必記數字與名詞：Tuskegee（600 人、準實驗、1947 有盤尼西林仍拒給、1972 曝光→1974 法案）；動物研究 90% 用齧齒類/鳥類，須經 IACUC 核准並每半年檢查。"
+    },
+    {
+      "id": "ch02-p2-06",
+      "chapterId": "ch02",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "2.1–2.4",
+      "trapTypes": [
+        "none_true_trap",
+        "concept_swap",
+        "direction_reversal",
+        "absolute_wording"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about psychological research methods and statistical concepts are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because Freud's concepts of the id, ego, and superego can be easily tested and disproven in laboratory experiments, they serve as Chapter 2's prime example of falsifiability.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（範例反轉）。Freud 的本我、自我、超我恰恰是課文用來舉例「不可證偽（not falsifiable）」的反面教材；正面可證偽範例是 James–Lange 理論。"
+        },
+        {
+          "id": "B",
+          "text": "A valid psychological measurement instrument can still be completely unreliable as long as its face validity looks persuasive to survey respondents.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（信效度鐵律反轉）。課文明確指出「any valid measure is by necessity reliable（凡有效者必具信度）」，不可能有效卻完全無信度！"
+        },
+        {
+          "id": "C",
+          "text": "In a well-controlled experiment, the dependent variable is actively manipulated by the experimenter while the independent variable is measured at the end to assess the outcome.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（IV 與 DV 互換）。實驗者主動操弄的是自變項（IV），最後測量以檢驗結果的是依變項（DV）。"
+        },
+        {
+          "id": "D",
+          "text": "A correlation coefficient of r = +0.45 represents a stronger relationship between two variables than a correlation coefficient of r = -0.82 because positive values exceed negative values.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（相關強度規則誤解）。強度取決於絕對值距離 1 的遠近：|-0.82| = 0.82 遠強於 |+0.45| = 0.45。"
+        },
+        {
+          "id": "E",
+          "text": "Quasi-experimental designs—such as comparing biological males and females on spatial memory—allow researchers to make definitive cause-and-effect claims just like true randomized experiments.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（因果推論越界）。準實驗因無法由研究者直接操弄自變項與隨機分派，明確「不能（cannot）」做出因果宣稱。"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "本題為仿 Midterm Q30「全不選（None are true）」高階陷阱題！五個選項各自顛倒了一條研究方法核心原則（可證偽範例、效度必具信度、IV/DV、r 強度看絕對值、準實驗不可推因果）。"
+    }
+  ]
+}

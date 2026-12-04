@@ -1,0 +1,957 @@
+{
+  "chapterId": "ch14",
+  "titleEn": "Stress, Lifestyle, and Health",
+  "titleZh": "壓力、生活方式與健康",
+  "styleGuideVersion": "CUHK-Midterm-Aligned-v2-Expanded21",
+  "questions": [
+    {
+      "id": "ch14-p1-01",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.1 What Is Stress? (Appraisal & Eustress)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "medium",
+      "stem": "Two middle-aged university staff members, Robin and Madhuri, each discover an identical suspicious breast lump during a morning self-exam. Both immediately judge the lump as a potential health threat. However, Robin panics thinking, 'If it's cancer I can't handle chemo, I'll lose my job and mortgage, and nothing can be done,' whereas Madhuri thinks, 'Most lumps are benign, and even if it's cancer, today's medical technology gives me strong treatment options.' Meanwhile, a student feels energized by mild pre-exam stress that actually improves her immediate and next-day recall of biology readings. Which concepts best explain (1) why Madhuri experiences much less stress than Robin and (2) the student's memory boost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Different primary appraisals (challenge vs. threat); (2) Distress enhancing hippocampal consolidation",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "雙重錯置！題幹明寫兩人都將腫塊判為潛在健康威脅（相同的 Primary appraisal），真正拉開差距的是評估「有無有效因應選項」的次級評價（Secondary appraisal）；且提升記憶的輕度壓力是良性壓力（Eustress），不是令人耗竭的 Distress。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Different secondary appraisals (judging available coping options and effectiveness); (2) Eustress (Hupbach & Fieman, 2012)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 直接取材自 14.1 Robin 與 Madhuri 原例：兩者初級評價皆視為威脅，但 Madhuri 的「次級評價（secondary appraisal）」認為有多種有效醫療因應選項，故壓力遠低於 Robin；(2) Selye 的良性壓力（Eustress）具正向激勵效果，Hupbach & Fieman (2012) 證實輕度壓力能同時提升立即與一天後的閱讀記憶！"
+        },
+        {
+          "id": "C",
+          "text": "(1) Stimulus-based stress definitions proving identical symptoms produce identical stress; (2) Response-based distress",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "完全違背情境！刺激導向定義正是因無法解釋「相同事件（相同腫塊）為何對不同人產生截然不同的壓力」才被批評；且促進表現的是良性壓力（Eustress）而非劣性壓力（Distress）。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Different primary appraisals (ignoring coping options); (2) Selye's stage of exhaustion improving focus",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "兩項皆錯！評估醫療因應選項與有效性屬於次級評價（Secondary appraisal）；且衰竭期（Stage of exhaustion）會導致資源耗盡與生病，絕非提升專注與記憶。"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "Lazarus 雙評價速辨：判斷「這件事是威脅還是挑戰」＝Primary appraisal；判斷「我有沒有有效方法應對它」＝Secondary appraisal；適度提升立即與延遲記憶＝Eustress！"
+    },
+    {
+      "id": "ch14-p1-02",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.1 What Is Stress? (GAS & HPA Axis)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "medium",
+      "stem": "A parent's child goes missing: (1) In the first minutes after realizing the child is gone, the parent's heart races, breathing surges, and adrenaline floods the bloodstream; (2) Seventy-two hours later, although still deeply distressed, the initial physiological shock has subsided and the body remains alert at a lower intensity; (3) Three months later with the child still missing, the parent's adaptive reserves collapse and she is hospitalized with a severe illness. Which sequence of Selye's General Adaptation Syndrome (GAS) stages AND exact HPA-axis hormone cascade best explains this progression?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Alarm reaction; (2) Resistance; (3) Exhaustion — with the HPA axis flowing Hypothalamus (CRF) → Pituitary (ACTH) → Adrenal glands (Cortisol).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 突發危機之即時生理警報（類 Cannon 戰逃反應）＝Alarm reaction；(2) 72 小時後初步震驚消退、身體暫時適應但仍維持警戒＝Stage of resistance；(3) 三個月耗盡資源而生病＝Stage of exhaustion（課本 14.1 失蹤兒童原例）；且 HPA 軸精準順序為：下視丘 CRF → 腦垂腺 ACTH → 腎上腺分泌 Cortisol！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Resistance; (2) Alarm reaction; (3) Exhaustion — with the HPA axis flowing Pituitary (CRF) → Hypothalamus (Cortisol) → Adrenal glands (ACTH).",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "階段順序與內分泌流向雙重反轉！GAS 順序必為 Alarm → Resistance → Exhaustion；HPA 軸必為下視丘釋放 CRF → 腦垂腺釋放 ACTH → 腎上腺分泌皮質醇（Cortisol）。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Alarm reaction; (2) Exhaustion; (3) Resistance — with the HPA axis working faster than the sympathetic nervous system to release adrenaline from the pituitary.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "階段顛倒且系統速度寫反！(2) 與 (3) 互換；且 HPA 軸屬內分泌系統，運作速度遠比交感神經系統「慢（much more slowly）」，腎上腺素與皮質醇皆由「腎上腺」而非腦垂腺分泌。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Fight-or-flight; (2) Eustress; (3) Distress — showing Selye's GAS assigns unique physiological reactions to each distinct type of stressor.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "GAS 三階段應為 Alarm、Resistance、Exhaustion；且 Selye 最核心的發現正是 GAS 屬於「非特定（nonspecific）」反應——不論壓力源是嚴寒、手術或情緒打擊，身體都走相同生理歷程！"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "必背生理軸線：GAS（非特定反應）＝Alarm → Resistance → Exhaustion（衰竭期最易生病）；HPA 軸（比交感慢）＝Hypothalamus (CRF) → Pituitary (ACTH) → Adrenal glands (Cortisol)。"
+    },
+    {
+      "id": "ch14-p1-03",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.2 Stressors (SRRS vs. Daily Hassles)",
+      "trapTypes": ["concept_swap", "one_word_poison"],
+      "difficulty": "medium",
+      "stem": "During a single afternoon, Paul waits 20 minutes in a slow supermarket checkout line, has his debit card declined, realizes he left his credit cards at home, and gets stuck in a two-mile traffic jam on the way back. Meanwhile, his psychology classmate scores her past year on Holmes and Rahe's Social Readjustment Rating Scale (SRRS), noting that both her wedding (50 LCUs) and a holiday vacation (13 LCUs) add points. Which evaluation of Paul's stressors and the SRRS is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Paul experienced chronic stressors; the SRRS is criticized mainly because it excludes positive life events, and LCUs predict health better than daily hassles.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "三處全錯！排隊刷卡失敗塞車屬「日常煩憂（daily hassles）」；SRRS 明明確有納入結婚與度假等正向事件；且 DeLongis et al. (1982) 證實「日常煩憂」比 LCU 更能預測身心健康！"
+        },
+        {
+          "id": "B",
+          "text": "Paul experienced acute traumatic events; the SRRS proves experimentally that high LCUs directly cause heart disease, with divorce ranked #1 (100 LCUs).",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "三重錯誤！塞車排隊並非死亡威脅的創傷事件；SRRS 採「相關研究法（correlational）」無法推論因果；且 SRRS 最高分（100 LCUs）是「配偶死亡（death of a spouse）」，離婚為第二名（73 LCUs）！"
+        },
+        {
+          "id": "C",
+          "text": "Paul experienced daily hassles (which predict physical and psychological health better than LCUs); the SRRS's most serious criticism is ignoring personal cognitive appraisals.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 排隊、刷卡失敗、折返拿卡、塞車是 14.2 Paul 原例的典型「日常煩憂（daily hassles）」，且 DeLongis et al. (1982) 證實其頻率比 LCU 更能預測身心健康；(2) SRRS 最嚴重的批評正是未考量受訪者對事件的個人認知評價（appraisals）！"
+        },
+        {
+          "id": "D",
+          "text": "Paul experienced daily hassles (which affect mood only, not physical health); the SRRS shows little cross-cultural agreement on how much adjustment life events require.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "兩項皆反！舊金山研究證實日常煩憂對「生理健康問題（physical health problems）」與心理健康皆具更強預測力；且 Holmes & Masuda (1974) 發現各文化對 SRRS 事件所需調整程度具「高度一致性（highly consistent）」！"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "壓力源三大高頻辨析：(1) 瑣碎惱人事＝Daily hassles（預測身心健康勝過 LCU）；(2) SRRS 含正向事件、最高為配偶死亡 100 LCUs、屬相關法；(3) SRRS 最嚴重缺點＝忽略「認知評價（appraisals）」！"
+    },
+    {
+      "id": "ch14-p1-04",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.2 Stressors (Job Strain & Job Burnout)",
+      "trapTypes": ["concept_swap", "one_word_poison"],
+      "difficulty": "medium",
+      "stem": "Tyre works grueling shifts as a nursing assistant with low pay, constant last-minute overtime demanded by an unsupportive boss, and zero autonomy over work duties or break times. Over several years, Tyre feels emotionally drained with nothing left to give, develops a callous, indifferent attitude toward nursing home residents, and becomes convinced they have completely failed to help anyone. Which occupational stress concepts best capture (1) Tyre's work environment and (2) the three dimensions of Tyre's resulting psychological state?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Eustress; (2) Exhaustion, hostility, and time urgency (Maslach's burnout triad)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "全盤錯置！高工作量＋低控制權屬 Job strain（非良性壓力）；且 hostility 與 time urgency 是 Type A 行為特徵，並非職業倦怠三維度！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Job burnout; (2) Dissociative amnesia, cynicism, and diminished personal accomplishment",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1) 高負荷＋低自主權的職場條件稱為 Job strain（是引發倦怠的最大風險因子）；(2) 職業倦怠第二維度是對服務對象冷酷疏離的「Depersonalization」，而非解離性失憶。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Job strain (high demands + high autonomy); (2) Exhaustion, hostility, and depersonalization",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "雙重混毒！Job strain 是高負荷配「極低（little）」自主控制權；且職業倦怠三維度「不包含 hostility」，第三維度為個人成就感低落（diminished personal accomplishment）！"
+        },
+        {
+          "id": "D",
+          "text": "(1) Job strain (high demands + low control); (2) Job burnout: exhaustion, depersonalization, and diminished accomplishment",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！直接取材自 14.2 Tyre 照服員原例：(1) 過高負荷加上零自主決策權＝Job strain（Karasek & Theorell, 1990，50 歲以下高張力公務員心臟病風險 +68%）；(2) 職業倦怠三大維度：情緒耗竭（Exhaustion）、對服務對象冷漠疏離（Depersonalization）與個人成就感低落（Diminished personal accomplishment）！"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "職場壓力必辨：Job strain＝高要求＋低控制；Job burnout 三維度＝Exhaustion ＋ Depersonalization（對案主冷酷疏離）＋ Diminished personal accomplishment（絕對沒有 Hostility！）。"
+    },
+    {
+      "id": "ch14-p1-05",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.3 Stress and Illness (Psychoneuroimmunology & Telomeres)",
+      "trapTypes": ["direction_reversal", "concept_swap"],
+      "difficulty": "hard",
+      "stem": "A health psychology seminar summarizes three landmark studies linking psychological stress to immune function and cellular aging in the table below. Which neurobiological and immunological interpretation is best supported by Section 14.3?",
+      "table": {
+        "headers": ["Study", "Paradigm / Sample", "Key Empirical Finding"],
+        "rows": [
+          ["Ader & Cohen (1975)", "Rats: flavored water paired with immunosuppressant drug", "Flavored water alone later triggered immunosuppression"],
+          ["Cohen et al. (1998)", "276 healthy volunteers given nasal cold-virus drops", "Chronic stress (>1 mo: work/relationships) sharply raised colds"],
+          ["Epel et al. (2004)", "Mothers of chronically ill vs. healthy children", "Caregiving years correlated r = -.40 with telomere length (9–17 yrs older)"]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The brain and immune system communicate directly (classical conditioning of immunity; sympathetic innervation of immune organs); chronic HPA cortisol inhibits lymphocytes, weakens viral defense, and accelerates telomere shortening.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！三項研究共同構成心理神經免疫學（PNI）核心證據：(1) 免疫抑制可被古典制約（Ader & Cohen 1975），且交感神經直接支配胸腺、骨髓、脾臟與淋巴結；(2) 慢性 HPA 皮質醇抑制白血球「淋巴球（lymphocytes）」使感冒病毒有機可乘（Cohen 1998）；(3) 慢性壓力與端粒縮短負相關（r = -.40），加速細胞老化達 9–17 年（Epel 2004）！"
+        },
+        {
+          "id": "B",
+          "text": "Ader and Cohen demonstrated operant punishment of antibodies; chronic cortisol stimulates lymphocyte proliferation, causing autoimmune diseases such as the common cold.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三重錯誤！Ader & Cohen 是「古典制約（classical conditioning）」而非操作懲罰；慢性皮質醇是「抑制（inhibiting）」而非促進淋巴球生成；感冒屬免疫抑制下的病毒感染，非自體免疫疾病。"
+        },
+        {
+          "id": "C",
+          "text": "The r = -.40 correlation shows that longer caregiving stress lengthened chromosomal telomeres, protecting mothers' white blood cells from age-related decline by 9–17 years.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "負相關方向完全讀反！`r = -.40` 代表照護年數愈長、端粒長度愈「短（shorter）」，阻礙細胞分裂並使生理老化「加速」9–17 年！"
+        },
+        {
+          "id": "D",
+          "text": "Because stress only affects immune function in adulthood, childhood violence and prenatal maternal stress show no measurable association with telomere erosion.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "與 14.3 Dig Deeper 實證相反！Shalev et al. (2013) 證實 5–10 歲童年暴力暴露會加速端粒侵蝕，Entringer et al. (2011) 更發現母親懷孕期重度壓力會令成年子女端粒較短！"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "PNI 鎮館三研究：Ader & Cohen (1975) 免疫可古典制約；Cohen (1998) 慢性工作／人際壓力＞1 月大幅增感冒（皮質醇抑制淋巴球）；Epel (2004) 照護壓力與端粒長度呈負相關 r = -.40（多老 9–17 歲）！"
+    },
+    {
+      "id": "ch14-p1-06",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.3 Stress and Illness (Cardiovascular Disorders, Type A & Depression)",
+      "trapTypes": ["direction_reversal", "concept_swap"],
+      "difficulty": "hard",
+      "stem": "Kaitlin holds a cynical, distrustful attitude toward coworkers, mentally rehearses retaliatory comebacks in the shower, and speaks in a harsh, confrontational tone. Predictably, colleagues either avoid her or snap back, which further convinces Kaitlin that people are out to get her and escalates her anger. How does contemporary cardiovascular research explain Kaitlin's risk—and how has the Type A hypothesis evolved since Friedman and Rosenman's 1950s work?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Global Type A behavior—especially competitive drive and time urgency rather than anger—remains the strongest replicated predictor of heart attacks, while depression shows no independent link to cardiac mortality.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重反轉！後續研究「未能複製」整體 Type A 理論，並鎖定「憤怒／敵意（anger/hostility）」而非競爭心或時間緊迫感為最致命成分；此外 AHA (2014) 已正式將憂鬱症列為心臟病風險因子！"
+        },
+        {
+          "id": "B",
+          "text": "Later studies failed to replicate overall Type A risk and pinpointed anger/hostility as the most lethal element; Kaitlin illustrates Vella et al.'s (2012) transactional model of hostility creating cyclical social strain.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！14.3 清楚交代 Type A 理論演變：整體 Type A 後續未獲複製，研究轉向聚焦「憤怒／敵意（anger/hostility）」（高怒男醫學生 55 歲前心臟病發風險逾 6 倍，Chang 2002）；而 Kaitlin 透過對立言行引發他人反擊疏遠、反過來強化自身敵意的惡性循環，正是 Vella et al. (2012)「敵意互動模型（transactional model of hostility）」！"
+        },
+        {
+          "id": "C",
+          "text": "Kaitlin illustrates hypertension's unmistakable early pain symptoms; high anger lowers heart attack risk by venting sympathetic arousal rather than suppressing it.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重錯誤！高血壓因「毫無症狀」而稱無聲殺手（silent killer）；且無論是壓抑敵意（Haynes 1980）或高憤怒爆發（Chang 2002; Chida & Steptoe 2009）皆大幅增加心臟病風險，絕不會藉發洩降低風險！"
+        },
+        {
+          "id": "D",
+          "text": "Boyle et al. (2006) showed that isolated psychological traits predict heart disease far better than combining depression, anxiety, hostility, and anger into a single psychological risk factor.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "結果完全寫反！Boyle et al. (2006) 追蹤越戰退伍軍人發現，將憂鬱、焦慮、敵意與特質憤怒合併成單一「綜合心理風險因子（psychological risk factor）」時，其對心臟病的預測力「強於任何單一變項」！"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "護心考點三要訣：(1) 整體 Type A 未獲複製，真正毒藥是「Anger/Hostility」；(2) Vella 敵意互動模型＝敵意引來對立人際張力→更敵意→傷心；(3) 憂鬱＋負向情感＋高血壓（無症狀殺手）合力推升心臟風險。"
+    },
+    {
+      "id": "ch14-p1-07",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.3 Stress and Illness (Asthma & Headaches)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "medium",
+      "stem": "Evaluate three patients visiting a medical psychology clinic: (1) After being told an inhaler contains a mild allergen (when it actually contains only a harmless inert substance), an asthmatic participant quickly develops airway constriction and wheezing; (2) A woman experiences throbbing pain on one side of her head, nausea, and disturbed vision linked to swollen blood vessels and increased blood flow; (3) A stressed graduate student suffers frequent band-like head pain triggered by tightening facial and neck muscles, representing the most common headache type worldwide (~42%). Which matching of (1)–(3) is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Placebo immunity (asthma rates dropped 57% since 2000); (2) Tension headache; (3) Migraine headache",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "三項全錯！美國氣喘率在 2000–2010 年間是「大增 157%」而非下降；且 (2) 與 (3) 剛好把偏頭痛（血管腫脹＋血流量增、伴噁心視覺干擾）與緊張型頭痛（臉頸肌肉緊繃、佔全球 42% 最常見）互換！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Psychogenic asthma expectation (Sodergren & Hyland, 1999); (2) Sinus headache; (3) Migraine headache",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2) 與 (3) 錯置！鼻竇頭痛是鼻竇發炎致臉頰前額痛；血管腫脹與血流增加伴噁心視覺干擾是偏頭痛（Migraine）；臉頸肌肉緊繃且佔全球 42% 最常見的是緊張型頭痛（Tension headache）。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Asthma expectation trigger (amid 157% rise, 2000–2010); (2) Migraine headache; (3) Tension headache (heightened pain sensitivity)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) Sodergren & Hyland (1999) 證實氣喘患者僅因誤信吸入物會阻氣道（即使為無害惰性物質）即可出現氣喘症狀，且 2000–2010 氣喘率暴增 157%；(2) 血管腫脹與血流量增加、噁心、視覺干擾且女性較常見＝Migraine；(3) 臉頸肌肉緊繃、佔全球 42% 最常見，壓力藉提高痛覺敏感度促發＝Tension headache！"
+        },
+        {
+          "id": "D",
+          "text": "(1) Autoimmune airway failure unrelated to interpersonal conflict; (2) Migraine headache (more common in men); (3) Tension headache (least common worldwide)",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "三項全反！氣喘與親子／伴侶衝突高度相關（Klinnert +107%、Loerbroks +124%）；偏頭痛「女性」比男性更常見；緊張型頭痛是全球「最常見（42%）」而非最少見！"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "呼吸與頭痛對照：氣喘 2000–2010 激增 157%，可受惰性物預期、Facebook 失戀與人際衝突誘發；偏頭痛＝血管腫脹／血流增（女性多）；緊張型頭痛＝臉頸肌肉緊繃（全球 42% 最常見，壓力提高痛覺敏感度）！"
+    },
+    {
+      "id": "ch14-p1-08",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.4 Regulation of Stress (Problem-Focused vs. Emotion-Focused Coping)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "medium",
+      "stem": "Compare three individuals coping with major stressors: (1) After receiving a midterm warning in Statistics, Bradford emails his professor to ask how to raise his grade, schedules two hours of daily practice, and hires a tutor; (2) Feeling overwhelmed by the same warning, his classmate Leo binge-watches comedy clips and plays video games for hours to take his mind off the class; (3) After learning her beloved father has inoperable terminal cancer with only weeks to live, Mei relies on comforting memories, positive reappraisal, and emotional support to bear the grief. Which evaluation of (1)–(3) best aligns with Lazarus and Folkman (1984)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Emotion-focused coping; (2) Problem-focused coping; (3) Problem-focused coping would be more effective than emotion-focused coping for Mei.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三項全反！找教授、排讀書時間、找家教直接解決壓力源是「問題導向（problem-focused）」；看喜劇打電玩轉移情緒是「情緒導向（emotion-focused）」；面對無力回天的末期癌症，情緒導向反而更有效！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Problem-focused coping; (2) Cognitive appraisal; (3) Emotion-focused coping is ineffective because it fails to change the objective threat.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "(2) 看喜劇打電動分心屬 Emotion-focused coping；(3) 面對「不可控（uncontrollable）」的末期癌症或喪親，課本 14.4 明言 Emotion-focused coping 恰恰「更有效（more effective）」！"
+        },
+        {
+          "id": "C",
+          "text": "(1) Emotion-focused reappraisal; (2) Learned helplessness; (3) Mei should avoid emotion-focused coping because controllable stressors demand direct action.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "全部錯配！Bradford 主動處理學業危機屬 Problem-focused；且無法手術的末期癌症屬「不可控（uncontrollable）」壓力源，最適合採 Emotion-focused coping。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Problem-focused coping (best suited for controllable stressors); (2) Emotion-focused coping (treating emotional symptoms via distraction); (3) Emotion-focused coping (more effective when stressors are uncontrollable)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) Bradford 主動修改壓力源本身＝Problem-focused coping（適用可控壓力如考差、工作不順）；(2) Leo 靠喜劇電玩轉移焦慮＝Emotion-focused coping（治標減緩負面情緒）；(3) 面對無力改變的末期癌症或摯愛離世，Folkman & Lazarus (1980) 指出 Emotion-focused coping 反而最有效！"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "因應策略黃金準則：壓力源「可控」（考差、失業、不滿工作）→ Problem-focused coping 較佳；壓力源「不可控」（喪親、末期癌症）→ Emotion-focused coping 更有效！"
+    },
+    {
+      "id": "ch14-p1-09",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.4 Regulation of Stress (Perceived Control & Learned Helplessness)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "After failing a tough calculus quiz, Kevin tells himself: 'I failed because I am inherently unintelligent (not the exam's fault), nothing can ever change how dumb I am, and this proves I am lousy at everything in life.' Meanwhile, longitudinal research on British civil servants (Marmot et al., 1997) found that workers in low-status clerical positions developed heart disease at far higher rates than high-status executives. Which theoretical framework explains Kevin's vulnerability to depression AND which key variable explains the British civil servant cardiac gap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seligman's reformulated learned helplessness model (internal, stable, and global attributions—which can be modified through healthy attribution training); lower perceived control over one's job.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Kevin 的三大歸因完美對應 Abramson, Seligman, & Teasdale (1978) 修正習得無助模型：「內在（我天生笨）＋穩定（永不可變）＋全面（我什麼都糟）」，強烈預測憂鬱（但可經訓練改變健康歸因習慣！）；而 Marmot et al. (1997) 英國公務員研究正是證明低職階員工因缺乏「工作知覺掌控感（perceived control）」而大幅推升心臟病風險！"
+        },
+        {
+          "id": "B",
+          "text": "Seligman's reformulated learned helplessness model (external, unstable, and specific attributions); excessive social support among clerical workers.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "三大歸因維度與機制全反！外部、不穩定、特定是「健康抗鬱」歸因，Kevin 展現的是「內在＋穩定＋全面」；英國公務員低職階高心臟病歸因於缺乏「知覺掌控感（perceived control）」，非社會支持過多。"
+        },
+        {
+          "id": "C",
+          "text": "Seligman's original dog experiment (proving human attribution habits are permanently fixed and cannot be trained); lack of biofeedback equipment in offices.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "兩處皆錯！14.4 明言「歸因習慣可以透過練習改變（attribution habits can be changed through practice）」，訓練健康歸因能降低憂鬱脆弱性；英國公務員研究印證的是 Perceived control 的護心力量。"
+        },
+        {
+          "id": "D",
+          "text": "Lazarus's eustress theory (predicting Kevin's attributions will energize better study habits); higher income creating greater cardiac stress among executives.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重反轉！Kevin 的內在穩定全面歸因導致無助與憂鬱（而非良性壓力）；英國公務員研究顯示心臟病率較高的是「低職階、低掌控感」員工，而非高階主管！"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "掌控感雙核心：Seligman 修正習得無助模型＝「Internal + Stable + Global」歸因致鬱（但可訓練矯正！）；Marmot 英國公務員研究＝低職階低「Perceived control」顯著增心臟病風險！"
+    },
+    {
+      "id": "ch14-p1-10",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.4 Regulation of Stress (Social Support & Stress-Reduction Techniques)",
+      "trapTypes": ["concept_swap", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "A wellness clinic evaluates four evidence-based stress buffers and reduction methods summarized in the table below. Which matching of Method 1–4 to its developer, mechanism, or empirical finding in Section 14.4 is most accurate?",
+      "table": {
+        "headers": ["Method", "Core Procedure / Measure", "Documented Physiological or Health Outcome"],
+        "rows": [
+          ["Method 1", "Strong social network & emotional/tangible support", "50% higher survival (148 studies); linearly lowers cold risk"],
+          ["Method 2", "Regular aerobic or anaerobic physical fitness", "Prevents stress-induced telomere shortening; protects aging hippocampus"],
+          ["Method 3", "Sitting upright, quiet/eyes closed, repeating mantra, pleasant thoughts", "Reduces sympathetic arousal; effectively lowers high blood pressure"],
+          ["Method 4", "Electronic sensors convert muscle/autonomic signals to visual/audio cues", "Builds voluntary control over involuntary processes (headaches, BP, asthma)"]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1: Social support (weaker than obesity); 2: Exercise (aerobic only); 3: Biofeedback (Gary Schwartz); 4: Relaxation response (Herbert Benson)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "四項全錯！(1) 社會支持效應量媲美戒菸且「超越（exceeded）」肥胖與久坐；(2) 有氧與「無氧（anaerobic）」運動皆有益；(3) 與 (4) 剛好把 Benson 的放鬆反應與 Schwartz 的生物回饋對調！"
+        },
+        {
+          "id": "B",
+          "text": "1: Social support (Holt-Lunstad 2010, comparable to quitting smoking); 2: Exercise (aerobic & anaerobic); 3: Relaxation response (Herbert Benson); 4: Biofeedback (Gary Schwartz)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) Holt-Lunstad et al. (2010) 148 篇研究證實強社會支持提升 50% 存活率（媲美戒菸、超越肥胖與久坐），Cohen (2003) 證實線性降低感冒率；(2) 有氧與無氧運動皆能防止端粒縮短（Puterman 2010）並保護老年海馬迴記憶（Head 2012）；(3) 四步驟靜坐默念咒語＝Herbert Benson 放鬆反應；(4) 電子視聽回饋自主控非自主生理＝Gary Schwartz 生物回饋！"
+        },
+        {
+          "id": "C",
+          "text": "1: Social support (erases 100% of discrimination stress); 2: Exercise (increases HPA reactivity); 3: Relaxation response (Gary Schwartz); 4: Biofeedback (Herbert Benson)",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "四處全錯！社會支持雖緩衝歧視壓力但「無法完全消除」所有負面影響；運動「降低（decrease）」大鼠 HPA 壓力反應性；且創始人 Benson 與 Schwartz 互換！"
+        },
+        {
+          "id": "D",
+          "text": "1: Perceived control (Berkman & Syme); 2: Problem-focused coping; 3: Cognitive reappraisal (Lazarus); 4: General adaptation syndrome (Selye)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "四項名稱全數張冠李戴！表格精準對應 14.4 四大減壓支柱：Social support、Exercise、Relaxation response technique (Benson) 與 Biofeedback (Schwartz)。"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "減壓四大金剛速記：Social support（+50% 存活媲美戒菸）；Exercise（有氧無氧皆防端粒縮短護海馬迴）；Benson Relaxation response（4 步驟＋mantra 降壓）；Schwartz Biofeedback（電子視聽回饋控非自主生理）！"
+    },
+    {
+      "id": "ch14-p1-11",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.5 The Pursuit of Happiness (Seligman's Elements & Correlates)",
+      "trapTypes": ["concept_swap", "one_word_poison"],
+      "difficulty": "medium",
+      "stem": "Match three adults to Martin Seligman's (2002, 2005) three elements of happiness: (1) Daniel savors sunset beach walks, gourmet meals, and lively weekend outings for day-to-day enjoyment; (2) Grace identifies her rare talent for architectural sketching and stays deeply absorbed using it to enrich her own career and hobbies; (3) Marcus applies his engineering skills to design low-cost clean water filters for rural villages to serve the greater good. Which sequence AND empirical happiness correlate is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Good life; (2) Meaningful life; (3) Pleasant life — and having children is one of the strongest positive predictors of happiness.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三要素全部錯配，且育兒實證寫反！跨國綜合研究（Hansen, 2012）發現「沒有子女者普遍比有子女者更快樂」！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Pleasant life; (2) Meaningful life; (3) Good life — and women report significantly higher happiness than men while life satisfaction declines with age.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "(2) 與 (3) 互換（用天賦充實自己＝Good life；用天賦服務更大的善＝Meaningful life），且幸福感「沒有性別差異」，生活滿意度更常隨年齡「上升（increases）」！"
+        },
+        {
+          "id": "C",
+          "text": "(1) Pleasant life; (2) Good life; (3) Meaningful life (with all three forming the 'full life') — and marriage/family satisfaction is a strong predictor while intelligence and objective attractiveness are not.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 日常享樂＝Pleasant life；(2) 發揮獨特天賦充實自己＝Good life；(3) 運用天賦造福他人服務更大的善＝Meaningful life（三者皆具＝Full life）；且實證指出婚姻家庭滿意度為最強預測因子之一，而「智力」與「客觀外貌吸引力」皆非幸福感強預測因子！"
+        },
+        {
+          "id": "D",
+          "text": "(1) Pleasant life; (2) Good life; (3) Learning new skills — and objective physical attractiveness predicts happiness far more strongly than friendship quality.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "兩處皆錯！第三要素是「Meaningful life（服務更大的善）」，「learning new skills」不是 Seligman 三要素之一（OpenStax 習題 Q17 原陷阱！）；且高品質友誼強預測幸福，客觀外貌僅微弱相關。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "Seligman 幸福三要素：日常享樂＝Pleasant life；用天賦充實自己＝Good life；用天賦造福他人＝Meaningful life（不含 learning new skills！）；強預測因子＝婚姻與友誼，非智力、外貌或生小孩！"
+    },
+    {
+      "id": "ch14-p1-12",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.5 The Pursuit of Happiness (Affective Forecasting & Adaptation)",
+      "trapTypes": ["direction_reversal", "absolute_wording"],
+      "difficulty": "hard",
+      "stem": "In a landmark longitudinal study of over 3,000 German respondents (Diener, Lucas, & Scollon, 2006), life satisfaction was tracked several years before and after major life events, yielding the trajectories summarized below. What do these findings reveal about affective forecasting and emotional adaptation?",
+      "table": {
+        "headers": ["Major Life Event (Year 0)", "Immediate Change (Year 0–1)", "Long-Term Trajectory (Years 3–5+)"],
+        "rows": [
+          ["Marriage", "Brief boost in life satisfaction", "Quickly returns to pre-marriage baseline"],
+          ["Unemployment (Layoff)", "Sharp drop in life satisfaction", "Remains significantly below original baseline"],
+          ["Widowhood", "Sharp drop in life satisfaction", "Long-term decline; incomplete return to baseline"]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Emotional adaptation is completely universal and automatic: humans always return rapidly to their exact fixed genetic happiness set point after every positive or negative event.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "過度絕對化且與表格矛盾！表格清楚顯示雖然人們很快適應「結婚」，卻往往「無法完全適應」失業、喪偶或嚴重殘疾（近 1/4 受訪者長期基準顯著改變，Fujita & Diener 2005）。"
+        },
+        {
+          "id": "B",
+          "text": "Newlyweds' affective forecasts are remarkably accurate: marriage produces a permanent multi-year surge in satisfaction, whereas layoffs are quickly forgotten within a few months.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "與表格及研究完全相反！Lavner et al. (2013) 發現幾乎所有新婚夫妻都錯估滿意度會維持或上升（實則 4 年內下降）；德國數據顯示結婚很快適應回歸原點，失業反而造成長期未復原的下跌！"
+        },
+        {
+          "id": "C",
+          "text": "Because happiness set points are biologically immutable, intentional psychological interventions such as writing down three good things daily never produce benefits lasting beyond one week.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "結論反轉！Seligman et al. (2005) 證實透過每天寫下「三件好事（three good things）」等正向介入練習，幸福感提升效果可持久維持「超過 6 個月（over six months）」！"
+        },
+        {
+          "id": "D",
+          "text": "While people overestimate lasting euphoria from positive events (quickly adapting to marriage or lottery wins), adaptation is often incomplete for severe losses like unemployment, widowhood, or disability—showing long-term baselines can change.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完整契合表格與 14.5：(1) 人類不擅長情感預測（affective forecasting），對結婚與中樂透很快適應回歸基準；(2) 但 Diener et al. (2006) 證實人們對「失業、喪偶與嚴重殘疾」往往無法完全適應，證明長期幸福基準線確實可發生持久改變！"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "幸福適應必考反差：正事件（結婚、中樂透）→ 快速適應回歸原點；重大負事件（失業、喪偶、重殘）→ 常「無法完全適應」，幸福基準線並非不可動搖（正向介入如寫三件好事亦能持久逾 6 個月）！"
+    },
+    {
+      "id": "ch14-p1-13",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.5 The Pursuit of Happiness (Money, Religiosity & Culture)",
+      "trapTypes": ["direction_reversal", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "A cross-cultural happiness seminar examines three empirical questions: (1) Does earning $200,000 a year make Americans happier than earning $80,000? (2) Does religiosity predict higher well-being equally in wealthy nations and impoverished nations? (3) Does high self-esteem predict life satisfaction equally across individualistic and collectivistic cultures? Which set of answers best matches Section 14.5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) No—well-being rises only up to ~$75,000 (and wealth reminders even reduced chocolate savoring); (2) No—religiosity predicts higher well-being in difficult living conditions, whereas favorable nations show similar levels; (3) No—self-esteem predicts more strongly in individualistic cultures.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！三項實證全數命中：(1) Kahneman & Deaton (2010) 逾 45 萬人研究顯示幸福感僅在年薪 $75,000 以下上升，超過 $75,000 增幅歸零，且 Quoidbach (2010) 發現潛意識財富提示反減少品嚐巧克力的愉悅；(2) Diener et al. (2011) 發現僅在生活艱困國家宗教人士較快樂，條件優渥國家信徒與非信徒相近；(3) Diener et al. (1995) 指出自尊在個人主義文化對生活滿意度的預測力強於集體主義文化！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Yes—well-being climbs steadily with every dollar above $75,000; (2) Yes—religious adults are dramatically happier than nonreligious adults only in affluent nations; (3) Yes—self-esteem predicts equally across all cultures.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "三題全數答反！超過 $75,000 幸福感增幅為零；宗教信仰是在「艱困國家」而非富裕國家顯著提升幸福感；自尊在「個人主義文化」預測力較強！"
+        },
+        {
+          "id": "C",
+          "text": "(1) No—annual income shows zero correlation with happiness even below $75,000; (2) No—religiosity lowers well-being in difficult nations; (3) No—self-esteem predicts more strongly in collectivistic cultures.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "三項方向再次全反！$75,000「以下」收入確實與幸福感正相關；艱困國家中宗教與「較高」幸福感相關；自尊在「個人主義」文化預測力更強！"
+        },
+        {
+          "id": "D",
+          "text": "(1) No—plateau at $75,000, because wealth reminders enhanced chocolate enjoyment; (2) Yes—religiosity boosts well-being identically everywhere; (3) No—introverts are happier in extraverted cultures.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "三處混毒！潛意識財富提示「降低（less enjoyment）」而非增強品嚐巧克力的樂趣；宗教效應受國家生活條件調節；且文化契合（Fulmer et al., 2010）是「外向者在外向文化」較快樂！"
+        }
+      ],
+      "correctAnswers": ["A"],
+      "takeawayZh": "幸福感三大條件式規律：金錢僅在 $75,000 以下有效（財富提示反損品嚐小確幸）；宗教僅在艱困國家顯著助幸福；文化契合（個人主義重自尊、外向文化利外向者）帶來更高幸福感！"
+    },
+    {
+      "id": "ch14-p1-14",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.5 The Pursuit of Happiness (Positive Affect, Optimism & Flow)",
+      "trapTypes": ["concept_swap"],
+      "difficulty": "medium",
+      "stem": "Match three people to their exact positive psychology construct in Section 14.5: (1) Maya consistently feels enthusiastic, joyful, alert, and pleasantly engaged with daily life—a state linked in a 10-year Nova Scotia study to a 22% drop in heart disease per 1-point rise; (2) Noah holds a generalized expectation that good things will happen and views setbacks as temporary and external—linked to fewer post-surgical complications; (3) While composing mystery novels that challenge his writing craft, Carson becomes so effortlessly absorbed that he feels complete control and doesn't notice it is past 3 a.m.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Optimism (expectations); (2) Positive affect (feeling states); (3) Affective forecasting",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三項全錯！(1) 與 (2) 剛好互換（愉悅感受狀態＝Positive affect；相信好事會發生的普遍預期＝Optimism）；(3) 忘我投入、感覺時間飛逝是 Csikszentmihalyi 的「心流（Flow）」！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Positive affect (pleasurable feeling states); (2) Optimism (generalized positive expectations); (3) Flow (Csikszentmihalyi)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！(1) 快樂、熱情、警覺、興奮等愉悅感受狀態＝Positive affect（Davidson et al., 2010 新斯科細亞省 10 年研究：每增 1 分心臟病率降 22%）；(2) 普遍預期好事會發生、視困難為暫時外在＝Optimism（較少術後併發症與再住院）；(3) 在具備相配技能的挑戰活動中忘我專注、時間飛逝＝Flow（課本 14.5 Carson 寫推理小說原例）！"
+        },
+        {
+          "id": "C",
+          "text": "(1) Positive affect; (2) Flow; (3) Hedonic adaptation (experienced most frequently while eating)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2) 與 (3) 錯置！正向預期是 Optimism；忘我專注寫作是 Flow（且課本明言人們在「工作或嗜好」比單純「吃東西」更容易體驗心流！）。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Flow; (2) Optimism; (3) Positive affect (requires high wealth and material possessions)",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1) 與 (3) 互換，且括號敘述違背心流精神：Csikszentmihalyi 強調心流恰恰證明「財富與物質擁有並非幸福充實人生的必要前提」！"
+        }
+      ],
+      "correctAnswers": ["B"],
+      "takeawayZh": "正向心理學三巨頭：Positive affect＝感受狀態（-22% 心臟病/分）；Optimism＝正向預期（少術後併發）；Flow＝挑戰匹配技能之忘我專注與時間飛逝（約 20% 歐美人常體驗，工作／嗜好＞進食）！"
+    },
+    {
+      "id": "ch14-p1-15",
+      "chapterId": "ch14",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "14.1–14.5 Comprehensive Research Check",
+      "trapTypes": ["double_negative", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about stress, psychophysiological illness, or happiness is NOT supported by the research reviewed in Chapter 14?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Between 2006 and 2009, the greatest increases in stress levels occurred among men, Hispanic individuals aged 45–64, college graduates, and full-time employees—likely reflecting fears tied to the 2008–2009 economic downturn.",
+          "isCorrect": false,
+          "trapType": null,
+          "explanationZh": "此項「獲得支持」（不符合 NOT 要求）！Cohen & Janicki-Deverts (2012) 在 14.1 明載 2006–2009 年壓力增幅最大的正是上述族群。"
+        },
+        {
+          "id": "B",
+          "text": "In short bursts during acute stress, cortisol release can temporarily improve immune system functioning, provide extra energy, and decrease pain sensitivity—whereas chronic cortisol elevation weakens immunity.",
+          "isCorrect": false,
+          "trapType": null,
+          "explanationZh": "此項「獲得支持」（不符合 NOT 要求）！14.1 明確指出短期爆發的皮質醇具暫時改善免疫、供能與降低痛覺敏感度等正向效果，唯有長期慢性升高才削弱免疫。"
+        },
+        {
+          "id": "C",
+          "text": "U.S. asthma rates decreased considerably between 2000 and 2010, and tension headaches—triggered by swollen blood vessels and increased blood flow—are much rarer than migraines.",
+          "isCorrect": true,
+          "trapType": "double_negative",
+          "explanationZh": "正確（本題要求選出「未獲支持 / NOT supported」之敘述）！此句包含三重錯誤：(1) 美國氣喘率在 2000–2010 年間是暴增「157%」而非大幅下降；(2) 血管腫脹與血流量增加是「偏頭痛（Migraine）」而非緊張型頭痛（肌肉緊繃）的成因；(3) 緊張型頭痛佔全球 42%，是最常見而非較罕見的頭痛！"
+        },
+        {
+          "id": "D",
+          "text": "Thoughtfully designed positive psychology interventions—such as writing down three good things that happened each day—have been shown to increase happiness for over six months (Seligman et al., 2005).",
+          "isCorrect": false,
+          "trapType": null,
+          "explanationZh": "此項「獲得支持」（不符合 NOT 要求）！14.5 明確引用 Seligman et al. (2005) 證實每天寫三件好事的幸福提升效果可持續逾 6 個月。"
+        }
+      ],
+      "correctAnswers": ["C"],
+      "takeawayZh": "遇 NOT 否定題幹先逐項標 T/F！切記氣喘 2000–2010 激增 157%、緊張型頭痛佔 42%（肌肉緊繃）、偏頭痛才與血管腫脹／血流增加有關！"
+    },
+    {
+      "id": "ch14-p2-01",
+      "chapterId": "ch14",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "14.1–14.2 Stress Models, SRRS & Occupational Stress",
+      "trapTypes": ["one_word_poison", "concept_swap"],
+      "difficulty": "medium",
+      "stem": "Which of the following statements accurately reflect Sections 14.1–14.2 on stress models, life events, daily hassles, and workplace stressors? (Select all that apply; there may be more than one or no correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hans Selye's general adaptation syndrome is a response-based model describing a nonspecific three-stage physiological reaction (alarm, resistance, exhaustion) that has been criticized for largely ignoring psychological appraisal.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！14.1 明確指出 GAS 屬反應導向模型，描述身體對各類壓力源的非特定三階段反應，其主要限制是忽略心理評價與詮釋。"
+        },
+        {
+          "id": "B",
+          "text": "Holmes and Rahe's Social Readjustment Rating Scale (SRRS) excludes positive events like marriage or vacation and uses an experimental design proving that high LCUs directly cause illness.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重事實錯誤）！SRRS 明明確有納入結婚（50）、退休與度假（13）等正向事件（eustress），且其採「相關研究法（correlational）」，無法直接推論因果！"
+        },
+        {
+          "id": "C",
+          "text": "Daily hassles—including everyday interpersonal conflicts and adolescents' social-media cyber hassles tied to sleep loss—are better predictors of physical and psychological health than life change units (LCUs).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！DeLongis et al. (1982) 舊金山研究證實日常煩憂比 LCU 更強預測身心健康，van der Schuur et al. (2018) 亦發現社群網路煩憂反芻與青少年失眠相關。"
+        },
+        {
+          "id": "D",
+          "text": "Job burnout consists of three core dimensions: exhaustion, hostility toward coworkers, and chronic time urgency.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（混淆職業倦怠與 Type A）！Hostility 與 time urgency 是 Type A 特徵；Maslach & Jackson (1981) 職業倦怠三維度是「Exhaustion（耗竭）、Depersonalization（冷漠疏離）、Diminished personal accomplishment（個人成就感低落）」。"
+        },
+        {
+          "id": "E",
+          "text": "Longitudinal British civil servant studies found a 68% higher heart disease risk among under-50 workers with high job strain and a 34% higher risk of serious heart problems among those with the most negative interactions in their closest relationship.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準對應 14.2 Chandola et al. (2008，高工作張力 +68%) 與 De Vogli et al. (2007，親密關係高負面互動 +34%) 兩大英國公務員縱貫研究！"
+        }
+      ],
+      "correctAnswers": ["A", "C", "E"],
+      "takeawayZh": "快速覆核 14.1–14.2 兩大陷阱：SRRS「有」正向事件且屬相關研究；職業倦怠三維度＝耗竭＋去個人化＋成就感低落（無敵意或時間緊迫感）。"
+    },
+    {
+      "id": "ch14-p2-02",
+      "chapterId": "ch14",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "14.3 Stress and Illness",
+      "trapTypes": ["direction_reversal"],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about psychoneuroimmunology, cardiovascular disorders, and headaches are consistent with Section 14.3? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Ader and Cohen's (1975) foundational psychoneuroimmunology study, pairing flavored water with an immunosuppressive drug caused the taste of the flavored water alone to later induce conditioned immunosuppression.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！調味水（CS）配免疫抑制劑（US）→ 單獨喝調味水即引發條件性免疫抑制（CR），證明大腦與免疫系統直接互通，催生心理神經免疫學（PNI）。"
+        },
+        {
+          "id": "B",
+          "text": "Chronic stress inhibits lymphocyte production via HPA stress hormones, increases cold susceptibility after chronic work or relationship stress lasting over a month (Cohen et al., 1998), slows wound healing, and erodes telomeres.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！14.3 詳載慢性壓力抑制淋巴球、提高 276 人滴鼻病毒感冒率、減緩前臂水泡傷口癒合與縮短端粒（Epel et al., 2004）。"
+        },
+        {
+          "id": "C",
+          "text": "Autoimmune diseases such as rheumatoid arthritis and lupus occur when the immune system weakens and fails to fight infections, whereas HIV/AIDS occurs when the immune system mistakenly attacks healthy joints.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（兩類免疫失誤定義完全互換）！誤攻自身健康細胞與器官的是「自體免疫疾病（Autoimmune disease：類風濕性關節炎、紅斑性狼瘡、橋本氏甲狀腺炎）」；免疫系統效能低下而易受伺機感染的則是「免疫抑制（Immunosuppression：HIV/AIDS）」！"
+        },
+        {
+          "id": "D",
+          "text": "Although subsequent studies failed to replicate overall Type A behavior as a cardiac risk factor, anger/hostility, negative affectivity, and depression (recognized by the AHA in 2014) all significantly elevate heart disease risk.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！準確呈現 Type A 演變（整體未獲複製→鎖定憤怒／敵意核心），並整合負向情感（+32%）與憂鬱（AHA 2014 正式納入心臟病風險因子）。"
+        },
+        {
+          "id": "E",
+          "text": "Tension headaches account for roughly 42% of all headaches worldwide, and stress may trigger them by heightening pain sensitivity in already-sensitive pain pathways.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！14.3 引用 Stovner et al. (2007) 與 Cathcart et al. (2008) 明確指出緊張型頭痛佔全球約 42%（最常見），壓力透過提高本已敏感之痛覺路徑的痛覺敏感度誘發發作。"
+        }
+      ],
+      "correctAnswers": ["A", "B", "D", "E"],
+      "takeawayZh": "本題為 4 項正確題型！唯一錯誤項 C 把 Autoimmune disease（誤攻自體細胞）與 Immunosuppression（防禦低下如 HIV/AIDS）剛好對調。"
+    },
+    {
+      "id": "ch14-p2-03",
+      "chapterId": "ch14",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "14.4 Regulation of Stress",
+      "trapTypes": ["direction_reversal", "concept_swap", "one_word_poison"],
+      "difficulty": "hard",
+      "stem": "Evaluate the following statements about coping, social support, discrimination stress, and stress-reduction methods in Section 14.4. Which statement(s) is accurate? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Problem-focused coping is consistently more effective than emotion-focused coping when confronting uncontrollable, irreversible stressors such as terminal cancer or the death of a loved one.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（適用情境完全反轉）！面對「不可控（uncontrollable）」的喪親或末期癌症，無力改變客觀事實，因此「情緒導向因應（emotion-focused coping）」反而更有效！"
+        },
+        {
+          "id": "B",
+          "text": "In Holt-Lunstad et al.'s (2010) meta-analysis of 148 studies (>300,000 participants), stronger social relationships were associated with a 50% greater likelihood of survival—comparable to quitting smoking and exceeding obesity and physical inactivity.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準還原 14.4 Holt-Lunstad et al. (2010) 數據：強社會關係提升 50% 存活率，效果媲美戒菸且超越肥胖與缺乏運動。"
+        },
+        {
+          "id": "C",
+          "text": "Herbert Benson developed electronic biofeedback at Harvard to train voluntary autonomic control, whereas Gary Schwartz developed the four-step relaxation response technique combining meditation and mantras.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩位創始人與技術完全對調）！Herbert Benson 開發「放鬆反應技術（Relaxation response technique，4 步驟＋咒語 mantra）」；哈佛的 Gary Schwartz 開發的才是電子「生物回饋（Biofeedback）」！"
+        },
+        {
+          "id": "D",
+          "text": "Because social support and healthy coping completely erase all harmful physical and mental effects of perceived discrimination, legal anti-discrimination protections have little impact on minority health.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（過度誇大 completely erase）！14.4 Dig Deeper 明言：雖然因應與社會支持能緩衝歧視影響，但「無法抹除所有負面衝擊（fail to erase all of the negative impacts）」，因此仍需積極的反歧視與法律保障！"
+        },
+        {
+          "id": "E",
+          "text": "Regular exercise has been shown to reduce HPA stress responsiveness in rats, prevent stress-related telomere shortening in high-stress humans, and minimize stress damage to the hippocampus and memory in later adulthood.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完整彙整 14.4 三大運動抗壓實證：Campeau et al. (2010) 降大鼠 HPA 反應、Puterman et al. (2010) 防人類端粒縮短、Head et al. (2012) 護老年海馬迴與記憶。"
+        }
+      ],
+      "correctAnswers": ["B", "E"],
+      "takeawayZh": "14.4 三道必防暗箭：(1) 不可控壓力選 Emotion-focused；(2) Benson＝Relaxation response、Schwartz＝Biofeedback；(3) 社會支持能「緩衝」但不能「完全消除」歧視傷害！"
+    },
+    {
+      "id": "ch14-p2-04",
+      "chapterId": "ch14",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "14.5 The Pursuit of Happiness",
+      "trapTypes": ["direction_reversal", "one_word_poison", "concept_swap"],
+      "difficulty": "hard",
+      "stem": "Carefully evaluate the five statements below about happiness research and positive psychology in Section 14.5. Which statement(s) is completely accurate? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cross-national studies show that parents are consistently happier than adults without children, that women are significantly happier than men, and that life satisfaction declines steadily with age.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（三項人口變項全反）！(1) 跨國整體數據顯示「無子女者普遍比有子女者快樂」（Hansen, 2012）；(2) 幸福感「無」性別差異；(3) 生活滿意度通常隨年齡「上升（increases）」而非下降（Diener et al., 1999）！"
+        },
+        {
+          "id": "B",
+          "text": "Kahneman and Deaton (2010) found that emotional well-being rises linearly without any plateau up to $500,000 per year, and subliminal reminders of wealth enhanced participants' enjoyment of chocolate.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（雙重方向反轉）！45 萬人研究顯示幸福感僅在年收入「$75,000 以下」上升，超過 $75,000 增幅歸零；且 Quoidbach et al. (2010) 發現潛意識財富提示反而「減少」品嚐巧克力的時間與愉悅！"
+        },
+        {
+          "id": "C",
+          "text": "Religiosity predicts dramatically higher well-being primarily in affluent nations with favorable living conditions, and high intelligence is one of the strongest empirical predictors of happiness.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重錯誤）！Diener et al. (2011) 發現宗教信仰是在「生活條件艱困（difficult）」國家才顯著關聯較高幸福感，條件優渥國家信徒與非信徒相近；且「智力」與幸福感無顯著關聯（Diener et al., 1999）！"
+        },
+        {
+          "id": "D",
+          "text": "Although people are poor at affective forecasting and adapt quickly to marriage, Diener et al.'s (2006) longitudinal German study showed that adaptation is often incomplete for unemployment, widowhood, or severe disability—and writing three good things daily can raise happiness for over six months.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！三個子句全數精準無誤：人類不善情感預測且很快適應結婚，但對失業、喪偶與嚴重殘疾往往無法完全適應（長期基準可改變）；且 Seligman et al. (2005) 每天寫三件好事的正向介入效果可維持逾 6 個月！"
+        },
+        {
+          "id": "E",
+          "text": "Positive affect refers to generalized expectations that future events will turn out well, whereas optimism refers strictly to brief sensory feeling states, and flow occurs more often during eating than during work or hobbies.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（三重錯置）！Positive affect 關乎「感受狀態（feeling states）」，Optimism 關乎「正向預期（expectations）」；且心流（Flow）更常發生於需要技能的「工作或嗜好」，而非單純吃東西！"
+        }
+      ],
+      "correctAnswers": ["D"],
+      "takeawayZh": "⚠️ 高精準「僅 1 項正確」陷阱題！A 反轉育兒／性別／年齡三項結果、B 反轉 $75,000 門檻與巧克力實驗、C 反轉宗教國家條件與智力無關性、E 對調 Positive affect 與 Optimism 並誤判心流情境，唯有 D 全句無毒！"
+    },
+    {
+      "id": "ch14-p2-05",
+      "chapterId": "ch14",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "14.1–14.4 Integrated Mechanisms & Empirical Nuances",
+      "trapTypes": ["direction_reversal"],
+      "difficulty": "hard",
+      "stem": "Which of the following statements accurately capture specific physiological and psychosocial findings from Sections 14.1–14.4? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "During acute stress, cortisol is secreted by the adrenal glands (after hypothalamic CRF triggers pituitary ACTH), and short bursts of cortisol can temporarily improve immune functioning and decrease pain sensitivity.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！14.1 精準描述 HPA 軸分泌途徑（下視丘 CRF → 腦垂腺 ACTH → 腎上腺 Cortisol）以及短期皮質醇爆發的暫時助益（供能、暫升免疫、降低痛覺敏感度）。"
+        },
+        {
+          "id": "B",
+          "text": "In Phillips et al.'s (2009) stressful mental arithmetic study of 112 women, participants exhibited lower blood pressure when supported by a female friend rather than a stranger, but NOT when supported by a male friend.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（友人性別完全寫反）！Phillips et al. (2009) 的反直覺發現剛好相反：女性受試者是在「男性友人（male friend）」陪伴支持時血壓降低，女性友人則否（作者推測女性可能較易覺得受到重視意見的同性友人評價）。"
+        },
+        {
+          "id": "C",
+          "text": "In Seligman's reformulated learned helplessness model (Abramson et al., 1978), making internal, stable, and global attributions for negative life events promotes depression, though healthy attribution habits can be learned through practice.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！內在＋穩定＋全面歸因引發無助與憂鬱（Peterson & Seligman, 1984），且 14.4 強調歸因習慣可透過練習改變以降低憂鬱風險（Konnikova, 2015）。"
+        },
+        {
+          "id": "D",
+          "text": "Chronic perceived discrimination can be understood through perceived control and Selye's GAS—moving from acute alarm to heightened reactivity (resistance) and long-term physical/emotional wear (exhaustion)—contributing to depression, heart disease, and cancer.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完整還原 14.4 Dig Deeper（Pascoe & Smart Richman, 2009）以不可控慢性壓力與 GAS 三階段解析歧視如何逐步侵蝕身心健康。"
+        },
+        {
+          "id": "E",
+          "text": "In the 1983–2009 national stress surveys (Cohen & Janicki-Deverts, 2012), retired individuals reported the highest stress levels, while college graduates and men showed the sharpest stress declines from 2006 to 2009.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（雙重方向反轉）！三次調查中退休者（retired persons）回報的壓力「最低（lowest）」；而 2006–2009 年間男性與大學畢業者經歷的是最大的壓力「增幅（greatest increase）」，而非下降！"
+        }
+      ],
+      "correctAnswers": ["A", "C", "D"],
+      "takeawayZh": "細節拉分題！記住短期皮質醇可「暫時提升免疫與降痛」、Phillips (2009) 女性心算降壓是「男性友人」、退休者壓力最低、2006–2009 增幅最大是男性與大學畢業者！"
+    },
+    {
+      "id": "ch14-p2-06",
+      "chapterId": "ch14",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "14.1–14.5 Cross-Section High-Precision Review",
+      "trapTypes": ["none_true_trap", "concept_swap", "one_word_poison", "direction_reversal"],
+      "difficulty": "hard",
+      "stem": "Which of the following statement(s) is true across the topics of stress appraisal, stressors, telomeres, and happiness in Chapter 14? (Note: There may be more than one correct answer, or NO correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Lazarus and Folkman's appraisal model, judging what coping options are available and how effective they are is termed primary appraisal, whereas judging whether a stressor poses a threat or challenge is termed secondary appraisal.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（初級與次級評價徹底對調）！判斷事件屬威脅或挑戰＝「初級評價（Primary appraisal）」；判斷因應選項與有效性＝「次級評價（Secondary appraisal）」！"
+        },
+        {
+          "id": "B",
+          "text": "On Holmes and Rahe's Social Readjustment Rating Scale, divorce ranks as the #1 most stressful event at 100 LCUs, and U.S. asthma rates fell significantly between 2000 and 2010.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重數據錯置）！SRRS 第 1 名（100 LCUs）是「配偶死亡（death of a spouse）」（離婚為 73 LCUs 第 2 名）；且美國氣喘率在 2000–2010 年間是暴增「157%」而非下降！"
+        },
+        {
+          "id": "C",
+          "text": "In Epel et al.'s (2004) study of mothers caring for chronically ill children, more years of caregiving correlated positively (r = +.40) with longer white-blood-cell telomeres, slowing cellular aging by 9–17 years.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（相關正負號與老化方向全反）！照護年數與端粒長度呈「負相關（r = -.40）」，壓力愈久端粒愈「短」，使細胞老化「加速」9–17 年！"
+        },
+        {
+          "id": "D",
+          "text": "In Martin Seligman's happiness framework, using one's unique talents in the service of the greater good defines the 'good life,' while 'learning new skills' serves as the fourth required component.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（要素對調＋無中生有）！運用天賦服務更大的善造福他人是「意義人生（Meaningful life）」（充實自己才是 Good life）；且 Seligman 僅提出三要素（Pleasant、Good、Meaningful），「learning new skills」並非獨立要素！"
+        },
+        {
+          "id": "E",
+          "text": "Objective physical attractiveness is one of the strongest predictors of enduring happiness, and in Davidson et al.'s (2010) 10-year Nova Scotia study, each 1-point rise in positive affect predicted a 22% higher rate of heart disease.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（兩項實證完全寫反）！客觀外貌吸引力與幸福感僅呈微弱相關（Diener et al., 1995）；且新斯科細亞省 10 年研究中，正向情感每升 1 分，心臟病發病率是「降低（lower）」22% 而非升高！"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "⚠️ 高戒心「全不選（None are true）」陷阱題（仿 Midterm Q30）！A 對調 Primary/Secondary appraisal；B 錯配 SRRS 冠軍（配偶死亡 100）並反轉氣喘 157% 增幅；C 反轉端粒 r = -.40 與加速老化；D 混淆 Meaningful/Good life 並硬塞 learning new skills；E 反轉客觀外貌與正向情感降 22% 心臟病風險，五項皆錯！"
+    }
+  ]
+}

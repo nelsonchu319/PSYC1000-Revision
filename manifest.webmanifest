@@ -1,0 +1,19 @@
+{
+  "name": "PsychRevision — General Psychology Final Exam Hub",
+  "short_name": "PsychRevision",
+  "description": "CUHK General Psychology Final revision hub (OpenStax Psychology 2e Ch. 1–16, 360 exam-style questions, Concept Maps, Trap Detector, Timed Mock Exam & Offline PWA).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B1120",
+  "theme_color": "#4F46E5",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

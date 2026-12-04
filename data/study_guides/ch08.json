@@ -1,0 +1,541 @@
+{
+  "chapterId": "ch08",
+  "number": 8,
+  "titleEn": "Memory",
+  "titleZh": "記憶",
+  "overview": "本章以資訊處理視角全面剖析人類記憶系統的三大基本功能（編碼、儲存、提取）、三大儲存階段（Atkinson–Shiffrin 感覺／短期／長期記憶與 Baddeley–Hitch 工作記憶模型）、長期記憶分類（外顯情節與語意記憶 vs. 內隱程序、促發與情緒制約記憶）、記憶大腦神經機制（Lashley 記憶痕跡與等能假說、杏仁核、海馬迴、小腦、前額葉與閃光燈記憶）、各類記憶失誤與遺忘（失憶症、目擊證詞誤導效應、壓抑記憶論戰、編碼失敗、Ebbinghaus 遺忘曲線、Schacter 記憶七宗罪與順向／逆向干擾），以及具實證支持的記憶強化與高效讀書法。",
+  "examWeightHint": "超高頻核心必考：Encoding/Storage/Retrieval 三功能、Semantic > Acoustic/Visual 深度處理（Craik & Tulving, 1975）與自我參照效應、Atkinson–Shiffrin vs. Baddeley 工作記憶四元件、Miller 7±2 vs. Cowan 4±1、Explicit（Episodic/Semantic）vs. Implicit（Procedural/Priming/Emotional）、Recall vs. Recognition vs. Relearning、Hippocampus/Amygdala/Cerebellum（兔眨眼制約）/Prefrontal（左編碼右提取）、Flashbulb memory 亦會失真（小布希 9/11 案例）、Anterograde（不能建新）vs. Retrograde（忘記過去）、Loftus 誤導效應（smashed 碎玻璃）、Schacter 七宗罪精準區分（Misattribution 自生 vs. Suggestibility 外來；三種 Bias）、Proactive（舊干擾新）vs. Retroactive（新干擾舊）、Yogo & Fujihara 創傷書寫與 MacLeod 朗讀／默唸效應、Acronym（HOMES）vs. Acrostic（PEMDAS）。",
+  "coreConcepts": [
+    {
+      "id": "c08-01",
+      "section": "8.1",
+      "termEn": "Three Memory Functions, Encoding Types, Levels of Processing & Self-Reference Effect",
+      "termZh": "記憶三大功能、編碼類型、處理層次論與自我參照效應",
+      "definitionZh": "記憶有三大基本功能：編碼（Encoding：資訊輸入與標記）、儲存（Storage：建立持久紀錄）與提取（Retrieval：將資訊拉回意識）。編碼分為自動化處理（automatic processing：無須費神即記住時間、空間、頻率與詞義，如今天午餐吃什麼）與費力處理（effortful processing：需專注投入，如讀考試重點）。賦予脈絡與意義能大幅增進編碼（Bransford & McCarrell, 1974 提示風笛、船隻下水、傘兵即大幅提升怪句回憶）。三類編碼包括：(1) 語意編碼（Semantic：詞彙意義，William Bousfield 1935 隨機呈現 60 詞受試者自動按 4 類意義歸組回憶）；(2) 視覺編碼（Visual：圖像，Paivio 1986 具象高意象詞如 car/dog/book 兼具視覺與語意雙重編碼，勝過抽象詞 level/truth/value）；(3) 聽覺編碼（Acoustic：語音韻律，如兒歌與月份口訣）。Craik & Lockhart（1972）提出處理層次假說（Levels of processing），Craik & Tulving（1975）證實口語材料以語意編碼最深且回憶最佳，結合「自我參照效應（self-reference effect：將材料與個人連結；Rogers, Kuiper, & Kirker, 1977）」效果更強。",
+      "definitionEn": "Memory operates through encoding (automatic vs. effortful), storage, and retrieval. Encoding includes semantic (meaning; Bousfield, 1935), visual (imagery; Paivio, 1986), and acoustic (sound) processing. Per Craik and Lockhart's (1972) levels-of-processing hypothesis and Craik and Tulving (1975), deep semantic encoding—especially paired with the self-reference effect (Rogers et al., 1977)—produces superior verbal memory.",
+      "example": "背單字時問自己「這個詞是否形容我的個性」（語意＋自我參照），遠比檢查字母大寫（視覺）或是否押韻（聽覺）記得牢。",
+      "examTip": "記憶三大功能必背順序：**Encoding → Storage → Retrieval**；深度排序：**Semantic（＋Self-reference）> Acoustic / Visual**！",
+      "pageRef": "pp. 260–266"
+    },
+    {
+      "id": "c08-02",
+      "section": "8.1",
+      "termEn": "Atkinson–Shiffrin Three-Stage Model vs. Baddeley–Hitch Working Memory & STM Capacity",
+      "termZh": "Atkinson–Shiffrin 三階段模型、工作記憶模型與短期記憶容量",
+      "definitionZh": "Atkinson & Shiffrin（1968）提出三階段模型：環境刺激先入感覺記憶（Sensory memory，僅存不到 1 秒至數秒，無價值即丟棄）→ 經注意進入短期記憶（Short-term memory, STM，維持約 15–30 秒，經主動複誦 active rehearsal 或精緻複誦 elaborative rehearsal 轉存）→ 進入容量幾乎無限的長期記憶（LTM）。Baddeley & Hitch（1974；Baddeley 2000）則提出工作記憶（Working memory）模型（STM 為其一部分），包含由「中央執行系統（central executive）」統籌監控的三個短期子系統：語音迴路（phonological loop）、視覺空間畫板（visuospatial sketchpad）與情節緩衝區（episodic buffer）。容量方面，George Miller（1956）提出經典「神奇數字 7±2（5–9 項）」，但當代研究（Cowan, 2010）修正工作記憶容量約為 **4±1**（且數字略優於字母、聽覺略優於視覺）。STM 遺忘由記憶痕跡消退（decay，Peterson & Peterson 1959 測三字母 trigram 由 3 秒 80% 驟降至 18 秒 10%）與順向干擾（proactive interference，Keppel & Underwood 1962 僅分析首輪試次所證實）共同造成；進入 LTM 後仍須經突觸鞏固（數小時）與系統鞏固（數週以上）。",
+      "definitionEn": "Atkinson and Shiffrin (1968) proposed three stages: sensory memory (~1–2 s), short-term memory (15–30 s), and unlimited long-term memory. Baddeley and Hitch's (1974; 2000) working memory model features a central executive overseeing the phonological loop, visuospatial sketchpad, and episodic buffer. Classic STM capacity was 7 ± 2 (Miller, 1956), updated to 4 ± 1 for working memory (Cowan, 2010); STM loss reflects both decay (Peterson & Peterson, 1959) and proactive interference (Keppel & Underwood, 1962).",
+      "example": "記一組電話號碼時默默在腦中念出聲靠的是 Phonological loop，同時在腦海想像回家的地圖靠的是 Visuospatial sketchpad。",
+      "examTip": "高頻數值更新：經典 STM 容量＝7±2（Miller, 1956），當代工作記憶容量＝**4±1（Cowan, 2010）**；Baddeley 模型四元件缺一不可（Central executive + Phonological loop + Visuospatial sketchpad + Episodic buffer）！",
+      "pageRef": "pp. 260–266"
+    },
+    {
+      "id": "c08-03",
+      "section": "8.1",
+      "termEn": "Long-Term Memory Organization (Semantic Networks) & Explicit vs. Implicit Memory",
+      "termZh": "長期記憶組織（語意網絡）與外顯 vs. 內隱記憶分類",
+      "definitionZh": "長期記憶（LTM）容量幾乎無上限，概念以階層式語意網絡（semantic/associative networks）相互連結；激活一個概念會透過「擴散激活（spreading activation，且為多方向非單向；Collins & Loftus, 1975）」連帶部分激活相關概念（聽到「花生醬」立刻想到「果醬」）。LTM 分為兩大類：(1) 外顯／陳述性記憶（Explicit / Declarative，可意識提取並用語言陳述）：細分為情節／自傳記憶（Episodic：親身經歷的特定時空事件 what/where/when，如上次生日，Tulving 1972/2002；極少數不到 20 人具超凡自傳記憶「超憶症 hyperthymesia」，如演員 Marilu Henner）與語意記憶（Semantic：字詞、概念與一般事實，如心理學定義）；(2) 內隱記憶（Implicit，無意識運作、無法清楚口述卻展現在作業表現中）：細分為程序記憶（Procedural：騎腳踏車、刷牙、開車等動作技能）、促發（Priming：先讀野餐短文把字母重組為 plate、先讀花園短文則重組為 petal）與情緒制約（Emotional conditioning：聞到特定氣味或聽見某首歌莫名湧起懷舊情緒卻說不出源頭）。",
+      "definitionEn": "LTM organizes concepts in hierarchical semantic networks linked by bidirectional spreading activation (Collins & Loftus, 1975). LTM splits into explicit/declarative memory—episodic (personal what/where/when events; extreme form: hyperthymesia, e.g., Marilu Henner) and semantic (facts/concepts)—and implicit memory—procedural skills, priming (e.g., picnic→plate vs. flower→petal), and classically conditioned emotional responses.",
+      "example": "記得「巴黎是法國首都」屬 Semantic；記得「去年夏天在巴黎鐵塔下淋雨」屬 Episodic；不經思考流暢騎單車屬 Procedural；讀完野餐文立刻拼出 plate 屬 Priming。",
+      "examTip": "分類樹務必精準：Explicit ＝ Episodic ＋ Semantic；Implicit ＝ Procedural ＋ Priming ＋ Emotional conditioning！",
+      "pageRef": "pp. 260–266"
+    },
+    {
+      "id": "c08-04",
+      "section": "8.1",
+      "termEn": "Three Forms of Retrieval: Recall, Recognition & Relearning",
+      "termZh": "長期記憶提取三形式：回憶、再認與再學習",
+      "definitionZh": "從長期記憶提取資訊有三種方式：(1) 回憶（Recall）：在「沒有線索提示」下直接提取資訊，如申論題或簡答題；(2) 再認（Recognition）：再次遇見先前學過的資訊時透過比對加以辨識，如選擇題（multiple-choice test）或在十年同學會上靠畢業紀念冊照片認出同學；(3) 再學習（Relearning）：重新學習多年前曾經學過但已遺忘的知識時，習得速度明顯比初次學習快得多（如 Whitney 高中學過西班牙文，隔 13 年因外派墨西哥城重新上課時竟飛快上手）。",
+      "definitionEn": "Retrieval occurs via recall (accessing information without cues, e.g., essay tests), recognition (identifying previously learned items upon re-encountering them, e.g., multiple-choice tests or yearbook photos), and relearning (acquiring previously learned material faster the second time, e.g., Whitney relearning high school Spanish 13 years later).",
+      "example": "寫申論題考 Recall，做四選一選擇題考 Recognition，十年後重新練鋼琴曲比第一次快三倍考 Relearning。",
+      "examTip": "選擇題（multiple-choice）＝ Recognition；申論題（essay）＝ Recall；隔多年重學上手神速 ＝ Relearning！",
+      "pageRef": "pp. 260–266"
+    },
+    {
+      "id": "c08-05",
+      "section": "8.2",
+      "termEn": "Brain Systems in Memory: Lashley's Engram, Amygdala, Hippocampus, Cerebellum & Prefrontal Cortex",
+      "termZh": "記憶大腦區域：記憶痕跡、杏仁核、海馬迴、小腦與前額葉",
+      "definitionZh": "百年前 Karl Lashley（1950）訓練大鼠走迷宮後切除大腦皮質尋找記憶的物理痕跡「記憶痕跡（engram）」，卻發現不論損傷大小或位置大鼠仍能走出迷宮，因而提出「等能假說（equipotentiality hypothesis：腦內某區受損可由同區他處代償）」。現代研究（如 Eric Kandel 突觸機制研究）證實記憶雖廣泛分佈，但四大核心腦區各有專司：(1) 杏仁核（Amygdala）：調控恐懼情緒與壓力荷爾蒙對記憶的深層鞏固（Josselyn, 2010 破壞大鼠外側杏仁核神經元使恐懼記憶消退）；(2) 海馬迴（Hippocampus）：負責正常再認、空間記憶、投射至皮質賦予意義及外顯記憶鞏固（受損如 H.M. 無法形成新陳述／語意記憶，但保留術前舊記憶）；(3) 小腦（Cerebellum）：掌管程序、動作與古典制約內隱記憶（破壞兔子小腦使其無法習得吹氣眨眼條件反射，Steinmetz, 1999）；(4) 前額葉皮質（Prefrontal cortex）：PET 掃描顯示語意判斷高度活化「左下前額葉」（Kapur et al., 1994），且「左額葉」偏向編碼、「右額葉」偏向提取（Craik et al., 1999）。",
+      "definitionEn": "Lashley (1950) failed to erase a single maze engram and proposed the equipotentiality hypothesis, whereas modern neuroscience identifies specialized memory hubs: lateral amygdala (fear memory & emotional consolidation), hippocampus (explicit, spatial, recognition memory & consolidation—H.M.), cerebellum (procedural memory & classical eyeblink conditioning in rabbits), and prefrontal cortex (left inferior prefrontal for semantic tasks; left frontal encoding vs. right frontal retrieval).",
+      "example": "兔子小腦受損後便無法建立「聲音配對吹氣眨眼」的古典制約反應，證明小腦掌管古典制約與動作內隱記憶。",
+      "examTip": "高階大腦配對：外側杏仁核＝恐懼記憶；海馬迴＝外顯/空間/鞏固；小腦＝程序＋兔子眨眼制約；**左額葉＝編碼／語意、右額葉＝提取**（Craik et al., 1999）！",
+      "pageRef": "pp. 267–270"
+    },
+    {
+      "id": "c08-06",
+      "section": "8.2",
+      "termEn": "Neurotransmitters, Arousal Theory & Flashbulb Memory Fallibility",
+      "termZh": "記憶神經傳導物質、喚起理論與閃光燈記憶的脆弱性",
+      "definitionZh": "腎上腺素、多巴胺、血清素、麩胺酸與乙醯膽鹼皆參與記憶形成，神經元重複活動增加突觸傳導與連結效率即促成記憶鞏固。喚起理論（Arousal theory, Christianson, 1992）指出強烈情緒觸發荷爾蒙與神經傳導物質（如壓力下大腦分泌更多麩胺酸 glutamate，McGaugh, 2003）而強化記憶。此現象體現於閃光燈記憶（Flashbulb memory，Brown & Kulik, 1977）——對重大事件異常清晰的回憶（Pew 2011 調查 97% 美國人記得 9/11 聽到消息那一刻；不限全球大事，家庭或校園大事及「正向」事件亦能形成閃光燈記憶，Hirst & Phelps, 2016）。然而記憶「絕非錄影機」：即使閃光燈記憶也會隨時間失真——例如美國前總統小布希在 9/11 後不到 4 個月便至少三次錯誤宣稱自己走進教室時「在電視直播上看到第一架飛機撞大樓」（事實上第一架撞擊絕無電視直播！Greenberg, 2004）。回憶其實是把分散儲存的片段重新拼湊的「重構（reconstruction）」，過程中極易出現虛假記憶（false memory，如 Roediger & McDermott 2000 誘發受試者堅稱聽過未出現的字詞）。",
+      "definitionEn": "Arousal theory (Christianson, 1992) holds that strong emotions release hormones and neurotransmitters (e.g., glutamate under stress, McGaugh, 2003) that strengthen memories, producing vivid flashbulb memories for national, personal, negative, or positive events (Hirst & Phelps, 2016). Yet memory is reconstructive, not a video recording: even flashbulb memories lose accuracy (e.g., President Bush misremembering seeing the first 9/11 plane live on TV), and false memories easily arise (Roediger & McDermott, 2000).",
+      "example": "許多人信誓旦旦記得自己當年在電視上目睹某突發事件的第一瞬間，對照新聞紀錄卻發現當天根本沒有轉播畫面。",
+      "examTip": "閃光燈記憶兩大必考細點：(1) 正向或私人家庭大事也能形成閃光燈記憶；(2) 主觀極清晰「不等於」客觀精準（小布希 9/11 誤差案）！",
+      "pageRef": "pp. 267–270"
+    },
+    {
+      "id": "c08-07",
+      "section": "8.3",
+      "termEn": "Anterograde vs. Retrograde Amnesia & Construction vs. Reconstruction",
+      "termZh": "順向性 vs. 逆向性失憶症與記憶建構／重構",
+      "definitionZh": "失憶症（Amnesia）是因疾病、腦部物理創傷或心理創傷導致的長期記憶喪失，分兩大類：(1) 順向性失憶（Anterograde amnesia）：無法將創傷「之後」的新資訊從 STM 鞏固入 LTM（多傷及海馬迴），保留創傷前的舊記憶，且常保有學習新程序技能的能力（如 H.M. 反覆看同一本雜誌都覺新鮮，卻因再學習而解同道謎題一天比一天快）；(2) 逆向性失憶（Retrograde amnesia）：喪失創傷「之前」已儲存的過去事件與情節記憶（如前 NFL 球員 Scott Bolzan 跌倒撞頭瞬間抹除 46 年人生記憶）。另有罕見案例如 Tulving（2002）研究的車禍患者 K.C.，喪失從出生至今（除最後 1–2 分鐘外）所有個人情節記憶。形成新記憶稱「建構（construction）」，提取舊記憶稱「重構（reconstruction）」；舊記憶從 LTM 拉回 STM 時極具可塑性，常無意間混入新資訊而扭曲原貌（Roediger & DeSoto, 2015）。",
+      "definitionEn": "Anterograde amnesia (typically hippocampal damage, e.g., H.M.) prevents forming new explicit memories after trauma while sparing pre-injury memories and procedural relearning. Retrograde amnesia (e.g., Scott Bolzan losing 46 years) erases pre-trauma episodic memories. Forming new memories is construction, while retrieving old memories is reconstruction—a flexible process prone to distortion.",
+      "example": "車禍醒來後記得過去所有家人名字但每天都忘記剛見過的主治醫師＝Anterograde；醒來後完全認不得配偶子女與過去 40 年人生＝Retrograde。",
+      "examTip": "口訣防混：Ante-（往前／之後）→ 無法形成「傷後」新記憶（H.M.）；Retro-（復古／往回）→ 忘記「傷前」舊記憶（Scott Bolzan）！",
+      "pageRef": "pp. 271–280"
+    },
+    {
+      "id": "c08-08",
+      "section": "8.3",
+      "termEn": "Eyewitness Misidentification, Loftus Misinformation Effect & Repressed Memory Controversy",
+      "termZh": "目擊證人誤認、Loftus 誤導效應與壓抑記憶論戰",
+      "definitionZh": "無罪計畫（Innocence Project）由 DNA 平反案件證實「目擊證人誤認」是冤獄主因。1984 年 Jennifer Thompson 在警方暗示性指認與「你選得很好」正向回饋（Wells & Quinlivan, 2009）下，從猶豫變成 100% 篤定誤認 Ronald Cotton 致其含冤入獄 11 年；反之 2002 年 Elizabeth Smart 綁架案中，FBI 謹慎避免對 9 歲目擊妹妹展示列隊或素描以免汙染記憶，4 個月後妹妹自然想起兇手聲音成功破案。2002 年華府狙擊案新聞播出「白色廂型車」後引發大量目擊者誤報，真兇實則開「藍色轎車」（suggestibility）。Elizabeth Loftus & John Palmer（1974）的誤導效應（misinformation effect）實驗顯示：詢問車禍影片「兩車相撞（smashed vs. contacted）時有多快」，聽到 smashed 組不僅估速更高，一週後更以超過兩倍機率虛假記得看見「不存在的碎玻璃」！壓抑與恢復記憶論戰中，Briere & Conte（1993）發現 450 名兒時受虐就醫者有 59% 曾遺忘經歷，支持者（Cheit, 2007）認為催眠或引導想像可助恢復療癒；但 Loftus 高度質疑該類技術易由治療師暗示植入虛假自傳記憶（false memory syndrome），如 Ceci & Brucks（1993, 1995）發現 55% 的 3 歲幼童在解剖玩偶引導下誤指生殖器遭觸碰（實則未受檢查）。現代司法遂改採中立提問、雙盲照片列隊（blind photo lineup）與法官提醒陪審團。",
+      "definitionEn": "Eyewitness misidentification drives wrongful convictions (e.g., Ronald Cotton's 11-year imprisonment via suggestive police feedback vs. FBI preserving memory in Elizabeth Smart's case). Loftus and Palmer (1974) demonstrated the misinformation effect: hearing 'smashed' inflated speed estimates and doubled false reports of broken glass. In the recovered-memory debate (59% forgetting in Briere & Conte, 1993), Loftus warns suggestive therapy can implant false memories (cf. Ceci & Brucks: 55% false doll reports), motivating neutral questioning and blind photo lineups.",
+      "example": "詢問證人「那輛車衝撞（smashed）過去時開多快」屬於引導性問題，會透過誤導效應改寫證人對原本車禍畫面的記憶。",
+      "examTip": "記憶兩大關鍵數據與對比：Loftus「smashed」組虛構碎玻璃機率 >2 倍；Ceci & Brucks 幼童玩偶誤報率達 55%；Cotton 案（暗示汙染）vs. Smart 案（保護未汙染）；改善措施＝Blind photo lineup！",
+      "pageRef": "pp. 271–280"
+    },
+    {
+      "id": "c08-09",
+      "section": "8.3",
+      "termEn": "Encoding Failure, Ebbinghaus Forgetting Curve & Schacter's Seven Sins of Memory",
+      "termZh": "編碼失敗、艾賓浩斯遺忘曲線與夏克特記憶七宗罪",
+      "definitionZh": "遺忘常在儲存前便發生——「編碼失敗（Encoding failure）」指根本從未注意並把細節編碼進 LTM（如 Nickerson & Adams, 1979 發現多數美國人認不出常見一美分硬幣的正確圖案）。Daniel Schacter（2001）將記憶錯誤歸為三大類、七宗罪（Table 8.1）：【遺忘類 Forgetting】(1) 消逝（Transience）：未用記憶隨時間消退（storage decay），Hermann Ebbinghaus（1885）以無意義音節繪出遺忘曲線：20 分鐘流失 50%、24 小時流失 70%，隨後趨緩；(2) 心不在焉（Absentmindedness）：注意力分散失神（如心理師 Cynthia 急接生病女兒，忘了自己其實已交回法院臨時證）；(3) 阻塞（Blocking）：資訊在腦裡卻暫時提取不出，即舌尖現象（tip-of-the-tongue, TOT，如想起摩根費里曼的臉與聲音卻喊不出名字）。【扭曲類 Distortion】(4) 錯誤歸因（Misattribution）：自行混淆記憶來源（如性侵受害者把電視直播上的專家 Donald Thomson 誤當成同時入侵的兇手；或把與別人看《哈比人 2》記成與前女友看）；(5) 易受暗示（Suggestibility）：由「外部他人」（如警方、治療師或新聞）植入虛假記憶；(6) 偏誤（Bias）：現有信念扭曲過去記憶，含刻板印象偏誤（Payne et al., 2004 將 Jamal/Tyrone 誤記成籃球員、Greg/Howard 誤記成政治家）、自我中心偏誤（egocentric：把助攻美化成自己進球）與後見之明偏誤（hindsight：「我早知道」）。【侵入類 Intrusion】(7) 糾纏（Persistence）：無法忘記不想要的痛苦記憶（如車禍或戰場創傷）。",
+      "definitionEn": "Encoding failure occurs when details are never encoded (Nickerson & Adams, 1979 penny test). Schacter's (2001) seven sins span Forgetting—transience (Ebbinghaus curve: 50% lost in 20 min, 70% in 24 h), absentmindedness (attention lapses), blocking (TOT)—Distortion—misattribution (self-generated source confusion, e.g., Donald Thomson), suggestibility (externally induced false memory), bias (stereotypical, egocentric, hindsight)—and Intrusion—persistence (unwanted traumatic memories).",
+      "example": "明明在腦中看清演員的臉與聲音卻喊不出名字＝Blocking（TOT）；看電視新聞後誤以為真看到白廂型車＝Suggestibility；自己混淆電視專家與兇手＝Misattribution。",
+      "examTip": "最高頻細分陷阱：**Misattribution vs. Suggestibility**——課文明確畫線：Misattribution 是「你自己獨立搞混來源（entirely on your own）」，Suggestibility 則是「來自他人的引導暗示（from someone else）」！",
+      "pageRef": "pp. 271–280"
+    },
+    {
+      "id": "c08-10",
+      "section": "8.3",
+      "termEn": "Proactive Interference vs. Retroactive Interference",
+      "termZh": "順向干擾 vs. 逆向干擾",
+      "definitionZh": "有時資訊確實已儲存在長期記憶中，卻因其他記憶擋路而無法提取，稱為干擾（Interference），分兩種方向：(1) 順向干擾（Proactive interference）：「舊資訊」干擾「新資訊」的回憶——例如新年剛到卻一直寫成去年的年份，或換新電話／新地址後仍脫口而出舊號碼（old blocks new）；(2) 逆向干擾（Retroactive interference）：「新資訊」干擾「舊資訊」的回憶——例如這週剛讀完發展心理學的 Erikson 階段論，結果反而把上週背熟的 Ebbinghaus 遺忘曲線忘光光（new blocks old）。",
+      "definitionEn": "Proactive interference occurs when older information hinders recall of newer information (e.g., writing last year's date in January or reciting an old phone number), whereas retroactive interference occurs when newly learned information hinders recall of older information (e.g., learning Erikson's theory disrupting earlier memories of Ebbinghaus's curve).",
+      "example": "搬家後一直報出舊地址＝Proactive interference（舊擋新）；改密碼後徹底忘記使用五年的舊密碼＝Retroactive interference（新擋舊）。",
+      "examTip": "不敗口訣：**P.O.R.N.** — **P**roactive = **O**ld interferes with new；**R**etroactive = **N**ew interferes with old！",
+      "pageRef": "pp. 271–280"
+    },
+    {
+      "id": "c08-11",
+      "section": "8.4",
+      "termEn": "Memory-Enhancing Strategies: Rehearsal, Chunking, Elaborative Rehearsal, Mnemonics, Writing & Reading Aloud",
+      "termZh": "記憶強化策略：複誦、組塊、精緻複誦、助記法、書寫與朗讀",
+      "definitionZh": "把資訊由 STM 穩固送入 LTM 的實證策略包括：(1) 複誦（Rehearsal）：有意識反覆練習（如背九九乘法表）；(2) 組塊（Chunking）：把零散訊息整理為易於管理的單位（如把 5205550467 拆成 520-555-0467）；(3) 精緻複誦（Elaborative rehearsal）：深度思考意義並連結既有知識（記 520 是亞利桑那州區碼、想像記性超好的河馬 hippopotamus 來記 hippocampus）；(4) 助記法（Mnemonic devices）：越鮮明奇特越好記（如指節記大月小月、記憶宮殿），細分為首字母縮寫字（Acronym：用各字首組成單字，如五大湖 **HOMES**）與首字母句子（Acrostic：用各字首編成句子，如八大行星「My Very Educated Mother Just Served Us Nachos」、運算順序「Please Excuse My Dear Aunt Sally」、五線譜「Every good boy does fine」）及押韻口訣（Jingles：i before e, except after c）；(5) 抒情書寫（Expressive writing）：Yogo & Fujihara（2008）發現每月數次 20 分鐘書寫五週後，**唯獨書寫「創傷經驗」組**的短期記憶容量顯著提升（寫未來最好自己或瑣事組均未提升！）；(6) 大聲唸出或無聲默動嘴型（MacLeod et al., 2010）：透過提高詞彙獨特性使記憶提升超過 10%，且只動嘴不出聲（mouthing）同樣有效！",
+      "definitionEn": "Effective memory strategies include rehearsal, chunking (520-555-0467), elaborative rehearsal, mnemonics—acronyms (HOMES), acrostics ('Please Excuse My Dear Aunt Sally'), jingles—expressive writing about traumatic experiences boosting STM capacity (Yogo & Fujihara, 2008), and saying or mouthing words aloud boosting recall >10% via distinctiveness (MacLeod et al., 2010).",
+      "example": "背五大湖名用 HOMES（Acronym）；背數學運算優先順序用「Please Excuse My Dear Aunt Sally」（Acrostic）；買菜清單小聲唸出來或動嘴默念讓記憶力提升逾 10%。",
+      "examTip": "兩個必考冷門實證：(1) Yogo & Fujihara（2008）只有寫「創傷經驗（traumatic experiences）」才提升 STM（課文 Review Q10！）；(2) Acronym 拼成一個字（HOMES），Acrostic 拼成一句話（PEMDAS 整句）！",
+      "pageRef": "pp. 281–284"
+    },
+    {
+      "id": "c08-12",
+      "section": "8.4",
+      "termEn": "Evidence-Based Effective Study Techniques (Distributed Practice, Index Cards, Exercise & Sleep)",
+      "termZh": "實證高效讀書法：分散練習、字卡篩選、有氧運動與充足睡眠",
+      "definitionZh": "課文 8.4 歸納最科學的備考策略：(1) 分散練習（Distributed practice）：跨時段分段複習而非熬夜臨時抱佛腳（cramming）——記憶鞏固需要時間，且臨時抱佛腳會讓少數概念連結過度活化卡死而提取不到其他知識；(2) 以字卡取代螢光筆劃線：螢光筆（highlighting）效率低落（學生總把時間花在早已會的內容），改用問答字卡將「答對」與「答錯」分堆並專攻錯題堆；(3) 結合精緻複誦、自我參照效應（用自己的話改寫定義）與練習測驗，並在安靜無電視／音樂干擾的環境讀書以減少干擾；(4) 規律有氧運動（van Praag, 2008）：提升心率的有氧運動可促進「海馬迴神經新生（neurogenesis）」；(5) 充足睡眠（Abel & Bäuml, 2013）：睡眠期間大腦持續組織並將新資訊鞏固儲存入長期記憶。",
+      "definitionEn": "Optimal study habits include distributed practice over cramming (allowing consolidation and preventing link lock-up), sorting active-recall index cards instead of passive highlighting, quiet environments minimizing interference, regular aerobic exercise stimulating hippocampal neurogenesis (van Praag, 2008), and adequate sleep for memory consolidation (Abel & Bäuml, 2013).",
+      "example": "考前一週每天讀 40 分鐘並用錯題字卡自我測驗、晚上睡足 8 小時，遠勝考前通宵猛畫螢光筆。",
+      "examTip": "留意生理輔助兩大連結：Aerobic exercise → 海馬迴 **Neurogenesis**（van Praag, 2008）；Adequate sleep → **Consolidation** into LTM（Abel & Bäuml, 2013）；Highlighting 效率低、應換 Index cards！",
+      "pageRef": "pp. 281–284"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair08-01",
+      "category": "Encoding Effort",
+      "left": {
+        "termEn": "Automatic Processing",
+        "termZh": "自動化處理",
+        "keyPoint": "無須刻意意識努力即自然編碼時間、空間、頻率與熟悉詞義（例如今天午餐吃什麼、上次何時讀書）。"
+      },
+      "right": {
+        "termEn": "Effortful Processing",
+        "termZh": "費力處理",
+        "keyPoint": "須投入注意力與刻意努力才能編碼的新知識或初學技能（例如研讀考試教材、初次學開車）。"
+      },
+      "trapWarning": "記住同一個技能會隨熟練度轉移：剛學開車屬 Effortful processing，開熟之後變成 Automatic processing！"
+    },
+    {
+      "id": "pair08-02",
+      "category": "Rehearsal Depth",
+      "left": {
+        "termEn": "Active (Maintenance) Rehearsal",
+        "termZh": "主動複誦",
+        "keyPoint": "反覆重複念誦欲記資訊以送入長期記憶（例如唱字母歌學 ABC、反覆背九九乘法表）。"
+      },
+      "right": {
+        "termEn": "Elaborative Rehearsal",
+        "termZh": "精緻複誦",
+        "keyPoint": "深度思考新資訊的意義並連結至既有的長期記憶知識（例如將區碼 203 連結至住康乃狄克州的叔叔），依處理層次論記憶遠勝單純重複。"
+      },
+      "trapWarning": "把電話號碼純粹連唸 20 遍是 Active rehearsal；把區碼 520 連結到朋友住亞利桑那州則是 Elaborative rehearsal！"
+    },
+    {
+      "id": "pair08-03",
+      "category": "Explicit Memory Subtypes",
+      "left": {
+        "termEn": "Episodic Memory (Autobiographical)",
+        "termZh": "情節記憶（自傳記憶）",
+        "keyPoint": "個人親身經歷的特定時空事件（what, where, when），常以故事形式敘述（如上次生日、9/11 當天自己在做什麼）。"
+      },
+      "right": {
+        "termEn": "Semantic Memory",
+        "termZh": "語意記憶",
+        "keyPoint": "關於字詞、概念與語言知識的一般事實（如心理學定義、美國首位非裔總統是誰），不含個人親身時空背景。"
+      },
+      "trapWarning": "兩者皆屬 Explicit / Declarative memory：問「歷史或科學事實」是 Semantic，問「你個人何時何地的經歷」是 Episodic！"
+    },
+    {
+      "id": "pair08-04",
+      "category": "LTM Consciousness",
+      "left": {
+        "termEn": "Explicit (Declarative) Memory",
+        "termZh": "外顯（陳述性）記憶",
+        "keyPoint": "可經意識努力提取並以言語陳述（含 Episodic 與 Semantic）；高度依賴海馬迴鞏固。"
+      },
+      "right": {
+        "termEn": "Implicit (Nondeclarative) Memory",
+        "termZh": "內隱記憶",
+        "keyPoint": "在意識之外運作、難以言說卻體現在表現上（含 Procedural 技能、Priming 促發、Emotional conditioning）；不依賴海馬迴。"
+      },
+      "trapWarning": "記住 H.M. 雙重分離：海馬迴受損摧毀新建 Explicit memory，卻完整保留 Procedural 等 Implicit memory（靠小腦）！"
+    },
+    {
+      "id": "pair08-05",
+      "category": "Retrieval Modes",
+      "left": {
+        "termEn": "Recall",
+        "termZh": "回憶",
+        "keyPoint": "在「沒有線索提示」下主動提取資訊（如申論題、默寫課文）。"
+      },
+      "right": {
+        "termEn": "Recognition vs. Relearning",
+        "termZh": "再認 vs. 再學習",
+        "keyPoint": "Recognition 是遇見線索選項後比對辨識（選擇題、看畢業照認人）；Relearning 是重學舊知比初學快（隔 13 年重學西班牙文）。"
+      },
+      "trapWarning": "高頻基礎送分題：Essay test ＝ Recall；Multiple-choice test ＝ Recognition；重拾多年前學過的外語 ＝ Relearning！"
+    },
+    {
+      "id": "pair08-06",
+      "category": "Memory Reconstruction",
+      "left": {
+        "termEn": "Construction",
+        "termZh": "記憶建構",
+        "keyPoint": "「形成全新記憶（formulation of new memories）」的過程。"
+      },
+      "right": {
+        "termEn": "Reconstruction",
+        "termZh": "記憶重構",
+        "keyPoint": "「提取舊記憶（bringing up old memories）」並將分散片段重組的過程，過程中極易混入新資訊而扭曲原貌。"
+      },
+      "trapWarning": "課文 Review Q8 直接考這組填空：formulation of new memories ＝ Construction；bringing up old memories ＝ Reconstruction！"
+    },
+    {
+      "id": "pair08-07",
+      "category": "Amnesia Directions",
+      "left": {
+        "termEn": "Anterograde Amnesia",
+        "termZh": "順向性失憶症",
+        "keyPoint": "喪失創傷「之後」形成新長期記憶的能力（多傷海馬迴，無法鞏固，如 H.M.），但保留傷前記憶。"
+      },
+      "right": {
+        "termEn": "Retrograde Amnesia",
+        "termZh": "逆向性失憶症",
+        "keyPoint": "喪失創傷「之前」已儲存的過去情節記憶（如前 NFL 球員 Scott Bolzan 跌倒抹去 46 年記憶）。"
+      },
+      "trapWarning": "千萬別把方向記反：Antero- ＝ 往前（傷後新記憶進不去）；Retro- ＝ 往回（傷前舊記憶想不起）！"
+    },
+    {
+      "id": "pair08-08",
+      "category": "Schacter's Distortion Twins",
+      "left": {
+        "termEn": "Misattribution",
+        "termZh": "錯誤歸因",
+        "keyPoint": "「完全靠自己（entirely on your own）」混淆記憶來源而產生錯誤記憶（如把電視上的 Donald Thomson 誤當成強暴犯）。"
+      },
+      "right": {
+        "termEn": "Suggestibility",
+        "termZh": "易受暗示",
+        "keyPoint": "受到「外部他人（from someone else）」（警方引導問句、治療師、新聞報導白廂型車）的誤導資訊影響而產生虛假記憶。"
+      },
+      "trapWarning": "兩者都造成假記憶，唯一分界在來源：自己搞混 → Misattribution；別人引導暗示 → Suggestibility！"
+    },
+    {
+      "id": "pair08-09",
+      "category": "Schacter's Forgetting Sins",
+      "left": {
+        "termEn": "Absentmindedness",
+        "termZh": "心不在焉",
+        "keyPoint": "因「注意力分散或失神」造成的遺忘（如急著接生病女兒而忘了剛已交回法院門禁卡、走進房間忘了要拿什麼）。"
+      },
+      "right": {
+        "termEn": "Blocking vs. Transience",
+        "termZh": "阻塞（舌尖現象）vs. 消逝",
+        "keyPoint": "Blocking 是資料在腦中卻暫時卡住提不出（TOT 喊不出摩根費里曼名字）；Transience 是未用記憶隨時間自然消退（Ebbinghaus 曲線）。"
+      },
+      "trapWarning": "快速定位：分心沒注意 → Absentmindedness；話在嘴邊想不起來 → Blocking；十年前讀的小說情節漸漸淡忘 → Transience！"
+    },
+    {
+      "id": "pair08-10",
+      "category": "Interference Directions",
+      "left": {
+        "termEn": "Proactive Interference",
+        "termZh": "順向干擾",
+        "keyPoint": "「舊記憶」往後阻礙「新記憶」的提取（新年還寫去年的年份、報出舊手機號碼）。"
+      },
+      "right": {
+        "termEn": "Retroactive Interference",
+        "termZh": "逆向干擾",
+        "keyPoint": "「新記憶」往前覆蓋阻礙「舊記憶」的提取（本週讀 Erikson 害你忘記上週讀的 Ebbinghaus）。"
+      },
+      "trapWarning": "看哪一個被「忘記／害慘」：新資料想不起（舊干擾新）＝ Proactive；舊資料想不起（新干擾舊）＝ Retroactive！"
+    },
+    {
+      "id": "pair08-11",
+      "category": "Schacter's Three Biases",
+      "left": {
+        "termEn": "Egocentric Bias",
+        "termZh": "自我中心偏誤",
+        "keyPoint": "以「美化自我（self-enhancing）」的方式扭曲過去回憶（明明只是助攻卻記成自己踢進致勝球）。"
+      },
+      "right": {
+        "termEn": "Hindsight Bias vs. Stereotypical Bias",
+        "termZh": "後見之明偏誤 vs. 刻板印象偏誤",
+        "keyPoint": "Hindsight bias 是事後覺得結果早就必然（「我早知道了」）；Stereotypical bias 是受種族性別刻板印象扭曲記憶（Jamal→籃球員、Greg→政治家）。"
+      },
+      "trapWarning": "把三個 Bias 關鍵詞記死：種族性別聯想＝Stereotypical；美化自己＝Egocentric；馬後炮早知道＝Hindsight！"
+    },
+    {
+      "id": "pair08-12",
+      "category": "Mnemonic Formats",
+      "left": {
+        "termEn": "Acronym",
+        "termZh": "首字母縮寫字",
+        "keyPoint": "取各詞首字母拼成「一個單字」（例如用 **HOMES** 記五大湖 Huron, Ontario, Michigan, Erie, Superior）。"
+      },
+      "right": {
+        "termEn": "Acrostic",
+        "termZh": "首字母句子（藏頭句）",
+        "keyPoint": "取各詞首字母編成「一句完整短語」（例如「Please Excuse My Dear Aunt Sally」記數學運算順序、「Every good boy does fine」記五線譜）。"
+      },
+      "trapWarning": "極易搞混！拼成「單一縮寫字（HOMES）」＝ Acronym；編成「一句話（Every good boy does fine）」＝ Acrostic（課文 Review Q9 必考）！"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study08-01",
+      "researcher": "Fergus Craik & Endel Tulving / Rogers, Kuiper, & Kirker",
+      "year": "1975 / 1977",
+      "nameEn": "Levels of Processing (Semantic Encoding) & Self-Reference Effect",
+      "nameZh": "處理層次實驗（語意編碼）與自我參照效應",
+      "section": "8.1",
+      "paradigm": "Craik & Tulving 讓受試者對字詞分別回答字體（視覺）、押韻（聽覺）或字義（語意）問題後突襲測驗記憶；Rogers 等人進一步測試「與自身相關」問題的記憶優勢。",
+      "keyFindings": "語意處理屬於較深層處理，其回憶與再認成績遠勝淺層的視覺與聽覺處理；若再結合自我參照（將資訊連結至個人經驗），記憶效果達到巔峰。",
+      "examAngle": "說明為何讀書時用自己的話改寫與連結生活經驗遠勝死背字形或重複朗讀。",
+      "pageRef": "pp. 260–266"
+    },
+    {
+      "id": "study08-02",
+      "researcher": "George Miller / Nelson Cowan / Peterson & Peterson / Keppel & Underwood",
+      "year": "1956 / 2010 / 1959 / 1962",
+      "nameEn": "Short-Term / Working Memory Capacity & Decay vs. Proactive Interference",
+      "nameZh": "短期／工作記憶容量演進與消退／順向干擾研究",
+      "section": "8.1",
+      "paradigm": "Miller 統整數字廣度研究；Cowan 重估現代工作記憶容量；Peterson & Peterson 測三字母 trigram 在 3–18 秒延遲後之回憶；Keppel & Underwood 單獨分析首輪試次。",
+      "keyFindings": "經典 STM 容量為 7±2，當代工作記憶修正為 4±1；trigram 回憶從 3 秒 80% 驟降至 18 秒 10%（消退），且首輪分析證實順向干擾亦共同導致 STM 遺忘。",
+      "examAngle": "必背兩組容量（7±2 vs. 4±1）與 STM 遺忘的雙機制（Decay + Proactive interference）。",
+      "pageRef": "pp. 260–266"
+    },
+    {
+      "id": "study08-03",
+      "researcher": "Karl Lashley / Eric Kandel / Kapur et al. / Craik et al.",
+      "year": "1950 / 2012 / 1994 / 1999",
+      "nameEn": "Search for the Engram, Synaptic Plasticity & Prefrontal Lateralization",
+      "nameZh": "尋找記憶痕跡、突觸儲存與前額葉編碼／提取分工",
+      "section": "8.2",
+      "paradigm": "Lashley 燒灼大鼠皮質尋找迷宮記憶痕跡（engram）；Kandel 研究神經突觸記憶迴路；Kapur 與 Craik 等人以 PET 掃描人類執行語意、編碼與提取任務時的前額葉活動。",
+      "keyFindings": "Lashley 未找到單一痕跡而提出等能假說；現代證實記憶仰賴突觸變化及專責腦區，PET 更顯示語意任務高度活化「左下前額葉」，且「左額葉」主司編碼、「右額葉」主司提取。",
+      "examAngle": "考 Lashley 的 engram 與 equipotentiality，以及 Craik et al.（1999）左額編碼 vs. 右額提取的精細腦造影發現。",
+      "pageRef": "pp. 267–270"
+    },
+    {
+      "id": "study08-04",
+      "researcher": "Sheena Josselyn / Joseph Steinmetz / Clark, Zola, & Squire",
+      "year": "2010 / 1999 / 2000",
+      "nameEn": "Lateral Amygdala Fear Extinction, Cerebellar Eyeblink & Hippocampal Lesions",
+      "nameZh": "外側杏仁核恐懼消退、小腦眨眼制約與海馬迴損毀研究",
+      "section": "8.2",
+      "paradigm": "Josselyn 誘導大鼠外側杏仁核神經元凋亡；Steinmetz 損毀兔子小腦並進行吹氣眨眼古典制約；Clark 等人損毀大鼠海馬迴測物體再認與迷宮空間記憶。",
+      "keyFindings": "外側杏仁核受損使已建立的恐懼記憶消退；小腦受損使兔子無法習得吹氣眨眼條件反射；海馬迴受損損害物體再認與空間回憶——精準確立三大腦區記憶分工。",
+      "examAngle": "用動物實驗精準區辨 Amygdala（恐懼）、Cerebellum（眨眼古典制約／程序）與 Hippocampus（再認／空間／外顯）。",
+      "pageRef": "pp. 267–270"
+    },
+    {
+      "id": "study08-05",
+      "researcher": "Brown & Kulik / Greenberg / Hirst & Phelps / Roediger & McDermott",
+      "year": "1977 / 2004 / 2016 / 2000",
+      "nameEn": "Flashbulb Memories, President Bush's 9/11 Error & False Word Recall",
+      "nameZh": "閃光燈記憶、小布希 9/11 記憶偏差與虛假字詞回憶",
+      "section": "8.2",
+      "paradigm": "分析重大情感事件之閃光燈記憶準確度（如小布希談 9/11 當天如何得知消息）與 Roediger & McDermott 關聯字表誘發虛假記憶實驗。",
+      "keyFindings": "雖然 97% 美國人記得 9/11 當時情境（且正向或家庭大事皆可生閃光燈記憶），但連小布希在事發 4 個月內也誤記在電視直播上看到首架飛機撞擊，證實記憶屬易錯重構（reconstruction），連未聽過的詞也能被虛假回憶。",
+      "examAngle": "破解「閃光燈記憶像照相機一樣絕對精準」的經典迷思！",
+      "pageRef": "pp. 267–270"
+    },
+    {
+      "id": "study08-06",
+      "researcher": "Endel Tulving (K.C.) / Suzanne Corkin (H.M.) / Scott Bolzan",
+      "year": "1965–2002",
+      "nameEn": "Clinical Dissociations in Amnesia: H.M., K.C., and Scott Bolzan",
+      "nameZh": "三大失憶症經典臨床個案對照（H.M.、K.C.、Scott Bolzan）",
+      "section": "8.3",
+      "paradigm": "長期追蹤雙側海馬迴切除的 H.M.（順向性失憶）、摩托車腦傷的 K.C.（喪失終生個人情節記憶除最後 1–2 分鐘）及跌倒撞頭抹除 46 年過往的前 NFL 球員 Scott Bolzan（極端逆向性失憶）。",
+      "keyFindings": "H.M. 無法建立新外顯記憶卻能在重做同一道謎題時靠程序再學習越解越快；Scott Bolzan 喪失 46 年傷前記憶——清楚證實不同記憶系統（外顯 vs. 內隱、順向 vs. 逆向）在神經上彼此獨立。",
+      "examAngle": "三大人物速配：H.M.＝順向性＋程序再學習完好；Scott Bolzan＝極端逆向性（忘 46 年）；K.C.＝終生情節失憶（僅剩最後 1–2 分鐘）。",
+      "pageRef": "pp. 271–280"
+    },
+    {
+      "id": "study08-07",
+      "researcher": "Elizabeth Loftus & John Palmer",
+      "year": "1974",
+      "nameEn": "The Misinformation Effect ('Smashed' vs. 'Contacted' Car Crash Study)",
+      "nameZh": "洛夫特斯車禍動詞與誤導效應經典實驗",
+      "section": "8.3",
+      "paradigm": "向 45 名美國大學生播放車禍影片後，以不同強度動詞詢問車速（「兩車 smashed / collided / bumped / hit / contacted 時開多快？」），一週後再問是否看見碎玻璃（原片完全沒有碎玻璃）。",
+      "keyFindings": "聽到 smashed 組估計的車速顯著高於 contacted 組，且一週後虛假記得看見「不存在的碎玻璃」之比例高出超過兩倍，證實事後引導性語言能直接改寫原記憶。",
+      "examAngle": "心理學史上必考實驗之一：動詞強度不只影響車速估計，更植入了原本不存在的「碎玻璃」假記憶！",
+      "pageRef": "pp. 271–280"
+    },
+    {
+      "id": "study08-08",
+      "researcher": "Gary Wells & Deah Quinlivan / Ronald Cotton & Elizabeth Smart Cases",
+      "year": "2009 / 1984 / 2002",
+      "nameEn": "Suggestive Police Lineups vs. Memory Preservation in Criminal Investigations",
+      "nameZh": "警方暗示指認冤獄（Ronald Cotton）vs. 記憶保護成功破案（Elizabeth Smart）",
+      "section": "8.3",
+      "paradigm": "對比 1984 年警方強化回饋導致 Jennifer Thompson 誤認 Ronald Cotton 服刑 11 年（後由 DNA 平反），與 2002 年 FBI 避免對 9 歲目擊妹妹展示列隊素描而成功救回 Elizabeth Smart。",
+      "keyFindings": "暗示性列隊與「你選得很好」的確認回饋能把最初的猶豫膨脹為 100% 錯誤確信；改採中立提問與「雙盲照片列隊（blind photo lineup）」能大幅降低冤獄。",
+      "examAngle": "司法心理學應用題：解釋為何證人的高度自信（certainty）絕不保證記憶正確，以及雙盲列隊如何防範誤認。",
+      "pageRef": "pp. 271–280"
+    },
+    {
+      "id": "study08-09",
+      "researcher": "Briere & Conte / Stephen Ceci & Maggie Brucks",
+      "year": "1993 / 1993, 1995",
+      "nameEn": "Repressed Memories vs. Anatomical Doll Suggestibility in Preschoolers",
+      "nameZh": "壓抑記憶盛行率與幼童解剖玩偶暗示誤報研究",
+      "section": "8.3",
+      "paradigm": "Briere & Conte 調查 450 名曾於 18 歲前遭性侵之就醫成人；Ceci & Brucks 讓 3 歲幼童用解剖玩偶指出小兒科醫師檢查時碰觸的部位。",
+      "keyFindings": "Briere & Conte 發現 59% 受訪者曾遺忘虐待經歷；但 Ceci & Brucks 發現高達 55% 的 3 歲幼童即使根本未受生殖器檢查仍誤指玩偶生殖／肛門部位，支持 Loftus 對引導式詢問植入假記憶的嚴正警告。",
+      "examAngle": "平衡掌握壓抑／恢復記憶論戰雙方數據（59% vs. 55% 玩偶誤報）。",
+      "pageRef": "pp. 271–280"
+    },
+    {
+      "id": "study08-10",
+      "researcher": "Hermann Ebbinghaus / Raymond Nickerson & Marilyn Adams",
+      "year": "1885 / 1979",
+      "nameEn": "The Ebbinghaus Forgetting Curve & U.S. Penny Encoding Failure Study",
+      "nameZh": "艾賓浩斯遺忘曲線與美分硬幣編碼失敗實驗",
+      "section": "8.3",
+      "paradigm": "Ebbinghaus 背誦無意義音節並於 20 分鐘至 30 天後測再學習保留率；Nickerson & Adams 測試美國民眾能否辨認日常見過數千次的一美分硬幣正確樣貌。",
+      "keyFindings": "新學資訊因儲存消退（storage decay）在 20 分鐘內流失 50%、24 小時內流失 70%，之後漸趨平緩；多數人認不出美分硬幣細節則源於從未仔細編碼（encoding failure）。",
+      "examAngle": "牢記 Ebbinghaus 兩個黃金數字（20 min = 50% 流失；24 hr = 70% 流失）與硬幣實驗（Encoding failure）。",
+      "pageRef": "pp. 271–280"
+    },
+    {
+      "id": "study08-11",
+      "researcher": "Daniel Schacter / Donald Thomson Case / Payne, Jacoby, & Lambert",
+      "year": "2001 / 2004",
+      "nameEn": "Seven Sins of Memory, Television Source Misattribution & Stereotypical Memory Bias",
+      "nameZh": "記憶七宗罪、電視直播誤認案與種族刻板印象記憶偏誤",
+      "section": "8.3",
+      "paradigm": "Schacter 系統分類七種記憶錯誤；Baddeley（2004）記載專家 Donald Thomson 案；Payne 等人（2004）測試亞裔與歐裔美國人將名字與職業配對的記憶錯誤。",
+      "keyFindings": "受害者自行把電視專家 Thomson 錯當施暴者（Misattribution）；受試者更常錯誤記成典型非裔名字（Jamal/Tyrone）是籃球員、白人名字（Greg/Howard）是政治家（Stereotypical bias）。",
+      "examAngle": "把七宗罪每一項對應到課文專屬案例（Cynthia＝Absentmindedness、Morgan Freeman＝Blocking、Donald Thomson＝Misattribution、Jamal/Greg＝Stereotypical bias）。",
+      "pageRef": "pp. 271–280"
+    },
+    {
+      "id": "study08-12",
+      "researcher": "Yogo & Fujihara / MacLeod et al. / van Praag / Abel & Bäuml",
+      "year": "2008 / 2010 / 2008 / 2013",
+      "nameEn": "Expressive Writing, Production Effect (Aloud), Aerobic Neurogenesis & Sleep Consolidation",
+      "nameZh": "創傷抒情書寫、朗讀獨特性效應、有氧神經新生與睡眠鞏固研究",
+      "section": "8.4",
+      "paradigm": "Yogo & Fujihara 比較書寫創傷、理想未來與瑣事五週後的 STM；MacLeod 等人測試大聲唸出或無聲動嘴對字詞記憶的影響；van Praag 檢驗有氧運動與海馬迴；Abel & Bäuml 檢驗睡眠鞏固。",
+      "keyFindings": "唯獨書寫「創傷經驗」組 5 週後提升 STM 容量；唸出或動嘴默念字詞可提升記憶逾 10%；規律有氧運動促進海馬迴神經新生；充足睡眠助大腦將新知鞏固至長期記憶。",
+      "examAngle": "四項 8.4 實證增強工具一次收齊，尤其小心「動嘴不出聲（mouthing）和唸出來一樣有效」與「只有創傷書寫組提升 STM」兩大冷門考點！",
+      "pageRef": "pp. 281–284"
+    }
+  ],
+  "pdfPages": "pp. 259–290",
+  "theoryEvidence": [
+    {
+      "id": "te08-01",
+      "section": "§8.1",
+      "theoryEn": "Atkinson-Shiffrin Modal Model vs. Working Memory (Baddeley)",
+      "theoryZh": "三階段記憶模型 vs. 工作記憶模型",
+      "claim": "Atkinson-Shiffrin (1968) 將記憶線性分為感覺登記、短期記憶與長期記憶；現代工作記憶理論則視短期處理為多元件主動操作系統。",
+      "supportingEvidence": "系列位置效應（首因效應對應長期記憶、近因效應對應短期記憶，且分心任務會消除近因效應）強烈支持短／長期記憶分離。",
+      "limitsChallenges": "單純線性複誦模型過於簡化：Craik & Lockhart 加工層次理論（語意深度加工）與 Baddeley 的語音迴路／視空間畫板更能解釋資訊如何主動操作並進入長期記憶。"
+    },
+    {
+      "id": "te08-02",
+      "section": "§8.2",
+      "theoryEn": "Multiple Memory Systems & Brain Localization (H.M. & Equipotentiality)",
+      "theoryZh": "多重記憶系統與大腦分工（H.M. 案 vs. 等勢假說）",
+      "claim": "Lashley 曾提出記憶均勻分布全腦（等勢假說）；現代神經心理學則證明不同記憶系統依賴特定腦區（海馬迴＝外顯鞏固、小腦／基底核＝程序性、杏仁核＝情緒強化）。",
+      "supportingEvidence": "切除雙側海馬迴的病人 H.M. 喪失形成新外顯記憶能力（順向失憶），卻仍能學會鏡像描繪等新程序技能，提供雙重分離鐵證。",
+      "limitsChallenges": "雖然記憶高度分工，但單一記憶提取仍牽涉皮質廣泛分散儲存，並受睡眠鞏固與再鞏固（reconsolidation）動態改寫。"
+    },
+    {
+      "id": "te08-03",
+      "section": "§8.3",
+      "theoryEn": "Reconstructive Memory & Misinformation Effect (Loftus)",
+      "theoryZh": "建構式記憶與誤導資訊效應（反駁「記憶錄影機」迷思）",
+      "claim": "回憶不是重播錄影帶，而是每次提取時結合既有基模與事後資訊重新拼湊建構的歷程。",
+      "supportingEvidence": "Loftus & Palmer (1974) 車禍動詞操弄（smashed vs. hit）與「商場走失」植入假記憶實驗，證實引導式提問能改變目擊者記憶甚至植入不存在的碎玻璃。",
+      "limitsChallenges": "雖然目擊證人極易受暗示扭曲，但實證也指出在適當無暗示指認程序下、且首次高信心指認時，目擊記憶仍具一定診斷價值，重點在於防範程序污染。"
+    },
+    {
+      "id": "te08-04",
+      "section": "§8.3–8.4",
+      "theoryEn": "Forgetting (Interference vs. Decay) & Distributed Practice",
+      "theoryZh": "遺忘機制（干擾 vs. 消退）與分散練習效應",
+      "claim": "長期記憶遺忘多源於前攝／倒攝干擾與提取線索不足，而非單純隨時間自然消失；分散練習與主動提取能大幅抗遺忘。",
+      "supportingEvidence": "Ebbinghaus 遺忘曲線與大量教育實驗證實：總時數相同下，分散練習（distributed practice）與提取練習（testing effect）遠勝考前集中硬背（massed practice）。",
+      "limitsChallenges": "集中複習常製造「當下流暢」的掌握錯覺（立即測驗分數與分散組相近），使學生誤信臨時抱佛腳有效，忽略數週後的嚴重長期遺忘。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr08-01",
+      "section": "§8.3",
+      "authors": "Elizabeth F. Loftus & John C. Palmer",
+      "year": "1974",
+      "title": "Reconstruction of automobile destruction: An example of the interaction between language and memory",
+      "venue": "Journal of Verbal Learning and Verbal Behavior, 13(5), 585–589",
+      "takeawayZh": "僅將問句動詞從 hit 換成 smashed，就顯著拉高車速估計並讓目擊者「記起」根本沒出現過的碎玻璃。",
+      "url": "https://scholar.google.com/scholar?q=Loftus+Palmer+1974+Reconstruction+of+automobile+destruction"
+    },
+    {
+      "id": "fr08-02",
+      "section": "§8.2",
+      "authors": "William B. Scoville & Brenda Milner",
+      "year": "1957",
+      "title": "Loss of recent memory after bilateral hippocampal lesions",
+      "venue": "Journal of Neurology, Neurosurgery & Psychiatry, 20(1), 11–21",
+      "takeawayZh": "神經心理學史上最著名的病人 H.M. 原始報告，確立海馬迴在長期外顯記憶鞏固中的核心地位。",
+      "url": "https://scholar.google.com/scholar?q=Scoville+Milner+1957+Loss+of+recent+memory+after+bilateral+hippocampal+lesions"
+    },
+    {
+      "id": "fr08-03",
+      "section": "§8.1 & §8.4",
+      "authors": "Henry L. Roediger III & Jeffrey D. Karpicke",
+      "year": "2006",
+      "title": "Test-enhanced learning: Taking memory tests improves long-term retention",
+      "venue": "Psychological Science, 17(3), 249–255",
+      "takeawayZh": "證實主動提取（Testing Effect / Active Recall）在長期記憶保留上大勝反覆重讀筆記——這正是本網站 Active Recall 模式的科學依據！",
+      "url": "https://scholar.google.com/scholar?q=Roediger+Karpicke+2006+Test-enhanced+learning+Psychological+Science"
+    }
+  ]
+}

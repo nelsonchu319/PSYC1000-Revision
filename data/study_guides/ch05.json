@@ -1,0 +1,541 @@
+{
+  "chapterId": "ch05",
+  "number": 5,
+  "titleEn": "Sensation and Perception",
+  "titleZh": "感覺與知覺",
+  "overview": "本章從物理刺激的能量轉換（transduction）一路追蹤到主觀意識的知覺建構，涵蓋絕對與差異閾值（Weber's law）、由下而上與由上而下處理、感覺適應、不注意盲視與訊號偵測論、文化知覺差異（Müller-Lyer 錯覺）、光波與聲波物理特性、視覺系統（視桿／視錐細胞、三色論與拮抗歷程論、單雙眼深度線索）、聽覺系統（音高時間論與位置論、單雙耳定位、傳導性與感覺神經性聽損）、味覺／嗅覺／體感與痛覺／前庭與本體動覺，以及完形知覺組織原則與內隱偏見對知覺的影響。",
+  "examWeightHint": "超高頻必考：Sensation vs. Perception、Absolute threshold（50%）vs. JND（Weber's law 比例常數）、Bottom-up vs. Top-down、Sensory adaptation vs. Inattentional blindness（大猩猩 9 秒近半漏看）、Signal detection theory、光波（波長→顏色 380–740 nm、振幅→亮度）vs. 聲波（頻率→音高 20–20,000 Hz、振幅→響度 dB、音色 Timbre）、Cones（中央窩/亮光/彩色/高解析）vs. Rods（周邊/暗光/動態）、Trichromatic（視網膜）＋ Opponent-process（視網膜之後／負後像）互補共存、Place theory（基底膜基部高頻、頂端低頻；>4000 Hz 僅靠位置）vs. Temporal theory（≤4000 Hz 並用）、Monaural（上下前後）vs. Binaural（水平 ILD/ITD）、Conductive（助聽器）vs. Sensorineural（人工電子耳）、四種皮膚觸覺受體與自由神經末梢、Gestalt 五大組織原則。",
+  "coreConcepts": [
+    {
+      "id": "c05-01",
+      "section": "5.1",
+      "termEn": "Sensation, Transduction, Absolute Threshold, Subliminal Messages & Weber's Law (JND)",
+      "termZh": "感覺、能量轉換、絕對閾值、閾下訊息與韋伯定律",
+      "definitionZh": "感覺（Sensation）是特化感覺受體偵測環境刺激並將刺激能量轉換為動作電位的歷程，此轉換過程稱為感覺轉換（transduction）。人類除傳統五感外，還具備前庭覺（平衡）、本體覺（身體位置）、動覺（身體移動）、痛覺（nociception）與溫覺（thermoception）。絕對閾值（Absolute threshold）是刺激能被偵測到 50% 次數的最小能量（清朗夜空可看 30 英里外燭光、安靜處可聽 20 英尺外滴答聲）。低於意識覺察閾值的刺激稱閾下訊息（subliminal messages）：實驗室雖證實大腦可在無意識下處理，但課文強調其在實驗室外對日常行為幾乎毫無影響。差異閾值（difference threshold / just noticeable difference, jnd）是察覺兩個刺激差異所需的最小變化量；依韋伯定律（Weber's law），jnd 並非固定值，而是原刺激強度的「恆定比例」（故暗戲院手機亮屏極刺眼，亮球場中卻幾乎沒人察覺）。",
+      "definitionEn": "Sensation involves sensory receptors detecting stimuli and converting physical energy into action potentials (transduction). The absolute threshold is the minimum stimulus energy detected 50% of the time; subliminal messages fall below conscious awareness and have little real-world behavioral impact outside labs. By Weber's law, the difference threshold (just noticeable difference, jnd) is a constant fraction of the original stimulus intensity.",
+      "example": "在全黑電影院裡有人亮起手機螢幕立刻引人側目，但同樣亮度的手機在明亮籃球場中幾乎沒人發覺，完美展現 Weber's law。",
+      "examTip": "必背兩大門檻差異：Absolute threshold ＝ 偵測到「有無」的 50% 最小能量；Difference threshold（jnd）＝ 偵測到「變化」的最小差距，且隨原刺激強度成「恆定比例」上升（Weber's law）！",
+      "pageRef": "pp. 158–160"
+    },
+    {
+      "id": "c05-02",
+      "section": "5.1",
+      "termEn": "Perception: Bottom-Up vs. Top-Down Processing, Sensory Adaptation, Inattentional Blindness & Signal Detection",
+      "termZh": "知覺歷程：由下而上／由上而下、感覺適應、不注意盲視與訊號偵測論",
+      "definitionZh": "知覺（Perception）是組織、詮釋並有意識體驗感官資訊的心理歷程，由兩方向驅動：(1) 由下而上（Bottom-up）：由環境刺激本身觸發（如吵雜餐廳裡盤子摔破巨響強行抓走注意力）；(2) 由上而下（Top-down）：目標導向、較慢且受經驗與預期支配（如找黃色鑰匙圈時專看桌面而不會去翻吊扇）。並非所有感覺都會進入知覺：對長期不變刺激不再察覺稱為感覺適應（sensory adaptation，如旅館窗外閃爍工地燈看電視一會兒便不再注意，但視網膜仍持續感應）。注意力亦主宰知覺：不注意盲視（inattentional blindness）指因全神貫注於他物而漏看眼前完全可見的事物（Simons & Chabris, 1999 數白隊傳球時近半人漏看走過 9 秒的大猩猩；Most et al., 2000 約三分之一漏看紅色十字）。動機與心理狀態則影響訊號偵測論（signal detection theory：在背景雜訊中辨識真實訊號的能力，最早由 Swets 1964 應用於提升航管員雷達偵測準確度，亦解釋母親能被嬰兒輕語吵醒或淋浴時幻聽等電話）。文化與性格亦塑形知覺（如西方「木匠世界」人較易受 Müller-Lyer 錯覺影響，而住圓形茅屋的南非 Zulu 族較不受影響，Segall et al., 1963/1966）。",
+      "definitionEn": "Perception combines stimulus-driven bottom-up processing and expectation-driven top-down processing. Sensory adaptation reduces perception of prolonged constant stimuli; inattentional blindness occurs when focused attention causes us to miss visible objects (e.g., Simons & Chabris's gorilla); signal detection theory explains how motivation shifts signal-vs.-noise discrimination (Swets, 1964); and cultural environments shape illusions such as Müller-Lyer (Segall et al., 1963).",
+      "example": "期待重要電話時在浴室聽見水聲誤以為手機響了（signal detection theory）；專心數傳球次數而沒看到大猩猩走過畫面中央（inattentional blindness）。",
+      "examTip": "區辨「沒注意到」兩大機制：長時間不變的環境刺激逐漸麻木 → Sensory adaptation；注意力全鎖定在另一任務而漏看突現顯眼物 → Inattentional blindness！",
+      "pageRef": "pp. 158–160"
+    },
+    {
+      "id": "c05-03",
+      "section": "5.2",
+      "termEn": "Light Waves, Sound Waves, Decibels & Timbre",
+      "termZh": "光波與聲波物理特性、分貝與音色",
+      "definitionZh": "波動具振幅（amplitude：中心線至波峰或波谷高度）與波長（wavelength：相鄰兩波峰距離）；波長與頻率（frequency，單位赫茲 Hz）呈反比——長波長對應低頻率，短波長對應高頻率。光波方面：人類可見光譜僅佔電磁光譜中 380–740 nm（蜜蜂可見紫外線、部分蛇類可偵測紅外線）；波長對應顏色（長波紅→中波綠→短波藍紫，口訣 ROYGBIV），振幅對應亮度。聲波方面：頻率對應音高（pitch），人類聽覺範圍為 20–20,000 Hz（中間頻段最敏感；狗 70–45,000 Hz、貓 45–64,000 Hz、雞僅 125–2,000 Hz）；振幅對應響度（loudness，以對數單位分貝 dB 計：一般對話 ~60 dB、80–130 dB 可致聽損、耳機開最大聲 ~100–105 dB 僅 15 分鐘即可造成噪音型聽損、痛覺閾值約 130 dB）。音色（Timbre）指聲音的純度與質感，由頻率、振幅與時間的複雜交互決定，解釋為何不同樂器演奏同音高同響度的音符聽起來仍截然不同。",
+      "definitionEn": "Wavelength and frequency (Hz) are inversely related. For light (human visible spectrum: 380–740 nm), wavelength maps to color (ROYGBIV, red longest) and amplitude to brightness. For sound (human range: 20–20,000 Hz), frequency maps to pitch and amplitude to loudness (decibels, dB; damage risk 80–130 dB, earbuds at max ~100–105 dB after 15 min, pain threshold ~130 dB), while timbre reflects sound quality from complex frequency, amplitude, and timing interplay.",
+      "example": "小提琴與鋼琴以相同 440 Hz（同音高）與 65 dB（同響度）演奏中央 A，人耳仍能瞬間分辨兩者，靠的正是 Timbre。",
+      "examTip": "必背數值與對應：可見光 380–740 nm（紅最長波、紫最短波）；人耳 20–20,000 Hz；10 Hz 即使振幅極大仍聽不見；耳機最大音量 15 分鐘即傷聽力；痛覺閾值 ~130 dB！",
+      "pageRef": "pp. 161–164"
+    },
+    {
+      "id": "c05-04",
+      "section": "5.3",
+      "termEn": "Visual Anatomy: Cornea, Pupil/Iris, Lens, Fovea (Cones vs. Rods), Blind Spot & Parallel Pathways",
+      "termZh": "視覺解剖：角膜、瞳孔／虹膜、水晶體、中央窩（視錐 vs. 視桿）、盲點與雙路徑",
+      "definitionZh": "光線依序通過透明角膜（cornea）→ 由虹膜（iris）肌肉調控大小的瞳孔（pupil，受光線與情緒喚起影響）→ 可變形對焦的水晶體（lens）→ 聚焦於視網膜（retina）上的小凹陷「中央窩（fovea）」。視網膜含兩類感光受體：(1) 視錐細胞（Cones）：密集分佈於中央窩，專長明亮環境、高空間解析度細節與色彩知覺；(2) 視桿細胞（Rods）：分佈於視網膜其餘周邊區域，專長微弱暗光視覺與周邊視野動態偵測（若視桿功能不足會導致夜盲症 night blindness；進暗戲院須數分鐘從視錐轉視桿適應）。受體經中間神經元連結視網膜神經節細胞，軸突匯聚成視神經（optic nerve）離開眼球形成「盲點（blind spot）」，但因雙眼視野不重疊且大腦自動填補而無察覺。左右視神經在視交叉（optic chiasm）匯合，將右視野送往左腦、左視野送往右腦至枕葉。進入大腦後視覺採雙平行路徑處理：「What pathway」（辨識物體是什麼）與「Where/How pathway」（空間位置與互動動作；Milner & Goodale, 2008）。",
+      "definitionEn": "Light passes through the cornea, pupil (sized by the iris), and adjustable lens onto the retina's fovea. Cones (concentrated in the fovea) provide bright-light acuity and color vision; rods (peripheral retina) mediate dim-light vision and peripheral motion (deficits cause night blindness). Retinal ganglion axons exit via the optic nerve (creating the blind spot), cross visual fields at the optic chiasm to the occipital lobe, and split into the 'what' (object recognition) and 'where/how' (location/action) pathways.",
+      "example": "夜晚觀星時直視暗淡星體（落於中央窩視錐）反而看不見，微微斜視讓星光落在周邊視桿細胞上反而看得更清楚！",
+      "examTip": "高頻解剖順序與功能：Cornea → Pupil → Lens → Retina/Fovea（Cones 亮/彩/細；Rods 暗/周邊動）；What pathway ＝ 辨識物體；Where/How pathway ＝ 空間位置與互動。",
+      "pageRef": "pp. 165–172"
+    },
+    {
+      "id": "c05-05",
+      "section": "5.3",
+      "termEn": "Color Vision Theories (Trichromatic vs. Opponent-Process), Colorblindness & Visual Critical Period",
+      "termZh": "色覺雙理論（三色論 vs. 拮抗歷程論）、色盲與視覺關鍵期",
+      "definitionZh": "色覺有兩大理論且「並非互斥」，而是分別作用於神經系統的不同階層（Land, 1959; Kaiser, 1997）：(1) 三色論（Trichromatic theory）適用於「視網膜階層」——三種視錐細胞分別對紅、綠、藍波長最敏感，組合產生所有色譜；(2) 拮抗歷程論（Opponent-process theory）適用於「訊號離開視網膜傳向大腦之後」——細胞以三組拮抗對編碼色彩（黑—白、黃—藍、紅—綠），受一色興奮即受對立色抑制，因此人類無法看到「帶綠的紅」或「帶黃的藍」，並產生「負後像（negative afterimage）」（凝視綠點後看白紙會見到紅點）。色盲以 X 性聯遺傳的紅綠色盲最常見（白人歐洲裔男性約 8%、亞裔男性 5%、非裔男性 4%，而白人女性僅 0.4%，以石原氏測驗 Ishihara test 檢測）；僅有視桿細胞的全色盲極罕見且視力極差。另 Hubel & Wiesel（1981 諾貝爾獎）透過貓猴單細胞記錄發現視覺皮質方向選擇柱／超柱及縫眼實驗證明視覺發育具「關鍵期（critical period）」。",
+      "definitionEn": "Trichromatic theory (three cone types for red, green, blue) operates at the retina, whereas opponent-process theory (black-white, yellow-blue, red-green opponent pairs explaining negative afterimages and impossible hues) operates past the retina—so the two theories complement each other. Red-green deficiency is X-linked (~8% European-descent males vs. ~0.4% females). Hubel and Wiesel (1981 Nobel) discovered orientation columns and visual critical periods.",
+      "example": "盯著綠黃黑配色的美國國旗 30–60 秒後移開視線看白紙，會見到紅藍白配色的負後像，直接支持 Opponent-process theory。",
+      "examTip": "色覺必考金句：Trichromatic（視網膜 3 種視錐）與 Opponent-process（視網膜後細胞、負後像）**不是互相推翻，而是分工在不同神經層級**！",
+      "pageRef": "pp. 165–172"
+    },
+    {
+      "id": "c05-06",
+      "section": "5.3",
+      "termEn": "Depth Perception: Binocular Cues, Monocular Cues & Stereoblindness",
+      "termZh": "深度知覺：雙眼線索、單眼線索與立體盲",
+      "definitionZh": "深度知覺（Depth perception）讓我們在三維空間中判斷物體前後上下關係，仰賴兩類線索：(1) 雙眼線索（Binocular cues）須雙眼協同，代表為雙眼視差（binocular disparity：左右眼各自接收到略微不同的影像視角，3-D 電影眼鏡即藉此投射雙眼差異畫面）；(2) 單眼線索（Monocular cues）僅需單眼即可在二維畫作與照片中判讀深度（實際上人類擁有的單眼線索比雙眼線索更多！），包括線性透視（linear perspective：平行道路向遠方收斂）、重疊遮蔽（interposition）、相對大小（relative size）與接近地平線。視覺關鍵期缺乏雙眼經驗會導致立體盲（stereoblindness），然而案例 Bruce Bridgeman 因嚴重弱視立體盲近 70 年，竟於 2012 年戴 3-D 電影眼鏡時首次激活殘存的雙眼深度細胞並持續獲得 3-D 立體感（Peck, 2012）。",
+      "definitionEn": "Depth perception relies on binocular cues requiring both eyes (e.g., binocular disparity, exploited by 3-D movies) and more numerous monocular cues requiring one eye (e.g., linear perspective, interposition, relative size, horizon closeness). Stereoblindness results from impaired binocular cue processing, though Bruce Bridgeman famously gained 3-D vision at nearly age 70 after wearing 3-D movie glasses.",
+      "example": "蒙住一隻眼睛欣賞風景油畫仍能看出遠山近樹與向遠方聚攏的鐵軌，靠的是線性透視與重疊等單眼深度線索。",
+      "examTip": "切勿上當以為「少了一隻眼就完全沒有深度知覺」——課文明確指出人類有「比雙眼線索更多的單眼線索（more monocular cues than binocular cues）」！",
+      "pageRef": "pp. 165–172"
+    },
+    {
+      "id": "c05-07",
+      "section": "5.4",
+      "termEn": "Auditory Anatomy & Pitch Perception (Temporal Theory vs. Place Theory)",
+      "termZh": "聽覺解剖與音高雙理論（時間論 vs. 位置論）",
+      "definitionZh": "耳分三部：外耳（耳廓 pinna、耳道、鼓膜 tympanic membrane）；中耳（三塊聽小骨 ossicles：錘骨 malleus/hammer、砧骨 incus/anvil、鐙骨 stapes/stirrup）；內耳（負責平衡的半規管與蝸牛狀充滿液體的耳蝸 cochlea）。聲波振動鼓膜→推動三聽小骨→鐙骨壓迫耳蝸卵圓窗（oval window）→推動耳蝸液體機械式刺激基底膜（basilar membrane）上的毛細胞（hair cells）→經聽神經→下丘（inferior colliculus）→丘腦內側膝狀核（medial geniculate nucleus）→顳葉聽覺皮質。音高知覺由兩理論共同解釋（Shamma, 2001）：(1) 時間論（Temporal theory）認為神經元發放動作電位的頻率編碼聲波頻率，但受鈉離子通道限制無法無限加快；(2) 位置論（Place theory）認為基底膜不同位置對應不同頻率——**基部（base）對高頻最敏感、頂端（tip）對低頻最敏感**。實證顯示：4,000 Hz 以下同時仰賴時間論與位置論，但高於 4,000 Hz 的高頻聲音「只能」靠位置線索編碼！",
+      "definitionEn": "Sound vibrates the eardrum and three ossicles (malleus, incus, stapes), pressing the oval window to move cochlear fluid and mechanically bend hair cells on the basilar membrane (routed via inferior colliculus and medial geniculate nucleus to auditory cortex). Both temporal theory (firing rate) and place theory (basilar membrane location: base = high frequency, tip = low frequency) code pitches up to ~4000 Hz, whereas higher frequencies rely exclusively on place cues.",
+      "example": "高頻短笛音（如 8,000 Hz）超過毛細胞發放速率上限，大腦只能靠耳蝸基底膜「基部（base）」毛細胞被激發的位置來辨識高音。",
+      "examTip": "必背三組聽覺黃金數字與位置：(1) 基底膜「基部 Base ＝ 高頻」，「頂端 Tip ＝ 低頻」；(2) **4,000 Hz** 是分界點——≤4,000 Hz 兩論並用，>4,000 Hz 僅靠 Place theory！",
+      "pageRef": "pp. 173–175"
+    },
+    {
+      "id": "c05-08",
+      "section": "5.4",
+      "termEn": "Sound Localization (Monaural vs. Binaural) & Hearing Loss (Conductive vs. Sensorineural)",
+      "termZh": "聲音定位（單耳 vs. 雙耳線索）與聽力損失類型",
+      "definitionZh": "聲音定位結合單耳與雙耳線索（Grothe et al., 2010）：(1) 單耳線索（Monaural cues）透過單側耳廓（pinna）與聲波互動，負責定位「正上方、正下方、正前方、正後方」（因這些方位傳到兩耳的聲波完全相同，雙耳線索失效）；(2) 雙耳線索（Binaural cues）定位「水平軸（左右方位）」，包含雙耳音量差（interaural level difference, ILD：聲波穿過頭部衰減使近側耳較大聲）與雙耳時間差（interaural timing difference, ITD：聲波先抵達近側耳）。聽損分為：先天性耳聾（congenital deafness）；傳導性聽損（Conductive hearing loss：耳道阻塞、鼓膜破洞、聽小骨或積液問題致聲能無法傳入耳蝸，可用「助聽器 hearing aids」放大聲波改善）；感覺神經性聽損（Sensorineural hearing loss：最常見類型，因老化、噪音、感染、毒素或梅尼爾氏症 Ménière's disease——內耳結構退化伴隨聽損、耳鳴 tinnitus、眩暈 vertigo 與內耳壓升高——導致耳蝸無法傳遞神經訊號至大腦；助聽器無效，部分患者可植入「人工電子耳 cochlear implant」直接電刺激聽神經）。另 Deaf culture 珍視手語（如純視覺無口語成分的 ASL）作為認同核心。",
+      "definitionEn": "Monaural pinna cues localize sounds above/below or in front/behind (where both ears receive identical input), whereas binaural cues—interaural level difference (ILD) and interaural timing difference (ITD)—localize sounds along the horizontal plane. Conductive hearing loss (eardrum/ossicle vibration failure) responds to hearing aids; sensorineural hearing loss (most common, including Ménière's disease causing tinnitus and vertigo) involves cochlea-to-brain neural failure and may be treated with cochlear implants directly stimulating the auditory nerve.",
+      "example": "工廠噪音長期損傷內耳毛細胞導致感覺神經性聽損，僅靠放大鼓膜振動的助聽器效果有限，嚴重時須評估直接刺激聽神經的人工電子耳。",
+      "examTip": "兩組極易混淆對照：(1) 上下前後定位靠 **Monaural（耳廓）**，左右水平定位靠 **Binaural（ILD & ITD）**；(2) **Conductive** → 助聽器，**Sensorineural（最常見／Ménière's）** → 人工電子耳！",
+      "pageRef": "pp. 173–175"
+    },
+    {
+      "id": "c05-09",
+      "section": "5.5",
+      "termEn": "Chemical Senses: Taste (Six Groupings) & Smell (Olfaction & Pheromones)",
+      "termZh": "化學感覺：味覺（六大基本味）與嗅覺（受體基因與費洛蒙）",
+      "definitionZh": "味覺（gustation）與嗅覺（olfaction）合稱化學感覺，共同交互構成食物「風味（flavor）」。研究顯示人類至少有六種基本味覺：甜、鹹、酸、苦、鮮味（umami，日語「美味」，對應味精 MSG）以及越來越多實驗支持的「脂肪味（fatty content）」。味蕾（taste buds）的生命週期僅約 10 天至 2 週，因此燙傷舌頭不會造成永久喪失而會迅速再生；味覺訊息傳至延腦、丘腦、邊緣系統及位於額葉與顳葉重疊處下方的味覺皮質。嗅覺受體位於鼻腔頂部黏膜，結合氣味分子後將訊號送往額葉尖端的嗅球（olfactory bulb），再直達邊緣系統與鄰近味覺皮質的初級嗅覺皮質。狗的嗅覺遠勝人類（甚至有證據顯示可嗅出血糖驟降與癌腫瘤，Wells 2010），主因狗擁有 800–1,200 個功能性嗅覺受體基因，而人類與靈長類不到 400 個。許多物種亦透過費洛蒙（pheromones）傳遞生殖狀態等化學訊息（人類費洛蒙則仍具爭議）。",
+      "definitionEn": "Taste (gustation) and smell (olfaction) are chemical senses combining to form flavor. Humans have at least six taste groupings—sweet, salty, sour, bitter, umami (MSG), and emerging evidence for fatty taste—detected by taste buds that regenerate every 10–14 days. Olfactory signals travel to the olfactory bulb (tip of frontal lobe) and directly to the limbic system and primary olfactory cortex; dogs possess 800–1200 functional olfactory genes versus <400 in humans. Pheromones mediate inter-individual chemical signaling (controversial in humans).",
+      "example": "感冒鼻塞時即使舌頭味蕾完好，吃東西仍覺得索然無味，正因食物風味仰賴味覺與嗅覺的化學交互作用。",
+      "examTip": "必記冷門數字：(1) 味蕾每 **10 天～2 週**再生；(2) 至少 **6 種味覺**（含 Umami 與 Fatty）；(3) 狗有 800–1200 個嗅覺基因 vs. 人類 <400 個！",
+      "pageRef": "pp. 176–179"
+    },
+    {
+      "id": "c05-10",
+      "section": "5.5",
+      "termEn": "Somatosensation (Four Touch Receptors, Free Nerve Endings) & Pain Perception",
+      "termZh": "體感覺（四大皮膚觸覺受體、自由神經末梢）與痛覺分類",
+      "definitionZh": "皮膚分佈四種特化機械觸覺受體（Abraira & Ginty, 2013）：(1) 梅斯納氏小體（Meissner's corpuscles）：壓力與「低頻」振動；(2) 巴氏小體（Pacinian corpuscles）：瞬時壓力與「高頻」振動；(3) 默克爾氏盤（Merkel's disks）：「輕壓（light pressure）」；(4) 魯菲尼氏小體（Ruffini corpuscles）：「伸展／拉伸（stretch）」。此外，自由神經末梢（free nerve endings）負責溫覺（thermoception）與傷害／痛覺（nociception），訊號經脊髓、延腦、丘腦送達頂葉中央後回（postcentral gyrus）的體感覺皮質。痛覺兼具生理與心理成分且具高度適應價值，分為兩大類：發炎性疼痛（inflammatory pain：警示組織受損）與神經病變性疼痛（neuropathic pain：周邊或中樞神經元受損導致痛覺訊號被過度放大）。極罕見遺傳疾病先天性無痛症（congenital insensitivity to pain / congenital analgesia）患者「能感覺溫度與壓力，但完全感覺不到痛」，常因反覆咬傷舌口與嚴重受傷感染而壽命大幅縮短。",
+      "definitionEn": "Skin touch receptors include Meissner's corpuscles (pressure/low-frequency vibration), Pacinian corpuscles (transient pressure/high-frequency vibration), Merkel's disks (light pressure), and Ruffini corpuscles (stretch), while free nerve endings mediate thermoception and nociception (routing to the parietal postcentral gyrus). Inflammatory pain signals tissue damage, whereas neuropathic pain reflects damaged neurons exaggerating pain signals. Congenital analgesia spares temperature/pressure detection while eliminating pain, causing severe injuries and shorter life expectancy.",
+      "example": "患者能清楚辨別水是冰的還是熱的、也能感覺手指被按壓，卻在嚴重燙傷或骨折時毫無痛感，屬先天性無痛症（congenital analgesia）。",
+      "examTip": "四大觸覺受體速記：Meissner＝低頻振、Pacinian＝高頻振/瞬壓、Merkel＝輕壓、Ruffini＝伸展；溫覺與痛覺找 **Free nerve endings**！",
+      "pageRef": "pp. 176–179"
+    },
+    {
+      "id": "c05-11",
+      "section": "5.5",
+      "termEn": "Vestibular Sense, Proprioception & Kinesthesia",
+      "termZh": "前庭覺、本體覺與動覺",
+      "definitionZh": "前庭覺（Vestibular sense）維持身體平衡與姿勢，其主要感覺器官位於內耳耳蝸旁，包含橢圓囊（utricle）、球囊（saccule）及三條半規管（posterior, superior, horizontal semicircular canals）；內部充滿液體並具毛細胞，感應頭部移動與重力並經前庭神經傳至大腦（內耳感染或動暈症時出現眩暈噁心）。前庭系統亦與兩大身體覺系統密切協同：(1) 本體覺（Proprioception）：知覺「身體各部位所處的位置」；(2) 動覺（Kinesthesia）：知覺「身體在空間中的移動」。兩者透過肌肉、關節、皮膚與肌腱中感應伸展張力的受體收集訊息，經脊髓傳送至多個皮質區與小腦。",
+      "definitionEn": "The vestibular sense maintains balance and posture via fluid-filled inner-ear organs next to the cochlea (utricle, saccule, and three semicircular canals containing hair cells). It interacts with proprioception (perception of body position) and kinesthesia (perception of body movement through space), which rely on stretch/tension receptors in muscles, joints, skin, and tendons communicating with cortical areas and the cerebellum.",
+      "example": "閉上雙眼仍知道自己的右手舉在頭頂（proprioception），也感覺得到手臂正在順時針畫圓（kinesthesia），並在單腳站立時靠內耳半規管維持平衡（vestibular sense）。",
+      "examTip": "精準區隔三詞：平衡與重力（內耳三器官）→ Vestibular；身體「靜態位置」→ Proprioception；身體在空間的「動態移動」→ Kinesthesia！",
+      "pageRef": "pp. 176–179"
+    },
+    {
+      "id": "c05-12",
+      "section": "5.6",
+      "termEn": "Gestalt Grouping Principles, Perceptual Set & Implicit Racial Bias in Perception",
+      "termZh": "完形組織原則、知覺心向與知覺中的內隱種族偏見",
+      "definitionZh": "Max Wertheimer 受兒童玩具速示器（tachistoscope）閃爍靜態圖產生動態知覺啟發，聯手 Köhler 與 Koffka 創立完形心理學（「整體不同於部分總和」），提出五大可預測的知覺組織原則：(1) 圖地關係（Figure-ground）：將視野區分為焦點「圖」與背景「地」（如花瓶／雙人側臉錯覺，惟該假設近年亦受 Peterson & Gibson 等人檢視）；(2) 接近律（Proximity）：彼此靠近的元素易歸成一組（閱讀字詞間距正靠此原則）；(3) 相似律（Similarity）：外觀相似者歸為同組（如依球衣顏色區分兩支足球隊）；(4) 連續律（Good continuation / Continuity）：傾向將線條知覺為平順連續而非鋸齒斷折；(5) 閉合律（Closure）：自動補齊缺口視作完整物體而非零散線段。我們的知覺建立在受經驗、性格與預期塑造的「知覺假設（perceptual hypotheses）」與「知覺心向（perceptual set）」（如口語促發會偏移模糊圖解讀，Goolkasian & Woodberry 2010）。實證更顯示內隱種族偏見會直接扭曲知覺：非黑人受試者配對黑人面孔時辨識武器更快且更易將非武器誤判為武器（Payne, 2001/2005），白人受試者在電玩射擊任務中對黑人武裝目標開槍決策也更快（Correll et al., 2002/2006）。",
+      "definitionEn": "Gestalt psychology ('the whole is different from the sum of its parts') identifies predictable organizing rules: figure-ground, proximity, similarity, good continuation, and closure. Perception relies on experience-shaped perceptual hypotheses and perceptual set (priming effects, Goolkasian & Woodberry, 2010) and is vulnerable to implicit racial bias—e.g., faster weapon identification and misidentifying tools as weapons when paired with Black faces (Payne, 2001; Correll et al., 2002).",
+      "example": "看足球賽一眼依球衣顏色分出兩隊（Similarity）；看到虛線缺口仍知覺為完整圓形（Closure）；把「Cany oum akes ense」誤切詞組（Proximity 被打亂）。",
+      "examTip": "完形五大原則必能從日常例子秒認：花瓶/臉＝Figure-ground；字詞空格＝Proximity；球衣同色＝Similarity；交叉平滑線＝Good continuation；虛線補完圓＝Closure！",
+      "pageRef": "pp. 180–183"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair05-01",
+      "category": "Psychophysics Thresholds",
+      "left": {
+        "termEn": "Absolute Threshold",
+        "termZh": "絕對閾值",
+        "keyPoint": "偵測某刺激「存在」達 50% 次數所需的最小物理能量（如 30 英里外燭光）。"
+      },
+      "right": {
+        "termEn": "Difference Threshold (JND / Weber's Law)",
+        "termZh": "差異閾值（最小可覺差）",
+        "keyPoint": "察覺兩個刺激間「差異」所需的最小變化量；隨原刺激強度按「恆定比例」改變（暗戲院 vs. 亮球場手機）。"
+      },
+      "trapWarning": "看到「暗戲院 vs. 亮球場手機亮屏」或「原刺激越強所需變化量越大」→ 必選 Difference threshold / Weber's law，絕非 Absolute threshold！"
+    },
+    {
+      "id": "pair05-02",
+      "category": "Perceptual Direction",
+      "left": {
+        "termEn": "Bottom-Up Processing",
+        "termZh": "由下而上處理",
+        "keyPoint": "由環境感官刺激本身驅動（如餐廳盤子摔破巨響強行抓走你的注意力）。"
+      },
+      "right": {
+        "termEn": "Top-Down Processing",
+        "termZh": "由上而下處理",
+        "keyPoint": "由既有知識、預期與目標驅動，較慢、刻意且耗費心力（如找黃色鑰匙圈只搜桌面不搜吊扇）。"
+      },
+      "trapWarning": "突發強刺激搶走注意力 ＝ Bottom-up；憑經驗主動搜尋或受語詞促發影響解讀 ＝ Top-down。"
+    },
+    {
+      "id": "pair05-03",
+      "category": "Missed Stimuli",
+      "left": {
+        "termEn": "Sensory Adaptation",
+        "termZh": "感覺適應",
+        "keyPoint": "刺激「長時間維持不變」使知覺敏感度下降（如不再注意旅館窗外持續閃爍的工地燈）。"
+      },
+      "right": {
+        "termEn": "Inattentional Blindness",
+        "termZh": "不注意盲視",
+        "keyPoint": "因注意力完全專注於另一任務，而漏看眼前完全可見的新奇顯眼物（如漏看走過 9 秒的大猩猩）。"
+      },
+      "trapWarning": "分辨關鍵：是否因「持續不變」而麻木（Adaptation），還是因「專注別的事」而漏看短暫顯眼物（Inattentional blindness）！"
+    },
+    {
+      "id": "pair05-04",
+      "category": "Retinal Photoreceptors",
+      "left": {
+        "termEn": "Cones (Fovea)",
+        "termZh": "視錐細胞（中央窩）",
+        "keyPoint": "集中於中央窩，負責「明亮光線」、極高空間細節解析度與「色彩視覺」。"
+      },
+      "right": {
+        "termEn": "Rods (Peripheral Retina)",
+        "termZh": "視桿細胞（周邊視網膜）",
+        "keyPoint": "分佈於周邊視網膜，負責「微弱暗光」視覺與周邊動態偵測；異常致夜盲症（night blindness）。"
+      },
+      "trapWarning": "記法：C-ones = Color & Clarity（明亮彩色高細節，在中央窩）；R-ods = 暗光灰階與周邊動態（受損→夜盲）。"
+    },
+    {
+      "id": "pair05-05",
+      "category": "Color Vision Theories",
+      "left": {
+        "termEn": "Trichromatic Theory",
+        "termZh": "三色論",
+        "keyPoint": "適用於「視網膜階層」：紅、綠、藍三種視錐細胞對不同波長敏感，組合產生全彩。"
+      },
+      "right": {
+        "termEn": "Opponent-Process Theory",
+        "termZh": "拮抗歷程論",
+        "keyPoint": "適用於「視網膜之後」通往大腦的神經細胞：以黑-白、黃-藍、紅-綠拮抗對編碼，解釋負後像（negative afterimage）。"
+      },
+      "trapWarning": "兩理論絕非二選一互斥！題目若稱「拮抗論已推翻三色論」必錯——兩者分別掌管視網膜與視網膜後層級！"
+    },
+    {
+      "id": "pair05-06",
+      "category": "Visual Depth Cues",
+      "left": {
+        "termEn": "Binocular Cues (e.g., Binocular Disparity)",
+        "termZh": "雙眼深度線索",
+        "keyPoint": "須雙眼同時作用（左右眼略微不同視角），為 3-D 電影原理；缺陷導致立體盲（stereoblindness）。"
+      },
+      "right": {
+        "termEn": "Monocular Cues (Linear Perspective, Interposition)",
+        "termZh": "單眼深度線索",
+        "keyPoint": "單眼即可運作（數量比雙眼線索更多），適用於 2-D 繪畫與照片：線性透視、重疊遮蔽、相對大小、近地平線。"
+      },
+      "trapWarning": "別把 Linear perspective（平行線遠處相交）誤選成 Binocular cue——單眼看照片就看得出，屬 Monocular cue！"
+    },
+    {
+      "id": "pair05-07",
+      "category": "Pitch Perception",
+      "left": {
+        "termEn": "Temporal Theory",
+        "termZh": "時間論（頻率論）",
+        "keyPoint": "靠神經元動作電位發放「速率」編碼音高；受鈉通道上限限制，僅能與位置論共同解釋約 4,000 Hz 以下音高。"
+      },
+      "right": {
+        "termEn": "Place Theory",
+        "termZh": "位置論",
+        "keyPoint": "靠基底膜被激發的「位置」編碼音高（基部 Base ＝ 高頻、頂端 Tip ＝ 低頻）；高於 4,000 Hz 僅能靠位置線索。"
+      },
+      "trapWarning": "超高頻陷阱：基底膜「基部（base）」感應「高頻」，「頂端（tip）」感應「低頻」——千萬別記反！"
+    },
+    {
+      "id": "pair05-08",
+      "category": "Sound Localization",
+      "left": {
+        "termEn": "Monaural Cues (Pinna)",
+        "termZh": "單耳線索",
+        "keyPoint": "單側耳廓形狀改變聲波，負責定位「上下與前後（above/below, front/behind）」方位。"
+      },
+      "right": {
+        "termEn": "Binaural Cues (ILD & ITD)",
+        "termZh": "雙耳線索",
+        "keyPoint": "比較雙耳音量差（ILD）與時間差（ITD），負責定位「水平左右軸（horizontal axis）」方位。"
+      },
+      "trapWarning": "正上方或正後方的聲音到達左右耳距離與音量完全相同，因此 Binaural cues 無效，必須靠 Monaural cues！"
+    },
+    {
+      "id": "pair05-09",
+      "category": "Hearing Loss Types",
+      "left": {
+        "termEn": "Conductive Hearing Loss",
+        "termZh": "傳導性聽損",
+        "keyPoint": "外耳／中耳機械傳導故障（耳道阻塞、鼓膜破洞、聽小骨或中耳積液）；常可藉「助聽器（hearing aids）」放大聲波改善。"
+      },
+      "right": {
+        "termEn": "Sensorineural Hearing Loss",
+        "termZh": "感覺神經性聽損",
+        "keyPoint": "最常見類型：耳蝸至大腦的神經訊號傳遞受損（老化、噪音、梅尼爾氏症）；助聽器無效，可評估「人工電子耳（cochlear implant）」。"
+      },
+      "trapWarning": "記憶配對：Conductive（機械振動失敗）→ Hearing aids；Sensorineural（神經傳遞失敗／Ménière's）→ Cochlear implant！"
+    },
+    {
+      "id": "pair05-10",
+      "category": "Pain Mechanisms",
+      "left": {
+        "termEn": "Inflammatory Pain",
+        "termZh": "發炎性疼痛",
+        "keyPoint": "反映身體「組織受損（tissue damage）」的警示性痛覺（如切傷或關節發炎）。"
+      },
+      "right": {
+        "termEn": "Neuropathic Pain",
+        "termZh": "神經病變性疼痛",
+        "keyPoint": "源於周邊或中樞「神經元本身受損」，導致送往大腦的痛覺訊號被過度放大。"
+      },
+      "trapWarning": "關鍵字判別：tissue damage → Inflammatory pain；damage to neurons exaggerating signals → Neuropathic pain。"
+    },
+    {
+      "id": "pair05-11",
+      "category": "Body Position vs. Movement",
+      "left": {
+        "termEn": "Proprioception",
+        "termZh": "本體覺",
+        "keyPoint": "對「身體各部位當前位置（body position）」的知覺。"
+      },
+      "right": {
+        "termEn": "Kinesthesia",
+        "termZh": "動覺",
+        "keyPoint": "對「身體在空間中移動（body's movement through space）」的知覺。"
+      },
+      "trapWarning": "P-roprioception = Position（位置）；K-inesthesia = Kinetic / Movement（移動），兩者均與內耳 Vestibular（平衡）協作。"
+    },
+    {
+      "id": "pair05-12",
+      "category": "Gestalt Grouping",
+      "left": {
+        "termEn": "Good Continuation (Continuity)",
+        "termZh": "連續律",
+        "keyPoint": "傾向將線段知覺為平順流暢的連續曲線（如兩條交叉長線，而非四條在中心折返的尖角線）。"
+      },
+      "right": {
+        "termEn": "Closure",
+        "termZh": "閉合律",
+        "keyPoint": "自動將斷開的線段腦補成「完整的封閉圖形」（如虛線構成的完整圓圈與矩形）。"
+      },
+      "trapWarning": "區分要點：看到「平順不折角（smooth vs. jagged）」選 Good continuation；看到「缺口補成完整形狀（complete objects from parts）」選 Closure！"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study05-01",
+      "researcher": "Ernst Weber",
+      "year": "1830s",
+      "nameEn": "Weber's Law & the Just Noticeable Difference (JND)",
+      "nameZh": "韋伯定律與最小可覺差法則",
+      "section": "5.1",
+      "paradigm": "系統性測試人類在不同背景刺激強度下，需要增加多少物理變化量才能察覺兩刺激之間的差異。",
+      "keyFindings": "差異閾值（jnd）並非固定數值，而是原刺激強度的恆定比例（constant fraction）；原刺激越強，需要越大的絕對變化量才能被察覺。",
+      "examAngle": "必考情境應用：暗戲院 vs. 亮球場手機螢幕、輕背包加 1 磅 vs. 重背包加 1 磅。",
+      "pageRef": "pp. 158–160"
+    },
+    {
+      "id": "study05-02",
+      "researcher": "Daniel Simons & Christopher Chabris / Most et al.",
+      "year": "1999 / 2000",
+      "nameEn": "Invisible Gorilla & Red Cross Inattentional Blindness Experiments",
+      "nameZh": "隱形大猩猩與紅十字不注意盲視實驗",
+      "section": "5.1",
+      "paradigm": "Simons & Chabris 讓受試者觀看黑白衣球員傳球影片並專心數白隊傳球次數，期間一名穿黑猩猩裝者走過畫面長達 9 秒；Most 等人則讓受試者盯住螢幕移動黑白物體並讓紅十字橫越螢幕。",
+      "keyFindings": "近半數受試者完全沒看見 9 秒鐘清晰可見的大猩猩，另有約三分之一漏看紅十字，震撼證明缺乏注意時即使完全可見的視覺刺激也無法進入知覺（inattentional blindness）。",
+      "examAngle": "記憶比例細節：大猩猩（9 秒、近半數漏看）；紅十字（約 1/3 漏看）。",
+      "pageRef": "pp. 158–160"
+    },
+    {
+      "id": "study05-03",
+      "researcher": "John Swets",
+      "year": "1964",
+      "nameEn": "Signal Detection Theory in Air Traffic Control",
+      "nameZh": "航管雷達與訊號偵測論",
+      "section": "5.1",
+      "paradigm": "研究空中交通管制員在充滿雜訊光點的雷達螢幕中辨認真實飛機訊號的準確度，分析心理狀態與動機對偵測閾值的影響。",
+      "keyFindings": "刺激偵測不僅取決於物理強度，還受動機、預期與心理狀態強烈調節（亦解釋母親睡夢中被嬰兒輕喚醒卻忽略其他噪音）。",
+      "examAngle": "Signal detection theory 的起源應用（air traffic controllers）與「在背景雜訊中依動機辨識目標訊號」的核心定義。",
+      "pageRef": "pp. 158–160"
+    },
+    {
+      "id": "study05-04",
+      "researcher": "Marshall Segall, Donald Campbell, & Melville Herskovits",
+      "year": "1963 / 1966",
+      "nameEn": "Cross-Cultural Susceptibility to the Müller-Lyer Illusion",
+      "nameZh": "跨文化穆勒—萊爾錯覺與木匠世界假說",
+      "section": "5.1",
+      "paradigm": "跨多國比較西方都市文化與非西方文化（如居住於圓形茅屋環狀村落的南非 Zulu 族）觀看兩條等長但箭頭朝向相反線段（Müller-Lyer 錯覺）時的易受影響程度。",
+      "keyFindings": "生活於直線直角建築「木匠世界（carpentered world）」的西方受試者更易受 Müller-Lyer 錯覺影響，而「非木匠環境」的 Zulu 族明顯較不受影響，證明文化視覺經驗直接塑形知覺。",
+      "examAngle": "跨文化知覺必考研究：Carpentered world（西方直線建築）vs. Zulu 圓形茅屋村落。",
+      "pageRef": "pp. 158–160"
+    },
+    {
+      "id": "study05-05",
+      "researcher": "David Hubel & Torsten Wiesel",
+      "year": "1959–1970 (1981 Nobel)",
+      "nameEn": "Single-Unit Visual Cortex Recordings & Critical Period in Kittens",
+      "nameZh": "胡貝爾與威澤爾視覺皮質單細胞記錄與關鍵期研究",
+      "section": "5.3",
+      "paradigm": "以微電極記錄貓與猴視覺皮質單一神經元活動，並將新生小貓一隻眼睛暫時縫合以觀察剝奪單眼視覺對大腦皮質發育的影響。",
+      "keyFindings": "發現對特定線條方向反應的視覺皮質細胞與眼優勢柱／超柱（columns & hypercolumns），並證實視覺發展存在關鍵期（critical period）：若單眼輸入遭剝奪，另一眼的皮質連線會佔據原屬區域。",
+      "examAngle": "同時作為視覺神經科學里程碑與動物研究倫理（IACUC、英國強監管 vs. 日本自律 vs. 美國折衷）的討論核心。",
+      "pageRef": "pp. 165–172"
+    },
+    {
+      "id": "study05-06",
+      "researcher": "Milner & Goodale / Ungerleider & Haxby",
+      "year": "1994 / 2008",
+      "nameEn": "Parallel Visual Processing Streams ('What' vs. 'Where/How')",
+      "nameZh": "視覺雙平行處理路徑（What 與 Where/How 路徑）",
+      "section": "5.3",
+      "paradigm": "追蹤視覺訊息抵達枕葉後的皮質延伸路徑，檢驗物體辨識與空間動作導引在神經系統中的分工。",
+      "keyFindings": "視覺資訊以平行雙路徑處理：What pathway 負責辨識與確認物體身分，Where/How pathway 負責判斷空間位置、移動方向及身體如何與之互動（聽覺亦見類似平行分工，Rauschecker & Tian, 2000）。",
+      "examAngle": "用「滾過街道的球」例子區辨 What（認出是球）vs. Where/How（追蹤滾動位置與伸手去接）。",
+      "pageRef": "pp. 165–172"
+    },
+    {
+      "id": "study05-07",
+      "researcher": "Edwin Land / Peter Kaiser / Jennifer Birch",
+      "year": "1959 / 1997 / 2012",
+      "nameEn": "Two-Stage Color Processing & X-Linked Red-Green Color Deficiency",
+      "nameZh": "二階段色覺整合與紅綠色盲性別／族群盛行率",
+      "section": "5.3",
+      "paradigm": "整合視網膜視錐細胞反應與視網膜後視覺路徑的拮抗編碼，並統計全球不同族群男女紅綠色覺缺陷盛行率（Ishihara 測驗）。",
+      "keyFindings": "三色論與拮抗歷程論分別作用於視網膜與視網膜後階段，相輔相成；紅綠色盲為最常見 X 性聯遺傳色覺異常，白人歐洲裔男性約 8%、亞裔男 5%、非裔男 4%，而白人女性僅 0.4%。",
+      "examAngle": "常考兩理論的層級互補關係，以及紅綠色盲男性遠高於女性（8% vs. 0.4%）的 X 性聯遺傳數據。",
+      "pageRef": "pp. 165–172"
+    },
+    {
+      "id": "study05-08",
+      "researcher": "Bruce Bridgeman Case (Peck)",
+      "year": "2012",
+      "nameEn": "Recovery from Lifelong Stereoblindness via a 3-D Movie",
+      "nameZh": "立體盲神經科學家 Bruce Bridgeman 看 3-D 電影重獲立體感",
+      "section": "5.3",
+      "paradigm": "追蹤自幼嚴重弱視而無法利用雙眼線索（stereoblind）近 70 年的 Bruce Bridgeman，在 2012 年配戴 3-D 電影眼鏡後的立體深度知覺變化。",
+      "keyFindings": "配戴 3-D 眼鏡瞬間首度體會真實 3-D 深度且走出戲院後仍持續保有此能力，顯示幼年至少曾短暫啟動過雙眼深度細胞使其存活近 70 年。",
+      "examAngle": "結合雙眼視差（binocular disparity）、3-D 電影原理與關鍵期神經可塑性的趣味情境考點。",
+      "pageRef": "pp. 165–172"
+    },
+    {
+      "id": "study05-09",
+      "researcher": "Shihab Shamma / Grothe, Pecka, & McAlpine",
+      "year": "2001 / 2010",
+      "nameEn": "Dual Mechanisms of Pitch Coding (4,000 Hz Cutoff) & Sound Localization",
+      "nameZh": "音高雙編碼（4,000 Hz 分界）與單雙耳聲音定位",
+      "section": "5.4",
+      "paradigm": "分析聽神經元發放速率上限與基底膜頻率拓撲，以及外耳耳廓單耳線索與雙耳時間／音量差（ITD/ILD）在 3-D 空間聲音定位中的分工。",
+      "keyFindings": "4,000 Hz 以下音高由時間論與位置論共同編碼，高於 4,000 Hz 僅能靠位置論（基部高頻、頂端低頻）；上下前後靠單耳耳廓線索，水平軸左右靠雙耳 ILD 與 ITD。",
+      "examAngle": "聽覺最核心雙考點：4,000 Hz 界線＋基部高頻/頂端低頻；上下前後＝單耳、左右水平＝雙耳。",
+      "pageRef": "pp. 173–175"
+    },
+    {
+      "id": "study05-10",
+      "researcher": "Kunst-Wilson & Zajonc / Loersch, Durso, & Petty",
+      "year": "1980 / 2013",
+      "nameEn": "Laboratory Processing vs. Real-World Limits of Subliminal Messages",
+      "nameZh": "閾下訊息之實驗室處理與真實世界有限效果",
+      "section": "5.1",
+      "paradigm": "在嚴格控制實驗室條件與日常消費廣告情境中，檢驗低於意識覺察閾值呈現的訊息對態度與行為之影響。",
+      "keyFindings": "實驗室中人們確實能在無意識下處理閾下資訊並產生微弱反應，但我們絕不會像殭屍般聽命行事——隱藏訊息在「實驗室以外」對行為幾乎沒有效果。",
+      "examAngle": "防範兩端極端陷阱：既不可說「大腦完全無法處理閾下訊息」，也不可說「閾下廣告能操控消費者購買行為」！",
+      "pageRef": "pp. 158–160"
+    },
+    {
+      "id": "study05-11",
+      "researcher": "Goolkasian & Woodberry / Aaron, Mela, & Evans / Liem et al.",
+      "year": "2010 / 1994 / 2004",
+      "nameEn": "Verbal Priming, Attitudes & Personality Shaping Perceptual Set",
+      "nameZh": "語詞促發、態度標籤與尋求刺激性格塑形知覺心向",
+      "section": "5.1 & 5.6",
+      "paradigm": "分別檢驗口語促發對模糊圖解讀的影響（Goolkasian & Woodberry）、對低脂食品態度如何改變標示「低脂」食物的味覺評分（Aaron et al.），以及愛冒險兒童的酸味偏好（Liem et al.）。",
+      "keyFindings": "口語促發會偏移模糊圖知覺心向；對低脂抱正面態度者覺得標示「低脂」的食物更好吃；尋求刺激的兒童更偏好強烈酸味——證實預期、態度與性格皆能自上而下改寫知覺。",
+      "examAngle": "展現 Top-down processing 與 Perceptual set 不只限於視覺，也跨越味覺與嗅覺文化差異。",
+      "pageRef": "pp. 158–183"
+    },
+    {
+      "id": "study05-12",
+      "researcher": "B. Keith Payne / Joshua Correll et al.",
+      "year": "2001–2006",
+      "nameEn": "Implicit Racial Bias in Weapon Identification & Shoot/Don't-Shoot Decisions",
+      "nameZh": "武器辨識與射擊決策中的內隱種族知覺偏見",
+      "section": "5.6",
+      "paradigm": "Payne（2001/2005）將黑人或白人面孔與武器或無害工具配對呈現測試辨識速度與錯誤率；Correll 等人（2002/2006）設計模擬射擊電玩測試白人受試者對持械目標開槍的反應時間。",
+      "keyFindings": "非黑人受試者在配對黑人面孔時辨識武器更快，且更常將「非武器工具」誤判為武器；白人受試者在電玩中對黑人武裝目標作出開槍決策更快，揭示內隱偏見如何真實扭曲知覺假設。",
+      "examAngle": "Ch. 5 結尾 Dig Deeper 專欄重點：知覺絕非客觀相機，內隱偏見可直接導致生死攸關的誤判。",
+      "pageRef": "pp. 180–183"
+    }
+  ],
+  "pdfPages": "pp. 157–192",
+  "theoryEvidence": [
+    {
+      "id": "te05-01",
+      "section": "§5.1",
+      "theoryEn": "Signal Detection Theory vs. Fixed Absolute Threshold",
+      "theoryZh": "訊號偵測論 vs. 固定絕對閾值",
+      "claim": "感官偵測並非單純取決於刺激物理強度（50% 偵測率），而是同時受個體動機、期待與決策標準（response bias）影響。",
+      "supportingEvidence": "空管員偵測雷達與母親夜間驚醒聽見嬰兒微弱哭聲，證實動機與誤報代價會顯著移動偵測標準。",
+      "limitsChallenges": "訊號偵測論雖能精準拆解敏感度（d'）與反應偏向，但在自然複雜環境中難以控制所有背景雜訊與注意力轉移。"
+    },
+    {
+      "id": "te05-02",
+      "section": "§5.3",
+      "theoryEn": "Trichromatic Theory vs. Opponent-Process Theory of Color",
+      "theoryZh": "三色論 vs. 拮抗歷程理論",
+      "claim": "Young-Helmholtz 三色論主張視網膜三種錐細胞（紅/綠/藍）編碼色彩；Hering 拮抗論主張色彩以紅—綠、藍—黃、黑—白成對拮抗處理。",
+      "supportingEvidence": "兩套理論其實「互補而非互斥」：視網膜錐細胞層次符合三色論，離開視網膜往視神經節細胞與大腦皮質傳遞後則採拮抗編碼（解釋負後像 afterimage）。",
+      "limitsChallenges": "單一理論皆無法獨立解釋所有色覺現象（三色論無法解釋負後像與「為何看不到紅綠色」；拮抗論無法單獨解釋三類錐細胞的基因光譜）。"
+    },
+    {
+      "id": "te05-03",
+      "section": "§5.4",
+      "theoryEn": "Temporal Theory vs. Place Theory of Pitch Perception",
+      "theoryZh": "音高感知：時間理論 vs. 位置理論",
+      "claim": "時間理論認為音高由神經元放電頻率編碼；位置理論認為不同頻率振動耳蝸基底膜的不同物理位置。",
+      "supportingEvidence": "實證顯示兩者分工合作：低頻聲音同時仰賴時間與位置編碼，但高頻聲音（>4,000 Hz）超過神經元放電速率上限，只能靠位置理論解釋。",
+      "limitsChallenges": "單一神經元最高放電頻率有限（需靠群體齊射原理 volley principle 補足中低頻），故無法僅靠時間理論涵蓋人類 20–20,000 Hz 全部聽覺範圍。"
+    },
+    {
+      "id": "te05-04",
+      "section": "§5.3 & §5.6",
+      "theoryEn": "Bottom-Up vs. Top-Down Processing (Müller-Lyer & Cultural Perception)",
+      "theoryZh": "由下而上 vs. 由上而下歷程（跨文化錯覺）",
+      "claim": "知覺並非被動照單全收感官輸入，而是結合既有經驗、文化環境與期待主動建構意義。",
+      "supportingEvidence": "Segall et al. (1966) 跨文化研究發現生活在充滿直角建築（「木匠世界」）的西方人比生活在圓形小屋的祖魯族更易受 Müller-Lyer 錯覺影響。",
+      "limitsChallenges": "由上而下理論雖解釋錯覺與脈絡補字，但部分低階視覺特徵（如邊緣偵測、側抑制）仍高度受先天由下而上硬連線驅動，過度強調經驗可能低估早期皮質機制。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr05-01",
+      "section": "§5.1",
+      "authors": "Daniel J. Simons & Christopher F. Chabris",
+      "year": "1999",
+      "title": "Gorillas in our midst: Sustained inattentional blindness for dynamic events",
+      "venue": "Perception, 28(9), 1059–1074",
+      "takeawayZh": "經典「看不見的大猩猩」實驗，震撼證明當注意力集中於數傳球時，約半數人會徹底忽略視野中央走過的大猩猩（不注意盲視）。",
+      "url": "https://scholar.google.com/scholar?q=Simons+Chabris+1999+Gorillas+in+our+midst+inattentional+blindness"
+    },
+    {
+      "id": "fr05-02",
+      "section": "§5.3",
+      "authors": "Melvyn A. Goodale & A. David Milner",
+      "year": "1992",
+      "title": "Separate visual pathways for perception and action",
+      "venue": "Trends in Neurosciences, 15(1), 20–25",
+      "takeawayZh": "區分腹側「What（物體辨識）」與背側「Where/How（動作抓取）」雙視覺通路（正是 CUHK Midterm Q10 的核心依據！）。",
+      "url": "https://scholar.google.com/scholar?q=Goodale+Milner+1992+Separate+visual+pathways+for+perception+and+action"
+    },
+    {
+      "id": "fr05-03",
+      "section": "§5.6",
+      "authors": "Marshall H. Segall, Donald T. Campbell, & Melville J. Herskovits",
+      "year": "1966",
+      "title": "The Influence of Culture on Visual Perception",
+      "venue": "Bobbs-Merrill",
+      "takeawayZh": "跨文化驗證 Müller-Lyer 等視覺錯覺，證明日常建築環境與由上而下經驗深刻塑造知覺判斷。",
+      "url": "https://scholar.google.com/scholar?q=Segall+Campbell+Herskovits+1966+The+Influence+of+Culture+on+Visual+Perception"
+    }
+  ]
+}

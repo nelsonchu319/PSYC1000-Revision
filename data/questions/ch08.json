@@ -1,0 +1,1115 @@
+{
+  "chapterId": "ch08",
+  "titleEn": "Memory",
+  "titleZh": "記憶",
+  "styleGuideVersion": "CUHK-Midterm-Aligned-v2-Expanded21",
+  "questions": [
+    {
+      "id": "ch08-p1-01",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.1",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "In a replication of Craik and Tulving (1975) and Rogers, Kuiper, and Kirker (1977), four student groups study the same 40 adjectives: Group 1 checks whether each word is printed in uppercase letters; Group 2 decides whether each word rhymes with 'bright'; Group 3 evaluates whether each word fits meaningfully into a sentence; Group 4 decides whether each word accurately describes their own personality. On a surprise recall test, which group should perform best and why?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Group 1, because visual inspection of uppercase letter fonts produces the deepest level of processing for verbal material.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（層次反轉）。檢查字體大小寫屬於最淺層的視覺編碼（visual encoding），在 Craik & Tulving（1975）實驗中回憶成績最差。"
+        },
+        {
+          "id": "B",
+          "text": "Group 4 (followed by Group 3), because deep semantic encoding outperforms visual and acoustic encoding, especially when combined with the self-reference effect.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！依處理層次論（Craik & Lockhart, 1972；Craik & Tulving, 1975），語意編碼（Group 3）比視覺與聽覺編碼更深；而 Group 4 再加上將詞義連結至自身的「自我參照效應（self-reference effect）」（Rogers et al., 1977），回憶效果最佳！"
+        },
+        {
+          "id": "C",
+          "text": "Group 2, because acoustic rhyming always produces stronger verbal retention than evaluating word meanings.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（層次反轉）。聽覺押韻編碼（acoustic encoding）雖有助兒歌記憶，但在 Craik & Tulving（1975）實驗中仍淺於語意編碼。"
+        },
+        {
+          "id": "D",
+          "text": "All four groups should recall identical numbers of words because encoding relies strictly on automatic processing.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念錯誤）。研讀字表與記憶測驗屬費力處理（effortful processing），且不同編碼深度會造成顯著的回憶差距。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "編碼深度金字塔（由強至弱）：Semantic ＋ Self-reference effect > Semantic > Acoustic / Visual！"
+    },
+    {
+      "id": "ch08-p1-02",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.1",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "While mentally rehearsing a friend's spoken street address, Priya simultaneously pictures the layout of the intersection in her head and links it to a restaurant she visited last month. According to Baddeley and Hitch's (1974; Baddeley, 2000) working memory model and Cowan's (2010) contemporary capacity research, which components are coordinating these tasks, and what is typical working memory capacity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The central executive coordinates the phonological loop (spoken address), visuospatial sketchpad (intersection layout), and episodic buffer; contemporary working memory capacity is roughly 4 ± 1 items.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Baddeley & Hitch 模型中由中央執行系統（central executive）調控語音迴路（口語地址）、視覺空間畫板（路口圖像）與情節緩衝區（整合長期記憶）；且 Cowan（2010）將工作記憶容量由 Miller 經典的 7±2 修正為 4±1 項！"
+        },
+        {
+          "id": "B",
+          "text": "Sensory memory coordinates the phonological loop and visuospatial sketchpad for up to 30 minutes, with an unlimited contemporary working memory capacity.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（時間與容量皆錯）。感覺記憶僅存不到 1 秒至數秒，短期記憶約 15–30 秒，且工作記憶容量有限（僅容量無限的是長期記憶 LTM）。"
+        },
+        {
+          "id": "C",
+          "text": "The hippocampus acts as the visuospatial sketchpad inside Atkinson–Shiffrin's sensory memory, holding exactly 15 to 30 items at once.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（模型與數字錯置）。15–30 秒是短期記憶的「持續時間」而非容量項數；視覺空間畫板屬 Baddeley 工作記憶模型。"
+        },
+        {
+          "id": "D",
+          "text": "The episodic buffer independently directs both automatic processing and unlimited procedural storage without requiring any central executive.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（角色錯置）。統籌監督三個短期子系統並負責把資訊移往長期記憶的是「中央執行系統（central executive）」。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "Baddeley 工作記憶四大件：Central executive 統管 Phonological loop＋Visuospatial sketchpad＋Episodic buffer；當代容量＝4±1（Cowan, 2010），經典 STM＝7±2（Miller, 1956）。"
+    },
+    {
+      "id": "ch08-p1-03",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.1",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "In Peterson and Peterson's (1959) trigram experiment, participants remembered about 80% of three-letter strings (e.g., CLS) after 3 seconds but only 10% after 18 seconds, which the authors attributed to memory trace decay. What did Keppel and Underwood (1962) reveal by re-examining only the very first trials of that same task, and how long does consolidation into long-term memory take?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keppel and Underwood proved decay never happens in short-term memory, and full system consolidation into long-term memory finishes within 18 seconds.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（絕對化與時間錯誤）。課文明確結論為「記憶痕跡消退與順向干擾**兩者皆**影響短期記憶」；且長期記憶鞏固遠不只 18 秒。"
+        },
+        {
+          "id": "B",
+          "text": "Keppel and Underwood showed retroactive interference was the sole cause of trigram loss, and synaptic consolidation takes several decades.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（干擾方向與鞏固時間皆錯）。Keppel & Underwood 發現的是「順向干擾（proactive interference）」，且突觸鞏固只需數小時（系統鞏固才需數週以上）。"
+        },
+        {
+          "id": "C",
+          "text": "Proactive interference also reduces STM alongside decay; once in LTM, synaptic consolidation takes hours while system consolidation takes weeks or longer.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Keppel & Underwood（1962）檢視首輪試次發現先學的三字母會干擾新學三字母（proactive interference），故 STM 遺忘兼受消退與順向干擾影響；而長期記憶的突觸鞏固需數小時、系統鞏固需數週或更久！"
+        },
+        {
+          "id": "D",
+          "text": "Keppel and Underwood found participants recalled 80% after 18 seconds and 10% after 3 seconds because visual encoding improves over longer delays.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（數據完全反轉）。Peterson & Peterson 實測是 3 秒 80%、18 秒掉到 10%，記憶隨延遲時間驟降而非上升。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "STM 遺忘雙因子＝Decay（Peterson & Peterson: 3s 80% → 18s 10%）＋ Proactive interference（Keppel & Underwood）；LTM 鞏固＝突觸數小時、系統數週以上！"
+    },
+    {
+      "id": "ch08-p1-04",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.1",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A cognitive psychologist categorizes four distinct long-term memory phenomena in the table below. Based on Figure 8.6 and Section 8.1, which option correctly identifies LTM Subtypes W, X, Y, and Z?",
+      "table": {
+        "headers": [
+          "LTM Subtype",
+          "Everyday Example"
+        ],
+        "rows": [
+          [
+            "Subtype W",
+            "Recalling the exact story of what happened, where you were, and whom you celebrated with on your last birthday"
+          ],
+          [
+            "Subtype X",
+            "Knowing that 'psychology' means the scientific study of mind and behavior and who was the first African American U.S. president"
+          ],
+          [
+            "Subtype Y",
+            "Effortlessly balancing and pedaling a bicycle without being able to explain the exact muscle movements in words"
+          ],
+          [
+            "Subtype Z",
+            "Unscrambling the letters 'e-t-a-p-l' into 'plate' right after reading a short paragraph about a picnic rather than a garden"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W = Semantic (explicit); X = Episodic (explicit); Y = Priming (implicit); Z = Procedural (implicit).",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩對皆對調）。個人生日故事是 Episodic、一般事實定義是 Semantic；騎腳踏車是 Procedural、野餐文促發拼出 plate 是 Priming。"
+        },
+        {
+          "id": "B",
+          "text": "W = Episodic (implicit); X = Semantic (implicit); Y = Procedural (explicit); Z = Emotional conditioning (explicit).",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（外顯／內隱歸屬全反）。Episodic 與 Semantic 屬 Explicit（外顯）；Procedural 與 Priming 屬 Implicit（內隱）。"
+        },
+        {
+          "id": "C",
+          "text": "W = Episodic (explicit); X = Semantic (explicit); Y = Emotional conditioning (implicit); Z = Procedural (implicit).",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（Y 與 Z 錯置）。騎單車平衡技能屬 Procedural memory，閱讀野餐文後拼出 plate 屬 Priming。"
+        },
+        {
+          "id": "D",
+          "text": "W = Episodic (explicit); X = Semantic (explicit); Y = Procedural (implicit); Z = Priming (implicit).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！W＝個人生日親身經歷（外顯／情節）；X＝字詞定義與一般事實（外顯／語意）；Y＝無法言說的騎車技能（內隱／程序）；Z＝野餐語意網絡擴散激活拼出 plate（內隱／促發）。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "長期記憶四大典型例：上次生日＝Episodic；心理學定義＝Semantic；騎車刷牙＝Procedural；讀野餐拼 plate（vs. 讀花園拼 petal）＝Priming！"
+    },
+    {
+      "id": "ch08-p1-05",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.1",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Three retrieval scenarios occur during a single semester: (1) A student writes an open-ended essay on the Atkinson–Shiffrin model without any prompts; (2) An alumnus cannot name his high school classmates from scratch, yet spots them immediately when browsing a yearbook; (3) After 13 years without speaking Spanish, Whitney takes a refresher course and picks it up dramatically faster than beginners. Respectively, these illustrate:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recall, recognition, and relearning.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！無提示寫申論題＝Recall；看畢業紀念冊照片比對認出同學＝Recognition；13 年後重修高中學過的西班牙文飛快上手（課文 Whitney 原例）＝Relearning！"
+        },
+        {
+          "id": "B",
+          "text": "Recognition, recall, and elaborative rehearsal.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（前兩項互換且第三項錯置）。無提示提取是 Recall，看照片或做選擇題才是 Recognition，重學舊知快上手是 Relearning。"
+        },
+        {
+          "id": "C",
+          "text": "Encoding, storage, and automatic processing.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（混淆記憶三功能與提取三方式）。題幹三例全部屬於「提取（Retrieval）」的三種形式。"
+        },
+        {
+          "id": "D",
+          "text": "Recall, relearning, and recognition.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（後兩項對調）。看畢業紀念冊認出同學是 Recognition，重修西班牙文才是 Relearning。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "提取三形式秒配：申論題無提示＝Recall；選擇題／畢業紀念冊看圖認人＝Recognition；隔 13 年重學西班牙文飛快上手＝Relearning！"
+    },
+    {
+      "id": "ch08-p1-06",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.2",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Three neuroscience experiments test distinct brain areas in memory: Study 1 induces neuron death in rats' lateral amygdala, causing a conditioned tone–shock fear memory to fade; Study 2 lesions rabbits' cerebellum, preventing them from learning a conditioned puff-of-air eye-blink; Study 3 uses PET scans in humans (Kapur et al., 1994; Craik et al., 1999) during semantic classification and retrieval. What did Study 3 reveal about the prefrontal cortex, and how do these studies modify Lashley's (1950) equipotentiality hypothesis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "PET scans showed only the right frontal lobe handles encoding while the left frontal lobe handles retrieval, proving Lashley's claim that no brain area has specialized memory functions.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（左右額葉完全對調且結論相反）。Craik 等人（1999）證實是「左額葉」主司編碼、「右額葉」主司提取，且這些研究顯示特定腦區各有專責記憶分工。"
+        },
+        {
+          "id": "B",
+          "text": "PET scans linked semantic processing to left inferior prefrontal cortex and left-encoding/right-retrieval asymmetry, showing regional specialization beyond Lashley's equipotentiality hypothesis.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Kapur 等人（1994）發現語意任務高度活化左下前額葉，Craik 等人（1999）發現左額葉與編碼相關、右額葉與提取相關；連同外側杏仁核（恐懼記憶）與小腦（兔眨眼制約），修正了 Lashley 的單純等能假說。"
+        },
+        {
+          "id": "C",
+          "text": "PET scans confirmed that the cerebellum encodes all semantic facts while the hippocampus exclusively processes conditioned eye-blink reflexes.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（海馬迴與小腦功能互換）。眨眼古典制約由小腦負責，外顯與語意記憶鞏固由海馬迴（及前額葉語意處理）負責。"
+        },
+        {
+          "id": "D",
+          "text": "Lashley successfully located the single cortical engram in the lateral amygdala using a soldering iron, ending all debate over memory localization.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（史實相反）。Lashley 以烙鐵製造皮質損傷並「未能找到（did not find）」單一記憶痕跡（engram），因此才提出等能假說。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "四腦區記憶專責一次收齊：外側杏仁核（恐懼）、海馬迴（外顯／空間）、小腦（程序／兔眨眼制約）、前額葉（左下語意；左額編碼 vs. 右額提取）！"
+    },
+    {
+      "id": "ch08-p1-07",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.2",
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "Less than four months after the 9/11 terrorist attacks, President George W. Bush vividly recalled walking into a classroom and seeing the first airplane strike the World Trade Center live on a television set—an impossibility because no live TV camera captured the first impact (Greenberg, 2004). What does this case reveal about flashbulb memories and arousal theory?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Flashbulb memories act like permanent, error-free video recordings whenever stress causes the brain to release glutamate.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（與案例完全相反）。課文正以小布希的錯誤回憶為證，強調記憶「絕非錄影機（not like a video recording）」，連閃光燈記憶也會隨時間失真。"
+        },
+        {
+          "id": "B",
+          "text": "Flashbulb memories occur exclusively for negative national tragedies and can never be formed for positive personal or family milestones.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（範圍過狹）。課文 8.2（引述 Brown & Kulik, 1977; Hirst & Phelps, 2016）明確指出閃光燈記憶「不限」全球大事，私人家庭／校園事件與「正向事件」皆能引發！"
+        },
+        {
+          "id": "C",
+          "text": "Although strong emotional arousal and stress-released glutamate create exceptionally vivid flashbulb recollections, memory is reconstructive and even flashbulb memories can lose accuracy over time.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！喚起理論（Christianson, 1992）與壓力分泌麩胺酸（McGaugh, 2003）確實使重大情感事件形成主觀異常清晰的閃光燈記憶，但記憶本質上是分散片段的「重構（reconstruction）」，連閃光燈記憶亦會出現誤差（如小布希 9/11 回憶）。"
+        },
+        {
+          "id": "D",
+          "text": "President Bush experienced retrograde amnesia caused by hippocampal atrophy, proving that arousal theory weakens emotional memories.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（機制與理論皆反轉）。喚起理論主張強情緒強化（而非削弱）記憶，且小布希是正常人類的重構性記憶失真，非海馬迴失憶症。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "閃光燈記憶黃金雙面認識：強情緒＋麩胺酸（Arousal theory）→ 主觀極清晰（正負／個人事件皆可）；但因屬重構（Reconstruction），客觀準確度仍會隨時間衰退！"
+    },
+    {
+      "id": "ch08-p1-08",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Patient H.M. underwent bilateral hippocampal surgery and thereafter could read the same magazine repeatedly as if it were brand new and could not recognize doctors he met after surgery—yet he solved the exact same mechanical puzzle faster every consecutive day without remembering ever seeing it. By contrast, after a head injury, former NFL player Scott Bolzan instantly lost 46 years of memories from his life prior to the fall. Respectively, H.M. and Scott Bolzan exemplify:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Retrograde amnesia (with impaired procedural learning) and anterograde amnesia.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（失憶類型完全互換且程序學習說反）。H.M. 是無法形成傷後新外顯記憶的 Anterograde amnesia（且保留程序再學習），Bolzan 才是忘記傷前 46 年的 Retrograde amnesia。"
+        },
+        {
+          "id": "B",
+          "text": "Encoding failure and Schacter's sin of persistence.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。兩案皆為腦傷引發的典型臨床失憶症（amnesia），非日常未注意編碼或揮之不去的創傷侵入。"
+        },
+        {
+          "id": "C",
+          "text": "Proactive interference and retroactive interference.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。順向／逆向干擾是健康記憶系統中的提取競爭，而非海馬迴切除或撞頭引發的失憶症。"
+        },
+        {
+          "id": "D",
+          "text": "Anterograde amnesia (sparing procedural relearning) and severe retrograde amnesia.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！H.M. 為順向性失憶（無法形成術後新外顯記憶，但靠小腦保有解謎程序再學習；Corkin, 1965/1968）；Scott Bolzan 為極端逆向性失憶（抹去跌倒前 46 年過往情節記憶）。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "失憶症雙代表人物：H.M. ＝ Anterograde amnesia（傷後新外顯記憶進不去，但程序解謎越做越快）；Scott Bolzan ＝ Retrograde amnesia（抹去傷前 46 年）！"
+    },
+    {
+      "id": "ch08-p1-09",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.3",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "In Loftus and Palmer's (1974) classic car-crash video experiment, participants asked how fast the cars were going when they 'smashed' into each other gave much higher speed estimates than those who heard 'contacted'—and one week later were more than twice as likely to falsely report seeing broken glass that never appeared in the film. Which phenomenon does this demonstrate, and what police lineup reform directly reduces similar eyewitness errors?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The misinformation effect (suggestibility altering memory reconstruction); using neutral non-leading questions and blind photo lineups where the administrator does not know who the suspect is.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Loftus & Palmer（1974）確立誤導效應（misinformation effect）如何因引導動詞扭曲重構並植入假記憶（碎玻璃）；為防範 Ronald Cotton 案類型的警方無意暗示，改革建議改採中立提問與「雙盲照片列隊（blind photo lineup）」！"
+        },
+        {
+          "id": "B",
+          "text": "Encoding failure (never noticing the cars in the video); encouraging officers to praise witnesses with 'Good choice' immediately after a lineup pick to stabilize memory.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（改革方向完全相反）。Wells & Quinlivan（2009）正是指控警方對 Jennifer Thompson 說「You did great / Good choice」等確認回饋才釀成 Ronald Cotton 11 年冤獄！"
+        },
+        {
+          "id": "C",
+          "text": "Proactive interference; showing witnesses repeated composite sketches and multiple lineups right after a trauma to strengthen their recall.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（作法相反）。在 Elizabeth Smart 案中，警方與 FBI 正是刻意「不」讓 9 歲妹妹看列隊或畫素描，才成功避免汙染其真實記憶。"
+        },
+        {
+          "id": "D",
+          "text": "Hyperthymesia; requiring all eyewitnesses to undergo hypnosis and guided imagery before testifying in court.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念錯誤）。超憶症指極罕見的超凡自傳記憶，而 Loftus 明確警告催眠與引導想像極易透過暗示製造假記憶。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "Loftus & Palmer（1974）smashed 碎玻璃 ＝ Misinformation effect；司法防冤獄兩大良方＝中立提問＋雙盲照片列隊（Blind photo lineup）！"
+    },
+    {
+      "id": "ch08-p1-10",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.3",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "Despite handling U.S. pennies thousands of times, most adults tested by Nickerson and Adams (1979) could not pick the accurate drawing of a penny's front side. Meanwhile, Hermann Ebbinghaus (1885) memorized lists of nonsense syllables and tracked how much he forgot from 20 minutes up to 30 days later. Respectively, what memory failure explains the penny study, and what did Ebbinghaus's forgetting curve reveal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Retroactive interference; Ebbinghaus found forgetting happens slowly at first (only 10% lost in 24 hours) and then accelerates rapidly after 30 days.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（曲線形狀完全說反）。Ebbinghaus 遺忘曲線是「一開始急劇驟降，隨後趨於平緩（decays quickly and then eventually levels out）」！"
+        },
+        {
+          "id": "B",
+          "text": "Encoding failure; Ebbinghaus found storage decay erases roughly 50% of new material in 20 minutes and 70% in 24 hours before leveling out.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！美分硬幣辨認失敗是典型的編碼失敗（encoding failure：從未主動將細節編碼進 LTM）；Ebbinghaus（1885）遺忘曲線則顯示因儲存消退（transience），平均人在 20 分鐘流失 50%、24 小時流失 70%，隨後趨緩！"
+        },
+        {
+          "id": "C",
+          "text": "Blocking (tip-of-the-tongue phenomenon); Ebbinghaus found that 70% is lost after 20 minutes and 100% is permanently erased after 24 hours.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（機制與數字皆錯）。認不出硬幣是根本沒編碼而非暫時阻塞；Ebbinghaus 數據為 20 分鐘流失 50%、24 小時流失 70%，且不會 24 小時 100% 歸零。"
+        },
+        {
+          "id": "D",
+          "text": "Misattribution; Ebbinghaus demonstrated that nonsense syllables never decay once moved out of sensory memory.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（兩者皆錯）。無意義音節正因缺乏語意而呈現劇烈的儲存消退（storage decay）。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "美分硬幣案（Nickerson & Adams, 1979）＝ Encoding failure；Ebbinghaus（1885）遺忘曲線＝20 分鐘掉 50%、24 小時掉 70%，先快後平！"
+    },
+    {
+      "id": "ch08-p1-11",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "Based on Daniel Schacter's (2001) 'Seven Sins of Memory' (Table 8.1), which option correctly identifies Sins W, X, Y, and Z in the table below?",
+      "table": {
+        "headers": [
+          "Sin",
+          "Category",
+          "Real-World Example from Chapter 8"
+        ],
+        "rows": [
+          [
+            "Sin W",
+            "Forgetting",
+            "Rushing to pick up her sick daughter, psychologist Cynthia cannot remember whether she handed back her court ID badge"
+          ],
+          [
+            "Sin X",
+            "Forgetting",
+            "Picturing Morgan Freeman's face and voice vividly while completely unable to retrieve his name (tip-of-the-tongue)"
+          ],
+          [
+            "Sin Y",
+            "Distortion",
+            "A crime victim confuses the face of TV interviewee Donald Thomson with the face of the attacker who assaulted her during that broadcast"
+          ],
+          [
+            "Sin Z",
+            "Intrusion",
+            "Involuntarily replaying a horrific car accident scene all day at work despite desperately wanting to forget it"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W = Transience; X = Absentmindedness; Y = Suggestibility; Z = Bias.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（四項全錯）。分心忘記是否還證是 Absentmindedness；舌尖想不出名字是 Blocking；自己搞混電視與兇手是 Misattribution；揮之不去創傷畫面是 Persistence。"
+        },
+        {
+          "id": "B",
+          "text": "W = Absentmindedness; X = Blocking; Y = Suggestibility; Z = Persistence.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（Y 踩到最大區辨坑！）。課文明確以 Donald Thomson 案對比 Misattribution 與 Suggestibility：受害者是「完全靠自己」混淆記憶來源，屬於 Misattribution 而非外部暗示（Suggestibility）！"
+        },
+        {
+          "id": "C",
+          "text": "W = Absentmindedness; X = Blocking; Y = Misattribution; Z = Persistence.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全精準對齊 Schacter（2001）七宗罪與課文原例：W＝心不在焉（Absentmindedness，Cynthia 法院證件）；X＝阻塞（Blocking，摩根費里曼 TOT）；Y＝錯誤歸因（Misattribution，Donald Thomson 電視案）；Z＝糾纏（Persistence，車禍侵入記憶）。"
+        },
+        {
+          "id": "D",
+          "text": "W = Blocking; X = Transience; Y = Misattribution; Z = Persistence.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（W 與 X 錯誤）。因急接生病女兒分神而忘了還門禁卡是 Absentmindedness，想起演員臉卻喊不出名字才是 Blocking（TOT）。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "Schacter 七宗罪精準案例：Cynthia 還證＝Absentmindedness；摩根費里曼＝Blocking；Donald Thomson 自混來源＝Misattribution；創傷揮之不去＝Persistence！"
+    },
+    {
+      "id": "ch08-p1-12",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Examine three memory distortions described by Schacter (2001): (1) Participants in Payne, Jacoby, and Lambert (2004) misremember typical African American names (Jamal, Tyrone) as basketball players and White names (Greg, Howard) as politicians; (2) A former soccer player fondly misremembers scoring the winning goal when she actually only made the assist; (3) After an underdog loses a championship, a fan insists, 'I knew all along they would choke.' Respectively, these represent:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Egocentric bias, stereotypical bias, and hindsight bias.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（前兩項互換）。種族名字與職業聯想是 Stereotypical bias，把自己助攻美化成進球才是 Egocentric bias。"
+        },
+        {
+          "id": "B",
+          "text": "Misattribution, suggestibility, and transience.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（類別錯誤）。三例皆屬於 Schacter 扭曲類中的「偏誤（Bias）」三大亞型。"
+        },
+        {
+          "id": "C",
+          "text": "Stereotypical bias, hindsight bias, and egocentric bias.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（後兩項互換）。美化自己過去表現是 Egocentric bias，事後諸葛「我早知道了」是 Hindsight bias。"
+        },
+        {
+          "id": "D",
+          "text": "Stereotypical bias, egocentric bias, and hindsight bias.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！三項原例完美對應：(1) Jamal/Greg 職業誤記＝刻板印象偏誤（Stereotypical bias）；(2) 助攻記成自己進致勝球＝自我中心偏誤（Egocentric bias）；(3) 事後宣稱早就料到＝後見之明偏誤（Hindsight bias，Carli, 1999）。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "Schacter 三大 Bias 速記：種族性別刻板（Jamal/Greg）＝Stereotypical；美化自己（助攻變進球）＝Egocentric；馬後炮「早知道」＝Hindsight！"
+    },
+    {
+      "id": "ch08-p1-13",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "In early January, Marcus repeatedly writes last year's date ('2025') on his checks instead of the new year ('2026'). Meanwhile, his roommate studies Erikson's psychosocial stages this week and suddenly finds that learning Erikson's theory makes him forget Ebbinghaus's forgetting curve that he had mastered last week. Respectively, Marcus and his roommate are experiencing:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Proactive interference and retroactive interference.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！新年仍寫去年舊年份＝舊記憶干擾新資訊（Proactive interference）；本週新學 Erikson 導致忘記上週舊學的 Ebbinghaus＝新記憶干擾舊資訊（Retroactive interference）！"
+        },
+        {
+          "id": "B",
+          "text": "Retroactive interference (old hinders new) and proactive interference (new hinders old).",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（完全互換）。舊干擾新是 Proactive，新干擾舊才是 Retroactive！"
+        },
+        {
+          "id": "C",
+          "text": "Anterograde amnesia and retrograde amnesia.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（混淆正常干擾與腦傷失憶）。日常寫錯年份或讀新章忘舊章屬正常記憶干擾（interference），並非創傷失憶症。"
+        },
+        {
+          "id": "D",
+          "text": "Encoding failure and storage decay (transience).",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（遺忘機制錯置）。兩人都已將資訊編碼儲存，只是提取時分別受到舊記憶與新記憶的干擾。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "口訣 P.O.R.N.：Proactive ＝ Old 擋 New（年初寫錯去年年份）；Retroactive ＝ New 擋 Old（新學 Erikson 害忘舊學 Ebbinghaus）！"
+    },
+    {
+      "id": "ch08-p1-14",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.4",
+      "trapTypes": [
+        "double_negative",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following study recommendations is NOT supported by the memory research reviewed in Section 8.4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use distributed practice across multiple shorter sessions rather than cramming, because consolidation takes time and cramming can lock activation in a single conceptual link.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。課文 8.4 明確指出分散練習讓記憶有時間鞏固，並警告臨時抱佛腳會讓連結過度活化而卡死提取。"
+        },
+        {
+          "id": "B",
+          "text": "Rely primarily on repeatedly highlighting textbook paragraphs during a single marathon all-nighter, as highlighting and skipping sleep maximize long-term consolidation.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確答案（此陳述為「錯誤」）！課文 8.4 明確批評螢光筆劃線效率低落（建議改用分堆字卡專攻錯題），並強調臨時抱佛腳與熬夜剝奪睡眠會嚴重破壞記憶鞏固（Abel & Bäuml, 2013）！"
+        },
+        {
+          "id": "C",
+          "text": "Engage in regular aerobic exercise, which promotes neurogenesis (growth of new brain cells) in the hippocampus (van Praag, 2008).",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。van Praag（2008）證實規律有氧運動能促進海馬迴神經新生，有益記憶與學習。"
+        },
+        {
+          "id": "D",
+          "text": "Say study terms aloud—or even silently mouth them—to boost memory by more than 10% through increased word distinctiveness (MacLeod et al., 2010).",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。MacLeod 等人（2010）證實大聲唸出或無聲動嘴默念皆能透過提升詞彙獨特性使記憶進步逾 10%。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "拒絕低效讀書法：淘汰「猛畫螢光筆＋熬夜抱佛腳」，擁抱「分散練習＋錯題字卡＋有氧運動（海馬迴神經新生）＋充足睡眠鞏固＋朗讀／動嘴默念」！"
+    },
+    {
+      "id": "ch08-p1-15",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "8.4",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A student prepares for final exams using four memory-enhancing techniques summarized in the table below. Which option correctly identifies Techniques W, X, Y, and Z?",
+      "table": {
+        "headers": [
+          "Technique",
+          "Concrete Study Example"
+        ],
+        "rows": [
+          [
+            "Technique W",
+            "Breaking the 10-digit string '5205550467' into three manageable groups: '520-555-0467'"
+          ],
+          [
+            "Technique X",
+            "Imagining a hippopotamus with an amazing memory to link the term 'hippocampus' to memory processing"
+          ],
+          [
+            "Technique Y",
+            "Using the single word 'HOMES' to remember Huron, Ontario, Michigan, Erie, and Superior"
+          ],
+          [
+            "Technique Z",
+            "Using the full sentence 'Please Excuse My Dear Aunt Sally' to remember the order of math operations"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W = Elaborative rehearsal; X = Chunking; Y = Acrostic; Z = Acronym.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩對全部對調）。拆組電話號碼是 Chunking；聯想河馬記海馬迴是 Elaborative rehearsal；HOMES 單字是 Acronym；整句短語才是 Acrostic。"
+        },
+        {
+          "id": "B",
+          "text": "W = Chunking; X = Active rehearsal; Y = Jingle; Z = Acronym.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（X/Y/Z 均錯置）。聯想河馬連結意義是 Elaborative rehearsal，HOMES 是 Acronym，整句首字母口訣是 Acrostic（押韻旋律才是 Jingle）。"
+        },
+        {
+          "id": "C",
+          "text": "W = Chunking; X = Elaborative rehearsal; Y = Acronym; Z = Acrostic.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全吻合課文 8.4 原例：W＝組塊（Chunking，520-555-0467）；X＝精緻複誦（Elaborative rehearsal，河馬記海馬迴）；Y＝首字母縮寫字（Acronym，HOMES）；Z＝首字母句子（Acrostic，Please Excuse My Dear Aunt Sally）。"
+        },
+        {
+          "id": "D",
+          "text": "W = Chunking; X = Elaborative rehearsal; Y = Acrostic; Z = Acronym.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（Y 與 Z 互換）。拼成「一個字（HOMES）」＝ Acronym；編成「一句話（Please Excuse My Dear Aunt Sally）」＝ Acrostic！"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "四招助記秒判：電話分組＝Chunking；意義聯想（河馬＝海馬迴）＝Elaborative rehearsal；縮寫單字（HOMES）＝Acronym；藏頭句子（PEMDAS 整句）＝Acrostic！"
+    },
+    {
+      "id": "ch08-p2-01",
+      "chapterId": "ch08",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "8.1",
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about encoding studies, imagery, and autobiographical memory are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In William Bousfield's (1935) experiment, participants presented with 60 randomized words from four hidden semantic categories naturally recalled them grouped by meaning, demonstrating semantic encoding.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Bousfield（1935）隨機呈現分屬 4 個意義類別的 60 個詞，受試者回憶時自動按類別分組，首次證實語意編碼（semantic encoding）。"
+        },
+        {
+          "id": "B",
+          "text": "According to Paivio (1986), abstract low-imagery words such as 'truth' and 'value' are recalled much more easily than concrete high-imagery words such as 'car,' 'dog,' and 'book.'",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。具象高意象詞（car, dog, book）同時獲得視覺與語意雙重編碼（Paivio, 1986），因此比抽象低意象詞（level, truth, value）「容易」回憶得多！"
+        },
+        {
+          "id": "C",
+          "text": "In Bransford and McCarrell's (1974) demonstration, providing meaningful context prompts (bagpipe, ship christening, parachutist) dramatically improved recall of otherwise confusing sentences.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！給予「風笛、船隻下水擲瓶、跳傘員」語境提示後，原本令人費解的三個句子立刻變得極易編碼與回憶。"
+        },
+        {
+          "id": "D",
+          "text": "Hyperthymesia (highly superior autobiographical memory), exemplified by actress Marilu Henner, is common in roughly 20% of healthy adults.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（混淆人數與百分比！）。課文 8.1 寫的是全世界目前僅確認「不到 20 人（fewer than 20）」，絕非 20% 的成年人！"
+        },
+        {
+          "id": "E",
+          "text": "Short-term recall tends to be slightly better for random numbers than for random letters (Jacobs, 1887) and slightly better for heard (acoustic) information than for seen (visual) information (Anderson, 1969).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 8.1 引述 Jacobs（1887）與 Anderson（1969）明確指出短期記憶對數字略優於字母、對聽覺輸入略優於視覺輸入。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "E"
+      ],
+      "takeawayZh": "細節抓漏：超憶症（Hyperthymesia，Marilu Henner）全球確認「不到 20 人」（非 20%）；高意象詞（car/dog/book）同時獲視覺＋語意雙編碼故勝過抽象詞。"
+    },
+    {
+      "id": "ch08-p2-02",
+      "chapterId": "ch08",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "8.1–8.2",
+      "trapTypes": [
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about semantic networks, brain consolidation, and false memories are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Collins and Loftus's (1975) semantic network model, spreading activation travels in multiple directions rather than strictly one direction, so having more links to a concept improves recall.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 8.1 明確指出擴散激活「不會只朝單一方向（do not spread in just one direction）」，連結路徑越多，成功提取記憶的機率越高。"
+        },
+        {
+          "id": "B",
+          "text": "Eric Kandel's decades of research demonstrated how the synapse controls information flow across neural circuits needed to store memories.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Mayford, Siegelbaum, & Kandel（2012）揭示突觸效能與神經迴路連結正是記憶儲存與鞏固的細胞基礎。"
+        },
+        {
+          "id": "C",
+          "text": "Because flashbulb memories are stored intact in a single dedicated brain vault, they are completely immune to the component-reassembly errors of memory reconstruction.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（觀念反轉）。記憶的時間、視覺與氣味等元件分散儲存在大腦不同處，連閃光燈記憶在提取時也須重構且易生誤差。"
+        },
+        {
+          "id": "D",
+          "text": "In Roediger and McDermott's (2000) false-memory paradigm, research participants frequently recalled hearing a critical word that was never actually presented.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Roediger & McDermott（2000）證實即使在實驗室裡，受試者也常堅信自己聽過其實從未出現過的相關字詞（false memory）。"
+        },
+        {
+          "id": "E",
+          "text": "According to Hirst and Phelps (2016) and Brown and Kulik (1977), flashbulb memories do not require a widely shared national event and can be triggered by positive or personal family events.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！閃光燈記憶不限國家／全球悲劇，家庭或校園大事及「正向」事件同樣能形成閃光燈記憶。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "takeawayZh": "本題 4 項皆真（A、B、D、E），唯一陷阱在 C：大腦沒有單一防失真記憶保險庫，連閃光燈記憶亦採分散儲存與易錯重構！"
+    },
+    {
+      "id": "ch08-p2-03",
+      "chapterId": "ch08",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "8.3",
+      "trapTypes": [
+        "one_word_poison",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about eyewitness suggestibility and the repressed/recovered memory controversy are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "During the 2002 Washington, D.C. sniper investigation, eyewitnesses who called in after seeing a TV news conference about a white van led police directly to the suspects, who were arrested inside a white van.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（結果相反）。新聞播出白色廂型車後引發大量受暗示的目擊者誤報，耗費警方龐大資源，結果真兇落網時開的其實是「藍色轎車（blue sedan）」！"
+        },
+        {
+          "id": "B",
+          "text": "In Stephen Ceci and Maggie Brucks's (1993, 1995) study using anatomically correct dolls, 55% of three-year-old children pointed to the genital/anal area when asked where pediatricians touched them, even though they had received no genital exam.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Ceci & Brucks（1993, 1995）這項驚人的 55% 誤報率成為 Loftus 質疑引導式提問易對幼童造成誤導效應的核心證據。"
+        },
+        {
+          "id": "C",
+          "text": "Elizabeth Loftus denies that childhood sexual abuse actually occurs and argues that all adults who report abuse are deliberately fabricating stories.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（扭曲學者立場）。課文 8.3 原文明確澄清：「Loftus is **not** saying that childhood sexual abuse doesn't happen」——她質疑的是透過催眠、引導想像或年齡退行等暗示性手法「恢復」記憶的準確性！"
+        },
+        {
+          "id": "D",
+          "text": "In John Briere and Jon Conte's (1993) study of 450 adults in treatment for childhood sexual abuse prior to age 18, 59% reported having forgotten their abuse experiences at some point.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Briere & Conte（1993）調查 450 名就醫者中 59% 曾遺忘 18 歲前的性虐待經歷，常被支持壓抑記憶論者引用。"
+        },
+        {
+          "id": "E",
+          "text": "In the Elizabeth Smart kidnapping case, FBI agents immediately showed nine-year-old sister Mary Katherine multiple police lineups and pushed her to create a composite sketch on day one.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（作法相反）。警方與 FBI 為了不汙染 9 歲目擊妹妹的記憶，刻意「完全不」給她看列隊也不催促畫素描，四個月後妹妹自然想起曾來家中做工一天的嫌犯聲音才成功救回姐姐！"
+        }
+      ],
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "takeawayZh": "雙真題（B、D）：切記 DC 狙擊手其實開「藍色轎車」、Loftus 絕未否認兒虐真實存在（她質疑的是暗示性恢復手法）、FBI 在 Smart 案刻意保護妹妹免受列隊汙染！"
+    },
+    {
+      "id": "ch08-p2-04",
+      "chapterId": "ch08",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "8.3",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about amnesia cases and Schacter's seven sins of memory are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Schacter's taxonomy, misattribution occurs when an external interviewer plants a false memory, whereas suggestibility occurs when an individual confuses memory sources completely on their own.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩者完全對調）。自己搞混來源是 Misattribution（如 Donald Thomson 案）；外部他人暗示誤導才是 Suggestibility！"
+        },
+        {
+          "id": "B",
+          "text": "In Schacter's (2001) table of seven sins, persistence is categorized under forgetting errors alongside transience and blocking.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（分類錯誤）。依 Table 8.1，Persistence 是唯一歸類在「侵入類（Intrusion）」的記憶錯誤（忘不掉不想要的創傷）；Forgetting 類三項為 Transience、Absentmindedness、Blocking。"
+        },
+        {
+          "id": "C",
+          "text": "Endel Tulving (2002) studied motorcycle-accident patient K.C., whose episodic amnesia erased events from his entire life except experiences occurring within the preceding minute or two.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 8.3 開篇引用 Tulving（2002）研究摩托車腦傷患者 K.C.：其情節失憶涵蓋從出生至今的整個人生，唯一例外僅是當下最近一兩分鐘內的經歷。"
+        },
+        {
+          "id": "D",
+          "text": "In Ebbinghaus's (1885) forgetting curve, people retain 70% of newly memorized nonsense syllables after 24 hours and forget only 30%.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（保留與遺忘比例反轉）。Ebbinghaus 證實 24 小時後平均「流失（lose）70%」，僅保留約 30%！"
+        },
+        {
+          "id": "E",
+          "text": "In Alejandra and Lucia's Hobbit movie example, Alejandra's mistake of telling Lucia they had watched the second movie together (when she actually saw it with someone else) illustrates hindsight bias.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（錯誤類型錯置）。把跟另一個人看《哈比人 2》的記憶來源錯安在復合女友身上，是典型的「錯誤歸因（Misattribution）」，不是後見之明偏誤！"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "高精準度單真題（僅 C 正確）：小心四個極細陷阱——Misattribution（自生）vs. Suggestibility（外來）、Persistence 屬 Intrusion、24 小時是「流失」70%、哈比人 2 案屬 Misattribution！"
+    },
+    {
+      "id": "ch08-p2-05",
+      "chapterId": "ch08",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "8.4",
+      "trapTypes": [
+        "one_word_poison",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about empirical memory-enhancement studies in Section 8.4 are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Yogo and Fujihara's (2008) expressive writing study, writing for 20-minute intervals over five weeks increased short-term memory capacity ONLY for participants who wrote about traumatic experiences, not for those who wrote about their best future selves or trivial topics.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Yogo & Fujihara（2008）的驚人結果（亦是課文 Review Q10）：五週後「唯獨」書寫創傷經驗組的短期記憶容量顯著提升！"
+        },
+        {
+          "id": "B",
+          "text": "In MacLeod et al.'s (2010) studies, saying words out loud boosted memory by more than 10%, but silently mouthing the words produced zero benefit.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（後半句相反）。課文 8.4 原文明確寫道：「This technique works **equally well** if you just mouth the words.（只動嘴默念同樣有效！）」"
+        },
+        {
+          "id": "C",
+          "text": "During sleep, the brain actively organizes and consolidates newly learned information for storage in long-term memory (Abel & Bäuml, 2013).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！睡眠時大腦絕非關機，而是積極進行資訊整理與長期記憶鞏固（Abel & Bäuml, 2013）。"
+        },
+        {
+          "id": "D",
+          "text": "Rather than highlighting textbook pages, sorting index cards into 'correct' and 'incorrect' piles so you repeatedly drill the cards you missed is a more efficient study technique.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 8.4 明確推薦以問答字卡分堆篩選（專攻錯題堆）取代容易浪費時間在已懂內容上的螢光筆劃線。"
+        },
+        {
+          "id": "E",
+          "text": "Rhyming tunes containing key concepts—such as 'i before e, except after c'—are classified as acronyms rather than jingles.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（助記法名稱錯置）。押韻曲調或順口溜稱 Jingles；用字首組成單字（如 HOMES）才稱 Acronym。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "takeawayZh": "8.4 實證冷門考點：Yogo & Fujihara 唯獨創傷書寫組升 STM；MacLeod 朗讀與「無聲動嘴（mouthing）」同樣提升 >10%；順口溜屬 Jingles！"
+    },
+    {
+      "id": "ch08-p2-06",
+      "chapterId": "ch08",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "8.1–8.4",
+      "trapTypes": [
+        "none_true_trap",
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about memory processes, systems, and disorders from Chapter 8 are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In the Atkinson–Shiffrin model, sensory memory holds incoming information for 15 to 30 seconds, whereas short-term memory holds information for less than two seconds.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（持續時間互換）。感覺記憶（sensory memory）僅維持不到 1 秒至數秒，短期記憶（STM）才是 15 至 30 秒！"
+        },
+        {
+          "id": "B",
+          "text": "Long-term memory has a strict maximum capacity of 7 ± 2 items, which is why new memories automatically delete old childhood memories once capacity is reached.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（混淆短期與長期記憶）。7±2 是 Miller（1956）測得的「短期記憶」容量；長期記憶（LTM）的儲存容量幾乎是無限的（unlimited）！"
+        },
+        {
+          "id": "C",
+          "text": "Forming brand-new memories is referred to as reconstruction, whereas pulling up old memories from long-term storage is referred to as construction.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（名詞完全對調）。形成新記憶是 Construction，提取舊記憶才是 Reconstruction（課文 Review Q8 原題）！"
+        },
+        {
+          "id": "D",
+          "text": "Because procedural memories are explicit declarative memories stored exclusively in the hippocampus, damage to the hippocampus immediately prevents patients like H.M. from ever improving on motor puzzles.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（雙重概念錯置）。程序記憶屬於「內隱（implicit）」記憶且主要與「小腦」相關，故海馬迴切除的 H.M. 仍能藉再學習逐日加速解謎！"
+        },
+        {
+          "id": "E",
+          "text": "The musical mnemonic phrase 'Every good boy does fine' for remembering treble-clef lines (E, G, B, D, F) is an acronym, whereas 'HOMES' for the five Great Lakes is an acrostic.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（助記法完全對調）。編成一句話（「Every good boy does fine」）是 **Acrostic**；拼成一個單字（「HOMES」）才是 **Acronym**！"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "本題為仿 Midterm Q30「全不選（None are true）」高階陷阱題！五個選項各自暗藏一處 Ch. 8 核心對調（感覺/短期時長、LTM 容量、Construction/Reconstruction、程序記憶歸屬、Acronym/Acrostic）。"
+    }
+  ]
+}

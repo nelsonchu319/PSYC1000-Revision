@@ -1,0 +1,541 @@
+{
+  "chapterId": "ch03",
+  "number": 3,
+  "titleEn": "Biopsychology",
+  "titleZh": "生物心理學",
+  "overview": "本章深入剖析行為背後的生物與生理機制，涵蓋人類遺傳學（自然選擇與鐮刀型貧血、基因型與表現型、顯性／隱性與多基因特質、反應範圍／基因環境相關／表觀遺傳學）、神經系統細胞與電化學傳導（膠細胞 1:1 比例、髓鞘與蘭氏結、鈉鉀幫浦與全有全無動作電位、神經傳導物質與促效／拮抗／再吸收抑制藥物）、周邊與自主神經系統（交感 vs. 副交感）、大腦與脊髓解剖功能（脊髓反射、神經可塑性、裂腦與偏側化、四大腦葉、丘腦與邊緣系統、H.M. 與 Phineas Gage、中腦與後腦、五大腦造影技術）以及內分泌腺體系統。",
+  "examWeightHint": "極高頻考點：鐮刀型貧血異合子免疫瘧疾（純合子無免疫）、Evolutionary Psych vs. Behavioral Genetics、Genotype vs. Phenotype、Range of reaction vs. Genetic-environmental correlation vs. Epigenetics、Tienari（2004）收養研究數據、鈉鉀幫浦（3 Na+ 出 / 2 K+ 進）與動作電位全有全無、Agonist vs. Antagonist vs. Reuptake inhibitor（SSRI）、Afferent（入）vs. Efferent（出）、Sympathetic vs. Parasympathetic、脊髓止於肋骨下方與反射繞過大腦、裂腦人左視野→右腦→左手畫圖、Broca（額葉產出）vs. Wernicke（顳葉理解）、嗅覺繞過丘腦直達邊緣系統、H.M.（海馬迴外顯記憶受損但小腦程序記憶完好）、CT/PET/MRI/fMRI/EEG 比較，以及下視丘—腦垂腺軸與內分泌腺體功能。",
+  "coreConcepts": [
+    {
+      "id": "c03-01",
+      "section": "3.1",
+      "termEn": "Natural Selection, Genetics Basics (DNA, Alleles, Genotype vs. Phenotype) & Race vs. Ancestry",
+      "termZh": "自然選擇、遺傳基礎（基因型 vs. 表現型）與種族 vs. 祖源",
+      "definitionZh": "達爾文自然選擇論指出更適應環境的有機體較易存活繁衍（如非洲瘧疾盛行區中，攜帶單一鐮刀型貧血等位基因的「異合子 heterozygous」對瘧疾具免疫力，但攜帶兩份的「純合子 homozygous」會罹患嚴重貧血且「不具」瘧疾免疫力；在無瘧疾的美國此突變則無優勢）。精子與卵子各帶 23 條染色體，受精形成 46 條（23 對）。等位基因（allele）為基因的特定版本：顯性等位基因（dominant，如美人溝下巴 B）有一份即顯現（BB 或 Bb），隱性（recessive，如平滑下巴 b 或苯酮尿症 PKU）須純合子（bb / pp）才表現；多數人類特質屬多基因控制（polygenic，如身高、膚色、體重）。基因型（genotype）是個體的 DNA 遺傳組成，表現型（phenotype）則是基因與環境交互產生的可觀察特徵。演化心理學聚焦跨物種普遍演化模式，行為遺傳學則透過雙胞胎與收養研究探討當下「個體差異」中基因與環境的交互作用。此外，人類基因組定序顯示「同一種族類別內部」的遺傳變異大於「不同種族之間」，學者建議以祖源（ancestry）取代種族（race）進行遺傳醫學分析（Yudell et al., 2016）。",
+      "definitionEn": "Natural selection favors environment-specific adaptations (e.g., heterozygous sickle-cell carriers resist malaria in Africa, whereas homozygous individuals suffer severe anemia without malaria immunity). Offspring inherit 23 chromosomes from each parent; dominant alleles express with one copy, recessive traits (e.g., PKU) require homozygosity, and most traits are polygenic. Genotype is genetic makeup while phenotype is expressed traits. Human genetic variation is greater within than between racial categories (Yudell et al., 2016).",
+      "example": "兩位皆為 PKU 隱性等位基因異合子帶因者（Np × Np）所生子女，有 25% 機率（pp）表現 PKU 症狀。",
+      "examTip": "三大必防細坑：(1) 只有 1 份鐮刀型基因的「異合子」才防瘧疾，2 份純合子既得貧血又不防瘧疾；(2) 種族「內部」遺傳差異 > 種族「之間」；(3) Evolutionary psych 看普遍演化模式，Behavioral genetics 看個體差異。",
+      "pageRef": "pp. 83–89"
+    },
+    {
+      "id": "c03-02",
+      "section": "3.1",
+      "termEn": "Three Models of Gene–Environment Interaction (Range of Reaction, Genetic-Environmental Correlation & Epigenetics)",
+      "termZh": "基因與環境交互作用三大模型",
+      "definitionZh": "心理學以三種模型解析先後天互動：(1) 反應範圍（Range of reaction）：基因設定潛能的「上下界限」，環境決定個體落在該範圍內的哪個位置（但部分學者反對基因設固定上限）；(2) 基因—環境相關（Genetic-environmental correlation）：基因與環境呈「雙向互塑」——例如 NBA 球員的子女繼承運動基因，同時自幼身處高強度籃球環境進一步激發基因潛能；(3) 表觀遺傳學（Epigenetics）：超越固定基因型本身，研究「相同基因型」如何隨時間與獨特環境交互而表現出截然不同的表現型（如單卵雙胞胎基因完全相同，卻一人 7 歲罹癌早逝、另一人 19 歲依然健康）。Tienari 等人（2004）收養研究更顯示高遺傳風險＋混亂家庭養育者的思覺失調症發生率高達 36.8%，而高遺傳風險＋健康家庭僅 5.8%，證明基因脆弱性與環境壓力缺一不可。",
+      "definitionEn": "Range of reaction holds that genes set fixed boundaries of potential and environment determines placement within that range; genetic-environmental correlation emphasizes bidirectional mutual influence (e.g., an NBA player's child); epigenetics studies how identical genotypes produce divergent phenotypes through environmental regulation of gene expression (e.g., identical twins discordant for cancer). Tienari et al. (2004) showed schizophrenia risk peaked (36.8%) only when high genetic risk combined with a disturbed family environment.",
+      "example": "生母患思覺失調症的高遺傳風險被收養者，若成長於健康家庭僅 5.8% 發病，與低遺傳風險組（4.8%–5.3%）相近，凸顯環境保護力。",
+      "examTip": "區辨關鍵詞：基因畫出固定上下限 → Range of reaction；基因與環境雙向互影響（NBA 親子）→ Genetic-environmental correlation；相同基因型開關出不同表現型（同卵雙胞胎不同命）→ Epigenetics！",
+      "pageRef": "pp. 83–89"
+    },
+    {
+      "id": "c03-03",
+      "section": "3.2",
+      "termEn": "Glial Cells (1:1 Ratio), Neuron Structure & Myelin Disorders (MS, PKU)",
+      "termZh": "膠細胞（1:1 比例）、神經元結構與髓鞘病變",
+      "definitionZh": "神經系統由兩種基本細胞構成：膠細胞（glial cells，提供結構支撐、絕緣髓鞘、營養廢物運送與免疫調節；Suzanna Herculano-Houzel 團隊推翻舊有「膠細胞遠多於神經元」迷思，證實人腦膠細胞與神經元比例接近 1:1）以及神經元（neurons，出生時約 1,000 億個資訊處理單元）。神經元由半透膜包覆，細胞核位於細胞體（soma），樹突（dendrites）負責接收訊號，軸突（axon）向外傳遞電訊號至終端鈕（terminal buttons，內含儲存神經傳導物質的突觸囊泡 synaptic vesicles）。許多軸突覆蓋由膠細胞形成的脂肪絕緣層「髓鞘（myelin sheath）」以大幅加速傳導，髓鞘間的微小空隙稱為蘭氏結（Nodes of Ranvier）。髓鞘受損將嚴重阻斷電訊號，例如遺傳疾病 PKU 與自體免疫疾病多發性硬化症（Multiple Sclerosis, MS：暈眩、疲勞、喪失動作控制、性功能障礙，目前尚無治癒方法）。",
+      "definitionEn": "The nervous system consists of glial cells (supporting, insulating, nourishing, immune functions; ~1:1 ratio with neurons per Herculano-Houzel) and ~100 billion neurons (soma, signal-receiving dendrites, signal-conducting axon, neurotransmitter-storing terminal buttons). Fatty myelin sheaths interrupted by Nodes of Ranvier accelerate conduction; demyelination causes severe deficits in PKU and multiple sclerosis (MS).",
+      "example": "多發性硬化症（MS）患者因免疫系統攻擊軸突髓鞘，神經電訊號無法快速跳躍傳導，導致動作失調與極度疲倦。",
+      "examTip": "必記新知更新：課文特別強調 Herculano-Houzel 發現人腦膠細胞與神經元比例約 **1:1**（選項若說「膠細胞數量是神經元的十倍」為過時錯誤陳述！）。",
+      "pageRef": "pp. 90–95"
+    },
+    {
+      "id": "c03-04",
+      "section": "3.2",
+      "termEn": "Electrochemical Communication: Resting Potential, Action Potential, All-or-None & Reuptake",
+      "termZh": "電化學傳導：靜止電位、動作電位、全有全無與再吸收",
+      "definitionZh": "靜止電位（resting potential）下，細胞外 Na+ 濃度高、細胞內 K+ 濃度高，且鈉鉀幫浦（sodium-potassium pump）主動將每「3 個 Na+ 運出、2 個 K+ 運入」，使細胞內略帶負電。當樹突受體以「鎖鑰機制（lock-and-key）」結合神經傳導物質，Na+ 通道開啟使正離子湧入；一旦達興奮閾值（threshold of excitation），大量 Na+ 湧入引發動作電位（action potential）正向尖峰；達峰值時 Na+ 關閉、K+ 開啟外流造成再極化（repolarization）並短暫過極化（hyperpolarization）後回歸靜止電位。動作電位沿蘭氏結呈跳躍式傳導，遵循「全有全無原則（all-or-none phenomenon）」：一旦觸發便無法中止且沿途以全強度重建不衰減（解釋為何踢到遠端腳趾與撞到鼻子一樣痛）。到達終端鈕後囊泡釋出神經傳導物質跨越突觸間隙（synaptic cleft）；多餘物質會擴散、被分解，或經再吸收（reuptake）泵回原釋放神經元以提供清晰開關訊號並調節合成。此外腦中亦有少數透過間隙連接（gap junctions）直接傳電流的「電突觸（electrical synapses）」，速度遠快於化學突觸（Connors & Long, 2004）。",
+      "definitionEn": "At resting potential, the sodium-potassium pump moves 3 Na+ out for every 2 K+ in, creating a negative interior. Binding neurotransmitters opens Na+ gates; reaching the threshold of excitation triggers an all-or-none action potential that propagates at full strength via Nodes of Ranvier, followed by K+ efflux (repolarization/hyperpolarization). Chemical signaling crosses the synaptic cleft and is cleared via diffusion, breakdown, or reuptake; rarer electrical synapses (gap junctions) transmit signals much faster.",
+      "example": "動作電位就像按下「傳送鍵」寄出電子郵件：沒按之前不會寄出，一旦按下便以完整強度送達且中途無法撤回。",
+      "examTip": "離子方向口訣：動作電位上升靠 **Na+ 湧入（influx）**；下降再極化靠 **K+ 流出（efflux）**；鈉鉀幫浦比例 **3 Na+ 出、2 K+ 進**！",
+      "pageRef": "pp. 90–95"
+    },
+    {
+      "id": "c03-05",
+      "section": "3.2",
+      "termEn": "Neurotransmitters & Psychotropic Drugs (Agonists, Antagonists & Reuptake Inhibitors)",
+      "termZh": "神經傳導物質與精神藥物（促效劑、拮抗劑與再吸收抑制劑）",
+      "definitionZh": "主要神經傳導物質（Table 3.1）：乙醯膽鹼（Acetylcholine：肌肉動作、記憶、覺醒認知）、β-腦內啡（Beta-endorphin：疼痛、愉悅、降焦慮緊張）、多巴胺（Dopamine：情緒、睡眠、學習、愉悅、抑食慾）、GABA（腦功能、睡眠、降焦慮緊張）、麩胺酸（Glutamate：記憶、學習）、正腎上腺素（Norepinephrine：心臟、腸道、警覺、抑食慾）、血清素（Serotonin：情緒調節、睡眠、抑食慾）。精神藥物依作用機制分為三類：(1) 促效劑（Agonists）在受體上「模擬」神經傳導物質（如帕金森氏症低多巴胺使用 dopamine agonists）；(2) 拮抗劑（Antagonists）佔據受體但「不激活」以阻斷正常傳導（如思覺失調症過高多巴胺使用抗精神病藥 dopamine antagonists）；(3) 再吸收抑制劑（Reuptake inhibitors）阻止未用完的傳導物質被回收，延長其在突觸間隙的作用時間（如治療憂鬱症的 SSRIs：Prozac、Paxil、Zoloft）。另 LSD 結構與血清素極相似。藥物通常需服數週才見效，且與心理治療併用往往優於單一療法（March et al., 2007）。",
+      "definitionEn": "Key neurotransmitters include ACh (muscle/memory), beta-endorphin (pain/pleasure), dopamine (mood/sleep/learning/reward), GABA (inhibitory/sleep/anti-anxiety), glutamate (learning/memory), norepinephrine (alertness), and serotonin (mood/sleep). Agonists mimic neurotransmitters at receptors (e.g., Parkinson's dopamine agonists), antagonists block receptors (e.g., antipsychotic dopamine antagonists), and reuptake inhibitors (e.g., SSRIs: Prozac, Paxil, Zoloft) prolong neurotransmitter activity in the synaptic cleft.",
+      "example": "SSRI 不直接偽裝成血清素去按受體，而是堵住突觸前細胞的回收通道，讓原本釋出的血清素留在間隙更久以強化訊號。",
+      "examTip": "高頻機制陷阱：Agonist 與 Antagonist 皆作用於「突觸後受體（receptor sites）」，而 SSRI（Reuptake inhibitor）作用於「阻止突觸前再吸收」！帕金森氏症用多巴胺 Agonist、思覺失調症用多巴胺 Antagonist，絕勿互換！",
+      "pageRef": "pp. 90–95"
+    },
+    {
+      "id": "c03-06",
+      "section": "3.3",
+      "termEn": "Divisions of the Nervous System (CNS/PNS, Somatic Afferent/Efferent, Autonomic Sympathetic/Parasympathetic)",
+      "termZh": "神經系統分支（中樞／周邊、體神經入出纖維、交感／副交感）",
+      "definitionZh": "神經系統分為中樞神經系統（CNS：大腦與脊髓）與周邊神經系統（PNS：由軸突束組成的神經，連結 CNS 與身體肌肉器官感官）。PNS 分為：(1) 體神經系統（Somatic）：掌管意識與自主動作，含感覺傳入神經（afferent = arrive，向 CNS 傳入感覺）與運動傳出神經（efferent = exit，由 CNS 向肌肉傳出指令）；(2) 自主神經系統（Autonomic）：非自主調控內臟與腺體，維持恆定（homeostasis），再分為交感神經（Sympathetic：壓力下啟動戰或逃反應 fight-or-flight——瞳孔放大、心跳血壓升、膀胱放鬆、肝臟釋放葡萄糖、腎上腺素激增；現代長期心理壓力反覆啟動會增加心臟病風險與削弱免疫）與副交感神經（Parasympathetic：危機過後恢復日常休息狀態——心跳血壓降、瞳孔縮小、恢復膀胱控制、肝臟將葡萄糖存為肝醣 glycogen）。",
+      "definitionEn": "The CNS (brain and spinal cord) connects to the body via the PNS, split into the voluntary somatic nervous system (afferent sensory fibers arriving at CNS; efferent motor fibers exiting CNS) and the involuntary autonomic nervous system, which maintains homeostasis through the sympathetic division (fight-or-flight: dilated pupils, higher heart rate/BP, relaxed bladder, liver glucose release) and parasympathetic division (rest-and-digest: constricted pupils, normal HR/BP, restored bladder control, liver stores glycogen).",
+      "example": "上台簡報前雖無野獸威脅，交感神經仍啟動心跳加速與瞳孔放大；報告結束鬆口氣後，副交感神經讓心跳平復並將血糖儲存為肝醣。",
+      "examTip": "必背口訣：Afferent = Arrive（感覺傳入）；Efferent = Exit（運動傳出）。交感讓「膀胱放鬆、肝臟釋糖」；副交感「恢復膀胱控制、肝臟存肝醣（glycogen）」！",
+      "pageRef": "pp. 96–97"
+    },
+    {
+      "id": "c03-07",
+      "section": "3.4",
+      "termEn": "The Spinal Cord, Reflexes & Neuroplasticity",
+      "termZh": "脊髓功能、脊髓反射與神經可塑性",
+      "definitionZh": "脊髓（Spinal cord）分為 30 個對應脊椎的節段，上接腦幹，向下「止於肋骨正下方」（並非一路延伸至脊椎最底端！），受椎骨與腦脊髓液保護。脊髓除雙向傳遞訊息外，亦具獨立反射中樞，可在完全不經大腦介入下即刻執行自動反射（如觸燙縮手、膝跳反射）以爭取關鍵求生時間。若脊髓在某一節段受損，該處以下所有節段皆與大腦斷連而癱瘓，因此受傷位置越低、喪失的功能越少。神經可塑性（Neuroplasticity）指神經系統改變與適應的能力（透過新生突觸、修剪無用突觸、膠細胞變化甚至誕生新神經元），雖在年幼時最強，但成年後仍具驚人復原潛力（如 ABC 記者 Bob Woodruff 在伊拉克遇炸傷腦後經密集復健大幅恢復認知與語言功能，及截肢後的體感覺皮質重組）。",
+      "definitionEn": "The spinal cord has 30 segments, ends just below the ribs (not at the base of the spine), relays CNS messages, and executes rapid brain-independent spinal reflexes (e.g., hot-object withdrawal, knee jerk); lower spinal injuries impair fewer functions. Neuroplasticity—synapse creation/pruning, glial changes, and neurogenesis—peaks in youth yet enables striking adult recovery (e.g., ABC reporter Bob Woodruff).",
+      "example": "手碰到滾燙鍋柄在痛覺傳到大腦之前便已抽回，全靠脊髓直接由感覺神經觸發運動指令完成反射。",
+      "examTip": "兩個冷門陷阱：(1) 脊髓只延伸到「肋骨下方（just below the ribs）」，不到脊椎底端；(2) 神經可塑性雖在幼年最強，但絕非成年後就消失（Bob Woodruff 案例）！",
+      "pageRef": "pp. 98–108"
+    },
+    {
+      "id": "c03-08",
+      "section": "3.4",
+      "termEn": "Cerebral Cortex, Hemispheric Lateralization & Split-Brain Patients",
+      "termZh": "大腦皮質、半球偏側化與裂腦人研究",
+      "definitionZh": "大腦皮質表面佈滿隆起（腦回 gyri）與溝槽（腦溝 sulci），最深的縱裂（longitudinal fissure）將大腦分為左、右兩半球，各掌管對側身體（左腦控右側、右腦控左側），中間由約 2 億條軸突構成的胼胝體（corpus callosum）相連溝通。功能偏側化（lateralization，Gazzaniga 數十年研究）顯示左腦偏重語言、記憶聯結、選擇性注意與正向情緒，右腦偏重音高辨識、喚起與負向情緒（惟 Banich & Heller 1998 提醒兩半球互動合作比僵化歸屬單側更重要）。嚴重癲癇患者有時會切斷胼胝體成為「裂腦人（split-brain patients）」：當圖片閃現在其「左視野」時，視覺訊號僅進入大多非語言的右腦，因此患者「無法口頭說出」該物名稱，但能用右腦控制的「左手」把該物畫出或選出；一旦語言優勢的左腦看見左手畫出的圖案，便能說出名稱！",
+      "definitionEn": "The cerebral cortex features ridges (gyri) and grooves (sulci), divided into contralateral hemispheres by the longitudinal fissure and linked by the ~200-million-axon corpus callosum. Lateralization research (Gazzaniga) shows left-hemisphere language specialization, though hemispheres interact (Banich & Heller, 1998). In split-brain patients (severed corpus callosum for severe epilepsy), an image in the left visual field reaches only the nonverbal right hemisphere—so the patient cannot name it aloud yet can draw it with the left hand.",
+      "example": "裂腦患者盯住螢幕中央，左側閃過一把湯匙：他口中說「什麼都沒看到」，左手卻能準確從布幕後挑出湯匙。",
+      "examTip": "裂腦人推理 SOP：左視野 → 右腦（非語言，無法口頭說出）→ 控制左手（能畫出／抓出）；右視野 → 左腦（語言優勢，可直接口頭念出）！",
+      "pageRef": "pp. 98–108"
+    },
+    {
+      "id": "c03-09",
+      "section": "3.4",
+      "termEn": "Four Lobes of the Cerebral Cortex (Frontal, Parietal, Temporal, Occipital) & Language Areas",
+      "termZh": "大腦皮質四大腦葉與語言中樞（布洛卡 vs. 韋尼克區）",
+      "definitionZh": "每個半球分為四葉：(1) 額葉（Frontal lobe，延伸至中央溝 central sulcus）：負責推理、動作控制、情緒與語言，內含運動皮質（motor cortex）、掌管高階認知與衝動控制的前額葉皮質（prefrontal cortex，如右前額中風導致左腿無力與在超市直接吃未付費葡萄的 Theona，以及 1848 年鐵棍穿腦的 Phineas Gage——惟 Macmillan 1999 指其性格巨變可能被當時定位論爭雙方誇大）與掌管「語言產出」的布洛卡區（Broca's area，如車禍受損的 Padma 能聽懂指令與閱讀卻無法說話或寫字）；(2) 頂葉（Parietal lobe）：位於額葉後方，含體感覺皮質（somatosensory cortex）處理觸覺、溫度與痛覺，依身體部位表面積與神經密度分配皮質空間（手指遠大於腳趾）；(3) 顳葉（Temporal lobe，太陽穴附近）：掌管聽覺（聽覺皮質）、記憶、情緒與「語言理解」的韋尼克區（Wernicke's area，受損者能流暢發聲卻無法理解語言）；(4) 枕葉（Occipital lobe，腦後最底）：含以視網膜拓撲（retinotopically）排列的初級視覺皮質。",
+      "definitionEn": "The four lobes are: Frontal (motor cortex, prefrontal cortex for reasoning/impulse control—Theona & Phineas Gage—and Broca's area for language production—Padma), Parietal (somatosensory cortex mapping touch/pain/temperature proportionally to nerve density), Temporal (auditory cortex, memory, emotion, and Wernicke's area for speech comprehension), and Occipital (retinotopically organized primary visual cortex).",
+      "example": "患者車禍後能流利說出文法順暢但毫無意義的長句，卻完全聽不懂醫師的簡單指令，提示左顳葉 Wernicke's area 受損。",
+      "examTip": "語言中樞鐵律：**Broca（額葉）＝ 語言產出**（能理解但講不出、寫不出）；**Wernicke（顳葉）＝ 語言理解**（能發聲但聽不懂）！",
+      "pageRef": "pp. 98–108"
+    },
+    {
+      "id": "c03-10",
+      "section": "3.4",
+      "termEn": "Subcortical Forebrain (Thalamus & Limbic System), Midbrain & Hindbrain",
+      "termZh": "前腦皮質下結構（丘腦與邊緣系統）、中腦與後腦",
+      "definitionZh": "前腦皮質下包含：(1) 丘腦（Thalamus）：大腦感覺中繼站，除「嗅覺（smell）」外的所有感覺皆先經丘腦再轉送皮質；(2) 邊緣系統（Limbic system，嗅覺直達此處故氣味極易喚起情緒記憶）：核心三結構為海馬迴（hippocampus：學習與外顯記憶鞏固，1953 年 27 歲的 H.M. 切除海馬迴與杏仁核後無法形成新外顯記憶但仍能學會新技能）、杏仁核（amygdala：情緒體驗與賦予記憶情緒意義）與下視丘（hypothalamus：體溫/食慾/血壓恆定、性動機，且是神經系統與內分泌系統的介面）。中腦（Midbrain）含網狀結構（reticular formation：睡眠覺醒、警覺與動作，實則向上延伸至前腦、向下至後腦）與產生多巴胺的黑質（substantia nigra）及腹側被蓋區（VTA：動作、獎賞、情緒與成癮，退化涉及帕金森氏症）。後腦（Hindbrain）含延腦（medulla：呼吸、血壓、心跳等維生自動功能）、橋腦（pons，「橋樑」：連結後腦與其餘大腦並調節睡眠腦活動——Terri Schiavo 皮質全萎縮卻因延腦與橋腦完好而維持呼吸、偶爾動眼呻吟）與小腦（cerebellum，「小腦」：平衡、協調、動作技能與「程序記憶 procedural memory」，故 H.M. 仍可學會新動作技能）。",
+      "definitionEn": "Subcortical forebrain structures include the thalamus (sensory relay for all senses EXCEPT smell) and limbic system (hippocampus for explicit memory consolidation—H.M.; amygdala for emotion/emotional memory; hypothalamus for homeostasis and nervous–endocrine interface). The midbrain houses the reticular formation (arousal/sleep-wake) and dopamine-producing substantia nigra & VTA (movement/reward/Parkinson's). The hindbrain comprises the medulla (breathing/heart rate/BP), pons (bridge/sleep), and cerebellum (balance, coordination, procedural memory).",
+      "example": "H.M. 切除海馬迴後不記得自己玩過電腦，卻能一次比一次熟練地操作鍵盤，因為掌管程序記憶的小腦（cerebellum）完好無損。",
+      "examTip": "四大解剖必殺點：(1) 唯一繞過丘腦直達邊緣系統的感覺＝嗅覺；(2) H.M. 不能形成外顯記憶（海馬迴）但能學技能（小腦）；(3) 帕金森氏症退化＝中腦黑質與 VTA；(4) Terri Schiavo 維持呼吸靠延腦與橋腦（腦幹）。",
+      "pageRef": "pp. 98–108"
+    },
+    {
+      "id": "c03-11",
+      "section": "3.4",
+      "termEn": "Brain Imaging Techniques (CT, PET, MRI, fMRI & EEG)",
+      "termZh": "五大腦造影技術比較（CT、PET、MRI、fMRI、EEG）",
+      "definitionZh": "五種主要腦造影依物理原理分為三類：(1) 輻射類：CT（電腦斷層）整合多張 X 光呈現腦結構，常用於偵測腫瘤或腦萎縮；PET（正子斷層）讓受試者喝下或注射微放射性示蹤劑（tracer）追蹤血流繪製腦活動粗略圖，但細節差、時間精準度差且具輻射暴露，現多由 fMRI 取代（惟 CT/PET 複合技術仍用於檢視神經傳導物質受體活動與思覺失調症研究）；(2) 磁場類：MRI 運用強磁場使細胞氫原子移動並接收電磁訊號繪出高解析結構圖；fMRI 原理相同但進一步追蹤血流與血氧濃度隨時間變化，空間細節與時間準確度皆優於 PET 且無輻射；(3) 電活動類：EEG（腦電圖）以頭皮電極陣列記錄整體腦波頻率（frequency）與振幅（amplitude），具「毫秒級（milliseconds）」超高時間精準度，特適用於睡眠障礙研究，但不提供精確空間定位。",
+      "definitionEn": "Brain imaging spans radiation-based CT (X-rays for structural tumors/atrophy) and PET (radioactive tracer for coarse blood-flow activity; still paired with CT for receptor imaging), magnetic-field MRI (high-detail structure via hydrogen atoms) and fMRI (blood flow/oxygen changes over time with better detail and timing than PET), and electrical EEG (scalp electrodes measuring brainwave frequency/amplitude at millisecond precision without precise spatial localization, ideal for sleep research).",
+      "example": "想以毫秒級精度分析失眠患者的睡眠腦波分期應選 EEG；想無輻射觀察解題時活化的精細腦區應選 fMRI；想結合結構與受體活性研究思覺失調症可用 CT/PET。",
+      "examTip": "造影快選口訣：看腫瘤用 X 光 → CT；喝放射性示蹤劑 → PET；強磁場看結構 → MRI；強磁場無輻射看血氧活動 → fMRI；頭皮電極毫秒級測睡眠腦波（無精準定位）→ EEG！",
+      "pageRef": "pp. 98–108"
+    },
+    {
+      "id": "c03-12",
+      "section": "3.5",
+      "termEn": "The Endocrine System, Major Glands & Hormones vs. Neurotransmitters",
+      "termZh": "內分泌系統、主要腺體與荷爾蒙 vs. 神經傳導物質",
+      "definitionZh": "內分泌系統由分泌荷爾蒙（hormones）的腺體構成。與神經傳導物質相同，荷爾蒙也須結合受體傳遞訊號；不同處在於荷爾蒙分泌進入「血液循環」流遍全身，因此作用範圍廣泛（widespread，神經傳導物質為局部 localized）、起效較慢（slower）但持續時間更長（longer lasting）。中樞下視丘指揮「主腺（master gland）」腦垂腺（pituitary gland：控制其他腺體並分泌生長激素、止痛腦內啡與體液調節荷爾蒙）。主要腺體（Table 3.2）：甲狀腺（thyroid：甲狀腺素 thyroxine 調控代謝、生長與食慾；亢進如自體免疫 Graves' disease 致躁動、突眼、體重減輕；低下致疲倦怕冷）；松果體（pineal：褪黑激素 melatonin 調控睡眠等生理節律）；腎上腺（adrenal，位於腎臟上方：腎上腺素與正腎上腺素調控壓力反應）；胰臟（pancreas：胰島素 insulin 降血糖、升糖素 glucagon 升血糖；胰島素不足致糖尿病）；性腺（gonads：卵巢 ovaries 分泌雌激素 estrogen 與黃體素 progesterone；睪丸 testes 分泌雄性素如睪固酮 testosterone）。濫用模擬睪固酮的合成代謝類固醇（anabolic steroids，如棒球明星 A-Rod 案）會引發痤瘡、心臟病、劇烈情緒波動與攻擊行為。",
+      "definitionEn": "Endocrine glands secrete hormones into the bloodstream, producing slower, longer-lasting, widespread effects compared with localized, rapid neurotransmitters. Directed by the hypothalamus, the pituitary ('master gland') regulates other glands and secretes growth hormone, endorphins, and fluid-regulating hormones. Key glands include thyroid (thyroxine/metabolism; Graves' disease vs. hypothyroidism), pineal (melatonin/sleep), adrenal (epinephrine/norepinephrine/stress), pancreas (insulin lowers, glucagon raises blood glucose; diabetes), and gonads (ovaries/testes sex hormones).",
+      "example": "病人出現躁動、眼球突出與體重驟降，檢驗顯示甲狀腺素過高，符合自體免疫引起的 Graves' disease（甲狀腺機能亢進）。",
+      "examTip": "必背對比：荷爾蒙（血流、廣泛、慢起效、長持續）vs. 神經傳導物質（突觸間隙、局部、快起效、短持續）；Insulin 降血糖 vs. Glucagon 升血糖；Graves' disease 是甲狀腺「亢進（hyperthyroidism）」！",
+      "pageRef": "pp. 109–111"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "id": "pair03-01",
+      "category": "Genetic Perspectives",
+      "left": {
+        "termEn": "Evolutionary Psychology",
+        "termZh": "演化心理學",
+        "keyPoint": "聚焦全人類經過數百萬年演化而成的「普遍行為與認知模式」（如恐懼反應、擇偶、合作）。"
+      },
+      "right": {
+        "termEn": "Behavioral Genetics",
+        "termZh": "行為遺傳學",
+        "keyPoint": "透過雙胞胎與收養研究，探討當下「個體之間的差異」如何由基因與環境交互作用產生。"
+      },
+      "trapWarning": "區分關鍵詞：Universal evolved patterns（普遍性）→ Evolutionary psychology；Individual differences via twin/adoption studies（個體差異）→ Behavioral genetics。"
+    },
+    {
+      "id": "pair03-02",
+      "category": "Genetics Terminology",
+      "left": {
+        "termEn": "Genotype",
+        "termZh": "基因型",
+        "keyPoint": "個體從精卵遺傳而來的實際 DNA 基因組成（例如 Bb 或 bb）。"
+      },
+      "right": {
+        "termEn": "Phenotype",
+        "termZh": "表現型",
+        "keyPoint": "由基因型與環境共同影響而外顯的可觀察特徵（例如美人溝下巴、身高或疾病表現）。"
+      },
+      "trapWarning": "同卵雙胞胎擁有完全相同的 Genotype，但因環境與表觀遺傳差異，仍可能出現不同的 Phenotype（如一人罹癌一人健康）。"
+    },
+    {
+      "id": "pair03-03",
+      "category": "Gene–Environment Models",
+      "left": {
+        "termEn": "Range of Reaction",
+        "termZh": "反應範圍",
+        "keyPoint": "主張基因畫出固定的潛能上下界限，環境決定個體最終落於該界限內的何處。"
+      },
+      "right": {
+        "termEn": "Epigenetics",
+        "termZh": "表觀遺傳學",
+        "keyPoint": "視基因表現具高度彈性而非固定受限，研究相同基因型如何在環境調控下表現出迥異的表現型。"
+      },
+      "trapWarning": "課文特別強調 Epigenetics 與 Range of reaction 的最大差異在於「基因型並非固定且受限（not fixed and limited）」。"
+    },
+    {
+      "id": "pair03-04",
+      "category": "Neuropharmacology",
+      "left": {
+        "termEn": "Agonist vs. Antagonist",
+        "termZh": "促效劑 vs. 拮抗劑",
+        "keyPoint": "皆直接結合「突觸後受體」：Agonist 模擬並啟動受體（如帕金森氏症多巴胺促效劑）；Antagonist 佔據卻阻斷受體（如思覺失調症抗精神病藥）。"
+      },
+      "right": {
+        "termEn": "Reuptake Inhibitor (e.g., SSRI)",
+        "termZh": "再吸收抑制劑",
+        "keyPoint": "不直接模擬結合受體，而是阻止未用完的神經傳導物質被泵回突觸前細胞，延長其在突觸間隙的作用時間（如 Prozac、Paxil、Zoloft）。"
+      },
+      "trapWarning": "注意機制細分：Agonist 強化訊號靠「模仿結合受體」；SSRI 強化訊號靠「阻止再吸收（reuptake）」，課文明確將兩者對照區分！"
+    },
+    {
+      "id": "pair03-05",
+      "category": "Peripheral Nerve Fibers",
+      "left": {
+        "termEn": "Afferent Fibers (Sensory Neurons)",
+        "termZh": "傳入纖維（感覺神經元）",
+        "keyPoint": "將感官訊息「傳向（moving toward / Arrive）」中樞神經系統（CNS）。"
+      },
+      "right": {
+        "termEn": "Efferent Fibers (Motor Neurons)",
+        "termZh": "傳出纖維（運動神經元）",
+        "keyPoint": "將動作指令從 CNS「傳出（moving away from / Exit）」至骨骼肌。"
+      },
+      "trapWarning": "課文官方助記法：Afferent = Arrive（感覺到達 CNS）；Efferent = Exit（運動離開 CNS）！"
+    },
+    {
+      "id": "pair03-06",
+      "category": "Autonomic Divisions",
+      "left": {
+        "termEn": "Sympathetic Nervous System",
+        "termZh": "交感神經系統",
+        "keyPoint": "啟動戰或逃反應：瞳孔放大、心跳血壓升、膀胱放鬆、肝臟釋放葡萄糖、腎上腺素激增。"
+      },
+      "right": {
+        "termEn": "Parasympathetic Nervous System",
+        "termZh": "副交感神經系統",
+        "keyPoint": "恢復日常休息恆定：心跳血壓恢復正常、瞳孔縮小、恢復膀胱控制、肝臟將葡萄糖存成肝醣（glycogen）。"
+      },
+      "trapWarning": "最容易猜反的細節是「膀胱」與「肝臟」：交感神經使膀胱放鬆（bladder relaxes）並釋放葡萄糖；副交感神經恢復膀胱控制並儲存肝醣！"
+    },
+    {
+      "id": "pair03-07",
+      "category": "Cortical Landmarks",
+      "left": {
+        "termEn": "Gyri (Singular: Gyrus)",
+        "termZh": "腦回（隆起）",
+        "keyPoint": "大腦皮質表面的摺疊隆起或脊狀凸起（bumps or ridges）。"
+      },
+      "right": {
+        "termEn": "Sulci (Singular: Sulcus / Fissure)",
+        "termZh": "腦溝／腦裂（凹槽）",
+        "keyPoint": "大腦皮質表面的凹陷溝槽（grooves）；最深者稱 fissure（如分隔左右半球的 longitudinal fissure）。"
+      },
+      "trapWarning": "切勿把隆起（gyri）與凹槽（sulci）記反！可用 G-yri 聯想「鼓起」，S-ulci 聯想「深溝（slot）」。"
+    },
+    {
+      "id": "pair03-08",
+      "category": "Language Centers",
+      "left": {
+        "termEn": "Broca's Area (Frontal Lobe)",
+        "termZh": "布洛卡區（額葉）",
+        "keyPoint": "位於左額葉，掌管「語言產出」；受損者（如 Padma）理解力佳、能閱讀，卻難以說出或寫出有意義語句。"
+      },
+      "right": {
+        "termEn": "Wernicke's Area (Temporal Lobe)",
+        "termZh": "韋尼克區（顳葉）",
+        "keyPoint": "位於左顳葉，掌管「語言理解」；受損者能說出流暢語言形式，卻無法理解語言含義。"
+      },
+      "trapWarning": "同時考腦葉位置與症狀：Broca＝額葉（Frontal）＋產出受損；Wernicke＝顳葉（Temporal）＋理解受損！"
+    },
+    {
+      "id": "pair03-09",
+      "category": "Memory Brain Structures",
+      "left": {
+        "termEn": "Hippocampus (Limbic System / Forebrain)",
+        "termZh": "海馬迴",
+        "keyPoint": "負責將新學習鞏固為「外顯記憶（explicit memory，事實與事件）」，H.M. 切除後無法記住新事實或新面孔。"
+      },
+      "right": {
+        "termEn": "Cerebellum (Hindbrain)",
+        "termZh": "小腦",
+        "keyPoint": "除平衡與動作協調外，亦負責「程序記憶（procedural memory，操作技能）」，故 H.M. 仍能學會新動作技能。"
+      },
+      "trapWarning": "不要誤以為「記憶全部歸海馬迴管」——外顯陳述性記憶靠海馬迴，動作技能程序記憶靠小腦，情緒記憶標記靠杏仁核！"
+    },
+    {
+      "id": "pair03-10",
+      "category": "Brain Imaging Modalities",
+      "left": {
+        "termEn": "PET vs. fMRI (Functional Activity)",
+        "termZh": "PET 與 fMRI（功能活動造影）",
+        "keyPoint": "PET 須注入放射性示蹤劑且細節與時間精度差；fMRI 採磁場追蹤血氧變化，無輻射且空間細節與時間精度皆優於 PET。"
+      },
+      "right": {
+        "termEn": "CT / MRI (Structural) vs. EEG (Electrical Timing)",
+        "termZh": "CT/MRI（結構）與 EEG（毫秒腦波）",
+        "keyPoint": "CT（X 光）與 MRI（磁場）拍靜態結構；EEG 以頭皮電極達「毫秒級」時間精度記錄整體腦波，但無法精準定位活動位置。"
+      },
+      "trapWarning": "看到「無需知道精確空間位置、需要毫秒級時間精度研究睡眠」必選 EEG；看到「看結構與受體活性結合」找 CT/PET！"
+    },
+    {
+      "id": "pair03-11",
+      "category": "Blood Sugar Hormones",
+      "left": {
+        "termEn": "Insulin (Pancreas)",
+        "termZh": "胰島素",
+        "keyPoint": "由胰臟分泌，負責「降低（lowering）」血糖濃度；分泌不足導致糖尿病（diabetes）。"
+      },
+      "right": {
+        "termEn": "Glucagon (Pancreas)",
+        "termZh": "升糖素",
+        "keyPoint": "同由胰臟分泌，負責「提高（raising）」血糖濃度，與胰島素共同維持全天血糖穩定。"
+      },
+      "trapWarning": "不要把 Glucagon（荷爾蒙，升血糖）和 Glycogen（肝臟儲存的肝醣分子）混為一談，也別弄反 Insulin（降）與 Glucagon（升）！"
+    },
+    {
+      "id": "pair03-12",
+      "category": "Chemical Messengers",
+      "left": {
+        "termEn": "Neurotransmitters (Nervous System)",
+        "termZh": "神經傳導物質",
+        "keyPoint": "釋放於極近的突觸間隙中，作用「局部（localized）」、起效快速、作用短暫。"
+      },
+      "right": {
+        "termEn": "Hormones (Endocrine System)",
+        "termZh": "荷爾蒙（激素）",
+        "keyPoint": "由腺體分泌進「血液循環」流遍全身，作用「廣泛（widespread）」、起效較慢（slower）但持續更久（longer lasting）。"
+      },
+      "trapWarning": "兩者的共同點是「皆屬化學信使且須與受體結合」，三大差異為「局部 vs. 廣泛、快 vs. 慢、短暫 vs. 持久」。"
+    }
+  ],
+  "classicStudies": [
+    {
+      "id": "study03-01",
+      "researcher": "Gong et al. / Yudell et al.",
+      "year": "2013 / 2016",
+      "nameEn": "Sickle-Cell Heterozygote Advantage & Human Genome Diversity Beyond Race",
+      "nameZh": "鐮刀型貧血異合子瘧疾優勢與種族遺傳迷思",
+      "section": "3.1",
+      "paradigm": "分析非洲瘧疾流行區鐮刀型貧血基因攜帶者的生存優勢（Gong et al., 2013），並檢視人類基因組定序後種族分類在遺傳學上的效度（Yudell et al., 2016）。",
+      "keyFindings": "異合子帶因者獲瘧疾保護而使突變基因存續，純合子卻患嚴重貧血且不具免疫；人類基因組證實同一種族「內部」的遺傳變異大於種族「之間」，故醫學遺傳研究應以祖源（ancestry）取代種族（race）。",
+      "examAngle": "考自然選擇的環境依賴性（非洲有利 vs. 美國不利）與 Yudell et al.（2016）種族內變異大於種族間變異的核心結論。",
+      "pageRef": "pp. 83–89"
+    },
+    {
+      "id": "study03-02",
+      "researcher": "Tienari et al.",
+      "year": "2004",
+      "nameEn": "Finnish Adoptive Family Study of Schizophrenia (Gene × Environment)",
+      "nameZh": "思覺失調症收養家庭基因與環境交互研究",
+      "section": "3.1",
+      "paradigm": "依「遺傳風險高低（生母是否患思覺失調症）」與「收養家庭環境健康與否（健康 vs. 混亂）」將被收養者分為 2×2 四組，比較其日後罹患思覺失調症或精神病性障礙之比率。",
+      "keyFindings": "高遺傳風險＋混亂家庭組發病率飆升至 36.8%，但高遺傳風險＋健康家庭組僅 5.8%，與低遺傳風險＋混亂家庭（5.3%）及低風險＋健康家庭（4.8%）相去無幾，證實遺傳脆弱性與環境壓力二者皆為關鍵。",
+      "examAngle": "極適合做成 2×2 數據表格題！核心結論：單有高遺傳風險並不足以導致高發病率（健康家庭組僅 5.8%），基因與環境交互才是關鍵。",
+      "pageRef": "pp. 83–89"
+    },
+    {
+      "id": "study03-03",
+      "researcher": "Suzanna Herculano-Houzel / Azevedo et al.",
+      "year": "2009 / 2012",
+      "nameEn": "Revisiting the Glia-to-Neuron Ratio in the Human Brain",
+      "nameZh": "重新測定人腦膠細胞與神經元比例",
+      "section": "3.2",
+      "paradigm": "以新型細胞計數法重新檢驗神經科學界沿用數十年「人腦膠細胞數量遠遠多於神經元」的傳統假設。",
+      "keyFindings": "證實人腦中膠細胞與神經元的真實比例接近 1:1，顯示人腦在細胞結構比例上與其他靈長類大腦比過去認為的更加相似。",
+      "examAngle": "高頻迷思破除題：正確比例約 **1:1**，而非舊教科書流傳的 10:1！",
+      "pageRef": "pp. 90–95"
+    },
+    {
+      "id": "study03-04",
+      "researcher": "Connors & Long / March et al.",
+      "year": "2004 / 2007",
+      "nameEn": "Electrical Synapses (Gap Junctions) & Combined Pharmacotherapy + Psychotherapy",
+      "nameZh": "電突觸傳導速率與藥物合併心理治療成效研究",
+      "section": "3.2",
+      "paradigm": "Connors & Long（2004）檢驗透過間隙連接直接通電的電突觸特性；March et al.（2007）比較單獨藥物治療與藥物合併心理／行為治療的臨床成效。",
+      "keyFindings": "腦中電突觸數量遠少於化學突觸，但傳導速度「快得多」；臨床上將精神藥物（通常需數週起效且具副作用與個體差異）合併心理或行為療法，通常比單一療法更有效。",
+      "examAngle": "破除「神經突觸全部都是化學突觸」及「精神藥物一吃立刻見效」兩大絕對化錯誤。",
+      "pageRef": "pp. 90–95"
+    },
+    {
+      "id": "study03-05",
+      "researcher": "Chandola, Brunner, & Marmot / Glaser & Kiecolt-Glaser",
+      "year": "2006 / 2005",
+      "nameEn": "Chronic Psychological Stress, Heart Disease & Immune Suppression",
+      "nameZh": "慢性心理壓力反覆啟動交感神經與心臟免疫傷害",
+      "section": "3.3",
+      "paradigm": "探討現代人面對無法靠實際打鬥或逃跑解決的長期心理壓力時，反覆啟動交感神經戰或逃反應對心血管與免疫系統的長期影響。",
+      "keyFindings": "雖然戰或逃反應對遠古祖先應付實體猛獸極具適應價值，但在現代持續心理壓力下反覆啟動會顯著增加心臟病易感性並損害免疫系統功能。",
+      "examAngle": "連結交感神經演化適應性與現代慢性壓力致病機制的跨章節橋樑（亦銜接 Ch. 14）。",
+      "pageRef": "pp. 96–97"
+    },
+    {
+      "id": "study03-06",
+      "researcher": "Michael Gazzaniga / Banich & Heller",
+      "year": "2005 / 1998",
+      "nameEn": "Split-Brain Lateralization Research & Hemispheric Interaction",
+      "nameZh": "裂腦人偏側化研究與雙半球整合互動",
+      "section": "3.4",
+      "paradigm": "對因嚴重癲癇而切斷胼胝體的裂腦患者分別於左、右單側視野呈現圖像，檢驗其口語命名與左手繪圖反應；Banich & Heller（1998）則綜合評述半球優勢研究的一致性。",
+      "keyFindings": "左視野影像僅入非語言右腦故無法口語命名卻可用左手畫出，證實語言高度偏側於左腦；惟其他行為的半球優勢結果並不一致，理解兩半球如何協同互動比硬分左右腦更準確。",
+      "examAngle": "必考裂腦人「左視野→右腦→說不出但左手畫得出」推論，並防範「左腦人／右腦人完全獨立運作」的過度簡化陷阱。",
+      "pageRef": "pp. 98–108"
+    },
+    {
+      "id": "study03-07",
+      "researcher": "Phineas Gage (Macmillan, 1999) & Theona Case",
+      "year": "1848 / 1999",
+      "nameEn": "Frontal Lobe / Prefrontal Cortex Injury & Localization Debate",
+      "nameZh": "蓋吉鐵棍穿腦案、Theona 中風案與腦功能定位論戰",
+      "section": "3.4",
+      "paradigm": "1848 年 25 歲鐵路工頭 Phineas Gage 左臉遭鐵棍穿過左前額葉並切斷額葉與邊緣系統通路後出現衝動與性格改變；62 歲 Theona 右額葉中風後左腿無力並在超市直接吃未付費水果。",
+      "keyFindings": "兩案共同證實前額葉皮質（及與邊緣系統連線）掌管判斷、推理與情緒衝動控制，且運動皮質呈對側控制；但 Macmillan（1999）提醒因 19 世紀定位論爭與資料有限，Gage 的性格劇變可能曾遭誇大渲染。",
+      "examAngle": "同時掌握前額葉功能（衝動控制、對側運動）與 Macmillan（1999）對 Gage 傳說過度誇大的歷史審慎態度！",
+      "pageRef": "pp. 98–108"
+    },
+    {
+      "id": "study03-08",
+      "researcher": "Padma Case (Broca's Area) vs. Wernicke's Area Lesions",
+      "year": "Classic Clinical Cases",
+      "nameEn": "Dissociation Between Language Production and Comprehension",
+      "nameZh": "語言產出（布洛卡區）與語言理解（韋尼克區）雙重分離",
+      "section": "3.4",
+      "paradigm": "比較左額葉 Broca's area 車禍受損的電機工程師 Padma，與左顳葉 Wernicke's area 受損患者在口說、書寫、閱讀與聽覺理解上的表現差異。",
+      "keyFindings": "Padma 口腔聲帶完全正常且能聽從指示與閱讀，卻完全喪失口語與書寫產出能力；反之 Wernicke 區受損者能說出流暢語句形式，卻無法理解語言含義。",
+      "examAngle": "經典語言區定位對照：Broca（額葉）管產出、Wernicke（顳葉）管理解。",
+      "pageRef": "pp. 98–108"
+    },
+    {
+      "id": "study03-09",
+      "researcher": "Henry Molaison (H.M.) — Squire / Hardt et al.",
+      "year": "1953 / 2009–2010",
+      "nameEn": "Bilateral Hippocampal & Amygdala Removal in Patient H.M.",
+      "nameZh": "病患 H.M. 雙側海馬迴與杏仁核切除個案",
+      "section": "3.4",
+      "paradigm": "1953 年 27 歲的 H.M. 為控制嚴重癲癇手術切除海馬迴與杏仁核，研究者對其展開長達數十年的記憶系統測試。",
+      "keyFindings": "癲癇明顯改善，但 H.M. 永遠喪失將新資訊鞏固為「外顯記憶」（新事實、新面孔、剛發生事件）的能力；然而因小腦完好，他仍能學會新的動作操作技能（程序記憶），只是事後完全不記得學過。",
+      "examAngle": "心理學史上最著名個案之一：區分海馬迴（外顯記憶鞏固）與小腦（程序技能記憶）。",
+      "pageRef": "pp. 98–108"
+    },
+    {
+      "id": "study03-10",
+      "researcher": "Bob Woodruff (Fernandez)",
+      "year": "2008",
+      "nameEn": "Adult Recovery from Traumatic Brain Injury via Neuroplasticity",
+      "nameZh": "記者 Bob Woodruff 腦傷康復與成人神經可塑性",
+      "section": "3.4",
+      "paradigm": "追蹤 ABC 新聞記者 Bob Woodruff 在伊拉克遇炸彈爆炸致嚴重創傷性腦傷、記憶與語言受損後，接受密集認知與語言復健之恢復歷程。",
+      "keyFindings": "展現高度顯著的功能恢復，證實神經可塑性（新生突觸、修剪、膠細胞變化與新神經元誕生）雖在幼年期最強，在成年大腦遭受重創後仍具可觀的重組修復潛力。",
+      "examAngle": "打破「成年人大腦完全定型無可塑性」的常見誤解。",
+      "pageRef": "pp. 98–108"
+    },
+    {
+      "id": "study03-11",
+      "researcher": "Terri Schiavo Case",
+      "year": "1990–2005",
+      "nameEn": "Persistent Vegetative State: Cortical Atrophy with Intact Brainstem",
+      "nameZh": "泰瑞·夏沃持續植物人狀態：皮質萎縮與完好腦幹",
+      "section": "3.4",
+      "paradigm": "1990 年因暴食症誘發心臟驟停長時間缺氧導致大腦皮質完全無活動且永久萎縮，但在維持呼吸管下存活 15 年並偶爾出現眼球轉動與呻吟聲。",
+      "keyFindings": "雖然掌管思考、自主動作與感受的大腦皮質已徹底受損，但完好的腦幹（延腦 medulla 與橋腦 pons）仍維持自主呼吸並產生非自主的眼球動作與呻吟，凸顯前腦高階意識與後腦維生反射的明確分工。",
+      "examAngle": "透過臨床倫理案例精準記憶「腦幹（延腦＋橋腦）獨立維持呼吸與非自主反射，不代表大腦皮質具意識」。",
+      "pageRef": "pp. 98–108"
+    },
+    {
+      "id": "study03-12",
+      "researcher": "National Institute on Drug Abuse (Alex Rodriguez Case)",
+      "year": "2001",
+      "nameEn": "Anabolic Steroids as Synthetic Testosterone & Behavioral/Health Risks",
+      "nameZh": "運動員合成代謝類固醇濫用與身心風險",
+      "section": "3.5",
+      "paradigm": "檢視運動員違法使用模擬睪固酮的合成代謝類固醇（anabolic steroids，如大聯盟球員 Alex Rodriguez 醜聞）對肌肉、心血管與情緒行為的影響。",
+      "keyFindings": "雖可能增加肌力與耐力，但並非人人有效，且伴隨從外觀（痤瘡）到致命（心臟病發作）等嚴重風險，並會引發顯著情緒劇變與攻擊行為增加。",
+      "examAngle": "結合性腺荷爾蒙（睪固酮）與荷爾蒙失衡影響情緒和攻擊行為的實務考點。",
+      "pageRef": "pp. 109–111"
+    }
+  ],
+  "pdfPages": "pp. 83–120",
+  "theoryEvidence": [
+    {
+      "id": "te03-01",
+      "section": "§3.1",
+      "theoryEn": "Range of Reaction, Genetic-Environmental Correlation & Epigenetics",
+      "theoryZh": "反應幅度、基因—環境相關與表觀遺傳",
+      "claim": "基因決定生物潛能與傾向，但環境刺激決定潛能發揮程度，且環境經驗會透過表觀遺傳開關調控基因表現。",
+      "supportingEvidence": "同卵雙胞胎縱貫研究顯示即便 DNA 完全相同，生活壓力與環境差異仍會隨年齡累積不同的表觀遺傳標記與疾病風險。",
+      "limitsChallenges": "行為遺傳學估算的「遺傳度（heritability）」僅適用特定群體變異比例，絕不可錯誤解讀為單一個體的基因決定論。"
+    },
+    {
+      "id": "te03-02",
+      "section": "§3.2",
+      "theoryEn": "All-or-None Action Potential & Synaptic Transmission",
+      "theoryZh": "全有全無動作電位與突觸傳遞",
+      "claim": "神經元達閾值後沿軸突產生強度固定、再生性的動作電位；跨突觸則靠化學神經傳導物質與受體結合（致效／拮抗）傳遞訊號。",
+      "supportingEvidence": "單細胞電生理紀錄與精神藥理學（如 SSRI 阻斷血清素再回收、L-DOPA 補充帕金森氏症多巴胺）高度證實電—化學雙階段傳導機制。",
+      "limitsChallenges": "單一神經傳導物質往往同時參與多種功能，將某種情緒或疾病過度簡化為「單一化學失衡」已證實過於片面。"
+    },
+    {
+      "id": "te03-03",
+      "section": "§3.4",
+      "theoryEn": "Localization of Function vs. Neural Plasticity & Networks",
+      "theoryZh": "大腦功能定位 vs. 神經可塑性與分散網絡",
+      "claim": "特定腦區具專責功能（如 Broca 區司語言產出、Wernicke 區司語言理解），但大腦亦具跨區重組與終生可塑性。",
+      "supportingEvidence": "失語症與 Phineas Gage 前額葉受損個案證實功能分化；裂腦研究（Sperry & Gazzaniga）展現左右半球側化；中風復健與盲人視覺皮質重用證實可塑性。",
+      "limitsChallenges": "當代神經科學已超越「一區一功能」的簡化地圖，改以大尺度功能連結網絡（connectome）解釋高階認知；流俗「左腦理性、右腦創意」神話缺乏實證。"
+    },
+    {
+      "id": "te03-04",
+      "section": "§3.4",
+      "theoryEn": "Neuroimaging Trade-offs (EEG / fMRI / PET / CT)",
+      "theoryZh": "神經造影技術之時空解析度權衡",
+      "claim": "不同造影工具各具物理限制：EEG 具毫秒級時間解析度；fMRI 具高空間解析度且無輻射；PET 需放射性示蹤劑；CT 用 X 光看結構。",
+      "supportingEvidence": "結合 EEG/ERP 追蹤數百毫秒內的聽覺區辨與 fMRI 定位深層皮質活化，已成為認知神經科學標準互補策略。",
+      "limitsChallenges": "fMRI 測量的是血氧（BOLD）間接指標，時間延遲數秒，且「某腦區亮起」屬相關而非因果（無法單憑 fMRI 證明該區為該行為所必需）。"
+    }
+  ],
+  "furtherReading": [
+    {
+      "id": "fr03-01",
+      "section": "§3.4",
+      "authors": "Michael S. Gazzaniga",
+      "year": "2005",
+      "title": "Forty-five years of split-brain research and still going strong",
+      "venue": "Nature Reviews Neuroscience, 6(8), 653–659",
+      "takeawayZh": "系統回顧裂腦病人研究如何揭示左右腦側化與左腦「詮釋者（interpreter）」機制。",
+      "url": "https://scholar.google.com/scholar?q=Gazzaniga+2005+Forty-five+years+of+split-brain+research+Nature+Reviews+Neuroscience"
+    },
+    {
+      "id": "fr03-02",
+      "section": "§3.4",
+      "authors": "Antonio R. Damasio",
+      "year": "1994",
+      "title": "Descartes' Error: Emotion, Reason, and the Human Brain",
+      "venue": "Putnam Publishing",
+      "takeawayZh": "透過 Phineas Gage 與前額葉受損個案，提出情緒標記對理性決策不可或缺（軀體標記假說）。",
+      "url": "https://scholar.google.com/scholar?q=Antonio+Damasio+1994+Descartes+Error+Emotion+Reason+and+the+Human+Brain"
+    },
+    {
+      "id": "fr03-03",
+      "section": "§3.1–3.2",
+      "authors": "Eric R. Kandel",
+      "year": "2001",
+      "title": "The molecular biology of memory storage: A dialogue between genes and synapses",
+      "venue": "Science, 294(5544), 1030–1038",
+      "takeawayZh": "諾貝爾獎得主演講，揭示經驗如何透過基因表現與突觸可塑性重塑大腦神經迴路。",
+      "url": "https://scholar.google.com/scholar?q=Kandel+2001+The+molecular+biology+of+memory+storage+Science"
+    }
+  ]
+}

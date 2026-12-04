@@ -1,0 +1,1116 @@
+{
+  "chapterId": "ch05",
+  "titleEn": "Sensation and Perception",
+  "titleZh": "感覺與知覺",
+  "styleGuideVersion": "CUHK-Midterm-Aligned-v2-Expanded21",
+  "questions": [
+    {
+      "id": "ch05-p1-01",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.1",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "When a smartphone screen lights up in a pitch-black movie theater, almost everyone in the row immediately notices the sudden burst of light. Yet the exact same phone screen lighting up inside a brightly lit basketball arena goes completely unnoticed. Which psychophysical principle best explains this contrast?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Weber's law for the difference threshold (jnd), which states that the detectable change in a stimulus is a constant fraction of the original stimulus intensity.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 5.1 正是以「黑電影院 vs. 亮籃球場手機亮屏」闡釋韋伯定律（Weber's law）：差異閾值（jnd）會隨原刺激強度按恆定比例改變，背景越亮所需增量越大。"
+        },
+        {
+          "id": "B",
+          "text": "The absolute threshold, which remains a fixed constant energy level required to detect any stimulus 50% of the time regardless of background intensity.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。絕對閾值測的是極度控制下偵測到「有沒有」的 50% 最小能量，並不會隨背景光線強弱成比例變化。"
+        },
+        {
+          "id": "C",
+          "text": "Transduction failure, in which bright stadium lights permanently block retinal photoreceptors from converting light waves into neural impulses.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（機制錯誤）。明亮球場中視網膜感光細胞仍正常進行能量轉換（transduction），只是亮度增幅未達當時背景的差異閾值（jnd）。"
+        },
+        {
+          "id": "D",
+          "text": "Subliminal messaging, in which the smartphone light falls below the physiological threshold of sensory receptors in both venues.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。手機亮屏本身遠高於生理絕對閾值，差別在於相對背景亮度的變化比例（jnd）。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "暗戲院 vs. 亮球場手機螢幕 ＝ 差異閾值（jnd）依原刺激強度呈恆定比例變化的 Weber's law 經典考題！"
+    },
+    {
+      "id": "ch05-p1-02",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.1",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Consider three everyday moments: (1) A server drops a tray of dishes in a noisy cafe, instantly snapping your attention toward the crash; (2) You deliberately scan only tables and counters—never the ceiling fan—while searching for your yellow key fob; (3) After 20 minutes of watching TV, you stop noticing a bright construction light flashing steadily outside your hotel window. Respectively, these illustrate:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Top-down processing, bottom-up processing, and inattentional blindness.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（三項全錯）。盤子巨響強制吸引注意屬 Bottom-up、依經驗搜尋桌面找鑰匙屬 Top-down、對持續閃光不再察覺屬 Sensory adaptation。"
+        },
+        {
+          "id": "B",
+          "text": "Bottom-up processing, signal detection theory, and transduction.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（後兩項錯置）。依過往知識刻意搜找鑰匙屬 Top-down processing；長期不變閃光不再被知覺屬 Sensory adaptation。"
+        },
+        {
+          "id": "C",
+          "text": "Bottom-up processing, top-down processing, and sensory adaptation.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 5.1 三個原版範例一次對應：(1) 突發巨響由環境刺激驅動＝Bottom-up；(2) 依經驗鎖定桌面找黃色鑰匙＝Top-down；(3) 持續不變的工地閃光不再進入知覺＝Sensory adaptation。"
+        },
+        {
+          "id": "D",
+          "text": "Sensory adaptation, bottom-up processing, and Weber's law.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（三項順序與概念皆錯）。巨響搶走注意力並非感覺適應，且閃光變麻木與韋伯定律無關。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "5.1 三個教科書原例速配：摔盤巨響 → Bottom-up；搜桌面找黃鑰匙 → Top-down；旅館窗外工地閃燈變無感 → Sensory adaptation！"
+    },
+    {
+      "id": "ch05-p1-03",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.1",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "While anxiously awaiting an urgent call from a doctor, Marco steps into the shower and swears he hears his phone ringing over the running water, only to find no calls. Later that day, while intently counting basketball passes in a psychology class video, he completely fails to spot a person in a gorilla suit strolling across the screen for nine seconds. Respectively, Marco's two experiences illustrate:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sensory adaptation and subliminal perception.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。這兩個例子分別體現動機影響雜訊中偵測訊號，以及專注數球導致漏看明顯刺激，與感覺適應或閾下知覺無關。"
+        },
+        {
+          "id": "B",
+          "text": "Signal detection theory and inattentional blindness.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！期待重要來電而在水聲雜訊中誤判鈴聲，體現動機如何移動辨識門檻（Signal detection theory，Swets, 1964）；專注數白隊傳球而漏看 9 秒大猩猩正是 Simons & Chabris（1999）的 Inattentional blindness。"
+        },
+        {
+          "id": "C",
+          "text": "Inattentional blindness and signal detection theory.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（順序對調）。淋浴幻聽重要來電是 Signal detection theory，數傳球漏看大猩猩才是 Inattentional blindness。"
+        },
+        {
+          "id": "D",
+          "text": "Weber's law and the figure-ground relationship.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。兩者均非韋伯比例律或完形圖地反轉。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "浴室期待來電誤聽鈴聲／航管員看雷達／媽媽聽嬰兒輕語 ＝ Signal detection theory；專心數傳球漏看大猩猩（近半數人）＝ Inattentional blindness！"
+    },
+    {
+      "id": "ch05-p1-04",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.1",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "In a landmark multinational study (Segall, Campbell, & Herskovits, 1963), participants from Western industrialized cities were significantly more susceptible to the Müller-Lyer illusion than were members of the South African Zulu culture. How did researchers explain this cross-cultural perceptual difference?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Genetic mutations in the occipital lobe prevented Zulu participants from detecting parallel lines and sharp corners.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（歸因錯誤）。該差異源於日常文化建築環境經驗，而非枕葉基因突變或視力缺陷。"
+        },
+        {
+          "id": "B",
+          "text": "Westerners have weaker absolute visual thresholds because artificial indoor lighting reduces cone sensitivity in the fovea.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（機制錯誤）。Müller-Lyer 錯覺與絕對閾值或視錐敏感度無關，而是深度線索與視覺經驗建構的知覺差異。"
+        },
+        {
+          "id": "C",
+          "text": "Cultural experience alters perception only in hearing and taste, whereas visual illusions occur identically across all human societies.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（與研究結論完全相反）。Segall 等人正是證實「視覺錯覺」存在顯著跨文化差異，且其他研究亦證實嗅覺等感官同樣受文化影響。"
+        },
+        {
+          "id": "D",
+          "text": "Westerners grow up in a 'carpentered world' of straight-lined rectangular buildings, whereas traditional Zulu villages feature round huts arranged in circles.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Segall 等人（1966/1999）提出「木匠世界（carpentered world）」解釋：西方人日常充滿直線與直角建築，因而較易將箭頭詮釋為立體牆角而受 Müller-Lyer 錯覺影響；住圓形茅屋環狀村落的 Zulu 族則較不受影響。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "Müller-Lyer 錯覺跨文化關鍵詞：西方「Carpentered world（直線建築）」較易上當，南非 Zulu 族圓形茅屋「uncarpentered view」較不受錯覺影響！"
+    },
+    {
+      "id": "ch05-p1-05",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.2",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A physics and psychology student compiles a reference chart linking physical wave properties to human perceptual experiences. Which option correctly fills in Perceptual Experiences W, X, Y, and Z in the table below?",
+      "table": {
+        "headers": [
+          "Stimulus Modality",
+          "Physical Property",
+          "Perceptual Experience"
+        ],
+        "rows": [
+          [
+            "Light wave (380–740 nm)",
+            "Wavelength (longer = red; shorter = violet)",
+            "Experience W"
+          ],
+          [
+            "Light wave",
+            "Amplitude (larger wave height)",
+            "Experience X"
+          ],
+          [
+            "Sound wave (20–20,000 Hz)",
+            "Frequency (cycles per second, Hz)",
+            "Experience Y"
+          ],
+          [
+            "Sound wave",
+            "Complex interplay of frequency, amplitude, and timing",
+            "Experience Z"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W = Color (hue); X = Brightness; Y = Pitch; Z = Timbre.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！光波長→顏色（Color，ROYGBIV 紅最長紫最短）；光振幅→亮度（Brightness）；聲頻率→音高（Pitch）；聲波頻率/振幅/時間交互→音色（Timbre）。"
+        },
+        {
+          "id": "B",
+          "text": "W = Brightness; X = Color (hue); Y = Loudness; Z = Pitch.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（全部對調）。光波長決定顏色（不是亮度），聲頻率決定音高（不是響度，響度由振幅決定）。"
+        },
+        {
+          "id": "C",
+          "text": "W = Color (hue); X = Pitch; Y = Loudness; Z = Decibel level.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（X/Y/Z 錯置）。光振幅對應亮度（Brightness），聲頻率對應音高（Pitch），純度質感為 Timbre。"
+        },
+        {
+          "id": "D",
+          "text": "W = Timbre; X = Brightness; Y = Pitch; Z = Loudness.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（W 與 Z 錯置）。光波長決定顏色，聲波多重特徵交互決定不同樂器區別之音色（Timbre）。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "光聲波對照表必背：光（波長→顏色、振幅→亮度）；聲（頻率→音高、振幅→響度 dB、複合交互→音色 Timbre）。"
+    },
+    {
+      "id": "ch05-p1-06",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.3",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "Walking from a sunlit summer street into a dim movie theater, Liam momentarily struggles to see the empty seats; after several minutes, his eyes adjust and he notices someone waving from the corner of his eye. Why did this delay occur, and why does Liam never notice the physiological blind spot where his optic nerve exits the retina?",
+      "options": [
+        {
+          "id": "A",
+          "text": "His rods in the fovea slowly handed off control to cones in the periphery, and his cornea bends light around the blind spot.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（視桿與視錐完全顛倒）。中央窩密集分佈的是亮光用的 Cones，周邊才是暗光與動態用的 Rods，進暗處是從 Cones 轉由 Rods 主導！"
+        },
+        {
+          "id": "B",
+          "text": "Vision shifted from bright-light foveal cones to dim-light peripheral rods, and non-overlapping eyes plus visual filling-in hide blind spots.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！明亮環境由中央窩視錐主導，進入暗戲院後須花數分鐘轉由周邊視桿主導（且視桿擅長周邊動態偵測）；盲點不被察覺有兩大原因：左右眼視野略異使盲點不重疊，加上視覺系統會自動填補缺失。"
+        },
+        {
+          "id": "C",
+          "text": "His lens needed several minutes to dilate the iris, and his optic chiasm eliminates blind spots by rerouting all light away from retinal ganglion cells.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（解剖錯置）。虹膜肌肉控制瞳孔大小（不是水晶體），且視神經正是由視網膜神經節細胞軸突匯聚而成。"
+        },
+        {
+          "id": "D",
+          "text": "He temporarily experienced night blindness from missing cones, and humans have no blind spot when viewing objects with both eyes open.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重錯誤）。夜盲症源於「視桿（rods）」功能異常而非視錐；人類即使睜雙眼仍存在生理盲點，只是不重疊加上視覺系統自動填補而不自覺。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "亮進暗＝從中央窩 Cones 過渡至周邊 Rods；盲點隱形雙原因＝(1) 雙眼視角不同致盲點不重疊；(2) 視覺系統自動填補！"
+    },
+    {
+      "id": "ch05-p1-07",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.3",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "After staring steadily at a bright green dot for 45 seconds and then shifting her gaze to a blank white sheet of paper, Priya sees a vivid red circular spot. How do contemporary vision scientists reconcile this phenomenon with the trichromatic theory of color vision?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Negative afterimages prove that the trichromatic theory is completely false, because humans actually possess four opponent cone types on the retina.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（過度推翻）。兩大色覺理論「並非互斥（not mutually exclusive）」，三色論在視網膜階層依然正確（共有三種視錐細胞）。"
+        },
+        {
+          "id": "B",
+          "text": "The trichromatic theory operates past the retina inside the occipital lobe, whereas opponent-process coding takes place exclusively inside the cornea and lens.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（層級顛倒）。三色論適用於「視網膜」上的視錐細胞，拮抗歷程論才適用於訊號「離開視網膜之後」通往大腦的神經細胞（且角膜水晶體不編碼顏色）。"
+        },
+        {
+          "id": "C",
+          "text": "Both theories complement each other: trichromatic coding operates across retinal cones, whereas opponent-process coding operates past the retina to create negative afterimages.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Land（1959）與 Kaiser（1997）闡明兩理論並不互斥：視網膜上由紅/綠/藍三種視錐依三色論運作，訊號離開視網膜傳向大腦後則依拮抗對（紅-綠、黃-藍、黑-白）編碼，從而解釋凝視綠點後見到紅點負後像。"
+        },
+        {
+          "id": "D",
+          "text": "Staring at green permanently damages red-sensitive cones, causing red–green colorblindness that resolves only after sleeping.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（機制荒謬）。負後像是暫時性的拮抗細胞反應平衡偏移，與 X 性聯遺傳的紅綠色盲毫無關係。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "色覺雙理論不衝突：視網膜三種視錐 ＝ Trichromatic；離開視網膜之後的拮抗細胞 ＝ Opponent-process（解釋負後像、無紅綠色或黃藍色）。"
+    },
+    {
+      "id": "ch05-p1-08",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.3",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "Born with a severe lazy eye, Bruce Bridgeman lived nearly 70 years with stereoblindness, navigating the world without true 3-D depth until wearing special glasses at a 3-D movie in 2012 suddenly unlocked vivid depth perception. Which cues did Bridgeman rely on before 2012, and which cue do 3-D movie glasses directly simulate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "He relied on binocular disparity before 2012, while 3-D glasses simulate monocular linear perspective.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（單雙眼線索完全互換）。立體盲患者無法使用雙眼視差，只能仰賴單眼線索；而 3-D 電影眼鏡正是靠投射左右眼略異畫面模擬 Binocular disparity。"
+        },
+        {
+          "id": "B",
+          "text": "He relied on binaural cues before 2012, while 3-D glasses stimulate rods in the blind spot to produce depth.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（聽覺視覺混淆）。Binaural cues 是「聽覺雙耳」聲音定位線索，並非視覺深度線索。"
+        },
+        {
+          "id": "C",
+          "text": "He could not perceive any depth in paintings or photographs before 2012, because humans possess far more binocular cues than monocular cues.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（與課文相反）。課文 5.3 明確指出人類擁有「比雙眼線索更多的單眼線索（more monocular cues than binocular cues）」，立體盲者仍可藉單眼線索感知 2-D 圖像深度。"
+        },
+        {
+          "id": "D",
+          "text": "He relied on monocular cues (like linear perspective) before 2012, while 3-D glasses simulate binocular disparity using slightly different views.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Bridgeman 在 2012 年前高度仰賴線性透視、重疊等單眼線索（monocular cues）；3-D 電影眼鏡則讓左右眼分別接收略微不同的影像，直接模擬雙眼視差（binocular disparity）並意外喚醒他殘存的雙眼深度細胞。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "3-D 電影眼鏡 ＝ 模擬 Binocular disparity；單眼看畫／立體盲者日常導航 ＝ 仰賴數量更多的 Monocular cues（linear perspective, interposition, relative size）。"
+    },
+    {
+      "id": "ch05-p1-09",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.4",
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "A violinist plays a low note at 300 Hz followed by an ultra-high harmonic at 10,000 Hz. Based on Shamma (2001) and Chapter 5's discussion of pitch perception, how does the human cochlea encode these two pitches?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both temporal firing rate and basilar-membrane place contribute to encoding the 300 Hz tone, whereas the 10,000 Hz tone can be encoded only by place cues near the base of the basilar membrane.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！依 Shamma（2001）：約 4,000 Hz 以下（含 300 Hz）同時仰賴時間論（動作電位發放速率）與位置論；但超過 4,000 Hz（如 10,000 Hz）因鈉通道速率上限只能靠位置線索，且基底膜「基部（base）」對高頻最敏感！"
+        },
+        {
+          "id": "B",
+          "text": "The 10,000 Hz tone is encoded solely by individual hair cells firing 10,000 action potentials per second at the tip of the basilar membrane.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（雙重反轉）。第一，受鈉通道限制神經元無法每秒發放 10,000 次動作電位；第二，高頻對應基底膜「基部（base）」，頂端（tip）是低頻！"
+        },
+        {
+          "id": "C",
+          "text": "The 300 Hz tone activates the base of the basilar membrane exclusively, while the 10,000 Hz tone activates the tip because higher pitches travel farther down the cochlea.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（位置完全記反）。基底膜基部（base）對「高頻」最敏感，頂端（tip）對「低頻」最敏感！"
+        },
+        {
+          "id": "D",
+          "text": "Both 300 Hz and 10,000 Hz fall outside the human audible range, which spans only 380 to 740 Hz in healthy young adults.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（單位與範圍錯置）。380–740 nm 是「可見光」波長；人耳聽覺範圍是 20–20,000 Hz，兩音皆在可聽範圍內。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "音高編碼雙鐵律：(1) 4,000 Hz 以下＝時間論＋位置論並用，高於 4,000 Hz＝僅靠位置論；(2) 基底膜基部（base）＝高頻、頂端（tip）＝低頻！"
+    },
+    {
+      "id": "ch05-p1-10",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.4",
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Standing blindfolded in a quiet park, Devon hears a bird chirp directly above his head and then a bicycle bell ring off to his far right side. According to Grothe, Pecka, and McAlpine (2010), which auditory localization cues allow Devon to locate the bird overhead versus the bicycle to his right?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Binaural cues (ILD and ITD) locate the bird directly overhead, whereas monaural pinna cues locate the bicycle along the horizontal left–right axis.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（單雙耳功能完全對調）。正上方聲音到達雙耳的時間與音量皆完全相同，須靠單耳耳廓（monaural）；水平左右才靠雙耳 ILD 與 ITD。"
+        },
+        {
+          "id": "B",
+          "text": "Monaural cues from how each pinna shapes sound waves locate the bird directly overhead, whereas binaural cues (interaural level and timing differences) locate the bicycle to his right.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！來自正上、正下、正前、正後的聲音抵達兩耳完全相同，必須仰賴耳廓與聲波互動的單耳線索（monaural cues）；偏離中線的右側單車鈴聲則產生右耳較大聲（ILD）且較早抵達（ITD）的雙耳線索（binaural cues）。"
+        },
+        {
+          "id": "C",
+          "text": "Interaural timing differences locate the bird overhead because sound waves reach the left ear earlier whenever a sound comes from straight above.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（物理錯誤）。正上方的聲源與左右兩耳等距，兩耳接收時間差（ITD）為零，無法靠 ITD 定位。"
+        },
+        {
+          "id": "D",
+          "text": "Binocular disparity locates the bird overhead, whereas linear perspective locates the approaching bicycle along the horizontal plane.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（感官錯置）。題幹明確說明 Devon 蒙眼（blindfolded），雙眼視差與線性透視皆為「視覺」深度線索。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "聲音定位口訣：上下前後（與兩耳等距）→ 單耳 Monaural（耳廓 pinna）；水平左右 → 雙耳 Binaural（音量差 ILD＋時間差 ITD）！"
+    },
+    {
+      "id": "ch05-p1-11",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.4",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "A 55-year-old musician develops progressive hearing loss accompanied by constant ringing in the ears (tinnitus), episodes of spinning dizziness (vertigo), and elevated pressure inside the inner ear, diagnosed as Ménière's disease. Which category of hearing loss does this represent, and which intervention is appropriate if amplification fails?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Conductive hearing loss caused by a punctured eardrum; best resolved with standard acoustic hearing aids.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（類型與治療皆錯）。梅尼爾氏症是內耳結構退化導致的「感覺神經性聽損」，並非鼓膜破洞的傳導性聽損，且無法以一般助聽器治療。"
+        },
+        {
+          "id": "B",
+          "text": "Congenital deafness caused by fused middle-ear ossicles; best resolved by surgical replacement of the pinna.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（類型錯誤）。先天性耳聾指一出生即失聰，且中耳聽小骨問題屬傳導性聽損而非 55 歲發病的梅尼爾氏症。"
+        },
+        {
+          "id": "C",
+          "text": "Sensorineural hearing loss from cochlea-to-brain neural failure; hearing aids fail, so a cochlear implant directly stimulating the auditory nerve may help.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 5.4 原例 Ménière's disease（內耳退化、聽損、耳鳴、眩暈、內耳壓升）屬感覺神經性聽損（sensorineural hearing loss）；助聽器無效，部分患者可藉人工電子耳（cochlear implant：麥克風＋語音處理器＋電極陣列）直接刺激聽神經改善。"
+        },
+        {
+          "id": "D",
+          "text": "Sensorineural hearing loss caused solely by earwax blocking the auditory canal; easily reversed with louder hearing aids.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（病因混淆）。耳道阻塞屬傳導性聽損（conductive），不是感覺神經性聽損。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "Ménière's disease（耳鳴 tinnitus＋眩暈 vertigo＋內耳壓升）＝ Sensorineural hearing loss → 助聽器無效，評估 Cochlear implant 直接電刺激聽神經！"
+    },
+    {
+      "id": "ch05-p1-12",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.5",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "A neuroscience student summarizes the specialized receptors in human skin responsible for touch, temperature, and pain (Abraira & Ginty, 2013). Which option correctly identifies Receptors W, X, Y, and Z in the table below?",
+      "table": {
+        "headers": [
+          "Skin Receptor",
+          "Primary Sensory Stimulus Detected"
+        ],
+        "rows": [
+          [
+            "Receptor W",
+            "Pressure and lower-frequency vibrations"
+          ],
+          [
+            "Receptor X",
+            "Transient pressure and higher-frequency vibrations"
+          ],
+          [
+            "Receptor Y",
+            "Skin stretch"
+          ],
+          [
+            "Receptor Z",
+            "Temperature (thermoception) and potential harm/pain (nociception)"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W = Pacinian corpuscles; X = Meissner's corpuscles; Y = Merkel's disks; Z = Ruffini corpuscles.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（四項全錯）。低頻振動是 Meissner、高頻振動是 Pacinian、伸展是 Ruffini、溫痛覺是 Free nerve endings。"
+        },
+        {
+          "id": "B",
+          "text": "W = Merkel's disks; X = Ruffini corpuscles; Y = Pacinian corpuscles; Z = Free nerve endings.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（W/X/Y 錯置）。Merkel's disks 偵測輕壓（light pressure），Ruffini 偵測伸展（stretch），Pacinian 偵測瞬壓與高頻振動。"
+        },
+        {
+          "id": "C",
+          "text": "W = Meissner's corpuscles; X = Ruffini corpuscles; Y = Merkel's disks; Z = Pacinian corpuscles.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（X/Y/Z 錯置）。溫覺與痛覺（thermoception & nociception）是由自由神經末梢（free nerve endings）負責，非巴氏小體。"
+        },
+        {
+          "id": "D",
+          "text": "W = Meissner's corpuscles; X = Pacinian corpuscles; Y = Ruffini corpuscles; Z = Free nerve endings.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全精準對應課文 5.5：Meissner（壓力與低頻振動）、Pacinian（瞬時壓力與高頻振動）、Ruffini（伸展）、Free nerve endings（溫覺與痛覺）；另 Merkel's disks 負責輕壓。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "皮膚五受體一口氣記清：Meissner（低頻振）、Pacinian（高頻振/瞬壓）、Merkel（輕壓）、Ruffini（伸展）、Free nerve endings（溫覺與痛覺）！"
+    },
+    {
+      "id": "ch05-p1-13",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.5",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "Patient 1 experiences severe, exaggerated burning pain in her foot after peripheral nerve damage even when nothing is injuring her skin. Patient 2 was born with congenital insensitivity to pain (congenital analgesia) and has repeatedly suffered severe mouth injuries and untreated fractures. Which statement accurately characterizes both patients?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Patient 1 has neuropathic pain from damaged neurons exaggerating signals, while Patient 2 detects temperature and pressure yet feels no pain, shortening life expectancy.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！周邊或中樞神經元受損致痛覺訊號被過度放大為神經病變性疼痛（neuropathic pain）；先天性無痛症（congenital analgesia）患者雖保留溫度與壓力辨識能力卻無法感痛，因反覆重傷與繼發感染而預期壽命大幅縮短。"
+        },
+        {
+          "id": "B",
+          "text": "Patient 1 has inflammatory pain caused solely by fresh tissue swelling, whereas Patient 2 lacks all touch, temperature, and pressure receptors across the entire body.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（雙重錯誤）。神經元受損引發的是 neuropathic（非 inflammatory）pain；且課文明確指出先天性無痛症患者「能夠（can）」偵測溫度與壓力差異！"
+        },
+        {
+          "id": "C",
+          "text": "Patient 1 has neuropathic pain that responds exclusively to surgical removal of the postcentral gyrus, whereas Patient 2 enjoys an unusually long lifespan free of stress.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。痛覺具高度生存適應價值，無法感痛者因嚴重外傷與感染，壽命反而「大幅縮短（much shorter）」而非延長。"
+        },
+        {
+          "id": "D",
+          "text": "Both patients illustrate inflammatory pain arising from an inability of vestibular hair cells to detect mechanical injury.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（系統混淆）。前庭毛細胞掌管平衡而非痛覺，且兩人分別對應神經病變性疼痛與先天性無痛症。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "痛覺三核心：組織受損＝Inflammatory pain；神經受損放大訊號＝Neuropathic pain；Congenital analgesia 保留溫壓覺但無痛覺、壽命大幅縮短！"
+    },
+    {
+      "id": "ch05-p1-14",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.5",
+      "trapTypes": [
+        "double_negative",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about the chemical senses and body-position senses is NOT true according to Chapter 5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Beyond sweet, salty, sour, and bitter, research identifies umami (associated with MSG) as a fifth taste and provides growing evidence for a sixth taste for fatty content.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。課文 5.5 明確指出人類至少有六類基本味覺，含第五味鮮味（umami）及越來越多實證支持的脂肪味（fatty content）。"
+        },
+        {
+          "id": "B",
+          "text": "Burning your tongue on scalding soup causes permanent taste loss in that area because damaged taste buds cannot regenerate once destroyed.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確答案（此陳述為「錯誤」）！課文 5.5 明確寫道：味蕾的生命週期僅 10 天至 2 週（ten days to two weeks），即使燙傷破壞部分味蕾也不會造成長期影響，很快就會重新長回來！"
+        },
+        {
+          "id": "C",
+          "text": "The vestibular system's major sensory organs—the utricle, saccule, and three semicircular canals—sit next to the cochlea in the inner ear and use hair cells to detect head movement and gravity.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。前庭三大感覺器官即為耳蝸旁的橢圓囊、球囊與三條半規管，內含液體與毛細胞。"
+        },
+        {
+          "id": "D",
+          "text": "Proprioception refers to perception of body position, whereas kinesthesia refers to perception of the body's movement through space.",
+          "isCorrect": false,
+          "trapType": "double_negative",
+          "explanationZh": "此陳述為「正確」（故非本題答案）。本體覺管身體位置（position）、動覺管空間移動（movement），並與前庭覺及小腦密切合作。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "味蕾每 10 天～2 週即完整更新再生，燙傷舌頭不會造成永久味覺喪失！"
+    },
+    {
+      "id": "ch05-p1-15",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "5.6",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A graphic designer applies Gestalt grouping principles to clarify a complex mobile dashboard. Based on the examples in the table below, which option correctly identifies Principles W, X, Y, and Z?",
+      "table": {
+        "headers": [
+          "Gestalt Principle",
+          "Everyday Perceptual Example"
+        ],
+        "rows": [
+          [
+            "Principle W",
+            "Grouping adjacent letters into words because spaces separate them (disrupted in 'Cany oum akes ense')"
+          ],
+          [
+            "Principle X",
+            "Instantly distinguishing two football teams on the field by the matching colors of their uniforms"
+          ],
+          [
+            "Principle Y",
+            "Perceiving an X-shaped drawing as two smooth overlapping lines rather than four sharp V-shaped angles"
+          ],
+          [
+            "Principle Z",
+            "Perceiving a dashed ring of short curved arcs as a single complete circle"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W = Similarity; X = Proximity; Y = Closure; Z = Good continuation.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩對全部對調）。字距分組是 Proximity、球衣同色是 Similarity、平滑交叉線是 Good continuation、虛線補完圓才是 Closure。"
+        },
+        {
+          "id": "B",
+          "text": "W = Figure-ground; X = Similarity; Y = Proximity; Z = Closure.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（W 與 Y 錯置）。字詞因距離近而成組是 Proximity，兩條平順交叉線是 Good continuation。"
+        },
+        {
+          "id": "C",
+          "text": "W = Proximity; X = Similarity; Y = Good continuation; Z = Closure.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全對齊課文 5.6 四大原版範例：字距成詞＝接近律（Proximity）、球衣同色＝相似律（Similarity）、平滑重疊線＝連續律（Good continuation）、虛線補全圓形＝閉合律（Closure）。"
+        },
+        {
+          "id": "D",
+          "text": "W = Proximity; X = Closure; Y = Good continuation; Z = Similarity.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（X 與 Z 互換）。依相同球衣顏色歸組是 Similarity，將虛線段補成完整圓是 Closure。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "完形四原則實戰配對：字詞空格＝Proximity、球衣同色＝Similarity、平滑不折角＝Good continuation、虛線看成完整圓＝Closure！"
+    },
+    {
+      "id": "ch05-p2-01",
+      "chapterId": "ch05",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "5.1–5.2",
+      "trapTypes": [
+        "one_word_poison",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about sensory thresholds, subliminal messages, and physical wave properties are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Although laboratory studies show people can process subliminal information outside conscious awareness, hidden subliminal messages have little effect on behavior outside the laboratory.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 5.1（引述 Kunst-Wilson & Zajonc 等）明確指出實驗室中人能無意識處理閾下訊息，但在實驗室之外對真實行為幾乎沒有影響。"
+        },
+        {
+          "id": "B",
+          "text": "Because wavelength and frequency are directly proportional, longer light and sound waves always have higher frequencies than shorter waves.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（數學關係反轉）。波長與頻率呈「反比（inversely related）」：越長波長對應越「低」頻率，越短波長對應越「高」頻率！"
+        },
+        {
+          "id": "C",
+          "text": "Other species detect ranges outside human perception: honeybees can see ultraviolet light, some snakes detect infrared radiation, and dogs and cats hear far higher frequencies than humans.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！蜜蜂可見紫外線、部分蛇類偵測紅外線，狗（70–45,000 Hz）與貓（45–64,000 Hz）的聽覺上限皆遠高於人類（20–20,000 Hz）。"
+        },
+        {
+          "id": "D",
+          "text": "Because loudness is determined solely by amplitude, turning up the amplitude of a 10 Hz sound wave makes it painfully loud to human ears.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（無視頻率交互）。課文 5.2 特地舉例：10 Hz 低於人類聽覺下限（20 Hz），「無論振幅多大都完全聽不見（inaudible no matter the amplitude）」！"
+        },
+        {
+          "id": "E",
+          "text": "Listening to music through earbuds at maximum volume (roughly 100–105 dB) can cause noise-induced hearing loss after just 15 minutes, and the threshold for pain is about 130 dB.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！兩項安全分貝數據完全吻合課文 5.2：耳機最大音量（100–105 dB）15 分鐘即可致噪音聽損，痛覺閾值約 130 dB。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "E"
+      ],
+      "takeawayZh": "細節抓漏：波長與頻率成反比；10 Hz 聲波開再大聲人類也聽不到；耳機最大聲（100–105 dB）僅 15 分鐘即可造成聽力損傷。"
+    },
+    {
+      "id": "ch05-p2-02",
+      "chapterId": "ch05",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "5.3",
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about visual pathways, color blindness, and visual development are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "At the X-shaped optic chiasm, visual information from the right visual field (captured by both eyes) is routed to the left hemisphere, and information from the left visual field goes to the right hemisphere.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！視交叉將來自雙眼的右視野資訊全數送往左腦、左視野資訊送往右腦。"
+        },
+        {
+          "id": "B",
+          "text": "Beyond the occipital lobe, visual processing splits into a 'what pathway' for object recognition and a 'where/how pathway' for spatial location and interacting with objects.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Milner & Goodale（2008）與 Ungerleider & Haxby（1994）證實視覺平行雙路徑：What（辨識物體）與 Where/How（空間定位與互動）。"
+        },
+        {
+          "id": "C",
+          "text": "People with extremely rare grayscale vision who possess only rods enjoy extraordinarily sharp visual acuity compared with people who have both rods and cones.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。課文 5.3 明確指出僅具視桿細胞的罕見全灰階視覺者「視力敏銳度極低（very low visual acuity and cannot see very well）」，因高解析度仰賴視錐細胞！"
+        },
+        {
+          "id": "D",
+          "text": "Red–green color deficiency is an X-linked inherited condition that is far more common in males (e.g., ~8% of White European-descent males) than in females (~0.4% of White European-descent females).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！依 Birch（2012）統計，紅綠色盲為最常見 X 性聯遺傳色覺缺陷，白人歐洲裔男性約 8%、女性僅約 0.4%。"
+        },
+        {
+          "id": "E",
+          "text": "By suturing one eye of newborn kittens closed, Nobel laureates Hubel and Wiesel demonstrated a critical period for vision in which deprived neural connections can be lost and taken over by the open eye.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Hubel & Wiesel（1981 諾貝爾醫學獎）藉單眼縫合實驗發現視覺關鍵期，證實出生時既存的神經連線若缺乏感官輸入會流失並被另一眼佔領。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "takeawayZh": "本題 4 項皆真（A、B、D、E），唯一陷阱在 C：只有視桿細胞（無視錐）的人視力解析度極差而非極銳利！"
+    },
+    {
+      "id": "ch05-p2-03",
+      "chapterId": "ch05",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "5.4",
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about auditory anatomy, hearing disorders, and Deaf culture are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "The three middle-ear ossicles—malleus, incus, and stapes—sit inside the fluid-filled cochlea alongside the basilar membrane and hair cells.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（解剖位置錯誤）。三塊聽小骨位於「中耳（middle ear）」，由鐙骨在耳蝸外側按壓卵圓窗，並不在充滿液體的內耳耳蝸裡面！"
+        },
+        {
+          "id": "B",
+          "text": "After auditory hair cells fire, impulses travel via the auditory nerve to the inferior colliculus, the medial geniculate nucleus of the thalamus, and finally the auditory cortex in the temporal lobe.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全精準對應課文 5.4 的聽覺上行路徑：Auditory nerve → Inferior colliculus → Medial geniculate nucleus (thalamus) → Auditory cortex (temporal lobe)。"
+        },
+        {
+          "id": "C",
+          "text": "Conductive hearing loss is the single most common form of hearing loss worldwide and is caused primarily by degeneration of auditory nerve fibers.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（類型互換）。課文明確指出「最常見」的聽損類型是感覺神經性聽損（sensorineural hearing loss），且聽神經退化屬 sensorineural 而非 conductive！"
+        },
+        {
+          "id": "D",
+          "text": "American Sign Language (ASL) has no verbal component and is based entirely on visual signs and gestures, and Deaf culture often values signing traditions over pressuring deaf children toward speech or cochlear implants.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 5.4 Deaf Culture 專欄明確指出 ASL 完全以視覺手勢構成、不含口語成分，且聾人文化珍視手語傳統而非一律要求讀唇、口語或人工電子耳手術。"
+        },
+        {
+          "id": "E",
+          "text": "In the inner ear, hair cells are activated purely by chemical binding of airborne molecules rather than by mechanical bending caused by moving cochlear fluid.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（轉換機制錯誤）。課文 5.4 強調毛細胞激活是「機械過程（mechanical process）」（耳蝸液體移動推動毛細胞），化學分子結合屬於味覺與嗅覺。"
+        }
+      ],
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "takeawayZh": "雙真題（B、D）：牢記聽覺路徑（下丘→丘腦內側膝狀核→顳葉）、最常見聽損是 Sensorineural、毛細胞激活屬機械過程而非化學結合。"
+    },
+    {
+      "id": "ch05-p2-04",
+      "chapterId": "ch05",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "5.5",
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about taste, smell, and body-movement senses are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Humans possess roughly 800 to 1,200 functional genes for olfactory receptors, whereas dogs possess fewer than 400 such genes.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（物種數字完全對調）。依 Niimura & Nei（2007），是「狗」擁有 800–1,200 個功能性嗅覺受體基因，人類與其他靈長類「少於 400 個」！"
+        },
+        {
+          "id": "B",
+          "text": "The olfactory bulb is located at the back of the occipital lobe, far removed from both the limbic system and the gustatory cortex.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（解剖位置錯誤）。嗅球位於「額葉尖端（tip of the frontal lobe）」，並將訊號傳至邊緣系統及「緊鄰味覺皮質（very near the gustatory cortex）」的初級嗅覺皮質。"
+        },
+        {
+          "id": "C",
+          "text": "Umami is a Japanese term roughly translating to 'yummy' that corresponds to the taste of monosodium glutamate (MSG), and food flavor reflects an interaction between both gustatory and olfactory inputs.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！鮮味（umami）對應味精 MSG，且食物的「風味（flavor）」實為味覺（gustation）與嗅覺（olfaction）交互合作的成果。"
+        },
+        {
+          "id": "D",
+          "text": "Scientists have reached complete universal consensus that human sexual attraction is controlled deterministically by airborne human pheromones just as in rats.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（誇大共識）。課文 5.5 指出費洛蒙對雄鼠性行為具關鍵誘發作用，但關於「人類費洛蒙」則存在「大量爭議（a good deal of research and controversy）」。"
+        },
+        {
+          "id": "E",
+          "text": "Proprioceptive and kinesthetic signals rely exclusively on photoreceptors in the retina and never involve muscle, joint, or tendon stretch receptors.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（受體來源錯誤）。本體覺與動覺正是仰賴「肌肉、關節、皮膚與肌腱」中偵測伸展與張力的受體，並透過脊髓傳往皮質與小腦。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "高精準度單真題（僅 C 正確）：小心四大細坑——狗 800–1200 vs. 人 <400 嗅覺基因、嗅球在額葉尖端、人類費洛蒙有爭議、本體/動覺靠肌關節肌腱受體！"
+    },
+    {
+      "id": "ch05-p2-05",
+      "chapterId": "ch05",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "5.1 & 5.6",
+      "trapTypes": [
+        "direction_reversal",
+        "absolute_wording"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about perceptual hypotheses, individual differences, and bias in perception are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Goolkasian and Woodberry (2010) demonstrated that verbal priming can bias how people interpret complex ambiguous figures by shaping their perceptual set.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！課文 5.6 引述 Goolkasian & Woodberry（2010）證實口語促發（verbal priming）會透過塑形知覺心向（perceptual set）使受試者對複雜模糊圖產生偏向性解讀。"
+        },
+        {
+          "id": "B",
+          "text": "Because taste perception is purely objective chemistry, children's personality traits and consumers' attitudes toward 'reduced-fat' labels have zero effect on taste ratings.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（與實證相反）。Liem 等人（2004）發現尋求刺激的兒童更偏愛強烈酸味；Aaron 等人（1994）發現對低脂持正面態度者把標有「低脂」的食物評為更好吃。"
+        },
+        {
+          "id": "C",
+          "text": "Studies by Payne (2001, 2005) found that non-Black participants identified weapons faster and were more likely to misidentify non-weapons as weapons when paired with images of a Black person.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Payne（2001, 2005）證實內隱種族偏見會加速武器辨識並提高將無害物品誤判為武器的風險。"
+        },
+        {
+          "id": "D",
+          "text": "In video-game simulation studies, Correll and colleagues (2002, 2006) found that White participants decided to shoot an armed target more quickly when the target was Black.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！Correll 等人（2002, 2006）顯示白人受試者在電玩射擊決策中面對黑人武裝目標時開槍決策顯著較快。"
+        },
+        {
+          "id": "E",
+          "text": "Contemporary perception researchers universally accept without question that figure–ground labeling must always precede object recognition.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（絕對化用語）。課文 5.6 原文特別引述 Peterson & Gibson（1994）與 Vecera & O'Reilly（1998）指出，圖地標記必然先於詮釋的假設「已受到質疑（has been called into question）」！"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "takeawayZh": "知覺並非純粹客觀錄影：口語促發（Goolkasian）、性格與低脂標籤（Liem/Aaron）、內隱種族偏見（Payne/Correll）皆會改寫我們的知覺假設！"
+    },
+    {
+      "id": "ch05-p2-06",
+      "chapterId": "ch05",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "5.1–5.6",
+      "trapTypes": [
+        "none_true_trap",
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about sensation and perception from Chapter 5 are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sensation refers to the psychological interpretation and organization of incoming information, whereas perception refers to the physical detection of stimulus energy by sensory receptors.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（核心定義互換）。物理偵測是 Sensation，心理組織與詮釋意識經驗才是 Perception！"
+        },
+        {
+          "id": "B",
+          "text": "Within the human visible spectrum (380–740 nm), violet light has the longest wavelength while red light has the shortest wavelength.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（波長順序反轉）。依 ROYGBIV，紅光（Red）波長「最長」（近 740 nm），藍紫光（Violet）波長「最短」（近 380 nm）！"
+        },
+        {
+          "id": "C",
+          "text": "In Simons and Chabris's (1999) basketball video study, fewer than 5% of viewers failed to notice the gorilla because humans automatically detect every large object moving across their visual field.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（比例與結論雙反轉）。在 Simons & Chabris（1999）實驗中高達「將近一半（nearly half）」的受試者完全漏看持續 9 秒的大猩猩！"
+        },
+        {
+          "id": "D",
+          "text": "Hearing aids are the primary cure for Ménière's disease and sensorineural hearing loss, whereas cochlear implants are reserved exclusively for wax blockage in the outer ear canal.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（治療配對完全顛倒）。助聽器針對傳導性聽損（conductive），梅尼爾氏症與感覺神經性聽損無法用助聽器治療而可評估人工電子耳（cochlear implant）。"
+        },
+        {
+          "id": "E",
+          "text": "According to the Gestalt principle of closure, people group visually identical sports jerseys together, whereas the principle of similarity fills in gaps to perceive broken arcs as a complete circle.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（完形原則互換）。同色球衣分組是相似律（Similarity），自動補齊缺口視作完整圓形才是閉合律（Closure）！"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "本題為仿 Midterm Q30「全不選（None are true）」高階陷阱題！五個選項各自暗藏一處核心顛倒（Sensation/Perception、紅紫波長、大猩猩漏看近半、助聽器/電子耳、Closure/Similarity）。"
+    }
+  ]
+}
