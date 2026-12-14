@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useCallback } from 'react';
 import { html } from '../html.js';
 import { QuestionCard } from '../components/QuestionCard.js';
 import { gradeQuestion } from '../utils/scoring.js';
@@ -21,29 +21,23 @@ export function ExamDrill({
   selectedChapterId,
   onSelectChapter,
   appState,
+  onUpdateDrillState,
   onRecordAnswer,
   onToggleBookmark,
   navIntent,
 }) {
-  const [partFilter, setPartFilter] = useState('ALL'); // 'ALL' | 'I' | 'II'
-  const [statusFilter, setStatusFilter] = useState('ALL'); // 'ALL' | 'UNANSWERED' | 'WRONG'
-  const [viewMode, setViewMode] = useState('focus'); // 'focus' | 'list'
-  const [focusIndex, setFocusIndex] = useState(0);
-  const [focusedQuestionId, setFocusedQuestionId] = useState(null);
-  const [draftSelections, setDraftSelections] = useState({});
-  const [draftNoneMarked, setDraftNoneMarked] = useState({});
-  const [sessionSubmissions, setSessionSubmissions] = useState({});
+  const drillState = appState.drillState || {};
+  const partFilter = drillState.partFilter || 'ALL';
+  const statusFilter = drillState.statusFilter || 'ALL';
+  const viewMode = drillState.viewMode || 'focus';
+  const focusIndexByChapter = drillState.focusIndexByChapter || {};
+  const draftSelections = drillState.draftSelections || {};
+  const draftNoneMarked = drillState.draftNoneMarked || {};
+  const retryingIds = drillState.retryingIds || {};
 
-  useEffect(() => {
-    if (navIntent && navIntent.questionId) {
-      setFocusedQuestionId(navIntent.questionId);
-      setPartFilter('ALL');
-      setStatusFilter('ALL');
-      setFocusIndex(0);
-    } else {
-      setFocusedQuestionId(null);
-    }
-  }, [navIntent]);
+  const [focusedQuestionId, setFocusedQuestionId] = useState(null);
+  // Keep questions submitted during this filter view visible so user can read explanation
+  const [justSubmittedIds, setJustSubmittedIds] = useState({});
 
   const readyChapters = manifest.chapters.filter((c) => c.ready);
   const capstonePack = manifest.capstonePack || null;
@@ -55,6 +49,65 @@ export function ExamDrill({
   const activeKey = isCapstone ? capstonePack.id : currentChapter ? currentChapter.id : '';
   const chapterQuestions = (activeKey && questionsByChapter[activeKey]) || [];
 
+  const setFocusIndex = useCallback(
+    (indexOrUpdater) => {
+      if (!activeKey || !onUpdateDrillState) return;
+      onUpdateDrillState((prev) => {
+        const curMap = prev.focusIndexByChapter || {};
+        const cur = curMap[activeKey] || 0;
+        const nextVal =
+          typeof indexOrUpdater === 'function' ? indexOrUpdater(cur) : indexOrUpdater;
+        return {
+          ...prev,
+          focusIndexByChapter: {
+            ...curMap,
+            [activeKey]: Math.max(0, nextVal),
+          },
+        };
+      });
+    },
+    [activeKey, onUpdateDrillState]
+  );
+
+  const setPartFilter = (val) => {
+    setJustSubmittedIds({});
+    onUpdateDrillState &&
+      onUpdateDrillState((prev) => ({
+        ...prev,
+        partFilter: val,
+        focusIndexByChapter: { ...(prev.focusIndexByChapter || {}), [activeKey]: 0 },
+      }));
+  };
+
+  const setStatusFilter = (val) => {
+    setJustSubmittedIds({});
+    onUpdateDrillState &&
+      onUpdateDrillState((prev) => ({
+        ...prev,
+        statusFilter: val,
+        focusIndexByChapter: { ...(prev.focusIndexByChapter || {}), [activeKey]: 0 },
+      }));
+  };
+
+  const setViewMode = (val) => {
+    onUpdateDrillState && onUpdateDrillState({ viewMode: val });
+  };
+
+  useEffect(() => {
+    if (navIntent && navIntent.questionId) {
+      setFocusedQuestionId(navIntent.questionId);
+      setJustSubmittedIds({});
+      onUpdateDrillState &&
+        onUpdateDrillState((prev) => ({
+          ...prev,
+          partFilter: 'ALL',
+          statusFilter: 'ALL',
+        }));
+    } else {
+      setFocusedQuestionId(null);
+    }
+  }, [navIntent, onUpdateDrillState]);
+
   const part1Count = chapterQuestions.filter((q) => q.part === 'I').length;
   const part2Count = chapterQuestions.filter((q) => q.part === 'II').length;
 
@@ -63,38 +116,88 @@ export function ExamDrill({
       if (focusedQuestionId && q.id !== focusedQuestionId) return false;
       if (partFilter !== 'ALL' && q.part !== partFilter) return false;
       const st = appState.questionStats[q.id];
-      if (statusFilter === 'UNANSWERED' && st && st.attempts > 0) return false;
-      if (statusFilter === 'WRONG' && !(st && st.lastWrong)) return false;
+      if (statusFilter === 'UNANSWERED' && st && st.attempts > 0 && !justSubmittedIds[q.id]) {
+        return false;
+      }
+      if (statusFilter === 'WRONG' && !(st && st.lastWrong) && !justSubmittedIds[q.id]) {
+        return false;
+      }
       return true;
     });
-  }, [chapterQuestions, focusedQuestionId, partFilter, statusFilter, appState.questionStats]);
+  }, [
+    chapterQuestions,
+    focusedQuestionId,
+    partFilter,
+    statusFilter,
+    appState.questionStats,
+    justSubmittedIds,
+  ]);
 
-  // Reset focus index when switching chapter/filter
-  useEffect(() => {
-    setFocusIndex(0);
-  }, [activeKey, partFilter, statusFilter, focusedQuestionId]);
-
-  const safeFocusIndex = filtered.length > 0 ? Math.min(focusIndex, filtered.length - 1) : 0;
+  const rawFocusIndex = focusedQuestionId ? 0 : focusIndexByChapter[activeKey] || 0;
+  const safeFocusIndex = filtered.length > 0 ? Math.min(rawFocusIndex, filtered.length - 1) : 0;
   const activeQuestion = filtered[safeFocusIndex] || null;
 
-  const handleSubmitQuestion = (q, selectedIds, graded) => {
-    const g = graded || gradeQuestion(q, selectedIds);
-    setSessionSubmissions((prev) => ({
-      ...prev,
-      [q.id]: { selected: selectedIds, graded: g },
-    }));
-    onRecordAnswer(q, selectedIds, g);
-  };
+  // Derive persisted submitted state from appState.questionStats unless user clicked Retry
+  const getSubmissionInfo = useCallback(
+    (q) => {
+      const st = appState.questionStats[q.id];
+      if (st && st.attempts > 0 && !retryingIds[q.id]) {
+        const sel = Array.isArray(st.lastSelected) ? st.lastSelected : [];
+        return {
+          selected: sel,
+          graded: gradeQuestion(q, sel),
+          attempts: st.attempts,
+          lastAttemptAt: st.lastAttemptAt,
+        };
+      }
+      return null;
+    },
+    [appState.questionStats, retryingIds]
+  );
 
-  const handleRetryQuestion = (qId) => {
-    setSessionSubmissions((prev) => {
-      const copy = { ...prev };
-      delete copy[qId];
-      return copy;
-    });
-    setDraftSelections((prev) => ({ ...prev, [qId]: [] }));
-    setDraftNoneMarked((prev) => ({ ...prev, [qId]: false }));
-  };
+  const handleSubmitQuestion = useCallback(
+    (q, selectedIds, graded) => {
+      const g = graded || gradeQuestion(q, selectedIds);
+      setJustSubmittedIds((prev) => ({ ...prev, [q.id]: true }));
+      onRecordAnswer(q, selectedIds, g);
+    },
+    [onRecordAnswer]
+  );
+
+  const handleRetryQuestion = useCallback(
+    (qId) => {
+      if (!onUpdateDrillState) return;
+      onUpdateDrillState((prev) => ({
+        ...prev,
+        retryingIds: { ...(prev.retryingIds || {}), [qId]: true },
+        draftSelections: { ...(prev.draftSelections || {}), [qId]: [] },
+        draftNoneMarked: { ...(prev.draftNoneMarked || {}), [qId]: false },
+      }));
+    },
+    [onUpdateDrillState]
+  );
+
+  const handleDraftSelectChange = useCallback(
+    (qId, nextSel) => {
+      if (!onUpdateDrillState) return;
+      onUpdateDrillState((prev) => ({
+        ...prev,
+        draftSelections: { ...(prev.draftSelections || {}), [qId]: nextSel },
+      }));
+    },
+    [onUpdateDrillState]
+  );
+
+  const handleDraftNoneToggle = useCallback(
+    (qId, val) => {
+      if (!onUpdateDrillState) return;
+      onUpdateDrillState((prev) => ({
+        ...prev,
+        draftNoneMarked: { ...(prev.draftNoneMarked || {}), [qId]: !!val },
+      }));
+    },
+    [onUpdateDrillState]
+  );
 
   // Keyboard shortcuts in Focus Mode
   useEffect(() => {
@@ -107,7 +210,7 @@ export function ExamDrill({
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
 
       const q = activeQuestion;
-      const sub = sessionSubmissions[q.id];
+      const sub = getSubmissionInfo(q);
       const isSubmitted = !!sub;
       const isPartII = q.part === 'II' || q.type === 'multi';
       const curSel = draftSelections[q.id] || [];
@@ -152,9 +255,9 @@ export function ExamDrill({
       if ((key === 'n' || key === '0') && isPartII) {
         e.preventDefault();
         const nextNone = !curNone;
-        setDraftNoneMarked((prev) => ({ ...prev, [q.id]: nextNone }));
+        handleDraftNoneToggle(q.id, nextNone);
         if (nextNone) {
-          setDraftSelections((prev) => ({ ...prev, [q.id]: [] }));
+          handleDraftSelectChange(q.id, []);
         }
         return;
       }
@@ -165,16 +268,14 @@ export function ExamDrill({
         if (!opt) return;
         e.preventDefault();
         if (!isPartII) {
-          setDraftSelections((prev) => ({ ...prev, [q.id]: [opt.id] }));
+          handleDraftSelectChange(q.id, [opt.id]);
         } else {
-          setDraftNoneMarked((prev) => ({ ...prev, [q.id]: false }));
-          setDraftSelections((prev) => {
-            const list = prev[q.id] || [];
-            const next = list.includes(opt.id)
-              ? list.filter((x) => x !== opt.id)
-              : [...list, opt.id];
-            return { ...prev, [q.id]: next };
-          });
+          handleDraftNoneToggle(q.id, false);
+          const list = draftSelections[q.id] || [];
+          const next = list.includes(opt.id)
+            ? list.filter((x) => x !== opt.id)
+            : [...list, opt.id];
+          handleDraftSelectChange(q.id, next);
         }
       }
     };
@@ -186,10 +287,15 @@ export function ExamDrill({
     activeQuestion,
     safeFocusIndex,
     filtered.length,
-    sessionSubmissions,
+    getSubmissionInfo,
     draftSelections,
     draftNoneMarked,
+    setFocusIndex,
     onToggleBookmark,
+    handleRetryQuestion,
+    handleSubmitQuestion,
+    handleDraftSelectChange,
+    handleDraftNoneToggle,
   ]);
 
   const answeredInChapter = chapterQuestions.filter(
@@ -197,9 +303,11 @@ export function ExamDrill({
   ).length;
 
   const renderCard = (q, idxLabel) => {
-    const sub = sessionSubmissions[q.id];
+    const sub = getSubmissionInfo(q);
     const sel = sub ? sub.selected : draftSelections[q.id] || [];
-    const noneMarked = sub ? false : !!draftNoneMarked[q.id];
+    const noneMarked = sub
+      ? q.part === 'II' && sub.selected.length === 0
+      : !!draftNoneMarked[q.id];
 
     return html`
       <${QuestionCard}
@@ -212,12 +320,8 @@ export function ExamDrill({
         submitted=${!!sub}
         isBookmarked=${!!appState.bookmarks[q.id]}
         trapMeta=${manifest.trapTypes}
-        onSelectChange=${(nextSel) =>
-          setDraftSelections((prev) => ({ ...prev, [q.id]: nextSel }))
-        }
-        onToggleNoneSelected=${(val) =>
-          setDraftNoneMarked((prev) => ({ ...prev, [q.id]: val }))
-        }
+        onSelectChange=${(nextSel) => handleDraftSelectChange(q.id, nextSel)}
+        onToggleNoneSelected=${(val) => handleDraftNoneToggle(q.id, val)}
         onSubmit=${(selectedIds, graded) => handleSubmitQuestion(q, selectedIds, graded)}
         onRetry=${() => handleRetryQuestion(q.id)}
         onToggleBookmark=${() => onToggleBookmark(q.id)}
@@ -236,6 +340,7 @@ export function ExamDrill({
                 value=${activeKey}
                 onChange=${(e) => {
                   setFocusedQuestionId(null);
+                  setJustSubmittedIds({});
                   onSelectChapter(e.target.value);
                 }}
                 className="text-sm font-bold bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2 text-slate-900 dark:text-slate-100"
@@ -264,6 +369,7 @@ export function ExamDrill({
                 type="button"
                 onClick=${() => {
                   setFocusedQuestionId(null);
+                  setJustSubmittedIds({});
                   onSelectChapter(capstonePack.id);
                 }}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:opacity-95 text-white shadow-sm transition"
@@ -275,7 +381,7 @@ export function ExamDrill({
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
               ${isCapstone
                 ? capstonePack.descriptionZh
-                : html`嚴格區分 <strong>Part I（4 選 1 單選）</strong> 與 <strong>Part II（5 選多，含全不選陷阱）</strong>。提交後立即顯示雙重計分與 100% 逐個選項解析。`}
+                : html`嚴格區分 <strong>Part I（4 選 1 單選）</strong> 與 <strong>Part II（5 選多，含全不選陷阱）</strong>。所有作答紀錄、停在題號與解析狀態皆自動儲存，重開頁面即可接續。`}
             </p>
           </div>
 
@@ -387,9 +493,15 @@ export function ExamDrill({
               <button
                 type="button"
                 onClick=${() => {
-                  setPartFilter('ALL');
-                  setStatusFilter('ALL');
                   setFocusedQuestionId(null);
+                  setJustSubmittedIds({});
+                  onUpdateDrillState &&
+                    onUpdateDrillState((prev) => ({
+                      ...prev,
+                      partFilter: 'ALL',
+                      statusFilter: 'ALL',
+                      focusIndexByChapter: { ...(prev.focusIndexByChapter || {}), [activeKey]: 0 },
+                    }));
                 }}
                 className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline"
               >
@@ -407,7 +519,7 @@ export function ExamDrill({
                   <div className="flex flex-wrap items-center gap-1.5">
                     ${filtered.map((q, idx) => {
                       const active = idx === safeFocusIndex;
-                      const sub = sessionSubmissions[q.id];
+                      const sub = getSubmissionInfo(q);
                       const st = appState.questionStats[q.id];
                       let pillCls =
                         'bg-slate-50 dark:bg-slate-950 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:border-indigo-400';

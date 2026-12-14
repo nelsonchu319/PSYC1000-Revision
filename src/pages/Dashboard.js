@@ -105,15 +105,54 @@ export function Dashboard({
 
   const activeMistakeCount = allQuestions.filter((q) => {
     const st = appState.questionStats[q.id];
-    const isMistake = st && st.everWrong && !appState.masteredMistakes[q.id];
-    const isBookmarked = !!appState.bookmarks[q.id];
-    return isMistake || isBookmarked;
+    return ((st && st.everWrong) || appState.bookmarks[q.id]) && !appState.masteredMistakes[q.id];
   }).length;
 
   const readyCount = scopeChapters.filter((c) => c.ready).length;
+  const mockDraft = appState.mockDraft;
+  const draftAnsweredCount = mockDraft
+    ? (mockDraft.questionIds || []).filter((qid) => {
+        const sel = (mockDraft.answersMap && mockDraft.answersMap[qid]) || [];
+        return sel.length > 0 || !!(mockDraft.noneMarkedMap && mockDraft.noneMarkedMap[qid]);
+      }).length
+    : 0;
+  const draftClock = mockDraft
+    ? `${String(Math.floor(Math.max(0, mockDraft.secondsLeft || 0) / 60)).padStart(2, '0')}:${String(
+        Math.max(0, mockDraft.secondsLeft || 0) % 60
+      ).padStart(2, '0')}`
+    : '';
 
   return html`
     <div className="space-y-6">
+      ${mockDraft &&
+      mockDraft.questionIds &&
+      mockDraft.questionIds.length > 0 &&
+      html`
+        <div className="bg-gradient-to-r from-amber-50 via-orange-50/80 to-indigo-50 dark:from-amber-950/40 dark:via-orange-950/30 dark:to-indigo-950/40 border border-amber-300 dark:border-amber-800/70 rounded-2xl p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="flex items-start sm:items-center gap-3">
+            <div className="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0 shadow-sm">
+              <${Clock} className="w-5 h-5" />
+            </div>
+            <div>
+              <div className="font-extrabold text-sm text-amber-950 dark:text-amber-200">
+                你有 1 場未完成的計時模擬考草稿
+              </div>
+              <div className="text-xs text-amber-800/90 dark:text-amber-300/90 mt-0.5">
+                已作答 <strong className="font-mono">${draftAnsweredCount}/${mockDraft.questionIds.length}</strong> 題 · 剩餘時間 <strong className="font-mono">${draftClock}</strong> · 所有已選選項與標記皆已自動保存
+              </div>
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick=${() => onNavigate('mock')}
+            className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-xs sm:text-sm font-bold shadow-sm transition shrink-0"
+          >
+            繼續模擬考
+            <${ArrowRight} className="w-4 h-4" />
+          </button>
+        </div>
+      `}
+
       <!-- Top Hero / Countdown + Scope Selector -->
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
         <div className="lg:col-span-2 bg-gradient-to-br from-indigo-600 via-indigo-700 to-slate-900 rounded-2xl p-6 text-white shadow-lg relative overflow-hidden">

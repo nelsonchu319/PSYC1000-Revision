@@ -25,11 +25,14 @@ const TABLE_ICONS = {
   cross_chapter_confusables: AlertTriangle,
 };
 
-export function CrossCompare({ compareData, manifest, onNavigate, navIntent }) {
+export function CrossCompare({ compareData, manifest, appState, onUpdateUiState, onNavigate, navIntent }) {
   const tables = (compareData && compareData.tables) || [];
-  const [activeTableId, setActiveTableId] = useState(
-    tables.length > 0 ? tables[0].id : 'brain_endocrine'
-  );
+  const activeTableId =
+    (appState && appState.uiState && appState.uiState.compareTableId) ||
+    (tables.length > 0 ? tables[0].id : 'brain_endocrine');
+  const setActiveTableId = (nextId) => {
+    if (onUpdateUiState) onUpdateUiState({ compareTableId: nextId });
+  };
   const [searchQuery, setSearchQuery] = useState('');
   const [searchAllTables, setSearchAllTables] = useState(false);
   const [activeRecall, setActiveRecall] = useState(false);
@@ -37,14 +40,14 @@ export function CrossCompare({ compareData, manifest, onNavigate, navIntent }) {
 
   useEffect(() => {
     if (!navIntent) return;
-    if (navIntent.tableId) {
-      setActiveTableId(navIntent.tableId);
+    if (navIntent.tableId && onUpdateUiState) {
+      onUpdateUiState({ compareTableId: navIntent.tableId });
       setSearchAllTables(false);
     }
     if (typeof navIntent.query === 'string') {
       setSearchQuery(navIntent.query);
     }
-  }, [navIntent]);
+  }, [navIntent, onUpdateUiState]);
 
   const chapterMap = useMemo(() => {
     const map = {};
@@ -353,7 +356,7 @@ export function CrossCompare({ compareData, manifest, onNavigate, navIntent }) {
             <input
               type="text"
               value=${searchQuery}
-              onInput=${(e) => setSearchQuery(e.target.value)}
+              onChange=${(e) => setSearchQuery(e.target.value)}
               placeholder="跨章關鍵字速查（例：Dopamine、Hippocampus、Erikson、Milgram、SSRI、GABA...）"
               className="w-full pl-10 pr-4 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500"
             />

@@ -207,16 +207,14 @@ export function ConceptMap({
     };
   }, [guide]);
 
-  if (!guide || !layout) return null;
-
   const activeNode =
-    (selectedConceptId && layout.conceptById[selectedConceptId]) || layout.conceptNodes[0];
+    layout && ((selectedConceptId && layout.conceptById[selectedConceptId]) || layout.conceptNodes[0]);
   const activeConcept = activeNode ? activeNode.concept : null;
   const activeSecs = activeConcept ? extractSecNums(activeConcept.section) : [];
 
   // Find confusable pairs & studies related to active concept
   const relatedPairs = useMemo(() => {
-    if (!activeConcept) return [];
+    if (!activeConcept || !guide) return [];
     const termWords = activeConcept.termEn
       .toLowerCase()
       .split(/[^a-z]+/)
@@ -233,7 +231,7 @@ export function ConceptMap({
   }, [activeConcept, guide]);
 
   const relatedStudies = useMemo(() => {
-    if (!activeConcept) return [];
+    if (!activeConcept || !guide) return [];
     return (guide.classicStudies || [])
       .filter((st) => {
         const stSecs = extractSecNums(st.section || '');
@@ -241,6 +239,8 @@ export function ConceptMap({
       })
       .slice(0, 2);
   }, [activeConcept, guide]);
+
+  if (!guide || !layout) return null;
 
   const masteredCount = guide.coreConcepts.filter((c) => completedConcepts[c.id]).length;
   const isMasked = activeRecall && !inspectorRevealed;

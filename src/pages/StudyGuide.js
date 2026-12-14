@@ -28,10 +28,14 @@ export function StudyGuide({
   onSelectChapter,
   appState,
   onToggleConcept,
+  onUpdateUiState,
   onNavigate,
   navIntent,
 }) {
-  const [subTab, setSubTab] = useState('concepts'); // 'concepts' | 'pairs' | 'studies' | 'map' | 'depth'
+  const subTab = (appState.uiState && appState.uiState.studySubTab) || 'concepts';
+  const setSubTab = (nextTab) => {
+    if (onUpdateUiState) onUpdateUiState({ studySubTab: nextTab });
+  };
   const [activeRecall, setActiveRecall] = useState(false);
   const [revealedIds, setRevealedIds] = useState({});
   const [searchQuery, setSearchQuery] = useState('');
@@ -40,7 +44,9 @@ export function StudyGuide({
 
   useEffect(() => {
     if (!navIntent) return;
-    if (navIntent.subTab) setSubTab(navIntent.subTab);
+    if (navIntent.subTab && onUpdateUiState) {
+      onUpdateUiState({ studySubTab: navIntent.subTab });
+    }
     if (typeof navIntent.query === 'string') {
       setSearchQuery(navIntent.query);
       setSectionFilter('all');
@@ -48,7 +54,7 @@ export function StudyGuide({
       setSearchQuery('');
       setSectionFilter('all');
     }
-  }, [navIntent]);
+  }, [navIntent, onUpdateUiState]);
 
   const chapterMeta =
     manifest.chapters.find((c) => c.id === selectedChapterId) ||

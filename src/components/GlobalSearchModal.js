@@ -301,7 +301,7 @@ export function GlobalSearchModal({
             ref=${inputRef}
             type="text"
             value=${query}
-            onInput=${(e) => setQuery(e.target.value)}
+            onChange=${(e) => setQuery(e.target.value)}
             placeholder="全站即時搜尋：概念、學者、腦區、藥物、陷阱、360 題題庫（例：Dopamine、Milgram、負增強）..."
             className="flex-1 bg-transparent text-sm sm:text-base text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none"
           />

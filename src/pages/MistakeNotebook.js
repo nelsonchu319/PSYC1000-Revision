@@ -14,13 +14,27 @@ export function MistakeNotebook({
   manifest,
   questionsByChapter,
   appState,
+  onUpdateMistakeState,
   onRecordAnswer,
   onToggleBookmark,
   onToggleMastered,
 }) {
-  const [chapterFilter, setChapterFilter] = useState('ALL');
-  const [trapFilter, setTrapFilter] = useState('ALL');
-  const [statusFilter, setStatusFilter] = useState('ACTIVE'); // 'ACTIVE' | 'BOOKMARKED' | 'MASTERED' | 'ALL'
+  const mState = appState.mistakeState || {};
+  const chapterFilter = mState.chapterFilter || 'ALL';
+  const trapFilter = mState.trapFilter || 'ALL';
+  const statusFilter = mState.statusFilter || 'ACTIVE';
+  const setChapterFilter = (val) => {
+    setRedoSessions({});
+    onUpdateMistakeState && onUpdateMistakeState({ chapterFilter: val });
+  };
+  const setTrapFilter = (val) => {
+    setRedoSessions({});
+    onUpdateMistakeState && onUpdateMistakeState({ trapFilter: val });
+  };
+  const setStatusFilter = (val) => {
+    setRedoSessions({});
+    onUpdateMistakeState && onUpdateMistakeState({ statusFilter: val });
+  };
   const [redoSessions, setRedoSessions] = useState({});
 
   const allQuestions = useMemo(() => Object.values(questionsByChapter).flat(), [questionsByChapter]);
@@ -43,12 +57,14 @@ export function MistakeNotebook({
     return notebookItems.filter((item) => {
       if (chapterFilter !== 'ALL' && item.q.chapterId !== chapterFilter) return false;
       if (trapFilter !== 'ALL' && !(item.q.trapTypes || []).includes(trapFilter)) return false;
+      // Keep items just redone in this session visible so user can always read feedback/explanation
+      if (redoSessions[item.q.id]) return true;
       if (statusFilter === 'ACTIVE' && item.mastered) return false;
       if (statusFilter === 'BOOKMARKED' && !item.bookmarked) return false;
       if (statusFilter === 'MASTERED' && !item.mastered) return false;
       return true;
     });
-  }, [notebookItems, chapterFilter, trapFilter, statusFilter]);
+  }, [notebookItems, chapterFilter, trapFilter, statusFilter, redoSessions]);
 
   const activeCount = notebookItems.filter((i) => !i.mastered).length;
   const masteredCount = notebookItems.filter((i) => i.mastered).length;
@@ -216,10 +232,12 @@ export function MistakeNotebook({
                     </div>
 
                     <${QuestionCard}
+                      key=${q.id}
                       question=${q}
                       indexLabel=${`${q.chapterId.toUpperCase()} · ${q.id}`}
                       mode="drill"
                       selected=${sub ? sub.selected : []}
+                      noneSelectedMarked=${!!sub && q.part === 'II' && sub.selected.length === 0}
                       submitted=${!!sub}
                       isBookmarked=${!!appState.bookmarks[q.id]}
                       mistakeStreak=${Math.min(2, consecutiveCorrect)}

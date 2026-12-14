@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import { html } from '../html.js';
 import { QuestionCard } from '../components/QuestionCard.js';
 import { gradeMockExam, getTrapBadgeStyle } from '../utils/scoring.js';
@@ -16,6 +16,9 @@ import {
   Sparkles,
   Keyboard,
   Target,
+  Save,
+  Trash2,
+  Eye,
 } from 'lucide-react';
 
 function shuffle(arr) {
@@ -61,10 +64,12 @@ export function MockExam({
   manifest,
   questionsByChapter,
   appState,
+  onUpdateMockSetup,
+  onUpdateMockDraft,
   onCompleteMock,
   onToggleBookmark,
 }) {
-  const readyChapters = manifest.chapters.filter((c) => c.ready);
+  const readyChapters = useMemo(() => manifest.chapters.filter((c) => c.ready), [manifest]);
   const capstonePack = manifest.capstonePack || null;
   const hasCapstone = !!(
     capstonePack &&
@@ -72,27 +77,155 @@ export function MockExam({
     questionsByChapter[capstonePack.id].length > 0
   );
 
-  // Setup state
-  const [selectedChapters, setSelectedChapters] = useState(() =>
-    readyChapters.map((c) => c.id)
-  );
-  const [targetPart1, setTargetPart1] = useState(24);
-  const [targetPart2, setTargetPart2] = useState(6);
-  const [durationMinutes, setDurationMinutes] = useState(25);
-  const [samplingMode, setSamplingMode] = useState('smart'); // 'smart' | 'unseen_first' | 'random'
+  const questionById = useMemo(() => {
+    const map = {};
+    for (const qs of Object.values(questionsByChapter)) {
+      for (const q of qs) map[q.id] = q;
+    }
+    return map;
+  }, [questionsByChapter]);
+
+  // Persisted Setup preferences
+  const mockSetup = appState.mockSetup || {};
+  const selectedChapters = Array.isArray(mockSetup.selectedChapters)
+    ? mockSetup.selectedChapters
+    : readyChapters.map((c) => c.id);
+  const targetPart1 = mockSetup.targetPart1 || 24;
+  const targetPart2 = mockSetup.targetPart2 || 6;
+  const durationMinutes = mockSetup.durationMinutes || 25;
+  const samplingMode = mockSetup.samplingMode || 'smart';
+
+  const setSelectedChapters = (valOrUpdater) => {
+    if (!onUpdateMockSetup) return;
+    onUpdateMockSetup((prev) => {
+      const cur = Array.isArray(prev.selectedChapters)
+        ? prev.selectedChapters
+        : readyChapters.map((c) => c.id);
+      const next = typeof valOrUpdater === 'function' ? valOrUpdater(cur) : valOrUpdater;
+      return { ...prev, selectedChapters: next };
+    });
+  };
+  const setTargetPart1 = (val) => onUpdateMockSetup && onUpdateMockSetup({ targetPart1: val });
+  const setTargetPart2 = (val) => onUpdateMockSetup && onUpdateMockSetup({ targetPart2: val });
+  const setDurationMinutes = (val) =>
+    onUpdateMockSetup && onUpdateMockSetup({ durationMinutes: val });
+  const setSamplingMode = (val) => onUpdateMockSetup && onUpdateMockSetup({ samplingMode: val });
 
   // Live exam state
   const [phase, setPhase] = useState('setup'); // 'setup' | 'running' | 'report'
   const [examQuestions, setExamQuestions] = useState([]);
+  const [examChapters, setExamChapters] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answersMap, setAnswersMap] = useState({});
   const [noneMarkedMap, setNoneMarkedMap] = useState({});
   const [flaggedMap, setFlaggedMap] = useState({});
   const [secondsLeft, setSecondsLeft] = useState(0);
   const [initialSeconds, setInitialSeconds] = useState(0);
+  const [startedAt, setStartedAt] = useState(null);
+  const [resumedBanner, setResumedBanner] = useState(false);
   const [report, setReport] = useState(null);
   const [reviewFilter, setReviewFilter] = useState('ALL'); // 'ALL' | 'WRONG' | 'FLAGGED'
   const [showSubmitConfirm, setShowSubmitConfirm] = useState(false);
+  const [showAllHistory, setShowAllHistory] = useState(false);
+
+  const hydratedDraftRef = useRef(false);
+
+  // Latest live exam ref so timer/visibility/unmount flushes always save exact state
+  const liveRef = useRef({
+    phase: 'setup',
+    examQuestions: [],
+    examChapters: [],
+    currentIndex: 0,
+    answersMap: {},
+    noneMarkedMap: {},
+    flaggedMap: {},
+    secondsLeft: 0,
+    initialSeconds: 0,
+    startedAt: null,
+  });
+  liveRef.current = {
+    phase,
+    examQuestions,
+    examChapters,
+    currentIndex,
+    answersMap,
+    noneMarkedMap,
+    flaggedMap,
+    secondsLeft,
+    initialSeconds,
+    startedAt,
+  };
+
+  const persistDraftNow = useCallback(
+    (overrides = {}) => {
+      if (!onUpdateMockDraft) return;
+      const cur = { ...liveRef.current, ...overrides };
+      if (!cur.examQuestions || cur.examQuestions.length === 0) return;
+      onUpdateMockDraft({
+        questionIds: cur.examQuestions.map((q) => q.id),
+        chapters: cur.examChapters || [],
+        currentIndex: Math.max(0, Math.min(cur.examQuestions.length - 1, cur.currentIndex || 0)),
+        answersMap: cur.answersMap || {},
+        noneMarkedMap: cur.noneMarkedMap || {},
+        flaggedMap: cur.flaggedMap || {},
+        secondsLeft: Math.max(1, cur.secondsLeft || 1),
+        initialSeconds: Math.max(60, cur.initialSeconds || 1500),
+        startedAt: cur.startedAt || new Date().toISOString(),
+        savedAt: new Date().toISOString(),
+      });
+    },
+    [onUpdateMockDraft]
+  );
+
+  // Auto-restore unfinished draft when MockExam mounts (after questions are loaded)
+  useEffect(() => {
+    if (hydratedDraftRef.current) return;
+    if (phase !== 'setup') return;
+    const draft = appState.mockDraft;
+    if (!draft || !Array.isArray(draft.questionIds) || draft.questionIds.length === 0) {
+      hydratedDraftRef.current = true;
+      return;
+    }
+    const resolved = draft.questionIds.map((id) => questionById[id]).filter(Boolean);
+    if (resolved.length === 0) return;
+
+    hydratedDraftRef.current = true;
+    const safeIdx = Math.max(0, Math.min(resolved.length - 1, draft.currentIndex || 0));
+    setExamQuestions(resolved);
+    setExamChapters(draft.chapters || []);
+    setCurrentIndex(safeIdx);
+    setAnswersMap(draft.answersMap || {});
+    setNoneMarkedMap(draft.noneMarkedMap || {});
+    setFlaggedMap(draft.flaggedMap || {});
+    setSecondsLeft(Math.max(1, draft.secondsLeft || draft.initialSeconds || 1500));
+    setInitialSeconds(Math.max(60, draft.initialSeconds || 1500));
+    setStartedAt(draft.startedAt || new Date().toISOString());
+    setReport(null);
+    setShowSubmitConfirm(false);
+    setResumedBanner(true);
+    setPhase('running');
+  }, [appState.mockDraft, questionById, phase]);
+
+  // Flush exact timer & draft state when hiding tab, closing PWA, or navigating to another tab
+  useEffect(() => {
+    const flushIfRunning = () => {
+      if (liveRef.current.phase === 'running' && liveRef.current.examQuestions.length > 0) {
+        persistDraftNow();
+      }
+    };
+    const onVisibility = () => {
+      if (document.visibilityState === 'hidden') flushIfRunning();
+    };
+    window.addEventListener('pagehide', flushIfRunning);
+    window.addEventListener('beforeunload', flushIfRunning);
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      window.removeEventListener('pagehide', flushIfRunning);
+      window.removeEventListener('beforeunload', flushIfRunning);
+      document.removeEventListener('visibilitychange', onVisibility);
+      flushIfRunning();
+    };
+  }, [persistDraftNow]);
 
   const availablePool = useMemo(() => {
     const qs = selectedChapters.flatMap((cid) => questionsByChapter[cid] || []);
@@ -116,7 +249,27 @@ export function MockExam({
   const actualPart1Count = Math.min(targetPart1, availablePool.part1.length);
   const actualPart2Count = Math.min(targetPart2, availablePool.part2.length);
 
-  // Countdown Timer
+  const finishExam = useCallback(() => {
+    const cur = liveRef.current;
+    liveRef.current.phase = 'report';
+    const graded = gradeMockExam(cur.examQuestions, cur.answersMap);
+    const elapsedSec = Math.max(1, cur.initialSeconds - cur.secondsLeft);
+    setReport({ ...graded, elapsedSec, fromHistoryDate: null });
+    setReviewFilter('ALL');
+    setPhase('report');
+    setShowSubmitConfirm(false);
+    setResumedBanner(false);
+    onCompleteMock(
+      cur.examQuestions,
+      cur.answersMap,
+      graded,
+      elapsedSec,
+      cur.examChapters.length > 0 ? cur.examChapters : selectedChapters,
+      cur.flaggedMap
+    );
+  }, [onCompleteMock, selectedChapters]);
+
+  // Countdown Timer (also persists secondsLeft every 5s so even abrupt crashes lose at most 5s)
   useEffect(() => {
     if (phase !== 'running') return;
     if (secondsLeft <= 0) {
@@ -124,16 +277,76 @@ export function MockExam({
       return;
     }
     const timer = setInterval(() => {
-      setSecondsLeft((prev) => prev - 1);
+      setSecondsLeft((prev) => {
+        const next = prev - 1;
+        if (next > 0 && next % 5 === 0) {
+          persistDraftNow({ secondsLeft: next });
+        }
+        return next;
+      });
     }, 1000);
     return () => clearInterval(timer);
-  }, [phase, secondsLeft]);
+  }, [phase, secondsLeft, finishExam, persistDraftNow]);
+
+  const updateCurrentIndex = useCallback(
+    (idxOrUpdater) => {
+      setCurrentIndex((prev) => {
+        const next = typeof idxOrUpdater === 'function' ? idxOrUpdater(prev) : idxOrUpdater;
+        const clamped = Math.max(0, Math.min(Math.max(0, liveRef.current.examQuestions.length - 1), next));
+        persistDraftNow({ currentIndex: clamped });
+        return clamped;
+      });
+    },
+    [persistDraftNow]
+  );
+
+  const updateAnswerForQuestion = useCallback(
+    (qId, nextSel) => {
+      setAnswersMap((prev) => {
+        const nextMap = { ...prev, [qId]: nextSel };
+        persistDraftNow({ answersMap: nextMap });
+        return nextMap;
+      });
+    },
+    [persistDraftNow]
+  );
+
+  const updateNoneMarkedForQuestion = useCallback(
+    (qId, val) => {
+      setNoneMarkedMap((prev) => {
+        const nextNone = { ...prev, [qId]: val };
+        if (val) {
+          setAnswersMap((aPrev) => {
+            const nextAns = { ...aPrev, [qId]: [] };
+            persistDraftNow({ noneMarkedMap: nextNone, answersMap: nextAns });
+            return nextAns;
+          });
+        } else {
+          persistDraftNow({ noneMarkedMap: nextNone });
+        }
+        return nextNone;
+      });
+    },
+    [persistDraftNow]
+  );
+
+  const toggleFlagForQuestion = useCallback(
+    (qId) => {
+      setFlaggedMap((prev) => {
+        const nextFlags = { ...prev, [qId]: !prev[qId] };
+        persistDraftNow({ flaggedMap: nextFlags });
+        return nextFlags;
+      });
+    },
+    [persistDraftNow]
+  );
 
   // Keyboard shortcuts during live running exam
   useEffect(() => {
     if (phase !== 'running' || showSubmitConfirm) return;
     const onKeyDown = (e) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (document.querySelector('[data-modal-open="true"]')) return;
       const tag = (e.target && e.target.tagName) || '';
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
 
@@ -143,13 +356,13 @@ export function MockExam({
       const key = e.key.toLowerCase();
       if (key === 'arrowleft') {
         e.preventDefault();
-        setCurrentIndex((i) => Math.max(0, i - 1));
+        updateCurrentIndex((i) => Math.max(0, i - 1));
         return;
       }
       if (key === 'arrowright' || key === 'enter') {
         e.preventDefault();
         if (currentIndex < examQuestions.length - 1) {
-          setCurrentIndex((i) => i + 1);
+          updateCurrentIndex((i) => i + 1);
         } else if (key === 'enter') {
           setShowSubmitConfirm(true);
         }
@@ -157,18 +370,13 @@ export function MockExam({
       }
       if (key === 'f') {
         e.preventDefault();
-        setFlaggedMap((prev) => ({ ...prev, [q.id]: !prev[q.id] }));
+        toggleFlagForQuestion(q.id);
         return;
       }
       if ((key === 'n' || key === '0') && q.part === 'II') {
         e.preventDefault();
-        setNoneMarkedMap((prev) => {
-          const nextVal = !prev[q.id];
-          if (nextVal) {
-            setAnswersMap((aPrev) => ({ ...aPrev, [q.id]: [] }));
-          }
-          return { ...prev, [q.id]: nextVal };
-        });
+        const nextVal = !liveRef.current.noneMarkedMap[q.id];
+        updateNoneMarkedForQuestion(q.id, nextVal);
         return;
       }
 
@@ -178,21 +386,32 @@ export function MockExam({
         if (!opt) return;
         e.preventDefault();
         if (q.part === 'I') {
-          setAnswersMap((prev) => ({ ...prev, [q.id]: [opt.id] }));
+          updateAnswerForQuestion(q.id, [opt.id]);
         } else {
           setNoneMarkedMap((prev) => ({ ...prev, [q.id]: false }));
-          setAnswersMap((prev) => {
-            const cur = prev[q.id] || [];
-            const exists = cur.includes(opt.id);
-            const nextSel = exists ? cur.filter((x) => x !== opt.id) : [...cur, opt.id];
-            return { ...prev, [q.id]: nextSel };
-          });
+          const cur = liveRef.current.answersMap[q.id] || [];
+          const exists = cur.includes(opt.id);
+          const nextSel = exists ? cur.filter((x) => x !== opt.id) : [...cur, opt.id];
+          const nextAnswers = { ...liveRef.current.answersMap, [q.id]: nextSel };
+          const nextNone = { ...liveRef.current.noneMarkedMap, [q.id]: false };
+          setAnswersMap(nextAnswers);
+          persistDraftNow({ answersMap: nextAnswers, noneMarkedMap: nextNone });
         }
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [phase, showSubmitConfirm, examQuestions, currentIndex]);
+  }, [
+    phase,
+    showSubmitConfirm,
+    examQuestions,
+    currentIndex,
+    updateCurrentIndex,
+    toggleFlagForQuestion,
+    updateNoneMarkedForQuestion,
+    updateAnswerForQuestion,
+    persistDraftNow,
+  ]);
 
   const startExam = () => {
     const p1 = sampleQuestions(
@@ -213,25 +432,70 @@ export function MockExam({
     if (combined.length === 0) return;
 
     const secs = durationMinutes * 60;
+    const nowIso = new Date().toISOString();
+    const chCopy = [...selectedChapters];
+
     setExamQuestions(combined);
+    setExamChapters(chCopy);
     setCurrentIndex(0);
     setAnswersMap({});
     setNoneMarkedMap({});
     setFlaggedMap({});
     setSecondsLeft(secs);
     setInitialSeconds(secs);
+    setStartedAt(nowIso);
     setReport(null);
+    setResumedBanner(false);
     setShowSubmitConfirm(false);
     setPhase('running');
+
+    if (onUpdateMockDraft) {
+      onUpdateMockDraft({
+        questionIds: combined.map((q) => q.id),
+        chapters: chCopy,
+        currentIndex: 0,
+        answersMap: {},
+        noneMarkedMap: {},
+        flaggedMap: {},
+        secondsLeft: secs,
+        initialSeconds: secs,
+        startedAt: nowIso,
+        savedAt: nowIso,
+      });
+    }
   };
 
-  const finishExam = () => {
-    const graded = gradeMockExam(examQuestions, answersMap);
-    const elapsedSec = Math.max(1, initialSeconds - secondsLeft);
-    setReport({ ...graded, elapsedSec });
+  const abandonDraft = () => {
+    if (!window.confirm('確定要放棄這場未完成的模擬考草稿並回到設定頁嗎？')) return;
+    liveRef.current.phase = 'setup';
+    if (onUpdateMockDraft) onUpdateMockDraft(null);
+    setExamQuestions([]);
+    setAnswersMap({});
+    setNoneMarkedMap({});
+    setFlaggedMap({});
+    setResumedBanner(false);
+    setPhase('setup');
+  };
+
+  const openHistoryReport = (historyItem) => {
+    if (!historyItem || !Array.isArray(historyItem.questionIds)) return;
+    const resolved = historyItem.questionIds.map((id) => questionById[id]).filter(Boolean);
+    if (resolved.length === 0) return;
+    const ans = historyItem.answersMap || {};
+    const flags = historyItem.flaggedMap || {};
+    const graded = gradeMockExam(resolved, ans);
+    setExamQuestions(resolved);
+    setExamChapters(historyItem.chapters || []);
+    setAnswersMap(ans);
+    setFlaggedMap(flags);
+    setReviewFilter('ALL');
+    setReport({
+      ...graded,
+      elapsedSec: historyItem.durationSec || 0,
+      fromHistoryDate: historyItem.date,
+    });
     setPhase('report');
-    setShowSubmitConfirm(false);
-    onCompleteMock(examQuestions, answersMap, graded, elapsedSec, selectedChapters);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const isQuestionAnswered = (q) => {
@@ -248,6 +512,10 @@ export function MockExam({
 
   // ==================== PHASE 1: SETUP ====================
   if (phase === 'setup') {
+    const visibleHistory = showAllHistory
+      ? appState.mockHistory
+      : appState.mockHistory.slice(0, 8);
+
     return html`
       <div className="space-y-6">
         <div className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm space-y-6">
@@ -258,7 +526,7 @@ export function MockExam({
               </h1>
               <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
                 依據真實試卷比例自動抽題：<strong>Part I 佔 60%（最多 24 題）</strong>＋
-                <strong>Part II 佔 40%（4–6 題）</strong>，附倒數計時、標記題目（Flag）與考後錯題診斷報告。
+                <strong>Part II 佔 40%（4–6 題）</strong>，附倒數計時、自動草稿存檔與考後逐題覆盤報告。
               </p>
             </div>
             <div className="px-3.5 py-2 rounded-xl bg-indigo-50 dark:bg-indigo-950/50 border border-indigo-200 dark:border-indigo-800/60 text-xs text-indigo-900 dark:text-indigo-200">
@@ -484,7 +752,7 @@ export function MockExam({
                 <option value=${60}>60 分鐘（正式 Midterm 時間）</option>
                 <option value=${90}>90 分鐘（正式 Final 時間）</option>
               </select>
-              <p className="text-[11px] text-slate-500">時間到將自動交卷並生成診斷報告</p>
+              <p className="text-[11px] text-slate-500">中途關閉網頁會自動保存草稿與剩餘時間</p>
             </div>
           </div>
 
@@ -512,29 +780,49 @@ export function MockExam({
         ${appState.mockHistory.length > 0 &&
         html`
           <div className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm space-y-3">
-            <h2 className="font-bold text-sm flex items-center gap-2">
-              <${BarChart3} className="w-4 h-4 text-indigo-500" />
-              歷史模擬考紀錄（最近 ${appState.mockHistory.length} 次）
-            </h2>
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="font-bold text-sm flex items-center gap-2">
+                <${BarChart3} className="w-4 h-4 text-indigo-500" />
+                歷史模擬考紀錄（共 ${appState.mockHistory.length} 次）
+              </h2>
+              ${appState.mockHistory.length > 8 &&
+              html`<button
+                type="button"
+                onClick=${() => setShowAllHistory((v) => !v)}
+                className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline"
+              >
+                ${showAllHistory ? '收合' : `顯示全部 ${appState.mockHistory.length} 筆`}
+              </button>`}
+            </div>
             <div className="divide-y divide-slate-100 dark:divide-slate-800">
-              ${appState.mockHistory.slice(0, 6).map(
-                (h) => html`
+              ${visibleHistory.map((h) => {
+                const canReview = Array.isArray(h.questionIds) && h.questionIds.length > 0;
+                return html`
                   <div key=${h.id} className="py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
                     <div>
                       <span className="font-mono text-slate-500">${new Date(h.date).toLocaleString()}</span>
                       <span className="mx-2 text-slate-300 dark:text-slate-700">|</span>
                       <span className="font-semibold">${h.chapters.map((c) => c.toUpperCase()).join(', ')}</span>
                     </div>
-                    <div className="flex items-center gap-3 font-mono">
+                    <div className="flex flex-wrap items-center gap-2.5 font-mono">
                       <span>Part I: <strong>${h.part1Correct}/${h.part1Total}</strong></span>
                       <span>Part II 全對: <strong>${h.part2StrictCorrect}/${h.part2Total}</strong></span>
                       <span className="px-2 py-0.5 rounded bg-indigo-100 dark:bg-indigo-950/70 text-indigo-800 dark:text-indigo-300 font-bold">
                         加權 ${h.weightedStrict}% (逐項 ${h.weightedPerOption}%)
                       </span>
+                      ${canReview &&
+                      html`<button
+                        type="button"
+                        onClick=${() => openHistoryReport(h)}
+                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300 font-sans font-semibold transition"
+                      >
+                        <${Eye} className="w-3.5 h-3.5" />
+                        覆盤報告
+                      </button>`}
                     </div>
                   </div>
-                `
-              )}
+                `;
+              })}
             </div>
           </div>
         `}
@@ -551,6 +839,24 @@ export function MockExam({
 
     return html`
       <div className="space-y-5">
+        <!-- Auto-saved / Resumed Draft Strip -->
+        <div className="px-4 py-2.5 rounded-xl bg-emerald-50/80 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800/70 flex flex-wrap items-center justify-between gap-2 text-xs text-emerald-900 dark:text-emerald-200">
+          <span className="inline-flex items-center gap-1.5 font-medium">
+            <${Save} className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
+            ${resumedBanner
+              ? '已自動恢復上次未完成的模擬考草稿（已選答案、標記與剩餘時間均已保留）。'
+              : '模擬考草稿即時自動存檔中：即使關閉網頁或切換分頁，重開後仍可接續作答。'}
+          </span>
+          <button
+            type="button"
+            onClick=${abandonDraft}
+            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-rose-700 dark:text-rose-300 hover:bg-rose-100 dark:hover:bg-rose-950/60 font-semibold transition"
+          >
+            <${Trash2} className="w-3.5 h-3.5" />
+            放棄草稿
+          </button>
+        </div>
+
         <!-- Sticky Exam Bar -->
         <div className="sticky top-16 z-20 bg-white/95 dark:bg-slate-900/95 backdrop-blur border border-slate-200 dark:border-slate-800 rounded-2xl px-5 py-3.5 shadow-md flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-4">
@@ -596,7 +902,7 @@ export function MockExam({
                     <button
                       key=${q.id}
                       type="button"
-                      onClick=${() => setCurrentIndex(idx)}
+                      onClick=${() => updateCurrentIndex(idx)}
                       className=${`relative h-10 rounded-xl font-mono text-xs font-bold border transition ${
                         active
                           ? 'ring-2 ring-indigo-500 border-indigo-500 bg-indigo-600 text-white'
@@ -640,15 +946,9 @@ export function MockExam({
               isFlagged=${!!flaggedMap[currentQ.id]}
               isBookmarked=${!!appState.bookmarks[currentQ.id]}
               trapMeta=${manifest.trapTypes}
-              onSelectChange=${(nextSel) =>
-                setAnswersMap((prev) => ({ ...prev, [currentQ.id]: nextSel }))
-              }
-              onToggleNoneSelected=${(val) =>
-                setNoneMarkedMap((prev) => ({ ...prev, [currentQ.id]: val }))
-              }
-              onToggleFlag=${() =>
-                setFlaggedMap((prev) => ({ ...prev, [currentQ.id]: !prev[currentQ.id] }))
-              }
+              onSelectChange=${(nextSel) => updateAnswerForQuestion(currentQ.id, nextSel)}
+              onToggleNoneSelected=${(val) => updateNoneMarkedForQuestion(currentQ.id, val)}
+              onToggleFlag=${() => toggleFlagForQuestion(currentQ.id)}
               onToggleBookmark=${() => onToggleBookmark(currentQ.id)}
             />
 
@@ -656,7 +956,7 @@ export function MockExam({
               <button
                 type="button"
                 disabled=${currentIndex === 0}
-                onClick=${() => setCurrentIndex((i) => Math.max(0, i - 1))}
+                onClick=${() => updateCurrentIndex((i) => Math.max(0, i - 1))}
                 className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-sm font-semibold disabled:opacity-40 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
               >
                 <${ChevronLeft} className="w-4 h-4" />
@@ -667,7 +967,7 @@ export function MockExam({
                 ? html`
                     <button
                       type="button"
-                      onClick=${() => setCurrentIndex((i) => i + 1)}
+                      onClick=${() => updateCurrentIndex((i) => i + 1)}
                       className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold transition"
                     >
                       下一題
@@ -702,7 +1002,7 @@ export function MockExam({
         <!-- Submit Confirm Modal -->
         ${showSubmitConfirm &&
         html`
-          <div className="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+          <div data-modal-open="true" className="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
             <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-md w-full p-6 space-y-4 shadow-2xl">
               <h3 className="text-lg font-bold">確定要現在交卷嗎？</h3>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -751,8 +1051,13 @@ export function MockExam({
               <${Award} className="w-6 h-6" />
             </div>
             <div>
-              <h1 className="text-xl font-extrabold">模擬考錯題診斷報告</h1>
+              <h1 className="text-xl font-extrabold">
+                ${report.fromHistoryDate ? '歷史模擬考覆盤報告' : '模擬考錯題診斷報告'}
+              </h1>
               <p className="text-xs text-slate-500 dark:text-slate-400">
+                ${report.fromHistoryDate
+                  ? `考場紀錄時間：${new Date(report.fromHistoryDate).toLocaleString()} · `
+                  : ''}
                 耗時 ${formatClock(report.elapsedSec)} · 所有答錯題目已自動加入「錯題本與陷阱庫」
               </p>
             </div>
@@ -764,7 +1069,7 @@ export function MockExam({
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold transition"
           >
             <${RotateCcw} className="w-4 h-4" />
-            重新設定模擬考
+            返回模擬考設定與歷史紀錄
           </button>
         </div>
 

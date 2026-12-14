@@ -72,7 +72,10 @@ export function QuestionCard({
       }
     } else {
       setLocalSelected(next);
-      if (isPartII && next.length > 0) setLocalNoneMarked(false);
+      if (isPartII && next.length > 0) {
+        setLocalNoneMarked(false);
+        onToggleNoneSelected && onToggleNoneSelected(false);
+      }
       onSelectChange && onSelectChange(next);
     }
   };

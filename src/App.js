@@ -1,6 +1,18 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { html } from './html.js';
-import { loadState, saveState, resetAllProgress } from './utils/storage.js';
+import {
+  loadState,
+  saveState,
+  resetAllProgress,
+  checkStorageAvailable,
+  detectInAppBrowser,
+  getStorageKey,
+  readIdbBackup,
+  hasStoredLocalState,
+  hasAnyMeaningfulProgress,
+  requestPersistentStorage,
+  normalizeState,
+} from './utils/storage.js';
 import { gradeQuestion } from './utils/scoring.js';
 import { Dashboard } from './pages/Dashboard.js';
 import { StudyGuide } from './pages/StudyGuide.js';
@@ -24,6 +36,8 @@ import {
   Moon,
   Settings,
   Search,
+  AlertTriangle,
+  X,
 } from 'lucide-react';
 
 const NAV_ITEMS = [
@@ -37,9 +51,15 @@ const NAV_ITEMS = [
 ];
 
 export function App() {
+  const initialHadLocalRef = useRef(hasStoredLocalState());
   const [appState, setAppState] = useState(() => loadState());
-  const [activeTab, setActiveTab] = useState('dashboard');
-  const [selectedChapterId, setSelectedChapterId] = useState('ch12');
+  const latestStateRef = useRef(appState);
+  latestStateRef.current = appState;
+
+  const [storageBlocked, setStorageBlocked] = useState(() => !checkStorageAvailable());
+  const [inAppName] = useState(() => detectInAppBrowser());
+  const [bannerDismissed, setBannerDismissed] = useState(false);
+
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [navIntent, setNavIntent] = useState(null);
@@ -49,6 +69,85 @@ export function App() {
   const [questionsByChapter, setQuestionsByChapter] = useState({});
   const [crossCompareData, setCrossCompareData] = useState(null);
   const [loadError, setLoadError] = useState(null);
+
+  const activeTab = (appState.uiState && appState.uiState.activeTab) || 'dashboard';
+  const selectedChapterId = (appState.uiState && appState.uiState.selectedChapterId) || 'ch12';
+
+  // Synchronous state updater: persists immediately to localStorage + IDB mirror
+  // so closing or swiping away the PWA on iOS Safari never drops recent actions.
+  const commitState = useCallback((updater) => {
+    setAppState((prev) => {
+      const next = typeof updater === 'function' ? updater(prev) : updater;
+      latestStateRef.current = next;
+      const res = saveState(next);
+      if (!res.ok) {
+        setStorageBlocked(true);
+      }
+      return next;
+    });
+  }, []);
+
+  // Request persistent storage & restore from IndexedDB backup if localStorage was evicted
+  useEffect(() => {
+    requestPersistentStorage();
+    let cancelled = false;
+
+    async function tryRecoverFromIdb() {
+      const current = latestStateRef.current;
+      if (initialHadLocalRef.current && hasAnyMeaningfulProgress(current)) {
+        return;
+      }
+      const backup = await readIdbBackup();
+      if (!cancelled && backup && hasAnyMeaningfulProgress(backup)) {
+        latestStateRef.current = backup;
+        saveState(backup);
+        setAppState(backup);
+      }
+    }
+    tryRecoverFromIdb();
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  // Flush synchronously on iOS/mobile backgrounding, pagehide, and tab close
+  useEffect(() => {
+    const flushNow = () => {
+      if (latestStateRef.current) {
+        saveState(latestStateRef.current);
+      }
+    };
+    const onVisibility = () => {
+      if (document.visibilityState === 'hidden') {
+        flushNow();
+      }
+    };
+    window.addEventListener('pagehide', flushNow);
+    window.addEventListener('beforeunload', flushNow);
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      window.removeEventListener('pagehide', flushNow);
+      window.removeEventListener('beforeunload', flushNow);
+      document.removeEventListener('visibilitychange', onVisibility);
+    };
+  }, []);
+
+  // Sync changes from another tab of the same browser
+  useEffect(() => {
+    const key = getStorageKey();
+    const onStorage = (e) => {
+      if (e.key === key && e.newValue) {
+        try {
+          const next = normalizeState(JSON.parse(e.newValue));
+          latestStateRef.current = next;
+          setAppState(next);
+        } catch (err) {}
+      }
+    };
+    window.addEventListener('storage', onStorage);
+    return () => window.removeEventListener('storage', onStorage);
+  }, []);
 
   // Global Ctrl+K / Cmd+K shortcut for Command Search
   useEffect(() => {
@@ -62,15 +161,14 @@ export function App() {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
-  // Sync theme class & localStorage
+  // Sync theme class
   useEffect(() => {
     if (appState.theme === 'dark') {
       document.documentElement.classList.add('dark');
     } else {
       document.documentElement.classList.remove('dark');
     }
-    saveState(appState);
-  }, [appState]);
+  }, [appState.theme]);
 
   // Load manifest + all ready chapters' JSON files
   useEffect(() => {
@@ -130,150 +228,267 @@ export function App() {
     };
   }, []);
 
-  const updateState = useCallback((patch) => {
-    setAppState((prev) => ({ ...prev, ...patch }));
-  }, []);
+  const updateState = useCallback(
+    (patch) => {
+      commitState((prev) => ({ ...prev, ...patch }));
+    },
+    [commitState]
+  );
+
+  const updateUiState = useCallback(
+    (patch) => {
+      commitState((prev) => ({
+        ...prev,
+        uiState: { ...prev.uiState, ...patch },
+      }));
+    },
+    [commitState]
+  );
+
+  const updateDrillState = useCallback(
+    (updater) => {
+      commitState((prev) => {
+        const nextDrill =
+          typeof updater === 'function' ? updater(prev.drillState) : { ...prev.drillState, ...updater };
+        return { ...prev, drillState: nextDrill };
+      });
+    },
+    [commitState]
+  );
+
+  const updateTrapState = useCallback(
+    (updater) => {
+      commitState((prev) => {
+        const nextTrap =
+          typeof updater === 'function' ? updater(prev.trapState) : { ...prev.trapState, ...updater };
+        return { ...prev, trapState: nextTrap };
+      });
+    },
+    [commitState]
+  );
+
+  const updateMockSetup = useCallback(
+    (updater) => {
+      commitState((prev) => {
+        const nextSetup =
+          typeof updater === 'function' ? updater(prev.mockSetup) : { ...prev.mockSetup, ...updater };
+        return { ...prev, mockSetup: nextSetup };
+      });
+    },
+    [commitState]
+  );
+
+  const updateMockDraft = useCallback(
+    (updater) => {
+      commitState((prev) => {
+        const nextDraft = typeof updater === 'function' ? updater(prev.mockDraft) : updater;
+        return { ...prev, mockDraft: nextDraft };
+      });
+    },
+    [commitState]
+  );
+
+  const updateMistakeState = useCallback(
+    (patch) => {
+      commitState((prev) => ({
+        ...prev,
+        mistakeState: { ...prev.mistakeState, ...patch },
+      }));
+    },
+    [commitState]
+  );
+
+  const setSelectedChapterId = useCallback(
+    (chapterId) => {
+      updateUiState({ selectedChapterId: chapterId });
+    },
+    [updateUiState]
+  );
 
   const toggleTheme = () => {
     updateState({ theme: appState.theme === 'dark' ? 'light' : 'dark' });
   };
 
-  const handleToggleConcept = (conceptId) => {
-    setAppState((prev) => ({
-      ...prev,
-      completedConcepts: {
-        ...prev.completedConcepts,
-        [conceptId]: !prev.completedConcepts[conceptId],
-      },
-    }));
-  };
-
-  const handleToggleBookmark = (questionId) => {
-    setAppState((prev) => ({
-      ...prev,
-      bookmarks: {
-        ...prev.bookmarks,
-        [questionId]: !prev.bookmarks[questionId],
-      },
-    }));
-  };
-
-  const handleToggleMastered = (questionId) => {
-    setAppState((prev) => ({
-      ...prev,
-      masteredMistakes: {
-        ...prev.masteredMistakes,
-        [questionId]: !prev.masteredMistakes[questionId],
-      },
-    }));
-  };
-
-  const handleRecordAnswer = (question, selectedIds, graded) => {
-    setAppState((prev) => {
-      const existing = prev.questionStats[question.id] || {
-        attempts: 0,
-        correctCount: 0,
-        consecutiveCorrect: 0,
-        everWrong: false,
-      };
-      const isRight = graded.isStrictCorrect;
-      const nextConsecutive = isRight ? (existing.consecutiveCorrect || 0) + 1 : 0;
-
-      const nextMastered = { ...prev.masteredMistakes };
-      if (!isRight && nextMastered[question.id]) {
-        delete nextMastered[question.id];
-      }
-
-      return {
+  const handleToggleConcept = useCallback(
+    (conceptId) => {
+      commitState((prev) => ({
         ...prev,
-        questionStats: {
-          ...prev.questionStats,
-          [question.id]: {
-            attempts: existing.attempts + 1,
-            correctCount: existing.correctCount + (isRight ? 1 : 0),
-            consecutiveCorrect: nextConsecutive,
-            everWrong: existing.everWrong || !isRight,
-            lastWrong: !isRight,
-            lastOptionAccuracy: graded.perOptionRatio,
-            lastSelected: selectedIds,
-            lastAttemptAt: new Date().toISOString(),
-          },
+        completedConcepts: {
+          ...prev.completedConcepts,
+          [conceptId]: !prev.completedConcepts[conceptId],
         },
-        masteredMistakes: nextMastered,
-      };
-    });
-  };
+      }));
+    },
+    [commitState]
+  );
 
-  const handleCompleteMock = (examQuestions, answersMap, graded, elapsedSec, chapters) => {
-    setAppState((prev) => {
-      const nextStats = { ...prev.questionStats };
-      const nextMastered = { ...prev.masteredMistakes };
+  const handleToggleBookmark = useCallback(
+    (questionId) => {
+      commitState((prev) => ({
+        ...prev,
+        bookmarks: {
+          ...prev.bookmarks,
+          [questionId]: !prev.bookmarks[questionId],
+        },
+      }));
+    },
+    [commitState]
+  );
 
-      for (const q of examQuestions) {
-        const sel = answersMap[q.id] || [];
-        const res = gradeQuestion(q, sel);
-        const existing = nextStats[q.id] || {
+  const handleToggleMastered = useCallback(
+    (questionId) => {
+      commitState((prev) => ({
+        ...prev,
+        masteredMistakes: {
+          ...prev.masteredMistakes,
+          [questionId]: !prev.masteredMistakes[questionId],
+        },
+      }));
+    },
+    [commitState]
+  );
+
+  const handleRecordAnswer = useCallback(
+    (question, selectedIds, graded) => {
+      commitState((prev) => {
+        const existing = prev.questionStats[question.id] || {
           attempts: 0,
           correctCount: 0,
           consecutiveCorrect: 0,
           everWrong: false,
         };
-        const isRight = res.isStrictCorrect;
-        nextStats[q.id] = {
-          attempts: existing.attempts + 1,
-          correctCount: existing.correctCount + (isRight ? 1 : 0),
-          consecutiveCorrect: isRight ? (existing.consecutiveCorrect || 0) + 1 : 0,
-          everWrong: existing.everWrong || !isRight,
-          lastWrong: !isRight,
-          lastOptionAccuracy: res.perOptionRatio,
-          lastSelected: sel,
-          lastAttemptAt: new Date().toISOString(),
-        };
-        if (!isRight && nextMastered[q.id]) {
-          delete nextMastered[q.id];
+        const isRight = graded.isStrictCorrect;
+        const nextConsecutive = isRight ? (existing.consecutiveCorrect || 0) + 1 : 0;
+
+        const nextMastered = { ...prev.masteredMistakes };
+        if (!isRight && nextMastered[question.id]) {
+          delete nextMastered[question.id];
         }
-      }
 
-      const historyEntry = {
-        id: 'mock-' + Date.now(),
-        date: new Date().toISOString(),
-        chapters,
-        part1Correct: graded.part1Correct,
-        part1Total: graded.part1Total,
-        part2StrictCorrect: graded.part2StrictCorrect,
-        part2Total: graded.part2Total,
-        weightedStrict: graded.weightedStrict,
-        weightedPerOption: graded.weightedPerOption,
-        durationSec: elapsedSec,
-        trapHits: graded.trapHits,
-      };
+        // Clear any pending drill draft / retry flag for this question once submitted
+        const nextRetrying = { ...(prev.drillState.retryingIds || {}) };
+        delete nextRetrying[question.id];
+        const nextDraftSel = { ...(prev.drillState.draftSelections || {}) };
+        delete nextDraftSel[question.id];
+        const nextDraftNone = { ...(prev.drillState.draftNoneMarked || {}) };
+        delete nextDraftNone[question.id];
 
-      return {
-        ...prev,
-        questionStats: nextStats,
-        masteredMistakes: nextMastered,
-        mockHistory: [historyEntry, ...prev.mockHistory].slice(0, 20),
-      };
-    });
-  };
+        return {
+          ...prev,
+          questionStats: {
+            ...prev.questionStats,
+            [question.id]: {
+              attempts: existing.attempts + 1,
+              correctCount: existing.correctCount + (isRight ? 1 : 0),
+              consecutiveCorrect: nextConsecutive,
+              everWrong: existing.everWrong || !isRight,
+              lastWrong: !isRight,
+              lastOptionAccuracy: graded.perOptionRatio,
+              lastSelected: selectedIds,
+              lastAttemptAt: new Date().toISOString(),
+            },
+          },
+          masteredMistakes: nextMastered,
+          drillState: {
+            ...prev.drillState,
+            retryingIds: nextRetrying,
+            draftSelections: nextDraftSel,
+            draftNoneMarked: nextDraftNone,
+          },
+        };
+      });
+    },
+    [commitState]
+  );
 
-  const handleNavigate = useCallback((tabId, chapterId, opts = null) => {
-    if (chapterId) setSelectedChapterId(chapterId);
-    setNavIntent(opts ? { ...opts, nonce: Date.now() } : null);
-    setActiveTab(tabId);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, []);
+  const handleCompleteMock = useCallback(
+    (examQuestions, answersMap, graded, elapsedSec, chapters, flaggedMap = {}) => {
+      commitState((prev) => {
+        const nextStats = { ...prev.questionStats };
+        const nextMastered = { ...prev.masteredMistakes };
 
-  const handleReplaceState = (nextState) => {
-    saveState(nextState);
-    setAppState(nextState);
-  };
+        for (const q of examQuestions) {
+          const sel = answersMap[q.id] || [];
+          const res = gradeQuestion(q, sel);
+          const existing = nextStats[q.id] || {
+            attempts: 0,
+            correctCount: 0,
+            consecutiveCorrect: 0,
+            everWrong: false,
+          };
+          const isRight = res.isStrictCorrect;
+          nextStats[q.id] = {
+            attempts: existing.attempts + 1,
+            correctCount: existing.correctCount + (isRight ? 1 : 0),
+            consecutiveCorrect: isRight ? (existing.consecutiveCorrect || 0) + 1 : 0,
+            everWrong: existing.everWrong || !isRight,
+            lastWrong: !isRight,
+            lastOptionAccuracy: res.perOptionRatio,
+            lastSelected: sel,
+            lastAttemptAt: new Date().toISOString(),
+          };
+          if (!isRight && nextMastered[q.id]) {
+            delete nextMastered[q.id];
+          }
+        }
 
-  const handleReset = () => {
+        const historyEntry = {
+          id: 'mock-' + Date.now(),
+          date: new Date().toISOString(),
+          chapters,
+          part1Correct: graded.part1Correct,
+          part1Total: graded.part1Total,
+          part2StrictCorrect: graded.part2StrictCorrect,
+          part2Total: graded.part2Total,
+          weightedStrict: graded.weightedStrict,
+          weightedPerOption: graded.weightedPerOption,
+          durationSec: elapsedSec,
+          trapHits: graded.trapHits,
+          questionIds: examQuestions.map((q) => q.id),
+          answersMap: { ...answersMap },
+          flaggedMap: { ...flaggedMap },
+        };
+
+        return {
+          ...prev,
+          questionStats: nextStats,
+          masteredMistakes: nextMastered,
+          mockHistory: [historyEntry, ...prev.mockHistory].slice(0, 50),
+          mockDraft: null,
+        };
+      });
+    },
+    [commitState]
+  );
+
+  const handleNavigate = useCallback(
+    (tabId, chapterId, opts = null) => {
+      const uiPatch = { activeTab: tabId };
+      if (chapterId) uiPatch.selectedChapterId = chapterId;
+      updateUiState(uiPatch);
+      setNavIntent(opts ? { ...opts, nonce: Date.now() } : null);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    },
+    [updateUiState]
+  );
+
+  const handleReplaceState = useCallback(
+    (nextState) => {
+      const clean = normalizeState(nextState);
+      commitState(clean);
+    },
+    [commitState]
+  );
+
+  const handleReset = useCallback(() => {
     if (window.confirm('確定要清除所有溫習紀錄、答題統計與模擬考歷史嗎？')) {
-      setAppState(resetAllProgress(true, appState));
+      const cleared = resetAllProgress(true, latestStateRef.current);
+      latestStateRef.current = cleared;
+      setAppState(cleared);
+      return true;
     }
-  };
+    return false;
+  }, []);
 
   if (loadError) {
     return html`
@@ -301,6 +516,8 @@ export function App() {
     const st = appState.questionStats[q.id];
     return ((st && st.everWrong) || appState.bookmarks[q.id]) && !appState.masteredMistakes[q.id];
   }).length;
+
+  const hasMockDraft = !!(appState.mockDraft && appState.mockDraft.questionIds && appState.mockDraft.questionIds.length > 0);
 
   return html`
     <div className="min-h-screen flex flex-col">
@@ -344,6 +561,12 @@ export function App() {
                   <${item.icon} className="w-3.5 h-3.5 shrink-0" />
                   <span className="hidden lg:inline">${item.label}</span>
                   <span className="lg:hidden">${item.sub}</span>
+                  ${item.id === 'mock' &&
+                  hasMockDraft &&
+                  html`<span
+                    title="有未完成的模擬考草稿"
+                    className="w-2 h-2 rounded-full bg-amber-400 ring-2 ring-amber-400/30 shrink-0"
+                  ></span>`}
                   ${item.id === 'mistakes' &&
                   activeMistakeBadge > 0 &&
                   html`<span
@@ -396,6 +619,32 @@ export function App() {
         </div>
       </header>
 
+      <!-- Storage Health / In-App Browser Warning Banner -->
+      ${!bannerDismissed &&
+      (storageBlocked || inAppName) &&
+      html`
+        <div className="bg-amber-50 dark:bg-amber-950/60 border-b border-amber-200 dark:border-amber-800/80 px-4 py-2.5">
+          <div className="max-w-6xl mx-auto flex items-start sm:items-center justify-between gap-3 text-xs text-amber-900 dark:text-amber-200">
+            <div className="flex items-start sm:items-center gap-2">
+              <${AlertTriangle} className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5 sm:mt-0" />
+              <span>
+                ${storageBlocked
+                  ? '目前瀏覽器封鎖了本機儲存空間（可能是私密瀏覽／無痕模式或封鎖了網站資料），關閉網頁後進度將無法自動保存，建議改用正常視窗開啟或先在「設定／備份」匯出 JSON。'
+                  : `偵測到你正在使用 ${inAppName} 內建瀏覽器開啟，關閉後進度可能會被 App 清除；建議改用 Safari / Chrome 開啟以穩定保存所有進度。`}
+              </span>
+            </div>
+            <button
+              type="button"
+              onClick=${() => setBannerDismissed(true)}
+              aria-label="關閉提示"
+              className="p-1 rounded-lg hover:bg-amber-200/60 dark:hover:bg-amber-900/60 shrink-0"
+            >
+              <${X} className="w-3.5 h-3.5" />
+            </button>
+          </div>
+        </div>
+      `}
+
       <!-- Main Workspace -->
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
         ${activeTab === 'dashboard' &&
@@ -417,6 +666,7 @@ export function App() {
           onSelectChapter=${setSelectedChapterId}
           appState=${appState}
           onToggleConcept=${handleToggleConcept}
+          onUpdateUiState=${updateUiState}
           onNavigate=${handleNavigate}
           navIntent=${navIntent}
         />`}
@@ -428,6 +678,7 @@ export function App() {
           selectedChapterId=${selectedChapterId}
           onSelectChapter=${setSelectedChapterId}
           appState=${appState}
+          onUpdateDrillState=${updateDrillState}
           onRecordAnswer=${handleRecordAnswer}
           onToggleBookmark=${handleToggleBookmark}
           navIntent=${navIntent}
@@ -438,6 +689,7 @@ export function App() {
           manifest=${manifest}
           questionsByChapter=${questionsByChapter}
           appState=${appState}
+          onUpdateTrapState=${updateTrapState}
           onRecordAnswer=${handleRecordAnswer}
           onToggleBookmark=${handleToggleBookmark}
         />`}
@@ -446,6 +698,8 @@ export function App() {
         html`<${CrossCompare}
           compareData=${crossCompareData}
           manifest=${manifest}
+          appState=${appState}
+          onUpdateUiState=${updateUiState}
           onNavigate=${handleNavigate}
           navIntent=${navIntent}
         />`}
@@ -455,6 +709,8 @@ export function App() {
           manifest=${manifest}
           questionsByChapter=${questionsByChapter}
           appState=${appState}
+          onUpdateMockSetup=${updateMockSetup}
+          onUpdateMockDraft=${updateMockDraft}
           onCompleteMock=${handleCompleteMock}
           onToggleBookmark=${handleToggleBookmark}
         />`}
@@ -464,6 +720,7 @@ export function App() {
           manifest=${manifest}
           questionsByChapter=${questionsByChapter}
           appState=${appState}
+          onUpdateMistakeState=${updateMistakeState}
           onRecordAnswer=${handleRecordAnswer}
           onToggleBookmark=${handleToggleBookmark}
           onToggleMastered=${handleToggleMastered}
@@ -491,7 +748,7 @@ export function App() {
 
       <!-- Footer -->
       <footer className="border-t border-slate-200/80 dark:border-slate-800/80 py-4 text-center text-xs text-slate-400 dark:text-slate-500">
-        PsychRevision · 參考教材：OpenStax Psychology 2e · 溫習進度儲存於瀏覽器 localStorage（可於「設定／備份」匯出同步）
+        PsychRevision · 參考教材：OpenStax Psychology 2e · 進度自動雙重備份於 localStorage＋IndexedDB（亦可於「設定／備份」匯出同步）
       </footer>
     </div>
   `;

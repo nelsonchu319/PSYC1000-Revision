@@ -282,7 +282,7 @@ export function SettingsModal({
             <textarea
               rows="4"
               value=${importText}
-              onInput=${(e) => evaluateRawText(e.target.value)}
+              onChange=${(e) => evaluateRawText(e.target.value)}
               placeholder='點擊上方「選擇 .json 檔案」，或直接在此貼上先前複製的 PsychRevision 備份 JSON 內容...'
               className="w-full rounded-xl p-3 font-mono text-xs bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500"
             ></textarea>
@@ -388,8 +388,9 @@ export function SettingsModal({
             <button
               type="button"
               onClick=${() => {
-                onResetProgress();
-                setStatusBanner({ type: 'success', text: '已清除所有本機答題紀錄與模擬考歷史。' });
+                if (onResetProgress()) {
+                  setStatusBanner({ type: 'success', text: '已清除所有本機答題紀錄與模擬考歷史。' });
+                }
               }}
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-rose-200 dark:border-rose-900/70 text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 text-xs font-semibold transition"
             >

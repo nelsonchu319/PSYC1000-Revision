@@ -1,7 +1,7 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useMemo, useCallback, useEffect } from 'react';
 import { html } from '../html.js';
 import { QuestionCard } from '../components/QuestionCard.js';
-import { getTrapBadgeStyle } from '../utils/scoring.js';
+import { gradeQuestion, getTrapBadgeStyle } from '../utils/scoring.js';
 import {
   Crosshair,
   Flame,
@@ -90,27 +90,84 @@ const PRESETS = [
   },
 ];
 
+function computeMatchedPool(
+  scopedQuestions,
+  preset,
+  statusFilter,
+  customPart,
+  customTraps,
+  questionStats,
+  shouldShuffleBlind = false
+) {
+  let base = [];
+  if (preset === 'part2_only') {
+    base = scopedQuestions.filter((q) => q.part === 'II');
+  } else if (preset === 'absolute_reversal') {
+    base = scopedQuestions.filter(
+      (q) =>
+        questionHasTrap(q, 'absolute_wording') ||
+        questionHasTrap(q, 'direction_reversal') ||
+        detectTriggerKeywords(q).length >= 2
+    );
+  } else if (preset === 'none_true_blind') {
+    const zeroQs = scopedQuestions.filter(
+      (q) =>
+        questionHasTrap(q, 'none_true_trap') ||
+        (q.part === 'II' && (q.correctAnswers || []).length === 0)
+    );
+    const decoyPart2 = scopedQuestions.filter(
+      (q) => q.part === 'II' && (q.correctAnswers || []).length > 0
+    );
+    const decoyTarget = Math.min(decoyPart2.length, Math.max(zeroQs.length, 6));
+    const pickedDecoys = (shouldShuffleBlind ? shuffleArray(decoyPart2) : decoyPart2).slice(
+      0,
+      decoyTarget
+    );
+    base = shouldShuffleBlind ? shuffleArray([...zeroQs, ...pickedDecoys]) : [...zeroQs, ...pickedDecoys];
+  } else if (preset === 'poison_negative') {
+    base = scopedQuestions.filter(
+      (q) => questionHasTrap(q, 'one_word_poison') || questionHasTrap(q, 'double_negative')
+    );
+  } else {
+    base = scopedQuestions.filter((q) => {
+      if (customPart !== 'ALL' && q.part !== customPart) return false;
+      if (customTraps.length > 0) {
+        return customTraps.some((t) => questionHasTrap(q, t));
+      }
+      return true;
+    });
+  }
+
+  return base.filter((q) => {
+    const st = questionStats[q.id];
+    if (statusFilter === 'UNANSWERED' && st && st.attempts > 0) return false;
+    if (statusFilter === 'WRONG' && !(st && (st.lastWrong || st.everWrong))) return false;
+    return true;
+  });
+}
+
 export function TrapDetector({
   manifest,
   questionsByChapter,
   appState,
+  onUpdateTrapState,
   onRecordAnswer,
   onToggleBookmark,
 }) {
-  const [preset, setPreset] = useState('part2_only');
-  const [scopeChoice, setScopeChoice] = useState('all'); // 'all' | 'post_midterm' | 'chXX'
-  const [statusFilter, setStatusFilter] = useState('ALL'); // 'ALL' | 'UNANSWERED' | 'WRONG'
-  const [customPart, setCustomPart] = useState('ALL'); // 'ALL' | 'I' | 'II'
-  const [customTraps, setCustomTraps] = useState(['absolute_wording', 'direction_reversal']);
-  const [blindMixNonce, setBlindMixNonce] = useState(0);
-
-  const [viewMode, setViewMode] = useState('focus'); // 'focus' | 'list'
-  const [sprintLimit, setSprintLimit] = useState(15); // 10 | 15 | 25 | 999
-  const [shuffleSeed, setShuffleSeed] = useState(0);
-  const [focusIndex, setFocusIndex] = useState(0);
-  const [showRadarHints, setShowRadarHints] = useState(false);
-
-  const [sessionSubmissions, setSessionSubmissions] = useState({});
+  const trapState = appState.trapState || {};
+  const preset = trapState.preset || 'part2_only';
+  const scopeChoice = trapState.scopeChoice || 'all';
+  const statusFilter = trapState.statusFilter || 'ALL';
+  const customPart = trapState.customPart || 'ALL';
+  const customTraps = Array.isArray(trapState.customTraps)
+    ? trapState.customTraps
+    : ['absolute_wording', 'direction_reversal'];
+  const viewMode = trapState.viewMode || 'focus';
+  const sprintLimit = trapState.sprintLimit || 15;
+  const focusIndex = trapState.focusIndex || 0;
+  const showRadarHints = !!trapState.showRadarHints;
+  const savedDeckIds = Array.isArray(trapState.deckIds) ? trapState.deckIds : [];
+  const savedSubmissions = trapState.submissions || {};
 
   const readyChapters = useMemo(
     () => (manifest && manifest.chapters ? manifest.chapters.filter((c) => c.ready) : []),
@@ -131,20 +188,35 @@ export function TrapDetector({
     return m;
   }, [readyChapters, manifest]);
 
-  // All questions within selected scope
-  const scopedQuestions = useMemo(() => {
-    const capId = manifest && manifest.capstonePack ? manifest.capstonePack.id : null;
-    let chIds;
-    if (scopeChoice === 'all') {
-      chIds = readyChapters.map((c) => c.id);
-      if (capId && questionsByChapter[capId]) chIds.push(capId);
-    } else if (scopeChoice === 'post_midterm') {
-      chIds = readyChapters.filter((c) => !c.inMidterm).map((c) => c.id);
-    } else {
-      chIds = [scopeChoice];
+  const questionById = useMemo(() => {
+    const map = {};
+    for (const qs of Object.values(questionsByChapter)) {
+      for (const q of qs) map[q.id] = q;
     }
-    return chIds.flatMap((id) => questionsByChapter[id] || []);
-  }, [readyChapters, manifest, questionsByChapter, scopeChoice]);
+    return map;
+  }, [questionsByChapter]);
+
+  const getScopedQuestions = useCallback(
+    (scope) => {
+      const capId = manifest && manifest.capstonePack ? manifest.capstonePack.id : null;
+      let chIds;
+      if (scope === 'all') {
+        chIds = readyChapters.map((c) => c.id);
+        if (capId && questionsByChapter[capId]) chIds.push(capId);
+      } else if (scope === 'post_midterm') {
+        chIds = readyChapters.filter((c) => !c.inMidterm).map((c) => c.id);
+      } else {
+        chIds = [scope];
+      }
+      return chIds.flatMap((id) => questionsByChapter[id] || []);
+    },
+    [readyChapters, manifest, questionsByChapter]
+  );
+
+  const scopedQuestions = useMemo(
+    () => getScopedQuestions(scopeChoice),
+    [getScopedQuestions, scopeChoice]
+  );
 
   // Pool KPI counts for current scope
   const poolMetrics = useMemo(() => {
@@ -172,81 +244,141 @@ export function TrapDetector({
     };
   }, [scopedQuestions]);
 
-  // Filtered candidate questions based on preset + status
-  const matchedPool = useMemo(() => {
-    let base = [];
-    if (preset === 'part2_only') {
-      base = scopedQuestions.filter((q) => q.part === 'II');
-    } else if (preset === 'absolute_reversal') {
-      base = scopedQuestions.filter(
-        (q) =>
-          questionHasTrap(q, 'absolute_wording') ||
-          questionHasTrap(q, 'direction_reversal') ||
-          detectTriggerKeywords(q).length >= 2
-      );
-    } else if (preset === 'none_true_blind') {
-      const zeroQs = scopedQuestions.filter(
-        (q) =>
-          questionHasTrap(q, 'none_true_trap') ||
-          (q.part === 'II' && (q.correctAnswers || []).length === 0)
-      );
-      const decoyPart2 = scopedQuestions.filter(
-        (q) => q.part === 'II' && (q.correctAnswers || []).length > 0
-      );
-      // Mix ~45% None-Are-True with ~55% regular Part II decoys so student can't predict 0-answer traps
-      const decoyTarget = Math.min(decoyPart2.length, Math.max(zeroQs.length, 6));
-      const pickedDecoys = shuffleArray(decoyPart2).slice(0, decoyTarget);
-      base = shuffleArray([...zeroQs, ...pickedDecoys]);
-    } else if (preset === 'poison_negative') {
-      base = scopedQuestions.filter(
-        (q) => questionHasTrap(q, 'one_word_poison') || questionHasTrap(q, 'double_negative')
-      );
-    } else {
-      // custom
-      base = scopedQuestions.filter((q) => {
-        if (customPart !== 'ALL' && q.part !== customPart) return false;
-        if (customTraps.length > 0) {
-          return customTraps.some((t) => questionHasTrap(q, t));
-        }
-        return true;
-      });
-    }
+  // Matched pool for display count & default deck fallback
+  const matchedPool = useMemo(
+    () =>
+      computeMatchedPool(
+        scopedQuestions,
+        preset,
+        statusFilter,
+        customPart,
+        customTraps,
+        appState.questionStats
+      ),
+    [scopedQuestions, preset, statusFilter, customPart, customTraps, appState.questionStats]
+  );
 
-    // Apply status filter
-    return base.filter((q) => {
-      const st = appState.questionStats[q.id];
-      if (statusFilter === 'UNANSWERED' && st && st.attempts > 0) return false;
-      if (statusFilter === 'WRONG' && !(st && (st.lastWrong || st.everWrong))) return false;
-      return true;
-    });
+  // Rebuild and persist deck whenever user explicitly changes filters/preset/shuffle
+  const rebuildAndSaveDeck = useCallback(
+    (overrides = {}, shouldShuffle = false) => {
+      if (!onUpdateTrapState) return;
+      const nextPreset = overrides.preset !== undefined ? overrides.preset : preset;
+      const nextScope = overrides.scopeChoice !== undefined ? overrides.scopeChoice : scopeChoice;
+      const nextStatus = overrides.statusFilter !== undefined ? overrides.statusFilter : statusFilter;
+      const nextCustomPart = overrides.customPart !== undefined ? overrides.customPart : customPart;
+      const nextCustomTraps =
+        overrides.customTraps !== undefined ? overrides.customTraps : customTraps;
+      const nextLimit = overrides.sprintLimit !== undefined ? overrides.sprintLimit : sprintLimit;
+
+      const scoped = getScopedQuestions(nextScope);
+      const pool = computeMatchedPool(
+        scoped,
+        nextPreset,
+        nextStatus,
+        nextCustomPart,
+        nextCustomTraps,
+        appState.questionStats,
+        nextPreset === 'none_true_blind'
+      );
+      const ordered = shouldShuffle ? shuffleArray(pool) : pool;
+      const sliced = nextLimit >= 999 ? ordered : ordered.slice(0, nextLimit);
+
+      onUpdateTrapState({
+        ...overrides,
+        deckIds: sliced.map((q) => q.id),
+        focusIndex: 0,
+      });
+    },
+    [
+      onUpdateTrapState,
+      preset,
+      scopeChoice,
+      statusFilter,
+      customPart,
+      customTraps,
+      sprintLimit,
+      getScopedQuestions,
+      appState.questionStats,
+    ]
+  );
+
+  // Freeze initial deckIds on first open so answering a question NEVER reshuffles or drops items mid-sprint
+  useEffect(() => {
+    if (!onUpdateTrapState) return;
+    if (savedDeckIds.length === 0 && matchedPool.length > 0) {
+      const initialPool =
+        preset === 'none_true_blind'
+          ? computeMatchedPool(
+              scopedQuestions,
+              preset,
+              statusFilter,
+              customPart,
+              customTraps,
+              appState.questionStats,
+              true
+            )
+          : matchedPool;
+      const sliced = sprintLimit >= 999 ? initialPool : initialPool.slice(0, sprintLimit);
+      if (sliced.length > 0) {
+        onUpdateTrapState({ deckIds: sliced.map((q) => q.id) });
+      }
+    }
   }, [
-    scopedQuestions,
+    onUpdateTrapState,
+    savedDeckIds.length,
+    matchedPool,
     preset,
+    scopedQuestions,
     statusFilter,
     customPart,
     customTraps,
     appState.questionStats,
-    blindMixNonce,
+    sprintLimit,
   ]);
 
-  // Active sprint deck (optionally shuffled & sliced)
+  // Active sprint deck: always use frozen deckIds so answering never shifts question numbers or jumps
   const sprintDeck = useMemo(() => {
-    const ordered = shuffleSeed > 0 ? shuffleArray(matchedPool) : matchedPool;
-    return sprintLimit >= 999 ? ordered : ordered.slice(0, sprintLimit);
-  }, [matchedPool, sprintLimit, shuffleSeed]);
+    if (savedDeckIds.length > 0) {
+      const resolved = savedDeckIds.map((id) => questionById[id]).filter(Boolean);
+      if (resolved.length > 0) return resolved;
+    }
+    return sprintLimit >= 999 ? matchedPool : matchedPool.slice(0, sprintLimit);
+  }, [savedDeckIds, questionById, matchedPool, sprintLimit]);
 
-  // Keep focusIndex valid when deck changes
-  useEffect(() => {
-    setFocusIndex(0);
-  }, [preset, scopeChoice, statusFilter, customPart, JSON.stringify(customTraps), shuffleSeed, sprintLimit]);
+  const safeFocusIndex = sprintDeck.length > 0 ? Math.min(focusIndex, sprintDeck.length - 1) : 0;
 
-  const toggleCustomTrap = (trapKey) => {
-    setCustomTraps((prev) =>
-      prev.includes(trapKey) ? prev.filter((k) => k !== trapKey) : [...prev, trapKey]
-    );
+  const setFocusIndex = (idxOrUpdater) => {
+    if (!onUpdateTrapState) return;
+    onUpdateTrapState((prev) => {
+      const cur = prev.focusIndex || 0;
+      const next = typeof idxOrUpdater === 'function' ? idxOrUpdater(cur) : idxOrUpdater;
+      return {
+        ...prev,
+        focusIndex: Math.max(0, Math.min(Math.max(0, sprintDeck.length - 1), next)),
+      };
+    });
   };
 
-  // Live session stats
+  const toggleCustomTrap = (trapKey) => {
+    const nextTraps = customTraps.includes(trapKey)
+      ? customTraps.filter((k) => k !== trapKey)
+      : [...customTraps, trapKey];
+    rebuildAndSaveDeck({ customTraps: nextTraps }, false);
+  };
+
+  // Rehydrate graded session submissions from persisted selected arrays
+  const sessionSubmissions = useMemo(() => {
+    const map = {};
+    for (const [qid, sel] of Object.entries(savedSubmissions)) {
+      const q = questionById[qid];
+      if (!q) continue;
+      const arr = Array.isArray(sel) ? sel : [];
+      map[qid] = { selected: arr, graded: gradeQuestion(q, arr) };
+    }
+    return map;
+  }, [savedSubmissions, questionById]);
+
+  // Live session stats (persisted across reload!)
   const sessionStats = useMemo(() => {
     const entries = Object.values(sessionSubmissions);
     const total = entries.length;
@@ -259,19 +391,29 @@ export function TrapDetector({
   }, [sessionSubmissions]);
 
   const handleRecordAndStore = (q, selectedIds, graded) => {
-    setSessionSubmissions((prev) => ({
-      ...prev,
-      [q.id]: { selected: selectedIds, graded },
-    }));
+    onUpdateTrapState &&
+      onUpdateTrapState((prev) => ({
+        ...prev,
+        // Ensure deckIds is frozen once user starts answering this sprint
+        deckIds:
+          prev.deckIds && prev.deckIds.length > 0
+            ? prev.deckIds
+            : sprintDeck.map((item) => item.id),
+        submissions: {
+          ...(prev.submissions || {}),
+          [q.id]: selectedIds,
+        },
+      }));
     onRecordAnswer(q, selectedIds, graded);
   };
 
   const handleRetryOne = (qId) => {
-    setSessionSubmissions((prev) => {
-      const copy = { ...prev };
-      delete copy[qId];
-      return copy;
-    });
+    onUpdateTrapState &&
+      onUpdateTrapState((prev) => {
+        const copy = { ...(prev.submissions || {}) };
+        delete copy[qId];
+        return { ...prev, submissions: copy };
+      });
   };
 
   const renderQuestionWithRadar = (q, idx) => {
@@ -328,10 +470,12 @@ export function TrapDetector({
         </div>
 
         <${QuestionCard}
+          key=${q.id}
           question=${q}
           indexLabel=${`#${idx + 1} / ${sprintDeck.length}`}
           mode="drill"
           selected=${sub ? sub.selected : []}
+          noneSelectedMarked=${!!sub && q.part === 'II' && sub.selected.length === 0}
           submitted=${!!sub}
           isBookmarked=${!!appState.bookmarks[q.id]}
           trapMeta=${manifest.trapTypes}
@@ -369,7 +513,7 @@ export function TrapDetector({
               ${sessionStats.total > 0 &&
               html`<button
                 type="button"
-                onClick=${() => setSessionSubmissions({})}
+                onClick=${() => onUpdateTrapState && onUpdateTrapState({ submissions: {} })}
                 className="inline-flex items-center gap-1 text-[11px] underline hover:text-white"
               >
                 <${RotateCcw} className="w-3 h-3" />
@@ -419,10 +563,7 @@ export function TrapDetector({
             <button
               key=${p.id}
               type="button"
-              onClick=${() => {
-                setPreset(p.id);
-                if (p.id === 'none_true_blind') setBlindMixNonce((n) => n + 1);
-              }}
+              onClick=${() => rebuildAndSaveDeck({ preset: p.id }, false)}
               className=${`text-left p-4 rounded-2xl border transition flex flex-col justify-between gap-2.5 ${
                 active
                   ? 'bg-indigo-600 text-white border-indigo-600 shadow-md ring-2 ring-indigo-400/40'
@@ -471,7 +612,7 @@ export function TrapDetector({
           <div className="flex flex-wrap items-center gap-2">
             <select
               value=${scopeChoice}
-              onChange=${(e) => setScopeChoice(e.target.value)}
+              onChange=${(e) => rebuildAndSaveDeck({ scopeChoice: e.target.value }, false)}
               aria-label="選擇特訓章節範圍"
               className="text-xs font-bold bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2 text-slate-900 dark:text-slate-100"
             >
@@ -491,7 +632,7 @@ export function TrapDetector({
 
             <select
               value=${statusFilter}
-              onChange=${(e) => setStatusFilter(e.target.value)}
+              onChange=${(e) => rebuildAndSaveDeck({ statusFilter: e.target.value }, false)}
               aria-label="篩選作答狀態"
               className="text-xs font-semibold bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2 text-slate-800 dark:text-slate-200"
             >
@@ -502,7 +643,7 @@ export function TrapDetector({
 
             <select
               value=${String(sprintLimit)}
-              onChange=${(e) => setSprintLimit(Number(e.target.value))}
+              onChange=${(e) => rebuildAndSaveDeck({ sprintLimit: Number(e.target.value) }, false)}
               aria-label="設定抽題題數"
               className="text-xs font-semibold bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2 text-slate-800 dark:text-slate-200"
             >
@@ -517,10 +658,7 @@ export function TrapDetector({
           <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
-              onClick=${() => {
-                setShuffleSeed((s) => s + 1);
-                if (preset === 'none_true_blind') setBlindMixNonce((n) => n + 1);
-              }}
+              onClick=${() => rebuildAndSaveDeck({}, true)}
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 transition"
             >
               <${Shuffle} className="w-3.5 h-3.5" />
@@ -529,7 +667,9 @@ export function TrapDetector({
 
             <button
               type="button"
-              onClick=${() => setShowRadarHints((v) => !v)}
+              onClick=${() =>
+                onUpdateTrapState && onUpdateTrapState({ showRadarHints: !showRadarHints })
+              }
               title="預設只在提交答案後顯示高危字眼；開啟後可在作答前預覽字眼雷達"
               className=${`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition ${
                 showRadarHints
@@ -544,7 +684,7 @@ export function TrapDetector({
             <div className="inline-flex p-0.5 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
               <button
                 type="button"
-                onClick=${() => setViewMode('focus')}
+                onClick=${() => onUpdateTrapState && onUpdateTrapState({ viewMode: 'focus' })}
                 className=${`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ${
                   viewMode === 'focus'
                     ? 'bg-white dark:bg-slate-800 text-indigo-600 dark:text-indigo-300 shadow-sm'
@@ -556,7 +696,7 @@ export function TrapDetector({
               </button>
               <button
                 type="button"
-                onClick=${() => setViewMode('list')}
+                onClick=${() => onUpdateTrapState && onUpdateTrapState({ viewMode: 'list' })}
                 className=${`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ${
                   viewMode === 'list'
                     ? 'bg-white dark:bg-slate-800 text-indigo-600 dark:text-indigo-300 shadow-sm'
@@ -585,7 +725,7 @@ export function TrapDetector({
                   <button
                     key=${opt.id}
                     type="button"
-                    onClick=${() => setCustomPart(opt.id)}
+                    onClick=${() => rebuildAndSaveDeck({ customPart: opt.id }, false)}
                     className=${`px-3 py-1 rounded-lg font-semibold border transition ${
                       customPart === opt.id
                         ? 'bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900 border-transparent'
@@ -626,8 +766,8 @@ export function TrapDetector({
           <span>
             目前符合條件共 <strong className="font-mono text-slate-800 dark:text-slate-200">${matchedPool.length}</strong> 題
             ${sprintDeck.length < matchedPool.length
-              ? `（已抽出前 ${sprintDeck.length} 題進行衝刺）`
-              : ''}
+              ? `（已抽出 ${sprintDeck.length} 題進行衝刺，進度自動保存）`
+              : '（進度自動保存）'}
           </span>
           ${preset === 'none_true_blind' &&
           html`<span className="text-rose-600 dark:text-rose-400 font-semibold">
@@ -646,10 +786,7 @@ export function TrapDetector({
               </p>
               <button
                 type="button"
-                onClick=${() => {
-                  setStatusFilter('ALL');
-                  setScopeChoice('all');
-                }}
+                onClick=${() => rebuildAndSaveDeck({ statusFilter: 'ALL', scopeChoice: 'all' }, false)}
                 className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline"
               >
                 切換回全範圍全部狀態
@@ -663,7 +800,7 @@ export function TrapDetector({
               <div className="flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl px-4 py-3 shadow-sm">
                 <button
                   type="button"
-                  disabled=${focusIndex === 0}
+                  disabled=${safeFocusIndex === 0}
                   onClick=${() => setFocusIndex((i) => Math.max(0, i - 1))}
                   className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 disabled:opacity-40 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
                 >
@@ -675,7 +812,7 @@ export function TrapDetector({
                 <div className="flex flex-wrap items-center justify-center gap-1.5 max-w-xl">
                   ${sprintDeck.slice(0, 25).map((q, idx) => {
                     const sub = sessionSubmissions[q.id];
-                    const isCur = idx === focusIndex;
+                    const isCur = idx === safeFocusIndex;
                     let pillColor =
                       'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
                     if (sub) {
@@ -704,7 +841,7 @@ export function TrapDetector({
 
                 <button
                   type="button"
-                  disabled=${focusIndex >= sprintDeck.length - 1}
+                  disabled=${safeFocusIndex >= sprintDeck.length - 1}
                   onClick=${() => setFocusIndex((i) => Math.min(sprintDeck.length - 1, i + 1))}
                   className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white disabled:opacity-40 transition"
                 >
@@ -713,7 +850,7 @@ export function TrapDetector({
                 </button>
               </div>
 
-              ${sprintDeck[focusIndex] && renderQuestionWithRadar(sprintDeck[focusIndex], focusIndex)}
+              ${sprintDeck[safeFocusIndex] && renderQuestionWithRadar(sprintDeck[safeFocusIndex], safeFocusIndex)}
             </div>
           `
         : html`
