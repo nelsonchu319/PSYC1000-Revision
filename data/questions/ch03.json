@@ -10,6 +10,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.1",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "one_word_poison",
         "direction_reversal"
@@ -57,6 +65,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.1",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "absolute_wording"
@@ -133,6 +149,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.1",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -179,6 +203,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 6,
+        "lecture": "L06",
+        "pages": "p.20, p.26, p.28, p.30",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -226,6 +257,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 6,
+        "lecture": "L06",
+        "pages": "p.24–26",
+        "isExclusive": false
+      },
       "trapTypes": [
         "direction_reversal",
         "concept_swap"
@@ -273,6 +311,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -319,6 +365,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -366,6 +420,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "concept_swap"
@@ -413,6 +475,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.4",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 6,
+        "lecture": "L06",
+        "pages": "p.56–57, p.60",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -460,6 +529,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -506,6 +583,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -553,6 +638,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.4",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 6,
+        "lecture": "L06",
+        "pages": "p.53, p.59",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -599,6 +691,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.4",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 6,
+        "lecture": "L06",
+        "pages": "p.14–15, p.17",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -674,6 +773,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.5",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "double_negative",
         "direction_reversal"
@@ -721,6 +828,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "3.5",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -796,6 +911,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "3.1",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -852,6 +975,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "3.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal"
       ],
@@ -908,6 +1039,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "3.3–3.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "one_word_poison",
         "direction_reversal"
@@ -963,6 +1102,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "3.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "concept_swap",
@@ -1018,6 +1165,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "3.5",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "concept_swap"
@@ -1074,6 +1229,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "3.1–3.5",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "none_true_trap",
         "concept_swap",
@@ -1121,6 +1284,295 @@
       ],
       "correctAnswers": [],
       "takeawayZh": "本題為仿 Midterm Q30「全不選（None are true）」高階陷阱題！五個選項各自暗藏一處核心對調（Genotype/Phenotype、Na+/K+ 再極化、EEG 時空特性、GABA/Glutamate 功能、額葉/枕葉前後位置）。"
+    },
+    {
+      "id": "ch03-ln-p1-01",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L06",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 6,
+        "lecture": "L06",
+        "pages": "p.15–16, p.21",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "A neuroscience team compares two electromagnetic recording methods from Lecture 6—EEG and MEG—and also reviews Williams and Herrup's (1988) adult human CNS neuron counts. Which statement is completely accurate according to Lecture 6?",
+      "options": [
+        {
+          "id": "A",
+          "text": "EEG provides sharper spatial resolution (2–3 mm) than MEG (7–10 mm), and the cerebral cortex contains roughly 70 billion neurons compared with only 12–15 billion in the cerebellum.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（兩組數據皆完全對調！）。空間解析度更佳（2–3 mm）的是 MEG（EEG 為 7–10 mm）；且擁有 700 億個神經元的是「小腦（cerebellum）」，大腦皮質僅 120–150 億個！"
+        },
+        {
+          "id": "B",
+          "text": "MEG records tiny magnetic outputs with better spatial resolution (2–3 mm) than EEG (7–10 mm) at 10–100× the cost; the cerebellum contains ~70 billion neurons, far exceeding the cerebral cortex (12–15 billion) and spinal cord (1 billion).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全吻合 L06 p.16 與 p.21：MEG 偵測微弱磁場，空間解析度（2–3 mm）勝過 EEG（7–10 mm）但昂貴 10–100 倍且需磁屏蔽室；依 Williams & Herrup（1988），小腦（70B）>> 大腦皮質（12–15B）>> 脊髓（1B）！"
+        },
+        {
+          "id": "C",
+          "text": "MEG is 10–100× cheaper and more portable than EEG because magnetic fields pass effortlessly through ordinary classrooms without shielding; the spinal cord contains 70 billion neurons.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（成本、設備與脊髓數皆錯）。MEG 貴 10–100 倍且需龐大儀器與特殊磁屏蔽室；脊髓僅約 10 億個神經元。"
+        },
+        {
+          "id": "D",
+          "text": "Event-related potentials (ERPs) are computed by averaging MEG scans over 500 seconds, and the cerebral cortex and cerebellum each hold exactly 1 billion neurons.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（方法、時間單位與數量全錯）。ERP 是對「EEG」重複刺激反應作平均（0–500 毫秒內見 P1–P3 波），且小腦有 700 億、皮質有 120–150 億個神經元。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L06 p.16 & p.21 雙殺數據：**MEG（2–3 mm，貴 10–100×，需屏蔽室）勝 EEG（7–10 mm）**；成人中樞神經元數 **小腦 70B >> 大腦皮質 12–15B >> 脊髓 1B**！"
+    },
+    {
+      "id": "ch03-ln-p1-02",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L06",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 6,
+        "lecture": "L06",
+        "pages": "p.25, p.33",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "one_word_poison",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "A student inspects the action potential voltage graph (L06 p.25) and neural conduction speed summary (L06 p.33). If a resting neuron receives a weak input that shifts its membrane voltage from -70 mV to -62 mV, what happens, what peak voltage is reached when a true action potential fires, and which three factors govern conduction speed (1 to 120 m/s)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The -62 mV shift is a failed initiation because it falls short of the -55 mV threshold; a fired action potential peaks at +40 mV; conduction speed depends on axon diameter, temperature, and presence of myelin.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全精準對應 L06 p.25 與 p.33：靜止電位 -70 mV、閾值 -55 mV（-62 mV 未達閾值故為 failed initiation）、去極化峰值 +40 mV（再極化後跌破 -70 mV 進入不應期）；傳導速（1–120 m/s）取決於軸突直徑、溫度與有無髓鞘！"
+        },
+        {
+          "id": "B",
+          "text": "The -62 mV shift triggers a half-sized action potential peaking at +20 mV; conduction speed is fixed at 120 m/s for all human axons regardless of myelin.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（違反閾值原則與速度範圍）。未達 -55 mV 閾值不會產生「半大」動作電位；且傳導速介於 1–120 m/s，深受髓鞘、軸突直徑與溫度影響。"
+        },
+        {
+          "id": "C",
+          "text": "The -62 mV shift exceeds the -70 mV threshold and spikes to +120 mV; conduction speed depends solely on skull thickness and blood glucose.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（混淆電位與速度數字）。-70 mV 是靜止電位（非閾值）、+40 mV 才是峰值（120 是最高傳導速 120 m/s），且傳導速由軸突直徑、溫度與髓鞘決定。"
+        },
+        {
+          "id": "D",
+          "text": "The -62 mV shift puts the neuron directly into its refractory period at +40 mV; conduction speed ranges from 1 to 10 m/s depending only on dendrite length.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（階段、速度上限與因素皆錯）。不應期出現在再極化跌破 -70 mV 之後，且傳導速度範圍為 1–120 m/s（由軸突直徑、溫度與髓鞘決定）。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "L06 p.25 & p.33 數字精準記憶：Resting **-70 mV** → Threshold **-55 mV** → Peak **+40 mV** → Refractory（低於 -70 mV）；傳導速 **1–120 m/s** 看「軸突直徑、溫度、髓鞘」！"
+    },
+    {
+      "id": "ch03-ln-p1-03",
+      "chapterId": "ch03",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L06",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 6,
+        "lecture": "L06",
+        "pages": "p.44",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "During midterm season, Chloe drinks four cups of strong coffee every day for three weeks, noticing she needs progressively more coffee to feel alert. After exams end, she quits caffeine cold turkey and immediately suffers severe exhaustion and throbbing headaches. Based on Lecture 6's slide on Adenosine and Caffeine (p.44), what neurochemical mechanism explains her initial alertness, tolerance, and withdrawal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Caffeine destroys sleep-promoting adenosine in the blood; chronic caffeine shrinks adenosine receptor density (tolerance), and quitting leaves too few receptors to activate wakefulness.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（受體變化方向完全說反）。長期攝取咖啡因是讓大腦代償性地「增加（increased）」腺苷受體密度與敏感度，而非減少！"
+        },
+        {
+          "id": "B",
+          "text": "Caffeine mimics adenosine's structure to compete for inhibitory adenosine receptors (reducing inhibition = excitation); chronic use increases receptor density and sensitivity (tolerance), so abrupt cessation leaves excess receptors open for adenosine to trigger exhaustion and headaches (withdrawal).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！逐字對齊 L06 p.44：腺苷原負責抑制腦活動促眠→咖啡因模擬其結構搶佔受體（減少抑制＝興奮）；長期飲用→大腦增生更多且更敏感的腺苷受體（耐受性 tolerance）；驟停咖啡→體內腺苷湧入暴增的受體，引發極度疲倦與頭痛（戒斷 withdrawal）！"
+        },
+        {
+          "id": "C",
+          "text": "Caffeine directly activates excitatory adenosine receptors to induce sleepiness, and abrupt withdrawal produces manic hyperactivity due to excessive glutamate breakdown.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（作用完全反轉）。腺苷本身是「抑制性／促眠」物質，咖啡因是阻斷腺苷結合以解除抑制，而戒斷症狀是極度疲倦與頭痛而非躁狂過動。"
+        },
+        {
+          "id": "D",
+          "text": "Caffeine works exclusively by blocking acetylcholine release like Botox, causing chronic muscular paralysis until coffee intake resumes.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（傳導物質與藥物張冠李戴）。阻斷 ACh 釋放的是肉毒桿菌素（Botox，p.38），咖啡因作用於腺苷（Adenosine）受體（p.44）。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L06 p.44 咖啡因三部曲：搶佔抑制性 Adenosine 受體（解除抑制＝提神）→ 長期喝導致受體**密度＋敏感度上升（Tolerance）**→ 突然戒斷讓過多受體全被腺苷佔滿→**疲憊＋頭痛（Withdrawal）**！"
+    },
+    {
+      "id": "ch03-ln-p2-01",
+      "chapterId": "ch03",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L06",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 6,
+        "lecture": "L06",
+        "pages": "p.2–3, p.6, p.10–13, p.52",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements about brain myths, brain–body scaling, mind–body philosophy, and neuroscience history from Lecture 6 are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "All four opening True/False statements in Lecture 6—using only 10% of the brain, being strictly left- or right-brained, brain damage always being permanent, and humans having the largest absolute brain of any animal—are FALSE.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L06 p.2 開場四個常見腦部說法全部都是迷思（False），其中大象（~5,000 g）與藍鯨（~7,000–10,000 g）的絕對腦重遠大於人類。"
+        },
+        {
+          "id": "B",
+          "text": "In mind–body philosophy, Cartesian dualism ('twoness') treats mind and body as separate entities and is viewed as unfalsifiable, whereas monism ('oneness') treats the mind as what the brain does (analogous to 'software' running on brain 'hardware').",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全對應 L06 p.6：笛卡兒二元論（Dualism）視心身分離且科學上不可證偽；一元論（Monism）視心智即大腦運作，並以「軟體運行於硬體」作細緻比喻。"
+        },
+        {
+          "id": "C",
+          "text": "Phrenology—which correlated skull bumps with personality traits and mental abilities—is praised in Lecture 6 as a scientifically valid foundation of modern functional MRI.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（評價相反）。L06 p.10 明確將顱相學（Phrenology）定性為「毫無效度的偽科學（pseudoscientific with no validity）」。"
+        },
+        {
+          "id": "D",
+          "text": "Camillo Golgi and Santiago Ramón y Cajal shared the 1906 Nobel Prize for pioneering microscopic visualization and mapping of neural circuits, and Hippocrates earlier attributed joys, sorrows, wisdom, and madness exclusively to the brain.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準對應 L06 p.11 與 p.13（希波克拉底論大腦主宰情感與心智；Golgi 與 Cajal 共獲 1906 年諾貝爾獎）。"
+        },
+        {
+          "id": "E",
+          "text": "During prenatal brain development, the average neurogenesis rate exceeds 250,000 neurons per minute (assuming roughly 100 billion neurons at birth).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L06 p.52 明確指出胚胎至胎兒發育期間，平均神經新生速率高達「每分鐘超過 250,000 個神經元（>250,000 neurons per minute）」。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "takeawayZh": "本題 4 項皆真（A、B、D、E），唯一陷阱在 C：顱相學（Phrenology）毫無科學效度，純屬偽科學！"
+    },
+    {
+      "id": "ch03-ln-p2-02",
+      "chapterId": "ch03",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L06",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 6,
+        "lecture": "L06",
+        "pages": "p.37–38, p.42–43, p.46, p.60–61",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about neurotransmitters, nootropics, and macroscopic brain studies from Lecture 6 are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Curare paralyzes muscles by blocking acetylcholine release from presynaptic vesicles, whereas Botox paralyzes wrinkle muscles by directly blocking postsynaptic acetylcholine receptors.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩者機制剛好互換！）。L06 p.38 明確標示：**Curare 阻斷 ACh 受體（blocks ACh receptors）**，**Botox 阻斷 ACh 釋放（blocks ACh release）**！"
+        },
+        {
+          "id": "B",
+          "text": "Glutamate is the brain's most frequent neurotransmitter (primary excitatory) whose overproduction causes neuronal overexcitation and death (linked to Parkinson's, Huntington's, MS, and Alzheimer's), while GABA is the second most frequent (primary inhibitory).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準對應 L06 p.37、p.42 與 p.43：最常見＝Glutamate（過量致過度興奮與神經元死亡，涉帕金森／亨丁頓／MS／AD）；第二常見＝GABA（主要抑制性）。"
+        },
+        {
+          "id": "C",
+          "text": "Nootropics ('smart drugs') such as Ritalin (boosting acetylcholine) and Choline (boosting dopamine and norepinephrine) safely optimize cognition without ever risking neurochemical imbalance.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（藥物目標互換且忽略警告！）。L06 p.46 指出 **Choline 提升 ACh**、**Ritalin 提升 Dopamine & Norepinephrine**，並嚴正警告濫用會破壞精細的神經化學平衡！"
+        },
+        {
+          "id": "D",
+          "text": "In Lecture 6's fMRI lying study, participants who lied about a playing card showed elevated activity specifically in the occipital lobe's primary visual cortex and the medulla.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（腦區錯置）。L06 p.61 明確指出受試者對撲克牌（梅花 5）說謊時，fMRI 顯示活性升高的是**左側前額葉皮質（Left prefrontal cortex）**與**前扣帶皮質（Anterior cingulate cortex, ACC）**！"
+        },
+        {
+          "id": "E",
+          "text": "Modern historical records highlighted in Lecture 6 note that Phineas Gage later traveled to Chile and worked as a stagecoach driver, suggesting his personality change was not as drastic as many popular accounts claim.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L06 p.60 紅字特別補充：其他史料指出 Phineas Gage 後來遠赴智利（Chile）擔任驛馬車夫（stagecoach driver），性格劇變並不如許多傳說那麼極端！"
+        }
+      ],
+      "correctAnswers": [
+        "B",
+        "E"
+      ],
+      "takeawayZh": "雙真題（B、E）：牢記三個易反轉的 L06 細坑——Curare 擋受體 vs. Botox 擋釋放；Choline→ACh vs. Ritalin→DA & NE；說謊 fMRI 亮的是 **Left PFC ＋ ACC**！"
     }
   ]
 }

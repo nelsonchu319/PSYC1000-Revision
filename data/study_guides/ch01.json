@@ -137,6 +137,71 @@
       "example": "想在醫院開立抗憂鬱藥物並執行醫學診療須考取 MD 成為精神科醫師；想專注心理治療實務而少做學術研究則可攻讀 PsyD。",
       "examTip": "必考三組學位門檻：4 年制大學教授 → PhD；少研究重臨床實務博士 → PsyD；學校心理師（School psychologist）最低門檻 → Master's；高中心理學教師最低門檻 → Bachelor's！",
       "pageRef": "pp. 38–41"
+    },
+    {
+      "id": "c01-ln-01",
+      "section": "Notes L01",
+      "isLectureExclusive": true,
+      "lectureRef": "L01 p.20, p.29",
+      "termEn": "Four Goals of Psychology (Describe, Explain, Predict, Control) & Defining Mind vs. Behavior",
+      "termZh": "心理學四大目標（描述、解釋、預測、控制）與心智／行為定義",
+      "definitionZh": "講義 L01 開宗明義定義心理學（希臘文 psyche＝靈魂／心智 ＋ -ology＝科學研究）為研究「心智（mind：無法直接觀察的內在認知與情感現象）」與「行為（behavior：可直接觀察與測量的外顯動作反應）」的科學（p.20）。圍繞「心理學家如何思考」，教授特別歸納出心理學的四大核心目標（p.29）：(1) 描述（Describe）：精確記錄發生了什麼現象；(2) 解釋（Explain）：剖析現象背後發生的原因與機制；(3) 預測（Predict）：推估特定條件下未來會出現何種行為或心理結果；(4) 控制（Control）：運用心理學知識實際介入、改變或優化行為表現。",
+      "definitionEn": "Lecture 1 defines psychology (Greek psyche + -ology) as the scientific study of mind (unobservable internal cognitive/affective phenomena) and behavior (observable, measurable actions) (p.20), organized around four core goals of psychological inquiry (p.29): Describe (what is happening), Explain (why it happens), Predict (what will happen next), and Control (how to modify or improve behavior).",
+      "example": "研究大學生考前焦慮時：統計焦慮盛行率與症狀是 Describe；探討災難化思維如何引發焦慮是 Explain；依據期中壓力指標預估期末失眠風險是 Predict；設計正念減壓課程協助學生穩定表現則是 Control。",
+      "examTip": "OpenStax Ch.01 並未明確條列四大目標，但這是 Vince NGAN 講義 L01 p.29 的核心架構！考題常給一段臨床或校園情境，要求配對 Describe / Explain / Predict / Control。",
+      "pageRef": "Notes L01 p.20, p.29"
+    },
+    {
+      "id": "c01-ln-02",
+      "section": "Notes L01",
+      "isLectureExclusive": true,
+      "lectureRef": "L01 p.32, p.35",
+      "termEn": "Pre-Modern Psychological Landmarks: Trepanation, Locke's Tabula Rasa, Kant & Gall's Phrenology",
+      "termZh": "前現代心理學里程碑：顱骨鑽孔術、洛克白板說、康德與加爾顱相學",
+      "definitionZh": "講義 L01 追溯現代實驗心理學誕生前的四大歷史里程碑（p.32, p.35）：(1) 公元前 7000–10000 年的顱骨鑽孔術（Trepanation）：古人在頭骨鑽洞企圖釋放導致異常行為的邪靈；(2) 1689 年英國哲學家 John Locke 提出經驗主義與「白板說（tabula rasa）」，主張人類出生時心智如白紙，知識源自後天經驗；(3) 德國哲學家 Immanuel Kant（1724–1804）曾斷言「心理學不可能成為一門自然科學」，因他認為內在心智無法被客觀數學測量；(4) 1807 年 Franz Josef Gall 提出顱相學（Phrenology），錯誤宣稱可透過觸摸頭骨凹凸腫塊（skull bumps）對應大腦各處的人格特質（雖為偽科學，卻啟發了大腦功能定位的早期想像）。",
+      "definitionEn": "Lecture 1 highlights four pre-modern milestones absent from OpenStax Ch.01 (p.32, p.35): Trepanation (7000–10000 BCE, drilling skull holes to release evil spirits), John Locke's Empiricism and tabula rasa ('blank slate', 1689), Immanuel Kant (1724–1804, who argued psychology could never be a scientific discipline), and Franz Josef Gall's Phrenology (1807, mapping personality traits onto skull bumps).",
+      "example": "若某古籍宣稱「摸出頭骨耳後凸起即可斷定此人具破壞性人格」，即屬 Franz Josef Gall 的 Phrenology；若主張「心智主觀流變故永遠無法成為科學」，則對應 Immanuel Kant。",
+      "examTip": "教授獨家必考人物四連發（L01 p.35）：鑽頭骨驅魔＝Trepanation；白板說＝John Locke（1689）；斷言心理學不能成為科學＝Immanuel Kant；摸頭骨看人格＝Franz Josef Gall（Phrenology, 1807）！",
+      "pageRef": "Notes L01 p.32, p.35"
+    },
+    {
+      "id": "c01-ln-03",
+      "section": "Notes L01",
+      "isLectureExclusive": true,
+      "lectureRef": "L01 p.37, p.39, p.45",
+      "termEn": "Fechner's Psychophysics (JND), James's Stream of Consciousness & Thorndike's Law of Effect",
+      "termZh": "費希納心理物理學（JND）、詹姆斯意識流與桑代克效果律",
+      "definitionZh": "講義 L01 在歷史演進中特別納入三位 OpenStax Ch.01 未收錄或延後章節的關鍵先驅：(1) Gustav Fechner（p.37）：創立心理物理學（Psychophysics），以數學對數函數搭起「主觀心智經驗」與「客觀物理世界」的橋樑，界定最小可覺差（Just-Noticeable Difference, JND——察覺主觀差異所需的最小物理刺激強度變化），直接反駁了 Kant 認為心智無法量化的論斷；(2) William James（p.39）：專頁強調「意識流（Stream of Consciousness）」，主張意識是持續流動、不可切割的動態歷程，而非結構主義所拆解的靜態零件；(3) Edward Thorndike（1874–1949，p.45）：在行為主義擴張期提出「效果律（Law of Effect）」——帶來愉悅滿意後果的行為較容易重複出現，成為 B. F. Skinner 操作制約的重要先聲。",
+      "definitionEn": "Lecture 1 spotlights three key historical bridges (p.37, p.39, p.45): Gustav Fechner founded Psychophysics and mathematically quantified the Just-Noticeable Difference (JND) linking physical intensity to subjective perception; William James emphasized the 'Stream of Consciousness' (dynamic continuous flow rather than static elements); and Edward Thorndike formulated the Law of Effect (behaviors followed by pleasant outcomes are more likely to be repeated), paving the way for Skinner's operant conditioning.",
+      "example": "Fechner 透過測量受試者須增加多少克砝碼才能感覺變重（JND），證明心理感受可用數學精確量化；Thorndike 觀察貓逃出迷箱獲得食物後開門越來越快，歸納出 Law of Effect。",
+      "examTip": "小心跨章節陷阱：OpenStax 把 JND 放 Ch.05、把 Thorndike 放 Ch.06，但本課在 L01（p.37 與 p.45）就已正式教授，期中考 L01 歷史配對題極易考出 Fechner 與 Thorndike！",
+      "pageRef": "Notes L01 p.37, p.39, p.45"
+    },
+    {
+      "id": "c01-ln-04",
+      "section": "Notes L01",
+      "isLectureExclusive": true,
+      "lectureRef": "L01 p.47, p.49",
+      "termEn": "Opening the Black Box (Cajal & Brodmann) & Psychology as a Hub Science (Boyack et al., 2005)",
+      "termZh": "開啟黑盒子（卡哈爾神經元學說、布羅德曼分區）與心理學作為樞紐科學",
+      "definitionZh": "講義 L01 獨立收錄兩大 OpenStax Ch.01 完全缺席的高頻考點：(1) 生理學進展開啟大腦黑盒子（p.47）：Santiago Ramón y Cajal（1852–1934）提出「神經元學說（Neuron Doctrine）」，證實神經系統是由彼此獨立的個別腦細胞（神經元）構成而非連續網狀結構；Korbinian Brodmann（1868–1918）則依據細胞構造差異繪製大腦皮質功能與解剖分區圖，即至今仍廣泛使用的「布羅德曼分區（Brodmann Areas）」。(2) 心理學作為樞紐科學（Hub Science, p.49）：Boyack、Klavans 與 Börner（2005）繪製逾百萬篇學術論文的引用網絡圖，辨識出當代科學的「七大核心／樞紐科學（7 Core Sciences）」：數學（Mathematics）、物理（Physics）、化學（Chemistry）、地球科學（Earth Sciences）、醫學（Medicine）、心理學（Psychology）與社會科學（Social Sciences），證實心理學扮演銜接生物醫學與社會科學的關鍵橋樑。",
+      "definitionEn": "Lecture 1 introduces two major professor-exclusive topics: (1) Opening the Black Box (p.47)—Santiago Ramón y Cajal established the Neuron Doctrine (proving the brain comprises discrete individual cells), and Korbinian Brodmann mapped anatomically distinct cortical cellular regions (Brodmann Areas); (2) Psychology as a Hub Science (p.49)—Boyack, Klavans, & Börner (2005) mapped >1 million scientific citations and identified 7 Core Sciences (Mathematics, Physics, Chemistry, Earth Sciences, Medicine, Psychology, and Social Sciences), with Psychology bridging medical/biological sciences and social sciences.",
+      "example": "神經影像論文常標註「BA44/BA45（布洛卡區）」即沿用 Brodmann Areas；跨學科期刊如神經經濟學、公共衛生與人工智慧頻繁引用心理學文獻，體現 Psychology 作為 Hub Science 的樞紐地位。",
+      "examTip": "必背兩組教授獨家細節：(1) Cajal＝Neuron Doctrine（個別神經元細胞）、Brodmann＝Brodmann Areas（大腦細胞解剖分區）；(2) Boyack et al. (2005) 的 **7 Core Sciences** 名單與「心理學橋接醫學／生物科學與社會科學」的核心結論！",
+      "pageRef": "Notes L01 p.47, p.49"
+    },
+    {
+      "id": "c01-ln-05",
+      "section": "Notes L01",
+      "isLectureExclusive": true,
+      "lectureRef": "L01 p.61–66",
+      "termEn": "Academic Search Strategies: Boolean Operators, Truncation, PsycINFO & Citation Treeing",
+      "termZh": "學術文獻檢索策略：布林運算子、截斷符號、PsycINFO 與引用樹追蹤",
+      "definitionZh": "講義 L01 後半段（p.59–73）專章教授中大（CUHK）心理學論文寫作與資料庫檢索技能：(1) 布林運算子（Boolean operators, p.61–62）：`AND` 取交集以「縮小」搜尋範圍（同時含兩關鍵詞）、`OR` 取聯集以「擴大」範圍（含任一同義詞）、`NOT` 排除特定詞彙；(2) 特殊檢索符號：雙引號 `\"\"` 鎖定精確詞組（phrase search），星號 `*` 或 `$` 作為字根截斷（truncation，例如 `adolescen*` 同時檢索 adolescent、adolescents、adolescence）；(3) 專業資料庫：CUHK Library 存取 PsycINFO（運用 limiters 限縮同儕審查／年代與 expanders 擴展檢索）及 Web of Science 的「引用樹追蹤（citation treeing）」——向後查參考文獻（backward）與向前查後續引用該文的新研究（forward）。",
+      "definitionEn": "Lecture 1 (p.61–66) trains students in psychological literature search: Boolean operators (AND narrows results by requiring both terms; OR broadens results for synonyms; NOT excludes terms), exact phrase quotes (\"\"), truncation wildcards (* or $ to capture word endings), PsycINFO limiters/expanders, and Web of Science backward (references cited by a paper) and forward (newer papers citing that paper) citation treeing.",
+      "example": "檢索青少年焦慮文獻時輸入 `\"social anxiety\" AND (adolescen* OR teen*) NOT pharmacolog*`，既鎖定精確片語、涵蓋同義詞與詞形變化，又排除純藥物治療研究。",
+      "examTip": "高頻邏輯反轉陷阱：`AND` 是「縮小」搜尋結果（條件變嚴），`OR` 才是「擴大」搜尋結果（涵蓋同義詞）；向前引用樹（forward citation treeing）找的是「較新」引用此文的論文，向後（backward）找的是「較舊」的參考文獻！",
+      "pageRef": "Notes L01 p.61–66"
     }
   ],
   "confusablePairs": [

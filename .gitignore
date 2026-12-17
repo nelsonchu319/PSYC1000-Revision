@@ -1,0 +1,16 @@
+# Exclude private / large source materials & local scripts from public GitHub Pages repo
+materials/
+data/raw_chapters/
+EXAM_STYLE_GUIDE.md
+scripts/
+
+# User local backup snapshots
+psychrevision-backup-*.json
+
+# OS / Editor / Python caches
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

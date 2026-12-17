@@ -19,6 +19,9 @@ import {
   Save,
   Trash2,
   Eye,
+  BookOpen,
+  ClipboardCheck,
+  Radar,
 } from 'lucide-react';
 
 function shuffle(arr) {
@@ -53,6 +56,48 @@ function sampleQuestions(pool, count, mode, stats, masteredMap) {
   return [...shuffle(weak), ...shuffle(unseen), ...shuffle(rest)].slice(0, count);
 }
 
+function sampleWeightedQuestions(
+  pool,
+  count,
+  mode,
+  stats,
+  masteredMap,
+  chapterMetaMap,
+  useOfficialWeights
+) {
+  if (count <= 0 || pool.length === 0) return [];
+  if (!useOfficialWeights) {
+    return sampleQuestions(pool, count, mode, stats, masteredMap);
+  }
+  const midPool = [];
+  const postPool = [];
+  const otherPool = [];
+  for (const q of pool) {
+    const ch = chapterMetaMap[q.chapterId];
+    if (ch && ch.finalWeightGroup === 'part1_midterm') midPool.push(q);
+    else if (ch && ch.finalWeightGroup === 'part2_post_midterm') postPool.push(q);
+    else otherPool.push(q);
+  }
+  // Only apply 38%/62% weighting when both Topics 1-6 and Topics 7-12 are represented
+  if (midPool.length === 0 || postPool.length === 0) {
+    return sampleQuestions(pool, count, mode, stats, masteredMap);
+  }
+
+  const targetMid = Math.round(count * 0.38);
+  const targetPost = count - targetMid;
+  let pickedMid = sampleQuestions(midPool, Math.min(targetMid, midPool.length), mode, stats, masteredMap);
+  let pickedPost = sampleQuestions(postPool, Math.min(targetPost, postPool.length), mode, stats, masteredMap);
+
+  const pickedIds = new Set([...pickedMid, ...pickedPost].map((q) => q.id));
+  const deficit = count - pickedIds.size;
+  if (deficit > 0) {
+    const remaining = pool.filter((q) => !pickedIds.has(q.id));
+    const extra = sampleQuestions(remaining, deficit, mode, stats, masteredMap);
+    return shuffle([...pickedMid, ...pickedPost, ...extra]);
+  }
+  return shuffle([...pickedMid, ...pickedPost]);
+}
+
 function formatClock(totalSeconds) {
   const s = Math.max(0, totalSeconds);
   const mins = Math.floor(s / 60);
@@ -68,8 +113,29 @@ export function MockExam({
   onUpdateMockDraft,
   onCompleteMock,
   onToggleBookmark,
+  onNavigate,
 }) {
   const readyChapters = useMemo(() => manifest.chapters.filter((c) => c.ready), [manifest]);
+  const syllabusChapters = useMemo(
+    () =>
+      readyChapters
+        .filter((c) => c.inSyllabus)
+        .sort((a, b) => (a.topicNumber || 99) - (b.topicNumber || 99)),
+    [readyChapters]
+  );
+  const sortedAllChapters = useMemo(() => {
+    const extra = manifest.chapters
+      .filter((c) => !c.inSyllabus)
+      .sort((a, b) => a.number - b.number);
+    return [...syllabusChapters, ...extra];
+  }, [manifest.chapters, syllabusChapters]);
+
+  const chapterMetaMap = useMemo(() => {
+    const m = {};
+    for (const ch of manifest.chapters) m[ch.id] = ch;
+    return m;
+  }, [manifest.chapters]);
+
   const capstonePack = manifest.capstonePack || null;
   const hasCapstone = !!(
     capstonePack &&
@@ -87,20 +153,22 @@ export function MockExam({
 
   // Persisted Setup preferences
   const mockSetup = appState.mockSetup || {};
+  const defaultSyllabusIds = useMemo(() => syllabusChapters.map((c) => c.id), [syllabusChapters]);
   const selectedChapters = Array.isArray(mockSetup.selectedChapters)
     ? mockSetup.selectedChapters
-    : readyChapters.map((c) => c.id);
-  const targetPart1 = mockSetup.targetPart1 || 24;
-  const targetPart2 = mockSetup.targetPart2 || 6;
-  const durationMinutes = mockSetup.durationMinutes || 25;
+    : defaultSyllabusIds;
+  const targetPart1 = mockSetup.targetPart1 || 60;
+  const targetPart2 = mockSetup.targetPart2 || 12;
+  const durationMinutes = mockSetup.durationMinutes || 120;
   const samplingMode = mockSetup.samplingMode || 'smart';
+  const notesFilter = mockSetup.notesFilter || 'ALL';
+  const weightedBySyllabus =
+    typeof mockSetup.weightedBySyllabus === 'boolean' ? mockSetup.weightedBySyllabus : true;
 
   const setSelectedChapters = (valOrUpdater) => {
     if (!onUpdateMockSetup) return;
     onUpdateMockSetup((prev) => {
-      const cur = Array.isArray(prev.selectedChapters)
-        ? prev.selectedChapters
-        : readyChapters.map((c) => c.id);
+      const cur = Array.isArray(prev.selectedChapters) ? prev.selectedChapters : defaultSyllabusIds;
       const next = typeof valOrUpdater === 'function' ? valOrUpdater(cur) : valOrUpdater;
       return { ...prev, selectedChapters: next };
     });
@@ -110,6 +178,14 @@ export function MockExam({
   const setDurationMinutes = (val) =>
     onUpdateMockSetup && onUpdateMockSetup({ durationMinutes: val });
   const setSamplingMode = (val) => onUpdateMockSetup && onUpdateMockSetup({ samplingMode: val });
+  const setNotesFilter = (val) => onUpdateMockSetup && onUpdateMockSetup({ notesFilter: val });
+  const setWeightedBySyllabus = (val) =>
+    onUpdateMockSetup && onUpdateMockSetup({ weightedBySyllabus: val });
+
+  const applyMockPreset = (presetPatch) => {
+    if (!onUpdateMockSetup) return;
+    onUpdateMockSetup((prev) => ({ ...prev, ...presetPatch }));
+  };
 
   // Live exam state
   const [phase, setPhase] = useState('setup'); // 'setup' | 'running' | 'report'
@@ -125,6 +201,7 @@ export function MockExam({
   const [resumedBanner, setResumedBanner] = useState(false);
   const [report, setReport] = useState(null);
   const [reviewFilter, setReviewFilter] = useState('ALL'); // 'ALL' | 'WRONG' | 'FLAGGED'
+  const [radarSortMode, setRadarSortMode] = useState('weakest'); // 'weakest' | 'topic'
   const [showSubmitConfirm, setShowSubmitConfirm] = useState(false);
   const [showAllHistory, setShowAllHistory] = useState(false);
 
@@ -228,23 +305,45 @@ export function MockExam({
   }, [persistDraftNow]);
 
   const availablePool = useMemo(() => {
-    const qs = selectedChapters.flatMap((cid) => questionsByChapter[cid] || []);
+    const rawQs = selectedChapters.flatMap((cid) => questionsByChapter[cid] || []);
+    const qs =
+      notesFilter === 'IN_NOTES'
+        ? rawQs.filter((q) => q.lectureRef && q.lectureRef.inNotes)
+        : notesFilter === 'EXCLUSIVE'
+        ? rawQs.filter((q) => q.lectureRef && q.lectureRef.isExclusive)
+        : rawQs;
     let unseen = 0;
     let weak = 0;
+    let midCount = 0;
+    let postCount = 0;
     for (const q of qs) {
       const st = appState.questionStats && appState.questionStats[q.id];
       if (!st || !st.attempts) unseen += 1;
       else if (st.lastWrong || (st.everWrong && !(appState.masteredMistakes && appState.masteredMistakes[q.id]))) {
         weak += 1;
       }
+      const ch = chapterMetaMap[q.chapterId];
+      if (ch && ch.finalWeightGroup === 'part1_midterm') midCount += 1;
+      else if (ch && ch.finalWeightGroup === 'part2_post_midterm') postCount += 1;
     }
     return {
+      rawTotal: rawQs.length,
+      inNotesTotal: rawQs.filter((q) => q.lectureRef && q.lectureRef.inNotes).length,
+      exclusiveTotal: rawQs.filter((q) => q.lectureRef && q.lectureRef.isExclusive).length,
       part1: qs.filter((q) => q.part === 'I'),
       part2: qs.filter((q) => q.part === 'II'),
       unseen,
       weak,
+      hasBothWeightGroups: midCount > 0 && postCount > 0,
     };
-  }, [selectedChapters, questionsByChapter, appState.questionStats, appState.masteredMistakes]);
+  }, [
+    selectedChapters,
+    questionsByChapter,
+    notesFilter,
+    appState.questionStats,
+    appState.masteredMistakes,
+    chapterMetaMap,
+  ]);
 
   const actualPart1Count = Math.min(targetPart1, availablePool.part1.length);
   const actualPart2Count = Math.min(targetPart2, availablePool.part2.length);
@@ -414,19 +513,24 @@ export function MockExam({
   ]);
 
   const startExam = () => {
-    const p1 = sampleQuestions(
+    const useWeights = weightedBySyllabus && availablePool.hasBothWeightGroups;
+    const p1 = sampleWeightedQuestions(
       availablePool.part1,
       actualPart1Count,
       samplingMode,
       appState.questionStats,
-      appState.masteredMistakes
+      appState.masteredMistakes,
+      chapterMetaMap,
+      useWeights
     );
-    const p2 = sampleQuestions(
+    const p2 = sampleWeightedQuestions(
       availablePool.part2,
       actualPart2Count,
       samplingMode,
       appState.questionStats,
-      appState.masteredMistakes
+      appState.masteredMistakes,
+      chapterMetaMap,
+      useWeights
     );
     const combined = [...p1, ...p2];
     if (combined.length === 0) return;
@@ -522,15 +626,114 @@ export function MockExam({
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div>
               <h1 className="text-xl font-extrabold text-slate-900 dark:text-slate-100">
-                Timed Mock Exam（模擬 Final 考場）
+                Timed Mock Exam（CUHK PSYC1000A 官方 Final 模擬考場）
               </h1>
               <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
-                依據真實試卷比例自動抽題：<strong>Part I 佔 60%（最多 24 題）</strong>＋
-                <strong>Part II 佔 40%（4–6 題）</strong>，附倒數計時、自動草稿存檔與考後逐題覆盤報告。
+                對齊 <strong>2026 年 12 月 21 日真實 Final 規格</strong>：<strong>72 題（60 題 Type-I 單選 ＋ 12 題 Type-II 多選）· 120 分鐘</strong>，支援 <strong>Topics 1–6 (38%) ＋ Topics 7–12 (62%)</strong> 按官方比重抽題、Notes 題源篩選與考後 <strong>Topic 1–12 失分雷達</strong>。
               </p>
             </div>
             <div className="px-3.5 py-2 rounded-xl bg-indigo-50 dark:bg-indigo-950/50 border border-indigo-200 dark:border-indigo-800/60 text-xs text-indigo-900 dark:text-indigo-200">
-              目前題庫可用：Part I <strong>${availablePool.part1.length}</strong> 題 · Part II <strong>${availablePool.part2.length}</strong> 題
+              目前篩選可用：Part I <strong>${availablePool.part1.length}</strong> 題 · Part II <strong>${availablePool.part2.length}</strong> 題
+            </div>
+          </div>
+
+          <!-- Official CUHK Final One-Click Presets -->
+          <div className="space-y-2">
+            <div className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+              一鍵套用官方推薦考卷規格
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+              ${[
+                {
+                  id: 'official_72',
+                  badge: '官方全真',
+                  title: '正式 Final 全卷 (72 題)',
+                  sub: 'Topics 1–12 · 60 P1 + 12 P2 · 120 分鐘 · 38%/62%',
+                  accent: 'indigo',
+                  patch: {
+                    selectedChapters: defaultSyllabusIds,
+                    targetPart1: 60,
+                    targetPart2: 12,
+                    durationMinutes: 120,
+                    notesFilter: 'ALL',
+                    weightedBySyllabus: true,
+                  },
+                },
+                {
+                  id: 'half_36',
+                  badge: '精華半卷',
+                  title: 'Final 精華模擬 (36 題)',
+                  sub: 'Topics 1–12 · 30 P1 + 6 P2 · 60 分鐘 · 38%/62%',
+                  accent: 'sky',
+                  patch: {
+                    selectedChapters: defaultSyllabusIds,
+                    targetPart1: 30,
+                    targetPart2: 6,
+                    durationMinutes: 60,
+                    notesFilter: 'IN_NOTES',
+                    weightedBySyllabus: true,
+                  },
+                },
+                {
+                  id: 'post_30',
+                  badge: '60–65% 重點',
+                  title: 'Post-Midterm 專攻 (30 題)',
+                  sub: 'Topics 7–12 · 24 P1 + 6 P2 · 45 分鐘 · 僅 Notes 題',
+                  accent: 'rose',
+                  patch: {
+                    selectedChapters: syllabusChapters
+                      .filter((c) => c.finalWeightGroup === 'part2_post_midterm')
+                      .map((c) => c.id),
+                    targetPart1: 24,
+                    targetPart2: 6,
+                    durationMinutes: 45,
+                    notesFilter: 'IN_NOTES',
+                    weightedBySyllabus: false,
+                  },
+                },
+                {
+                  id: 'excl_36',
+                  badge: '★ 獨家／深化',
+                  title: '教授獨家／深化卷 (36 題)',
+                  sub: 'Topics 1–12 · 24 P1 + 12 P2 · 50 分鐘 · 只刷獨家題',
+                  accent: 'amber',
+                  patch: {
+                    selectedChapters: defaultSyllabusIds,
+                    targetPart1: 24,
+                    targetPart2: 12,
+                    durationMinutes: 50,
+                    notesFilter: 'EXCLUSIVE',
+                    weightedBySyllabus: true,
+                  },
+                },
+              ].map((p) => {
+                const badgeCls =
+                  p.accent === 'amber'
+                    ? 'bg-amber-100 text-amber-900 dark:bg-amber-950/80 dark:text-amber-200'
+                    : p.accent === 'rose'
+                    ? 'bg-rose-100 text-rose-800 dark:bg-rose-950/80 dark:text-rose-200'
+                    : p.accent === 'sky'
+                    ? 'bg-sky-100 text-sky-800 dark:bg-sky-950/80 dark:text-sky-200'
+                    : 'bg-indigo-100 text-indigo-800 dark:bg-indigo-950/80 dark:text-indigo-200';
+                return html`
+                  <button
+                    key=${p.id}
+                    type="button"
+                    onClick=${() => applyMockPreset(p.patch)}
+                    className="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/60 hover:border-indigo-400 dark:hover:border-indigo-500 text-left transition space-y-1.5"
+                  >
+                    <span className=${`inline-block text-[10px] font-bold px-2 py-0.5 rounded-full ${badgeCls}`}>
+                      ${p.badge}
+                    </span>
+                    <div className="font-bold text-xs sm:text-sm text-slate-900 dark:text-slate-100">
+                      ${p.title}
+                    </div>
+                    <div className="text-[11px] text-slate-500 dark:text-slate-400 leading-snug">
+                      ${p.sub}
+                    </div>
+                  </button>
+                `;
+              })}
             </div>
           </div>
 
@@ -538,40 +741,62 @@ export function MockExam({
           <div className="space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <label className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                1. 選擇考試章節範圍
+                1. 選擇考試課次／章節範圍
               </label>
               <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-semibold">
                 <button
                   type="button"
-                  onClick=${() => setSelectedChapters(readyChapters.filter((c) => !c.inMidterm).map((c) => c.id))}
+                  onClick=${() => setSelectedChapters(defaultSyllabusIds)}
+                  className="px-2.5 py-1 rounded-lg bg-indigo-100 dark:bg-indigo-950/70 text-indigo-800 dark:text-indigo-200 hover:opacity-90 transition"
+                >
+                  官方 12 課 (Topics 1–12)
+                </button>
+                <button
+                  type="button"
+                  onClick=${() =>
+                    setSelectedChapters(
+                      syllabusChapters
+                        .filter((c) => c.finalWeightGroup === 'part2_post_midterm')
+                        .map((c) => c.id)
+                    )
+                  }
+                  className="px-2.5 py-1 rounded-lg bg-rose-100 dark:bg-rose-950/60 text-rose-800 dark:text-rose-200 hover:opacity-90 transition"
+                >
+                  Post-Midterm (Topics 7–12)
+                </button>
+                <button
+                  type="button"
+                  onClick=${() =>
+                    setSelectedChapters(
+                      syllabusChapters
+                        .filter((c) => c.finalWeightGroup === 'part1_midterm')
+                        .map((c) => c.id)
+                    )
+                  }
                   className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-950/60 text-slate-700 dark:text-slate-300 transition"
                 >
-                  Post-Midterm (10章)
+                  Midterm (Topics 1–6)
                 </button>
                 <button
                   type="button"
                   onClick=${() => setSelectedChapters(readyChapters.map((c) => c.id))}
                   className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-100 dark:hover:bg-indigo-950/60 text-slate-700 dark:text-slate-300 transition"
                 >
-                  全 16 章
+                  全書 16 章（含課外）
                 </button>
                 ${hasCapstone &&
                 html`
                   <button
                     type="button"
-                    onClick=${() =>
-                      setSelectedChapters([...readyChapters.map((c) => c.id), capstonePack.id])
-                    }
-                    className="px-2.5 py-1 rounded-lg bg-violet-100 dark:bg-violet-950/60 text-violet-800 dark:text-violet-300 hover:opacity-90 transition"
-                  >
-                    全 16 章＋跨章大魔王
-                  </button>
-                  <button
-                    type="button"
                     onClick=${() => {
-                      setSelectedChapters([capstonePack.id]);
-                      setTargetPart1(16);
-                      setTargetPart2(6);
+                      applyMockPreset({
+                        selectedChapters: [capstonePack.id],
+                        targetPart1: 16,
+                        targetPart2: 6,
+                        durationMinutes: 35,
+                        notesFilter: 'ALL',
+                        weightedBySyllabus: false,
+                      });
                     }}
                     className="px-2.5 py-1 rounded-lg bg-gradient-to-r from-violet-600 to-fuchsia-600 text-white hover:opacity-95 transition"
                   >
@@ -620,7 +845,7 @@ export function MockExam({
             `}
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-              ${manifest.chapters.map((ch) => {
+              ${sortedAllChapters.map((ch) => {
                 const checked = selectedChapters.includes(ch.id);
                 return html`
                   <button
@@ -637,16 +862,83 @@ export function MockExam({
                     }`}
                   >
                     <div className="flex items-center justify-between gap-2">
-                      <span className="font-mono text-xs font-bold">Ch.${String(ch.number).padStart(2, '0')}</span>
-                      <span className="text-[11px] text-slate-500">
-                        ${ch.ready ? `${ch.questionCounts.part1}P1 + ${ch.questionCounts.part2}P2` : '待生成題庫'}
+                      <div className="flex items-center gap-1.5">
+                        ${ch.topicNumber
+                          ? html`<span className="font-mono text-[11px] font-bold px-1.5 py-0.5 rounded bg-indigo-100 dark:bg-indigo-950/80 text-indigo-800 dark:text-indigo-200">
+                              T${String(ch.topicNumber).padStart(2, '0')} · ${ch.lectureLabel}
+                            </span>`
+                          : html`<span className="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-slate-200/80 dark:bg-slate-800 text-slate-500 dark:text-slate-400">
+                              課外
+                            </span>`}
+                        <span className="font-mono text-xs font-bold text-slate-600 dark:text-slate-300">
+                          Ch.${String(ch.number).padStart(2, '0')}
+                        </span>
+                      </div>
+                      <span className="text-[11px] font-mono text-slate-500">
+                        ${ch.ready
+                          ? `${ch.questionCounts.part1}P1+${ch.questionCounts.part2}P2`
+                          : '待生成'}
                       </span>
                     </div>
                     <div className="text-sm font-semibold mt-1 truncate">${ch.titleEn}</div>
-                    <div className="text-xs text-slate-500 dark:text-slate-400">${ch.titleZh}</div>
+                    <div className="flex items-center justify-between gap-2 mt-0.5">
+                      <span className="text-xs text-slate-500 dark:text-slate-400 truncate">${ch.titleZh}</span>
+                      ${ch.finalWeightGroup === 'part2_post_midterm' &&
+                      html`<span className="text-[10px] font-semibold text-rose-600 dark:text-rose-400 shrink-0">60–65%</span>`}
+                      ${ch.finalWeightGroup === 'part1_midterm' &&
+                      html`<span className="text-[10px] text-slate-400 shrink-0">35–40%</span>`}
+                      ${!ch.inSyllabus &&
+                      html`<span className="text-[10px] text-slate-400 shrink-0">非主範圍</span>`}
+                    </div>
                   </button>
                 `;
               })}
+            </div>
+          </div>
+
+          <!-- Notes Filter + Official Weighting Row (Extra #1 + 38%/62% Weighting) -->
+          <div className="p-4 rounded-xl bg-slate-50/80 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-2 text-xs">
+                <span className="font-bold text-slate-600 dark:text-slate-300">Notes 題源篩選：</span>
+                ${[
+                  { id: 'ALL', label: `全部題目 (${availablePool.rawTotal})`, style: 'indigo' },
+                  { id: 'IN_NOTES', label: `僅 Notes 涵蓋題 (${availablePool.inNotesTotal})`, style: 'teal' },
+                  { id: 'EXCLUSIVE', label: `只刷教授獨家／深化題 (${availablePool.exclusiveTotal})`, style: 'amber' },
+                ].map((nf) => {
+                  const active = notesFilter === nf.id;
+                  const activeCls =
+                    nf.style === 'amber'
+                      ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
+                      : nf.style === 'teal'
+                      ? 'bg-teal-600 text-white border-teal-600 shadow-sm'
+                      : 'bg-indigo-600 text-white border-indigo-600 shadow-sm';
+                  return html`
+                    <button
+                      key=${nf.id}
+                      type="button"
+                      onClick=${() => setNotesFilter(nf.id)}
+                      className=${`px-3 py-1.5 rounded-lg font-semibold border transition ${
+                        active
+                          ? activeCls
+                          : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-indigo-400'
+                      }`}
+                    >
+                      ${nf.label}
+                    </button>
+                  `;
+                })}
+              </div>
+
+              <label className="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-200 cursor-pointer">
+                <input
+                  type="checkbox"
+                  checked=${weightedBySyllabus}
+                  onChange=${(e) => setWeightedBySyllabus(e.target.checked)}
+                  className="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
+                />
+                按官方比重抽題（Topics 1–6 佔 38% ＋ Topics 7–12 佔 62%）
+              </label>
             </div>
           </div>
 
@@ -711,12 +1003,14 @@ export function MockExam({
                 onChange=${(e) => setTargetPart1(Number(e.target.value))}
                 className="w-full rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 px-3 py-2 text-sm font-mono"
               >
-                <option value=${24}>24 題（正式 Final 規格）</option>
+                <option value=${60}>60 題（正式 Final 72 題規格）</option>
+                <option value=${30}>30 題（Final 精華半卷）</option>
+                <option value=${24}>24 題（Midterm / 專攻規格）</option>
                 <option value=${16}>16 題（中量模擬）</option>
                 <option value=${8}>8 題（單章速測）</option>
               </select>
               <p className="text-[11px] text-slate-500">
-                實際將抽出 <strong>${actualPart1Count}</strong> 題（依已選章節題庫上限）
+                實際將抽出 <strong>${actualPart1Count}</strong> 題（依已選範圍與 Notes 篩選上限）
               </p>
             </div>
 
@@ -729,12 +1023,14 @@ export function MockExam({
                 onChange=${(e) => setTargetPart2(Number(e.target.value))}
                 className="w-full rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 px-3 py-2 text-sm font-mono"
               >
-                <option value=${6}>6 題（Midterm 實測規格）</option>
+                <option value=${12}>12 題（正式 Final 72 題規格）</option>
+                <option value=${8}>8 題（強化多選卷）</option>
+                <option value=${6}>6 題（精華半卷 / Midterm）</option>
                 <option value=${5}>5 題</option>
                 <option value=${4}>4 題（單章速測）</option>
               </select>
               <p className="text-[11px] text-slate-500">
-                實際將抽出 <strong>${actualPart2Count}</strong> 題（含「全不選」戒心題）
+                實際將抽出 <strong>${actualPart2Count}</strong> 題（每選項獨立 T/F 計分參考）
               </p>
             </div>
 
@@ -747,10 +1043,12 @@ export function MockExam({
                 onChange=${(e) => setDurationMinutes(Number(e.target.value))}
                 className="w-full rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 px-3 py-2 text-sm font-mono"
               >
-                <option value=${15}>15 分鐘（12 題快速模擬）</option>
+                <option value=${120}>120 分鐘（正式 Final 2 小時）</option>
+                <option value=${90}>90 分鐘（緊湊全卷）</option>
+                <option value=${60}>60 分鐘（精華半卷 / Midterm）</option>
+                <option value=${45}>45 分鐘（30 題專攻）</option>
                 <option value=${25}>25 分鐘（標準單章模擬）</option>
-                <option value=${60}>60 分鐘（正式 Midterm 時間）</option>
-                <option value=${90}>90 分鐘（正式 Final 時間）</option>
+                <option value=${15}>15 分鐘（快速模擬）</option>
               </select>
               <p className="text-[11px] text-slate-500">中途關閉網頁會自動保存草稿與剩餘時間</p>
             </div>
@@ -1150,6 +1448,168 @@ export function MockExam({
                 </div>
               `}
         </div>
+
+        <!-- Topic 1–12 Weakness Radar Bar Chart (Extra #4) -->
+        ${(() => {
+          const breakdownEntries = Object.entries(report.chapterBreakdown || {}).map(([cid, stats]) => {
+            const meta = chapterMetaMap[cid] || null;
+            const strictPct = stats.total > 0 ? Math.round((stats.strictCorrect / stats.total) * 100) : 0;
+            const perOptPct = stats.total > 0 ? Math.round((stats.perOptionSum / stats.total) * 100) : 0;
+            return {
+              cid,
+              meta,
+              topicNum: meta && typeof meta.topicNumber === 'number' ? meta.topicNumber : 99,
+              label: meta
+                ? meta.topicNumber
+                  ? `Topic ${String(meta.topicNumber).padStart(2, '0')} (${meta.lectureLabel}) · Ch.${String(meta.number).padStart(2, '0')} ${meta.titleZh}`
+                  : `Ch.${String(meta.number).padStart(2, '0')} ${meta.titleZh}`
+                : cid === 'capstone'
+                ? '★ 跨章節綜合大魔王 (Capstone)'
+                : cid.toUpperCase(),
+              weightGroup: meta ? meta.finalWeightGroup : null,
+              total: stats.total,
+              strictCorrect: stats.strictCorrect,
+              strictPct,
+              perOptPct,
+            };
+          });
+          if (breakdownEntries.length === 0) return null;
+
+          const midEntries = breakdownEntries.filter((e) => e.weightGroup === 'part1_midterm');
+          const postEntries = breakdownEntries.filter((e) => e.weightGroup === 'part2_post_midterm');
+          const calcGroupPct = (arr) => {
+            const tot = arr.reduce((s, x) => s + x.total, 0);
+            const cor = arr.reduce((s, x) => s + x.strictCorrect, 0);
+            return tot > 0 ? { tot, cor, pct: Math.round((cor / tot) * 100) } : null;
+          };
+          const midSummary = calcGroupPct(midEntries);
+          const postSummary = calcGroupPct(postEntries);
+
+          const sortedRows = [...breakdownEntries].sort((a, b) => {
+            if (radarSortMode === 'topic') {
+              return a.topicNum - b.topicNum || a.cid.localeCompare(b.cid);
+            }
+            return a.strictPct - b.strictPct || a.perOptPct - b.perOptPct || a.topicNum - b.topicNum;
+          });
+
+          return html`
+            <div className="p-4 sm:p-5 rounded-xl bg-slate-50/80 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 space-y-3.5">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-slate-100">
+                  <${Radar} className="w-4 h-4 text-indigo-500" />
+                  Topic 1–12 失分雷達長條圖（弱課一眼定位）
+                </div>
+                <div className="inline-flex p-0.5 rounded-lg bg-slate-200/80 dark:bg-slate-800 text-[11px] font-semibold">
+                  <button
+                    type="button"
+                    onClick=${() => setRadarSortMode('weakest')}
+                    className=${`px-2.5 py-1 rounded-md transition ${
+                      radarSortMode === 'weakest'
+                        ? 'bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-300 shadow-sm'
+                        : 'text-slate-600 dark:text-slate-400'
+                    }`}
+                  >
+                    最弱優先
+                  </button>
+                  <button
+                    type="button"
+                    onClick=${() => setRadarSortMode('topic')}
+                    className=${`px-2.5 py-1 rounded-md transition ${
+                      radarSortMode === 'topic'
+                        ? 'bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-300 shadow-sm'
+                        : 'text-slate-600 dark:text-slate-400'
+                    }`}
+                  >
+                    依 Topic 順序
+                  </button>
+                </div>
+              </div>
+
+              ${(midSummary || postSummary) &&
+              html`
+                <div className="flex flex-wrap items-center gap-2 text-xs">
+                  ${postSummary &&
+                  html`<span className="px-2.5 py-1 rounded-lg bg-rose-100/80 dark:bg-rose-950/50 text-rose-900 dark:text-rose-200 font-semibold font-mono">
+                    Topics 7–12 (佔 60–65%)：${postSummary.cor}/${postSummary.tot} 題 (${postSummary.pct}%)
+                  </span>`}
+                  ${midSummary &&
+                  html`<span className="px-2.5 py-1 rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-semibold font-mono">
+                    Topics 1–6 (佔 35–40%)：${midSummary.cor}/${midSummary.tot} 題 (${midSummary.pct}%)
+                  </span>`}
+                </div>
+              `}
+
+              <div className="space-y-2.5">
+                ${sortedRows.map((row) => {
+                  const barColor =
+                    row.strictPct >= 80
+                      ? 'bg-emerald-500'
+                      : row.strictPct >= 60
+                      ? 'bg-amber-500'
+                      : 'bg-rose-500';
+                  const txtColor =
+                    row.strictPct >= 80
+                      ? 'text-emerald-600 dark:text-emerald-400'
+                      : row.strictPct >= 60
+                      ? 'text-amber-600 dark:text-amber-400'
+                      : 'text-rose-600 dark:text-rose-400';
+                  return html`
+                    <div key=${row.cid} className="space-y-1">
+                      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                        <div className="flex flex-wrap items-center gap-1.5 min-w-0">
+                          <span className="font-semibold text-slate-800 dark:text-slate-200 truncate">
+                            ${row.label}
+                          </span>
+                          ${row.weightGroup === 'part2_post_midterm' &&
+                          html`<span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-300">
+                            高權重
+                          </span>`}
+                        </div>
+                        <div className="flex items-center gap-2 shrink-0">
+                          <span className=${`font-mono font-bold ${txtColor}`}>
+                            ${row.strictCorrect}/${row.total} (${row.strictPct}%)
+                          </span>
+                          ${row.perOptPct !== row.strictPct &&
+                          html`<span className="font-mono text-[11px] text-slate-400">
+                            逐項 ${row.perOptPct}%
+                          </span>`}
+                          ${onNavigate &&
+                          row.meta &&
+                          html`
+                            <div className="flex items-center gap-1">
+                              <button
+                                type="button"
+                                onClick=${() => onNavigate('study', row.cid)}
+                                className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 text-[11px] font-semibold transition"
+                              >
+                                <${BookOpen} className="w-3 h-3" />
+                                精讀
+                              </button>
+                              <button
+                                type="button"
+                                onClick=${() => onNavigate('drill', row.cid)}
+                                className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 hover:opacity-90 text-[11px] font-semibold transition"
+                              >
+                                <${ClipboardCheck} className="w-3 h-3" />
+                                刷題
+                              </button>
+                            </div>
+                          `}
+                        </div>
+                      </div>
+                      <div className="h-2.5 rounded-full bg-slate-200/90 dark:bg-slate-800 overflow-hidden">
+                        <div
+                          className=${`h-full rounded-full transition-all duration-500 ${barColor}`}
+                          style=${{ width: `${Math.max(4, row.strictPct)}%` }}
+                        ></div>
+                      </div>
+                    </div>
+                  `;
+                })}
+              </div>
+            </div>
+          `;
+        })()}
       </div>
 
       <!-- Review Filter Bar -->

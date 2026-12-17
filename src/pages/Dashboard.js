@@ -24,9 +24,26 @@ export function Dashboard({
   onNavigate,
   onOpenSettings,
 }) {
-  const scopeChapters = manifest.chapters.filter((ch) =>
-    appState.scopeMode === 'cumulative' ? true : !ch.inMidterm
-  );
+  const rawScopeChapters = manifest.chapters.filter((ch) => {
+    if (appState.scopeMode === 'post_midterm') {
+      return ch.finalWeightGroup === 'part2_post_midterm';
+    }
+    if (appState.scopeMode === 'all_book') {
+      return true;
+    }
+    // 'official_final' (default)
+    return ch.inSyllabus === true;
+  });
+
+  // Sort official syllabus chapters by Topic 01..12, then non-syllabus chapters by book number
+  const scopeChapters = [...rawScopeChapters].sort((a, b) => {
+    const aHas = typeof a.topicNumber === 'number';
+    const bHas = typeof b.topicNumber === 'number';
+    if (aHas && bHas) return a.topicNumber - b.topicNumber;
+    if (aHas) return -1;
+    if (bHas) return 1;
+    return a.number - b.number;
+  });
 
   // Compute per-chapter metrics
   const chapterMetrics = scopeChapters.map((ch) => {
@@ -67,12 +84,17 @@ export function Dashboard({
     const weaknessScore =
       accuracyPct !== null ? accuracyPct * 0.7 + overallCompletion * 0.3 : overallCompletion * 0.5;
 
+    const totalNotesQuestions = qs.filter((q) => q.lectureRef && q.lectureRef.inNotes).length;
+    const totalExclusiveQuestions = qs.filter((q) => q.lectureRef && q.lectureRef.isExclusive).length;
+
     return {
       ...ch,
       totalConcepts,
       doneConcepts,
       conceptPct,
       totalQuestions: qs.length,
+      totalNotesQuestions,
+      totalExclusiveQuestions,
       attempted,
       drillCompletionPct,
       accuracyPct,
@@ -96,6 +118,9 @@ export function Dashboard({
 
   // Global stats
   const allQuestions = Object.values(questionsByChapter).flat();
+  const inNotesAllCount = allQuestions.filter((q) => q.lectureRef && q.lectureRef.inNotes).length;
+  const exclusiveAllCount = allQuestions.filter((q) => q.lectureRef && q.lectureRef.isExclusive).length;
+  const syllabusCount = manifest.chapters.filter((c) => c.inSyllabus).length;
   const attemptedQs = allQuestions.filter(
     (q) => appState.questionStats[q.id] && appState.questionStats[q.id].attempts > 0
   );
@@ -160,17 +185,13 @@ export function Dashboard({
             <div className="space-y-2">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-xs font-semibold backdrop-blur-sm">
                 <${Flame} className="w-3.5 h-3.5 text-amber-300" />
-                OpenStax Psychology 2e · CUHK Exam Style
+                CUHK PSYC1000A · 12 課 Notes 精準對齊版
               </div>
               <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
                 General Psychology Final 溫習儀表板
               </h1>
               <p className="text-indigo-100/90 text-sm max-w-xl leading-relaxed">
-                依真實 Midterm 試卷結構打造（Part I 60% 單選 ＋ Part II 40% 多選含全不選陷阱）。全
-                <strong className="text-white mx-1">
-                  ${manifest.chapters.filter((c) => c.ready).length} 章（Ch. 1–16）
-                </strong>
-                均已完備，共 <strong className="text-white">${allQuestions.length} 題</strong> 高混淆度仿考題庫（每章 15 單選＋6 多選滿配），並內建捉字虱特訓與跨章總表！
+                依 <strong>2026 年 12 月 21 日 Final 官方規格</strong>打造（<strong>72 題＝60 單選＋12 多選 · 120 分鐘</strong>；<strong>Topics 1–6 佔 35–40%</strong>、<strong>Topics 7–12 佔 60–65%</strong>）。全站共 <strong className="text-white">${allQuestions.length} 題</strong>（其中 <strong className="text-amber-200">${inNotesAllCount} 題標註精確 Notes 頁碼</strong>，含 <strong className="text-amber-200">${exclusiveAllCount} 題 ★ 教授獨家／深化題</strong>），並完整保留課外補充章節與所有舊紀錄！
               </p>
             </div>
 
@@ -198,44 +219,64 @@ export function Dashboard({
               <${Layers} className="w-4 h-4 text-indigo-500" />
               Final 考試範圍模式
             </div>
-            <div className="grid grid-cols-2 gap-2">
+            <div className="grid grid-cols-1 gap-1.5">
               <button
                 type="button"
                 onClick=${() => onUpdateState({ scopeMode: 'post_midterm' })}
-                className=${`px-3 py-2 rounded-xl text-xs font-semibold border transition text-left ${
+                className=${`px-3 py-2 rounded-xl text-xs font-semibold border transition text-left flex items-center justify-between gap-2 ${
                   appState.scopeMode === 'post_midterm'
-                    ? 'bg-indigo-600 text-white border-indigo-600'
-                    : 'bg-slate-50 dark:bg-slate-950/60 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800'
+                    ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
+                    : 'bg-slate-50 dark:bg-slate-950/60 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-indigo-400'
                 }`}
               >
-                <div>Post-Midterm</div>
-                <div className="text-[11px] opacity-80 font-normal">Ch. 4, 7, 9–16 (10章)</div>
+                <span>Post-Midterm 重點 (Topics 7–12)</span>
+                <span className="text-[11px] font-mono opacity-85">60–65% · 6 課</span>
               </button>
               <button
                 type="button"
-                onClick=${() => onUpdateState({ scopeMode: 'cumulative' })}
-                className=${`px-3 py-2 rounded-xl text-xs font-semibold border transition text-left ${
-                  appState.scopeMode === 'cumulative'
-                    ? 'bg-indigo-600 text-white border-indigo-600'
-                    : 'bg-slate-50 dark:bg-slate-950/60 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800'
+                onClick=${() => onUpdateState({ scopeMode: 'official_final' })}
+                className=${`px-3 py-2 rounded-xl text-xs font-semibold border transition text-left flex items-center justify-between gap-2 ${
+                  appState.scopeMode === 'official_final'
+                    ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
+                    : 'bg-slate-50 dark:bg-slate-950/60 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-indigo-400'
                 }`}
               >
-                <div>Cumulative</div>
-                <div className="text-[11px] opacity-80 font-normal">全範圍 Ch. 1–16</div>
+                <span>Final 官方全範圍 (Topics 1–12)</span>
+                <span className="text-[11px] font-mono opacity-85">100% · 12 課</span>
+              </button>
+              <button
+                type="button"
+                onClick=${() => onUpdateState({ scopeMode: 'all_book' })}
+                className=${`px-3 py-2 rounded-xl text-xs font-semibold border transition text-left flex items-center justify-between gap-2 ${
+                  appState.scopeMode === 'all_book'
+                    ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
+                    : 'bg-slate-50 dark:bg-slate-950/60 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-indigo-400'
+                }`}
+              >
+                <span>全書 16 章（含 Ch.4/10/13/16）</span>
+                <span className="text-[11px] font-mono opacity-85">含課外補充</span>
               </button>
             </div>
             <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-2">
-              * 根據 Midterm 試卷反推，期中考涵蓋 Ch. 1, 2, 3, 5, 6, 8；你可隨時切換為 Cumulative。
+              * Ch.4 / 10 / 13 非 PSYC1000A 範圍，已保留作課外補充並預設從 Final 範圍排除。
             </p>
           </div>
 
           <div className="space-y-2">
+            <button
+              type="button"
+              onClick=${() => onNavigate('compare', null, { tableId: 'lecture_exclusives' })}
+              className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-600 hover:opacity-95 text-white text-xs font-bold shadow-sm transition"
+            >
+              <${Sparkles} className="w-3.5 h-3.5" />
+              ★ 12 課教授獨家考點急救總表（考前必背）
+            </button>
             ${manifest.capstonePack &&
             (questionsByChapter[manifest.capstonePack.id] || []).length > 0 &&
             html`<button
               type="button"
               onClick=${() => onNavigate('drill', manifest.capstonePack.id)}
-              className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:opacity-95 text-white text-xs font-bold shadow-sm transition"
+              className="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:opacity-95 text-white text-xs font-bold shadow-sm transition"
             >
               <${Sparkles} className="w-3.5 h-3.5" />
               挑戰跨章節綜合大魔王（${(questionsByChapter[manifest.capstonePack.id] || []).length} 題）
@@ -280,7 +321,7 @@ export function Dashboard({
           </div>
           <div className="mt-2 flex items-baseline gap-1.5">
             <span className="text-2xl font-extrabold font-mono">${readyCount}</span>
-            <span className="text-xs text-slate-500">/ ${scopeChapters.length} 章（全 16 章滿配）</span>
+            <span className="text-xs text-slate-500">/ ${scopeChapters.length} 章（官方 ${syllabusCount} 課對齊）</span>
           </div>
         </div>
 
@@ -350,7 +391,7 @@ export function Dashboard({
                 <div>
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-xs font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800 dark:bg-amber-900/60 dark:text-amber-200">
-                      優先 #${idx + 1} · Ch.${ch.number}
+                      優先 #${idx + 1} · ${ch.topicNumber ? `Topic ${String(ch.topicNumber).padStart(2, '0')} (Ch.${ch.number})` : `Ch.${ch.number}`}
                     </span>
                     <span className="text-xs font-mono text-slate-500">
                       ${ch.accuracyPct !== null ? `正確率 ${ch.accuracyPct}%` : '未作答'}
@@ -385,9 +426,9 @@ export function Dashboard({
       <div className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm overflow-hidden">
         <div className="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h2 className="font-bold text-base">各章節溫習進度與正確率</h2>
+            <h2 className="font-bold text-base">各課／章節溫習進度與正確率</h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              點擊任一章節可直接進入精讀或分章 21 題仿考操練
+              依官方 Topic 01–12 順序排列，點擊可直接進入精讀或分章刷題（支援篩選「僅 Notes 涵蓋題」與「只刷教授獨家／深化題」）
             </p>
           </div>
         </div>
@@ -400,7 +441,14 @@ export function Dashboard({
               >
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="font-mono text-xs font-bold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+                    ${ch.topicNumber
+                      ? html`<span className="font-mono text-xs font-bold px-2 py-0.5 rounded bg-indigo-100 dark:bg-indigo-950/80 text-indigo-800 dark:text-indigo-200">
+                          Topic ${String(ch.topicNumber).padStart(2, '0')} · ${ch.lectureLabel}
+                        </span>`
+                      : html`<span className="font-mono text-xs font-bold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">
+                          課外補充
+                        </span>`}
+                    <span className="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
                       Ch.${String(ch.number).padStart(2, '0')}
                     </span>
                     <span className="font-semibold text-sm text-slate-900 dark:text-slate-100 truncate">
@@ -409,18 +457,27 @@ export function Dashboard({
                     <span className="text-xs text-slate-500 dark:text-slate-400">
                       ${ch.titleZh}
                     </span>
-                    ${ch.inMidterm &&
-                    html`<span className="text-[11px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">
-                      Midterm 範圍
+                    ${ch.finalWeightGroup === 'part2_post_midterm' &&
+                    html`<span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-300">
+                      Post-Midterm 60–65%
                     </span>`}
-                    ${ch.ready
-                      ? html`<span className="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300">
-                          <${CheckCircle2} className="w-3 h-3" />
-                          ${ch.totalQuestions} 題滿配就緒
-                        </span>`
-                      : html`<span className="text-[11px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800/80 text-slate-500 dark:text-slate-400">
-                          TXT 已抽 (${ch.wordCount.toLocaleString()} 字)
-                        </span>`}
+                    ${ch.finalWeightGroup === 'part1_midterm' &&
+                    html`<span className="text-[11px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">
+                      Midterm 35–40%
+                    </span>`}
+                    ${ch.finalWeightGroup === 'non_syllabus' &&
+                    html`<span className="text-[11px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800/90 text-slate-500 dark:text-slate-400 border border-slate-200 dark:border-slate-700">
+                      非考試範圍（課外保留）
+                    </span>`}
+                    ${ch.finalWeightGroup === 'supplementary_crossover' &&
+                    html`<span className="text-[11px] px-2 py-0.5 rounded-full bg-amber-100/80 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300">
+                      L11 必讀附帶
+                    </span>`}
+                    ${ch.totalNotesQuestions > 0 &&
+                    html`<span className="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-teal-100 text-teal-800 dark:bg-teal-950/70 dark:text-teal-300">
+                      <${CheckCircle2} className="w-3 h-3" />
+                      Notes ${ch.totalNotesQuestions} 題${ch.totalExclusiveQuestions > 0 ? `（含 ${ch.totalExclusiveQuestions} 獨家）` : ''}
+                    </span>`}
                   </div>
 
                   <!-- Progress Bar -->

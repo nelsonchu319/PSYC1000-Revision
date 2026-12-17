@@ -212,8 +212,9 @@ export function SettingsModal({
                   onChange=${(e) => onUpdateState({ scopeMode: e.target.value })}
                   className="bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-lg px-2 py-1 text-xs text-slate-900 dark:text-slate-100"
                 >
-                  <option value="post_midterm">Post-Midterm (10 章)</option>
-                  <option value="cumulative">Cumulative (全 16 章)</option>
+                  <option value="official_final">Final 官方全範圍 (Topics 1–12)</option>
+                  <option value="post_midterm">Post-Midterm 重點 (Topics 7–12 · 60–65%)</option>
+                  <option value="all_book">全書 16 章（含 Ch.4/10/13/16 課外）</option>
                 </select>
               </label>
             </div>

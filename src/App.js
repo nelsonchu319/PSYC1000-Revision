@@ -713,6 +713,7 @@ export function App() {
           onUpdateMockDraft=${updateMockDraft}
           onCompleteMock=${handleCompleteMock}
           onToggleBookmark=${handleToggleBookmark}
+          onNavigate=${handleNavigate}
         />`}
 
         ${activeTab === 'mistakes' &&
@@ -748,7 +749,7 @@ export function App() {
 
       <!-- Footer -->
       <footer className="border-t border-slate-200/80 dark:border-slate-800/80 py-4 text-center text-xs text-slate-400 dark:text-slate-500">
-        PsychRevision · 參考教材：OpenStax Psychology 2e · 進度自動雙重備份於 localStorage＋IndexedDB（亦可於「設定／備份」匯出同步）
+        PsychRevision · CUHK PSYC1000A (2026–27 Term 1) · 12 課 Notes 精準對齊版 ＋ OpenStax Psychology 2e · 進度自動雙重備份於 localStorage＋IndexedDB
       </footer>
     </div>
   `;

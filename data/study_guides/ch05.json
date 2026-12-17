@@ -137,6 +137,71 @@
       "example": "看足球賽一眼依球衣顏色分出兩隊（Similarity）；看到虛線缺口仍知覺為完整圓形（Closure）；把「Cany oum akes ense」誤切詞組（Proximity 被打亂）。",
       "examTip": "完形五大原則必能從日常例子秒認：花瓶/臉＝Figure-ground；字詞空格＝Proximity；球衣同色＝Similarity；交叉平滑線＝Good continuation；虛線補完圓＝Closure！",
       "pageRef": "pp. 180–183"
+    },
+    {
+      "id": "c05-ln-01",
+      "section": "Notes L03",
+      "isLectureExclusive": true,
+      "lectureRef": "L03 p.6, p.10–11, p.16–17",
+      "termEn": "Retinal Convergence (Cones 1:1 vs. Rods), LGN & Dual Visual Streams (Ventral/Temporal vs. Dorsal/Parietal)",
+      "termZh": "視網膜匯聚（視錐 1:1 vs. 視桿）、外側膝狀核與雙視覺流（腹側顳葉 vs. 背側頂葉）",
+      "definitionZh": "講義 L03 在視覺神經解剖上提供了遠比 OpenStax 更精細的機制與腦葉定位：(1) 光受體至雙極細胞的匯聚差異（p.10–11）：視錐細胞（Cones）密集分佈於中央窩（Fovea），與雙極細胞（bipolar cells）呈近乎「一對一（1-to-1）」連結，因此造就極高的空間解析度與敏銳細節；相對地，周邊視網膜的大量視桿細胞（Rods）呈「高度匯聚（many-to-few）」連往較少雙極細胞，雖犧牲解析度卻大幅提升暗光偵測敏感度。講義亦細分視網膜離心率分佈：中央窩（幾乎全視錐）→ 近周邊黃斑（Macula）→ 中周邊 → 遠周邊（以視桿為主）；(2) 視束與雙視覺流腦葉分工（p.6, p.16–17）：神經節細胞軸突經視交叉形成視束（optic tracts），投射至丘腦（含外側膝狀核 LGN）、下視丘與中腦（含上丘 Superior colliculus），再抵枕葉初級視覺皮質（V1/V2），隨後分流為兩條明確對應腦葉的路徑——**腹側流（Ventral Stream，'What' 路徑）**通往**顳葉（Temporal lobe）**，專責物體辨識、人臉辨識與形狀色彩評估；**背側流（Dorsal Stream，'Where/How' 路徑）**通往**頂葉（Parietal lobe）**，專責動作處理、位置分析與導引身體行動的空間資訊。",
+      "definitionEn": "Lecture 3 adds high-yield retinal and cortical anatomy absent from OpenStax: Cones connect roughly 1-to-1 with bipolar cells (explaining high foveal spatial acuity), whereas many peripheral rods converge onto fewer bipolar cells (boosting dim-light sensitivity at the expense of resolution) (p.10–11). Optic tracts project to the thalamus (LGN), hypothalamus, and midbrain (superior colliculus) before reaching V1/V2 and splitting into the Ventral Stream ('What' pathway → Temporal lobe: object ID, facial recognition, form/color) and Dorsal Stream ('Where/How' pathway → Parietal lobe: motion, location, spatial guidance for action) (p.6, p.16–17).",
+      "example": "若中風傷及「顳葉」腹側視覺流，患者可能無法辨認眼前咖啡杯或熟悉人臉（What 路徑受損）；若傷及「頂葉」背側視覺流，患者認得出是杯子卻難以精準判斷空間位置伸手抓握（Where/How 路徑受損）。",
+      "examTip": "必背兩組精準配對（L03 p.10, p.17）：(1) **Cones ≈ 1:1 連結**（高解析）vs. **Rods 多對少匯聚**（高暗光敏感度）；(2) **Ventral ('What') → Temporal lobe**；**Dorsal ('Where/How') → Parietal lobe**！",
+      "pageRef": "Notes L03 p.6, p.10–11, p.16–17"
+    },
+    {
+      "id": "c05-ln-02",
+      "section": "Notes L03",
+      "isLectureExclusive": true,
+      "lectureRef": "L03 p.5, p.20, p.24–28",
+      "termEn": "Edwin Land's Retinex Theory, Color/Lightness Constancy & Constructed Reality",
+      "termZh": "蘭德視網膜皮質理論（Retinex）、色彩／明度恆常與「建構現實」",
+      "definitionZh": "講義 L03 投入整整 5 頁（p.24–28，外加 p.5 爆紅洋裝「The Dress」與 p.20 Bowmaker & Dartnall 1980 三種視錐約 420/530/560 nm 吸收曲線）講授 OpenStax 完全未正式教學的第三大色覺理論——**Edwin Land 的視網膜皮質理論（Retinex Theory, p.26）**。三色論與拮抗歷程論均無法解釋「色彩恆常性（Color constancy）」——即物體在不同光源照明條件下為何看起來仍維持幾乎相同顏色。Land 主張大腦**皮質神經元會跨視網膜不同區域比較光線分佈模式（comparing light patterns across areas of the retina）**，藉以「主動建構」各區域的色彩知覺。經典證據包括 Beau Lotto 魔術方塊錯覺（p.24–25：亮面「棕色」與陰影面「橘色」方塊的實體 RGB 像素完全一致）以及 Edward H. Adelson 棋盤陰影錯覺（Checker-Shadow Illusion, p.27：明度恆常使完全同色階灰色的 A、B 兩格看起來一深一淺）。講義總結人類經驗屬「建構現實（Constructed Reality, p.28）」，體現於兩大機制：(1) 對比誇張（如拮抗色覺、Ebbinghaus 錯覺與灰階邊界強化錯覺 **Mach bands**）；(2) 恆常性（色彩恆常、深度恆常）。",
+      "definitionEn": "Lecture 3 dedicates five slides (p.24–28, plus 'The Dress' on p.5 and Bowmaker & Dartnall's 1980 cone sensitivity curves on p.20) to Edwin Land's Retinex Theory, which is not taught in OpenStax. Because neither trichromatic nor opponent-process theory explains color constancy (objects retaining consistent color across changing illumination), Retinex theory proposes that cortical neurons compare light patterns across retinal regions to construct color perception—illustrated by Beau Lotto's Rubik's cube illusions (p.24–25) and Edward Adelson's Checker-Shadow lightness constancy illusion (p.27). Early perception thus yields a 'constructed reality' characterized by contrast exaggeration (Ebbinghaus illusion, Mach bands) and constancy (p.28).",
+      "example": "在 2015 年爆紅洋裝（The Dress, p.5）與 Adelson 棋盤陰影錯覺（p.27）中，完全相同物理灰階或像素的區域，只因大腦對「處於陰影或強光下」的照明假設不同，便被皮質建構成截然不同的顏色或明度。",
+      "examTip": "L03 頭號教授獨家考點！看到 **Color constancy（不同照明下維持同色）、Beau Lotto 魔術方塊、Adelson 棋盤陰影或「大腦皮質比較視網膜各區光模式」**，必選 **Retinex Theory（Edwin Land）**！同時記住 **Mach bands** 屬於「對比誇張（exaggeration of contrasts）」。",
+      "pageRef": "Notes L03 p.5, p.20, p.24–28"
+    },
+    {
+      "id": "c05-ln-03",
+      "section": "Notes L03",
+      "isLectureExclusive": true,
+      "lectureRef": "L03 p.31–34, p.39–43",
+      "termEn": "Purves's 2D-to-3D Inverse Problem, Three Solutions to Perception & Gestalt Common Fate",
+      "termZh": "Purves 2D-to-3D 逆問題、知覺三大解方與完形共同命運律",
+      "definitionZh": "講義 L03 第二部分以 **Dale Purves** 的經典命題開篇（p.31–33）：視網膜僅接收三維世界的二維投影，因此「對任一給定視網膜影像，背後都存在無窮多種可能的三維結構（infinite variety of possible 3D structures）可產生完全相同的 2D 刺激」（如三組不同形狀的 3D 黃色 V 字結構投射出完全一致的 2D 影子）。為了達成知覺的目標（認識外在環境並導引行動），大腦動用三大解方（p.34）：(1) 整合多重由下而上資訊來源（multiple bottom-up sources）；(2) 運用先天或後天習得的由上而下知識與預期（top-down knowledge/expectations，如 p.41–43 的「THE CAT」H/A 同字形、「A B C / 12 13 14」B/13 同字形與「Cmabrigde Uinervtisy」亂序字）；(3) 透過**主動行動改善資訊取樣（action to improve sampling）**，例如移動視角立刻拆穿 Bruno Ernst（1994）的木製 Penrose 不可能三角錯覺。此外，在完形原則上講義補充了 OpenStax 缺漏的第六條原則——**共同命運律（Common Fate, p.39–40）**：朝相同方向同步移動的元素會被歸為同一物體（以 Michael Bach「Hidden Bird」隨機點偽裝鳥為例），並展示當接近律與共同命運律彼此競爭時會產生雙穩態知覺反轉。",
+      "definitionEn": "Lecture 3 frames perception around Dale Purves's inverse problem (p.31–33): any 2D retinal projection could arise from an infinite variety of 3D objects. To solve this ambiguity, the visual system relies on three strategies (p.34): (1) combining multiple bottom-up cues, (2) applying innate or learned top-down knowledge/expectations (e.g., 'THE CAT', 'B/13', and 'Cmabrigde Uinervtisy' demos, p.41–43), and (3) active sampling through movement (e.g., moving viewpoint to expose Ernst's Penrose triangle). Lecture 3 also adds a 6th Gestalt principle absent from OpenStax—Common Fate (elements moving together group as one object, demonstrated by Michael Bach's Hidden Bird, p.39–40).",
+      "example": "一片靜止隨機黑白圓點看似雜亂無章，但只要其中構成鳥形的一群圓點同步向右平移，觀察者瞬間看見一隻飛鳥，正是 Gestalt 的 Common Fate 原則。",
+      "examTip": "必背教授獨家的「知覺三大解方」（p.34）：(1) 多重 Bottom-up；(2) 先天或習得的 Top-down；(3) **Action 主動行動取樣**（這也是為何 L03 強調知覺是「主動歷程」而非被動單向管線）！並熟記第六條完形原則 **Common Fate**。",
+      "pageRef": "Notes L03 p.31–34, p.39–43"
+    },
+    {
+      "id": "c05-ln-04",
+      "section": "Notes L03",
+      "isLectureExclusive": true,
+      "lectureRef": "L03 p.44–53",
+      "termEn": "Expanded Depth Cues: Accommodation, Aerial Perspective, Shadows, Texture Gradients, Convergence & Motion Parallax",
+      "termZh": "進階深度知覺線索：晶體調節、空氣透視、陰影、紋理梯度、會聚與運動視差",
+      "definitionZh": "講義 L03（p.44–53）系統擴充了 OpenStax 深度知覺清單，將深度線索分為四大類別：(1) **8 種單眼線索（Monocular cues）**：除相對大小、高度位置（Elevation）、遮蔽重疊（Superposition/Interposition，引 René Magritte 1965《Carte Blanche》名畫違反遮蔽常理，p.46）與線性透視外，額外教授四項重點——**晶體調節（Accommodation, p.44–45）**（睫狀肌改變水晶體曲度對焦）、**空氣透視（Aerial Perspective, p.48）**（灰塵與水氣繞射光線造成遠景模糊發藍「bluing of distance」，引 Magritte 1959《The Glass Key》）、**陰影（Shadows, p.49）**（投射陰影位置決定物體飄浮或貼地的 3D 深度）與**紋理梯度（Texture gradients, p.50）**（海灘鵝卵石或觀眾席越往遠處顯得越緊密細小）；(2) **2 種雙眼線索（Binocular cues）**：除**視網膜視差（Retinal Disparity, p.52）**（雙眼相距 2–3 英吋產生略異 2D 影像融合為 **stereopsis 立體視覺**）外，補充**會聚與發散（Convergence & Divergence, p.51）**（看近物時雙眼向內旋轉會聚、看遠物時向外發散）；(3) **主動行動取樣**：**運動視差（Motion parallax, p.53，引 Bogdanova et al., 2016）**（移動頭部或身體時，近物相對視野移動更快、遠物移動較慢）；(4) **先驗經驗（Top-down）**：如 Müller-Lyer 內外牆角錯覺（p.54–56）。",
+      "definitionEn": "Lecture 3 (p.44–53) greatly expands OpenStax's depth cues into four sources: (1) eight monocular cues adding Accommodation (lens focusing), Aerial Perspective (light diffraction by dust/moisture causing 'bluing of distance', Magritte's The Glass Key 1959, p.48), Shadows (cast-shadow elevation cue, p.49), Texture Gradients (denser packing with distance, p.50), plus Magritte's Carte Blanche (1965) for Superposition/Interposition (p.46); (2) two binocular cues adding Convergence & Divergence (eyes rotating inward for near vs. outward for far objects, p.51) alongside Retinal Disparity (2–3 inches eye separation yielding stereopsis, p.52); (3) active sampling via Motion Parallax (Bogdanova et al., 2016, p.53); and (4) prior top-down experience (p.54–56).",
+      "example": "搭車看窗外時，近處路燈飛快向後掠過而遠方山脈幾乎不動（Motion parallax）；遠方山脈因空氣中塵埃水氣繞射而顯得泛藍朦朧（Aerial perspective）；盯著逼近鼻尖的手指時雙眼向內轉成鬥雞眼（Convergence）。",
+      "examTip": "單眼 vs. 雙眼秒判陷阱（L03 p.44–53）：**Accommodation（單眼水晶體調節）**與 **Motion parallax（單眼移動即有效）**常被誤選為雙眼線索；真正需要雙眼協同的是 **Convergence/Divergence** 與 **Retinal Disparity**！",
+      "pageRef": "Notes L03 p.44–53"
+    },
+    {
+      "id": "c05-ln-05",
+      "section": "Notes L03",
+      "isLectureExclusive": true,
+      "lectureRef": "L03 p.61–65",
+      "termEn": "Organ of Corti, Equal-Loudness Contours (ISO 226) & Ager et al. (2020) Multimodal Somatosensory Taxonomy",
+      "termZh": "柯蒂氏器、等響度曲線（ISO 226）與 Ager (2020) 多模態體感分類",
+      "definitionZh": "講義 L03 延伸單元「超越視覺」（p.59–65）包含三項 OpenStax 未涵蓋的高頻細節：(1) **耳蝸微細結構與上行聽覺路徑（p.61–62）**：鐙骨振動卵圓窗（oval window）在充滿外淋巴液（perilymph）與內淋巴液（endolymph）的耳蝸內產生「駐波（standing waves）」（並由圓窗 round window 釋放壓力），促使基底膜上的**柯蒂氏器（Organ of Corti，含蓋膜 tectorial membrane 與毛細胞）**完成轉換；訊號經第八對腦神經（Cochleo-vestibular nerve VIII）→ 腦幹（耳蝸核 cochlear nuclei、上橄欖核 superior olive、網狀結構）→ 中腦下丘 → 丘腦 → 聽覺皮質；(2) **等響度曲線與演化聽覺敏感帶（p.63–64）**：主觀響度並非與物理聲壓線性等比——依據 **ISO 226:2003 等響度曲線（Equal-loudness contours，單位 phon vs. dB SPL）**，人類在 20–20,000 Hz 聽覺範圍內對 **2,000–5,000 Hz** 中高頻段最為敏感（維持相同主觀響度所需聲壓級 dB SPL 最低），反映對生存關鍵聲音（如人聲與警報）的演化調適；音高感知除了位置論與時間論外，講義亦強調整合皮質歷程如音高記憶、音高比較與**絕對音感（Absolute pitch, p.64）**；(3) **Ager et al. (2020) 多模態體感分類（p.65）**：將「第六感」體感系統（Somatosensory）細分為溫覺（Thermoception）、痛覺（Nociception）、平衡覺（Equilibrioception）、機械覺（Mechanoreception）與本體覺（Proprioception），而**本體覺**下再細分四大子能力：**關節位置覺（Joint Position Sense，主動／被動）、動覺（Kinesthesia）、力量覺（Sense of Force：用力／張力／重量感）與速度變化覺（Sense of Change in Velocity, SCV）**。",
+      "definitionEn": "Lecture 3's extension section (p.61–65) introduces three professor-exclusive topics: (1) fine cochlear mechanics—standing waves in perilymph/endolymph via the oval window (with round window) transduced by the Organ of Corti (basilar & tectorial membranes + hair cells) ascending via Cranial Nerve VIII through cochlear nuclei, superior olive, reticular formation, inferior colliculus, and thalamus (p.61–62); (2) ISO 226:2003 equal-loudness contours (phons vs. dB SPL) showing loudness is NOT uniformly proportional to intensity—human sensitivity peaks at 2,000–5,000 Hz (requiring lowest SPLs) due to evolutionary tuning (p.63)—plus cortical pitch processes including Absolute Pitch (p.64); and (3) Ager et al.'s (2020) somatosensory ('sixth sense') taxonomy dividing Proprioception into Joint Position Sense (active/passive), Kinesthesia, Sense of Force (effort/tension/heaviness), and Sense of Change in Velocity (SCV) (p.65).",
+      "example": "在 ISO 226 等響度曲線上，要讓人聽起來同樣達 40 phon 的主觀響度，3,000 Hz（落在 2,000–5,000 Hz 最敏感帶）所需的物理分貝（dB SPL）遠低於 50 Hz 的低頻音。",
+      "examTip": "必背三大獨家考點：(1) 負責基底膜上轉換駐波的結構叫 **Organ of Corti**；(2) 人耳最敏感頻段為 **2,000–5,000 Hz**（等響度曲線谷底，所需 dB SPL 最低）；(3) Ager et al. (2020) 把 **Kinesthesia、Joint Position Sense、Sense of Force 與 SCV** 皆歸類於 **Proprioception** 之下！",
+      "pageRef": "Notes L03 p.61–65"
     }
   ],
   "confusablePairs": [

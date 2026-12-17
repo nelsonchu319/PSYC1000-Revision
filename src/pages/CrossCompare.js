@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 
 const TABLE_ICONS = {
+  lecture_exclusives: Sparkles,
   brain_endocrine: Brain,
   neurotransmitters_drugs: Pill,
   perspectives_disorders_therapy: Layers,
@@ -136,7 +137,7 @@ export function CrossCompare({ compareData, manifest, appState, onUpdateUiState,
         ${rows.length === 0
           ? html`
               <div className="p-8 text-center text-sm text-slate-500">
-                在此總表中找不到包含「${searchQuery}」的條目，建議勾選「搜尋全部 6 張總表」。
+                在此總表中找不到包含「${searchQuery}」的條目，建議勾選「搜尋全部 ${tables.length} 張總表」。
               </div>
             `
           : html`
@@ -199,9 +200,11 @@ export function CrossCompare({ compareData, manifest, appState, onUpdateUiState,
                                       </div>
                                     `
                                   : html`<span
-                                      className=${cIdx === tbl.columns.length - 1
-                                        ? 'text-rose-700 dark:text-rose-300 font-medium'
-                                        : ''}
+                                      className=${`whitespace-pre-line ${
+                                        cIdx === tbl.columns.length - 1
+                                          ? 'text-rose-700 dark:text-rose-300 font-medium'
+                                          : ''
+                                      }`}
                                     >
                                       ${cell}
                                     </span>`}
@@ -319,7 +322,11 @@ export function CrossCompare({ compareData, manifest, appState, onUpdateUiState,
                 }}
                 className=${`text-left p-3.5 rounded-xl border transition flex items-start gap-3 ${
                   active
-                    ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
+                    ? tbl.id === 'lecture_exclusives'
+                      ? 'bg-gradient-to-r from-amber-500 to-orange-600 text-white border-amber-500 shadow-sm'
+                      : 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
+                    : tbl.id === 'lecture_exclusives'
+                    ? 'bg-amber-50/70 dark:bg-amber-950/30 text-amber-950 dark:text-amber-100 border-amber-300 dark:border-amber-800/80 hover:border-amber-500'
                     : 'bg-slate-50/80 dark:bg-slate-950/50 text-slate-800 dark:text-slate-200 border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-600'
                 }`}
               >
@@ -368,7 +375,7 @@ export function CrossCompare({ compareData, manifest, appState, onUpdateUiState,
               onChange=${(e) => setSearchAllTables(e.target.checked)}
               className="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
             />
-            同時搜尋全部 6 張總表
+            同時搜尋全部 ${tables.length} 張總表
           </label>
         </div>
       </div>
@@ -396,7 +403,7 @@ export function CrossCompare({ compareData, manifest, appState, onUpdateUiState,
           ? html`
               <div className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-10 text-center space-y-2">
                 <p className="font-bold text-slate-700 dark:text-slate-300">
-                  全部 6 張總表中皆無符合「${searchQuery}」的條目
+                  全部 ${tables.length} 張總表中皆無符合「${searchQuery}」的條目
                 </p>
                 <button
                   type="button"

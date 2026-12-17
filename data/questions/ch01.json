@@ -10,6 +10,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.1",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -57,6 +65,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 1,
+        "lecture": "L01",
+        "pages": "p.36, p.38–39",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -103,6 +118,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 1,
+        "lecture": "L01",
+        "pages": "p.40–41",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -149,6 +171,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 1,
+        "lecture": "L01",
+        "pages": "p.43–48",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -219,6 +248,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 1,
+        "lecture": "L01",
+        "pages": "p.46",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -265,6 +301,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -312,6 +356,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -358,6 +410,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -428,6 +488,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "one_word_poison",
         "direction_reversal"
@@ -475,6 +543,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -522,6 +598,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -568,6 +652,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "one_word_poison",
         "direction_reversal"
@@ -615,6 +707,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 1,
+        "lecture": "L01",
+        "pages": "p.56",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -661,6 +760,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "double_negative",
         "concept_swap"
@@ -708,6 +815,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "1.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -778,6 +893,13 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "1.1–1.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 1,
+        "lecture": "L01",
+        "pages": "p.32, p.34–38, p.42",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap",
         "absolute_wording"
@@ -834,6 +956,13 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "1.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 1,
+        "lecture": "L01",
+        "pages": "p.43–48",
+        "isExclusive": false
+      },
       "trapTypes": [
         "absolute_wording"
       ],
@@ -890,6 +1019,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "1.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "one_word_poison",
         "concept_swap"
@@ -945,6 +1082,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "1.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "one_word_poison",
         "concept_swap",
@@ -1000,6 +1145,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "1.3–1.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -1056,6 +1209,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "1.1–1.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "none_true_trap",
         "concept_swap",
@@ -1103,6 +1264,315 @@
       ],
       "correctAnswers": [],
       "takeawayZh": "本題為仿 Midterm Q30「全不選（None are true）」高階陷阱題！五個選項各自暗藏一處課文反轉或人物互換（內省法一致度低、完形在美影響受限、Wearing/Wannerton 互換、臨床心理師須博士、科學不回答道德價值）。"
+    },
+    {
+      "id": "ch01-ln-p1-01",
+      "chapterId": "ch01",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L01 p.29",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 1,
+        "lecture": "L01",
+        "pages": "p.29",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "A CUHK research team investigates severe exam anxiety among first-year undergraduates across four phases: (1) cataloging the exact physiological symptoms and study-avoidance behaviors students report; (2) uncovering the underlying maladaptive cognitive appraisals causing those symptoms; (3) forecasting which students are most likely to experience panic before finals; and (4) implementing a structured cognitive-behavioral workshop to reduce panic rates. Respectively, these four phases map onto the four goals of psychology presented in Lecture 1:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Explain, Describe, Control, and Predict.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（順序錯置）。記錄現象與症狀是 Describe（描述），剖析成因才是 Explain（解釋），預估風險是 Predict（預測），介入改善才是 Control（控制）。"
+        },
+        {
+          "id": "B",
+          "text": "Describe, Explain, Predict, and Control.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全對應講義 L01 p.29 心理學四大目標：(1) 記錄症狀與外顯逃避行為＝Describe（描述）；(2) 找出認知評估成因＝Explain（解釋）；(3) 預估誰在期末前會恐慌＝Predict（預測）；(4) 設計介入工作坊降低恐慌＝Control（控制）。"
+        },
+        {
+          "id": "C",
+          "text": "Predict, Describe, Explain, and Control.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（前三項順序錯置）。階段 (1) 是描述現況（Describe）而非預測未來；階段 (3) 才是預估期末恐慌（Predict）。"
+        },
+        {
+          "id": "D",
+          "text": "Describe, Control, Predict, and Explain.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（Explain 與 Control 互換）。探討背後的認知機制屬於 Explain（解釋），運用介入方案降低恐慌率屬於 Control（控制）。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "講義 L01 p.29 核心架構——心理學四大目標依序為：Describe（發生什麼）→ Explain（為何發生）→ Predict（將來何時發生）→ Control（如何介入改變）。"
+    },
+    {
+      "id": "ch01-ln-p1-02",
+      "chapterId": "ch01",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L01 p.35, p.37",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 1,
+        "lecture": "L01",
+        "pages": "p.35, p.37",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "While reviewing Lecture 1's historical timeline before modern schools emerged, a student compiles the summary table below. Which option correctly identifies Historical Figures W, X, Y, and Z?",
+      "table": {
+        "headers": [
+          "Figure",
+          "Key Historical Contribution or Claim (Lecture 1)"
+        ],
+        "rows": [
+          [
+            "Figure W",
+            "Proposed empiricism and 'tabula rasa' (blank slate) in 1689, arguing knowledge comes from experience"
+          ],
+          [
+            "Figure X",
+            "Claimed it was impossible for psychology to become a scientific discipline"
+          ],
+          [
+            "Figure Y",
+            "Introduced phrenology (1807), attempting to map personality traits onto bumps on the skull"
+          ],
+          [
+            "Figure Z",
+            "Founded psychophysics and quantified the Just-Noticeable Difference (JND) mathematically"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W = Immanuel Kant; X = John Locke; Y = Gustav Fechner; Z = Franz Josef Gall.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩對全部互換）。1689 提出 tabula rasa 的是 John Locke、否認心理學能成科學的是 Kant；1807 顱相學是 Gall、心理物理學與 JND 是 Fechner。"
+        },
+        {
+          "id": "B",
+          "text": "W = John Locke; X = Franz Josef Gall; Y = Immanuel Kant; Z = Wilhelm Wundt.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（X/Y/Z 均錯置）。否認心理學可為科學的是 Kant；提出顱相學的是 Gall；以數學量化 JND 創心理物理學的是 Gustav Fechner（非 Wundt）。"
+        },
+        {
+          "id": "C",
+          "text": "W = John Locke; X = Immanuel Kant; Y = Franz Josef Gall; Z = Gustav Fechner.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全精準對應講義 L01 p.35 與 p.37：W＝John Locke（1689 經驗主義與白板說 tabula rasa）；X＝Immanuel Kant（斷言心理學不可能成為科學學門）；Y＝Franz Josef Gall（1807 顱相學，頭骨凹凸對應人格）；Z＝Gustav Fechner（心理物理學與 JND 數學量化）。"
+        },
+        {
+          "id": "D",
+          "text": "W = Aristotle; X = Immanuel Kant; Y = Edward Thorndike; Z = Gustav Fechner.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（W 與 Y 錯置）。1689 年白板說對應 John Locke，1807 年顱相學對應 Franz Josef Gall（Thorndike 提出的是效果律 Law of Effect）。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "L01 p.35 & p.37 教授獨家四大歷史先驅速配：Locke（1689 tabula rasa）、Kant（心理學不能成科學）、Gall（1807 Phrenology）、Fechner（Psychophysics & JND）。"
+    },
+    {
+      "id": "ch01-ln-p1-03",
+      "chapterId": "ch01",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L01 p.47, p.49",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 1,
+        "lecture": "L01",
+        "pages": "p.47, p.49",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "In a large-scale bibliometric mapping of over one million scientific citations (Boyack, Klavans, & Börner, 2005) highlighted in Lecture 1, psychology was classified as a 'Hub Science.' Alongside which other disciplines was psychology identified as one of the seven core sciences, and what structural role does it play?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alongside Mathematics, Physics, Chemistry, Earth Sciences, Medicine, and Social Sciences, serving as a bridge connecting medical/biological sciences with social sciences.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L01 p.49 引用 Boyack, Klavans, & Börner（2005）分析逾百萬筆文獻引用，指出當代「七大核心科學」為數學、物理、化學、地球科學、醫學、心理學與社會科學，而心理學居於銜接生物／醫學與社會科學的樞紐地位。"
+        },
+        {
+          "id": "B",
+          "text": "Alongside Philosophy, Literature, Law, History, Economics, and Art, because psychology cites only humanities scholarship and rarely overlaps with medicine.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（領域與角色全錯）。七大核心科學為自然／醫學／心理／社會科學（非純人文藝術），且心理學與醫學及生物科學具高度雙向引用連結。"
+        },
+        {
+          "id": "C",
+          "text": "Alongside Mathematics, Physics, and Chemistry only, because Boyack et al. (2005) concluded that psychology has completely separated from the social sciences.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（數量與結論皆錯）。研究辨識的是「7 大」核心科學（含 Earth Sciences、Medicine、Social Sciences），且心理學正扮演連結生物醫學與社會科學的橋樑。"
+        },
+        {
+          "id": "D",
+          "text": "Alongside Neuroscience and Phrenology, because Korbinian Brodmann created the citation map in 1909 to validate Ramón y Cajal's Neuron Doctrine.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（人物與概念混搭）。Brodmann 繪製的是大腦細胞解剖分區（Brodmann Areas，p.47），而百萬引用樞紐科學圖則是 Boyack, Klavans, & Börner（2005，p.49）所繪。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "L01 p.49 必考：Boyack, Klavans, & Börner（2005）從逾百萬筆引用確認「7 Core Sciences」（數、物、化、地科、醫、心理、社科），心理學是銜接醫學／生物與社科的 Hub Science！"
+    },
+    {
+      "id": "ch01-ln-p2-01",
+      "chapterId": "ch01",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L01 p.35–48",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 1,
+        "lecture": "L01",
+        "pages": "p.35–48",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Based on Lecture 1's account of the historical evolution of psychology and physiology, which of the following statements are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trepanation (7000–10000 BCE) involved drilling holes into human skulls under the pre-scientific belief that this would release evil spirits.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L01 p.35 列出的最早前現代里程碑即為公元前 7000–10000 年的顱骨鑽孔術（Trepanation），試圖透過在頭骨開洞釋放邪靈。"
+        },
+        {
+          "id": "B",
+          "text": "Ramón y Cajal mapped distinct anatomical cortical regions known as Brodmann Areas, whereas Korbinian Brodmann formulated the Neuron Doctrine proving individual brain cells exist.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩位先驅貢獻互換）。講義 L01 p.47 明確區分：提出神經元學說（Neuron Doctrine）證實個別腦細胞存在的是 Ramón y Cajal；繪製大腦細胞解剖分區（Brodmann Areas）的才是 Korbinian Brodmann！"
+        },
+        {
+          "id": "C",
+          "text": "William James introduced the concept of 'Stream of Consciousness' to emphasize that conscious awareness flows continuously rather than sitting in isolated static pieces.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L01 p.39 專頁介紹 William James 的意識流（Stream of Consciousness），強調心智是動態流動的連續歷程與操作上的「為何（why）」。"
+        },
+        {
+          "id": "D",
+          "text": "According to Edward Thorndike's Law of Effect, behaviors followed by pleasant outcomes are immediately extinguished and less likely to be repeated.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。講義 L01 p.45 指出 Thorndike 的效果律（Law of Effect）正好相反：帶來「愉悅後果（pleasant outcomes）」的行為「更可能被重複（repeated）」！"
+        },
+        {
+          "id": "E",
+          "text": "Gustav Fechner bridged subjective mental experience and objective physical intensity mathematically by defining the Just-Noticeable Difference (JND).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L01 p.37 專頁介紹 Fechner 的心理物理學，透過 JND（偵測主觀差異所需的最小物理刺激強度變化）以對數關係將主觀心智與客觀物理量化連結。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "E"
+      ],
+      "takeawayZh": "L01 歷史先驅防混淆清單（A、C、E 為真）：別把 Cajal（Neuron Doctrine）與 Brodmann（Brodmann Areas）對調，也別記反 Thorndike 效果律（愉悅後果→行為增加）！"
+    },
+    {
+      "id": "ch01-ln-p2-02",
+      "chapterId": "ch01",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L01 p.49, p.57–66",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 1,
+        "lecture": "L01",
+        "pages": "p.49, p.57–66",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "A CUHK psychology student is searching PsycINFO and Web of Science for peer-reviewed articles using the tools taught in Lecture 1. Which of the following statements about academic literature searching and psychology careers are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Connecting two synonyms with the Boolean operator AND broadens a database search to return more articles, whereas connecting them with OR narrows the search.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（布林運算方向反轉）。講義 L01 p.61–62 說明：`AND` 要求同時包含兩個詞，會「縮小（narrows）」檢索結果；`OR` 只要包含任一詞即可，才會「擴大（broadens）」同義詞搜尋！"
+        },
+        {
+          "id": "B",
+          "text": "Placing a truncation symbol (* or $) at the end of a word root retrieves multiple grammatical endings simultaneously, while quotation marks (\"\") search for an exact multi-word phrase.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L01 p.61–62 明確教授截斷符號（`*` 或 `$`）可一次涵蓋同一字根的各種詞尾變化，雙引號（`\"\"`）則用來鎖定精確詞組（phrase search）。"
+        },
+        {
+          "id": "C",
+          "text": "In Web of Science, forward citation treeing locates older references cited in an article's bibliography, whereas backward citation treeing locates newer studies published after the article.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（前後方向對調）。Forward（向前）citation treeing 追蹤「往後出版、引用了該文章的較新研究」；Backward（向後）citation treeing 才是回溯該文章參考書目所引用的「較舊文獻」（L01 p.63–65）。"
+        },
+        {
+          "id": "D",
+          "text": "In Lecture 1's career overview, formally calling oneself a 'psychologist' typically requires a graduate or doctoral degree rather than a bachelor's degree alone.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L01 p.57–58 特別提醒：雖然心理學學士出路廣泛（美國第四常見學士學位，約佔 6%），但欲正式自稱為「心理學家（psychologist）」通常須具備研究所或博士學位。"
+        },
+        {
+          "id": "E",
+          "text": "In PsycINFO, adding the Boolean operator NOT between two terms forces the database to display only articles that discuss both terms in detail.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（運算子功能錯誤）。`NOT` 的作用是「排除（exclude）」後方詞彙；要求同時包含兩個詞的運算子是 `AND`。"
+        }
+      ],
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "takeawayZh": "雙真題（B、D）：檢索規則牢記 `AND` 縮小、`OR` 擴大、`NOT` 排除、`*`/`$` 字根截斷、`\"\"` 精確詞組、Forward 找較新引用文獻、Backward 找較舊參考書目！"
     }
   ]
 }

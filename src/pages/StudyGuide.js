@@ -40,6 +40,7 @@ export function StudyGuide({
   const [revealedIds, setRevealedIds] = useState({});
   const [searchQuery, setSearchQuery] = useState('');
   const [sectionFilter, setSectionFilter] = useState('all');
+  const [exclusiveOnly, setExclusiveOnly] = useState(false);
   const [readingExpanded, setReadingExpanded] = useState(true);
 
   useEffect(() => {
@@ -50,9 +51,11 @@ export function StudyGuide({
     if (typeof navIntent.query === 'string') {
       setSearchQuery(navIntent.query);
       setSectionFilter('all');
+      setExclusiveOnly(false);
     } else if (navIntent.subTab) {
       setSearchQuery('');
       setSectionFilter('all');
+      setExclusiveOnly(false);
     }
   }, [navIntent, onUpdateUiState]);
 
@@ -78,10 +81,16 @@ export function StudyGuide({
     return [...new Set(guide.coreConcepts.map((c) => c.section))];
   }, [guide]);
 
+  const exclusiveConceptCount = useMemo(() => {
+    if (!guide) return 0;
+    return guide.coreConcepts.filter((c) => c.isLectureExclusive).length;
+  }, [guide]);
+
   const filteredConcepts = useMemo(() => {
     if (!guide) return [];
     const q = searchQuery.trim().toLowerCase();
     return guide.coreConcepts.filter((c) => {
+      if (exclusiveOnly && !c.isLectureExclusive) return false;
       if (sectionFilter !== 'all' && c.section !== sectionFilter) return false;
       if (!q) return true;
       return (
@@ -91,7 +100,19 @@ export function StudyGuide({
         c.example.toLowerCase().includes(q)
       );
     });
-  }, [guide, searchQuery, sectionFilter]);
+  }, [guide, searchQuery, sectionFilter, exclusiveOnly]);
+
+  const syllabusChaptersSorted = useMemo(() => {
+    return manifest.chapters
+      .filter((c) => c.inSyllabus)
+      .sort((a, b) => (a.topicNumber || 99) - (b.topicNumber || 99));
+  }, [manifest]);
+
+  const extraChaptersSorted = useMemo(() => {
+    return manifest.chapters
+      .filter((c) => !c.inSyllabus)
+      .sort((a, b) => a.number - b.number);
+  }, [manifest]);
 
   const completedCount = guide
     ? guide.coreConcepts.filter((c) => appState.completedConcepts[c.id]).length
@@ -109,18 +130,50 @@ export function StudyGuide({
                 onChange=${(e) => {
                   onSelectChapter(e.target.value);
                   setSectionFilter('all');
+                  setExclusiveOnly(false);
                   setRevealedIds({});
                 }}
                 className="text-sm font-bold bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2 text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500"
               >
-                ${manifest.chapters.map(
-                  (ch) => html`
-                    <option key=${ch.id} value=${ch.id}>
-                      Ch.${String(ch.number).padStart(2, '0')} ${ch.titleEn} ${ch.ready ? '★ 已就緒' : '(待生成)'}
-                    </option>
-                  `
-                )}
+                <optgroup label="官方考試範圍：Topics 7–12（Post-Midterm · 佔 Final 60–65%）">
+                  ${syllabusChaptersSorted
+                    .filter((ch) => ch.finalWeightGroup === 'part2_post_midterm')
+                    .map(
+                      (ch) => html`
+                        <option key=${ch.id} value=${ch.id}>
+                          Topic ${String(ch.topicNumber).padStart(2, '0')} (${ch.lectureLabel}) · Ch.${String(ch.number).padStart(2, '0')} ${ch.titleEn} (${ch.titleZh})
+                        </option>
+                      `
+                    )}
+                </optgroup>
+                <optgroup label="官方考試範圍：Topics 1–6（Midterm · 佔 Final 35–40%）">
+                  ${syllabusChaptersSorted
+                    .filter((ch) => ch.finalWeightGroup === 'part1_midterm')
+                    .map(
+                      (ch) => html`
+                        <option key=${ch.id} value=${ch.id}>
+                          Topic ${String(ch.topicNumber).padStart(2, '0')} (${ch.lectureLabel}) · Ch.${String(ch.number).padStart(2, '0')} ${ch.titleEn} (${ch.titleZh})
+                        </option>
+                      `
+                    )}
+                </optgroup>
+                <optgroup label="課外補充章節（非官方 12 課主範圍）">
+                  ${extraChaptersSorted.map(
+                    (ch) => html`
+                      <option key=${ch.id} value=${ch.id}>
+                        [課外] Ch.${String(ch.number).padStart(2, '0')} ${ch.titleEn} (${ch.titleZh})
+                      </option>
+                    `
+                  )}
+                </optgroup>
               </select>
+              ${chapterMeta.topicNumber
+                ? html`<span className="text-xs font-mono px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-800 dark:bg-indigo-950/70 dark:text-indigo-200 font-bold">
+                    Topic ${String(chapterMeta.topicNumber).padStart(2, '0')} · ${chapterMeta.lectureLabel} (${chapterMeta.lecturePages} 頁)
+                  </span>`
+                : html`<span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                    ${chapterMeta.syllabusNote || '非考試範圍（課外補充）'}
+                  </span>`}
               ${guide &&
               html`<span className="text-xs font-mono px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300 font-semibold">
                 已掌握 ${completedCount}/${guide.coreConcepts.length}
@@ -204,6 +257,18 @@ export function StudyGuide({
             ${subTab === 'concepts' &&
             html`
               <div className="flex flex-wrap items-center gap-2">
+                ${exclusiveConceptCount > 0 &&
+                html`<button
+                  type="button"
+                  onClick=${() => setExclusiveOnly((v) => !v)}
+                  className=${`px-3 py-1.5 rounded-xl text-xs font-bold border transition ${
+                    exclusiveOnly
+                      ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
+                      : 'bg-amber-50/80 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 border-amber-300 dark:border-amber-800 hover:bg-amber-100 dark:hover:bg-amber-950/70'
+                  }`}
+                >
+                  ★ Notes 獨家／深化 (${exclusiveConceptCount})
+                </button>`}
                 <div className="relative">
                   <${Search} className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
                   <input
@@ -275,18 +340,30 @@ export function StudyGuide({
             return html`
               <div
                 key=${c.id}
-                className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm space-y-3"
+                className=${`bg-white dark:bg-slate-900/90 border rounded-2xl p-5 shadow-sm space-y-3 ${
+                  c.isLectureExclusive
+                    ? 'border-amber-300/90 dark:border-amber-700/70 ring-1 ring-amber-400/20'
+                    : 'border-slate-200 dark:border-slate-800'
+                }`}
               >
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
+                      ${c.isLectureExclusive &&
+                      html`<span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300 dark:bg-amber-950/70 dark:text-amber-200 dark:border-amber-700">
+                        ★ Notes 獨家／深化
+                      </span>`}
                       <span className="text-[11px] font-mono text-indigo-600 dark:text-indigo-400 font-semibold">
                         ${c.section}
                       </span>
-                      ${c.pageRef &&
-                      html`<span className="text-[11px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">
-                        OpenStax ${c.pageRef}
-                      </span>`}
+                      ${c.isLectureExclusive && c.lectureRef
+                        ? html`<span className="text-[11px] font-mono px-2 py-0.5 rounded-md bg-teal-100/80 dark:bg-teal-950/60 text-teal-800 dark:text-teal-300 font-semibold">
+                            Notes ${c.lectureRef}
+                          </span>`
+                        : c.pageRef &&
+                          html`<span className="text-[11px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">
+                            OpenStax ${c.pageRef}
+                          </span>`}
                     </div>
                     <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100 mt-0.5">
                       ${c.termEn}

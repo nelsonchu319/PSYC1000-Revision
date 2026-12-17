@@ -29,6 +29,7 @@ export function ExamDrill({
   const drillState = appState.drillState || {};
   const partFilter = drillState.partFilter || 'ALL';
   const statusFilter = drillState.statusFilter || 'ALL';
+  const notesFilter = drillState.notesFilter || 'ALL';
   const viewMode = drillState.viewMode || 'focus';
   const focusIndexByChapter = drillState.focusIndexByChapter || {};
   const draftSelections = drillState.draftSelections || {};
@@ -89,6 +90,16 @@ export function ExamDrill({
       }));
   };
 
+  const setNotesFilter = (val) => {
+    setJustSubmittedIds({});
+    onUpdateDrillState &&
+      onUpdateDrillState((prev) => ({
+        ...prev,
+        notesFilter: val,
+        focusIndexByChapter: { ...(prev.focusIndexByChapter || {}), [activeKey]: 0 },
+      }));
+  };
+
   const setViewMode = (val) => {
     onUpdateDrillState && onUpdateDrillState({ viewMode: val });
   };
@@ -102,6 +113,7 @@ export function ExamDrill({
           ...prev,
           partFilter: 'ALL',
           statusFilter: 'ALL',
+          notesFilter: 'ALL',
         }));
     } else {
       setFocusedQuestionId(null);
@@ -110,11 +122,36 @@ export function ExamDrill({
 
   const part1Count = chapterQuestions.filter((q) => q.part === 'I').length;
   const part2Count = chapterQuestions.filter((q) => q.part === 'II').length;
+  const inNotesCount = chapterQuestions.filter((q) => q.lectureRef && q.lectureRef.inNotes).length;
+  const exclusiveCount = chapterQuestions.filter(
+    (q) => q.lectureRef && q.lectureRef.isExclusive
+  ).length;
+
+  const syllabusPostChapters = useMemo(
+    () =>
+      readyChapters
+        .filter((c) => c.finalWeightGroup === 'part2_post_midterm')
+        .sort((a, b) => (a.topicNumber || 99) - (b.topicNumber || 99)),
+    [readyChapters]
+  );
+  const syllabusMidChapters = useMemo(
+    () =>
+      readyChapters
+        .filter((c) => c.finalWeightGroup === 'part1_midterm')
+        .sort((a, b) => (a.topicNumber || 99) - (b.topicNumber || 99)),
+    [readyChapters]
+  );
+  const extraChapters = useMemo(
+    () => readyChapters.filter((c) => !c.inSyllabus).sort((a, b) => a.number - b.number),
+    [readyChapters]
+  );
 
   const filtered = useMemo(() => {
     return chapterQuestions.filter((q) => {
       if (focusedQuestionId && q.id !== focusedQuestionId) return false;
       if (partFilter !== 'ALL' && q.part !== partFilter) return false;
+      if (notesFilter === 'IN_NOTES' && !(q.lectureRef && q.lectureRef.inNotes)) return false;
+      if (notesFilter === 'EXCLUSIVE' && !(q.lectureRef && q.lectureRef.isExclusive)) return false;
       const st = appState.questionStats[q.id];
       if (statusFilter === 'UNANSWERED' && st && st.attempts > 0 && !justSubmittedIds[q.id]) {
         return false;
@@ -128,6 +165,7 @@ export function ExamDrill({
     chapterQuestions,
     focusedQuestionId,
     partFilter,
+    notesFilter,
     statusFilter,
     appState.questionStats,
     justSubmittedIds,
@@ -347,16 +385,38 @@ export function ExamDrill({
               >
                 ${capstonePack &&
                 capstoneQuestions.length > 0 &&
-                html`<option value=${capstonePack.id}>
-                  ★ 跨章綜合大魔王 (${capstoneQuestions.length} 題 · Cross-Chapter Capstone)
-                </option>`}
-                ${readyChapters.map(
-                  (ch) => html`
-                    <option key=${ch.id} value=${ch.id}>
-                      Ch.${String(ch.number).padStart(2, '0')} ${ch.titleEn} (${ch.titleZh})
-                    </option>
-                  `
-                )}
+                html`<optgroup label="跨章節綜合大魔王">
+                  <option value=${capstonePack.id}>
+                    ★ 跨章綜合大魔王 (${capstoneQuestions.length} 題 · Cross-Chapter Capstone)
+                  </option>
+                </optgroup>`}
+                <optgroup label="Topics 7–12（Post-Midterm 重點 · 佔 Final 60–65%）">
+                  ${syllabusPostChapters.map(
+                    (ch) => html`
+                      <option key=${ch.id} value=${ch.id}>
+                        Topic ${String(ch.topicNumber).padStart(2, '0')} (${ch.lectureLabel}) · Ch.${String(ch.number).padStart(2, '0')} ${ch.titleEn} (${ch.titleZh})
+                      </option>
+                    `
+                  )}
+                </optgroup>
+                <optgroup label="Topics 1–6（Midterm 範圍 · 佔 Final 35–40%）">
+                  ${syllabusMidChapters.map(
+                    (ch) => html`
+                      <option key=${ch.id} value=${ch.id}>
+                        Topic ${String(ch.topicNumber).padStart(2, '0')} (${ch.lectureLabel}) · Ch.${String(ch.number).padStart(2, '0')} ${ch.titleEn} (${ch.titleZh})
+                      </option>
+                    `
+                  )}
+                </optgroup>
+                <optgroup label="課外補充章節（非官方 12 課主範圍）">
+                  ${extraChapters.map(
+                    (ch) => html`
+                      <option key=${ch.id} value=${ch.id}>
+                        [課外] Ch.${String(ch.number).padStart(2, '0')} ${ch.titleEn} (${ch.titleZh})
+                      </option>
+                    `
+                  )}
+                </optgroup>
               </select>
               <span className="inline-flex items-center gap-1.5 text-xs font-mono px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-800 dark:bg-indigo-950/70 dark:text-indigo-300 font-semibold">
                 <${CheckCircle2} className="w-3.5 h-3.5" />
@@ -480,6 +540,38 @@ export function ExamDrill({
             )}
           </div>
         </div>
+
+        <!-- Notes Coverage Filter Row (Extra #1) -->
+        <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800/80 text-xs">
+          <span className="font-bold text-slate-500 dark:text-slate-400">Notes 篩選：</span>
+          ${[
+            { id: 'ALL', label: `全部題目 (${chapterQuestions.length})`, style: 'indigo' },
+            { id: 'IN_NOTES', label: `僅 Notes 涵蓋題 (${inNotesCount})`, style: 'teal' },
+            { id: 'EXCLUSIVE', label: `只刷教授獨家／深化題 (${exclusiveCount})`, style: 'amber' },
+          ].map((nf) => {
+            const active = notesFilter === nf.id;
+            const activeCls =
+              nf.style === 'amber'
+                ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
+                : nf.style === 'teal'
+                ? 'bg-teal-600 text-white border-teal-600 shadow-sm'
+                : 'bg-indigo-600 text-white border-indigo-600 shadow-sm';
+            return html`
+              <button
+                key=${nf.id}
+                type="button"
+                onClick=${() => setNotesFilter(nf.id)}
+                className=${`px-3 py-1.5 rounded-lg font-semibold border transition ${
+                  active
+                    ? activeCls
+                    : 'bg-white dark:bg-slate-950 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-indigo-400'
+                }`}
+              >
+                ${nf.label}
+              </button>
+            `;
+          })}
+        </div>
       </div>
 
       <!-- Questions Body -->
@@ -500,6 +592,7 @@ export function ExamDrill({
                       ...prev,
                       partFilter: 'ALL',
                       statusFilter: 'ALL',
+                      notesFilter: 'ALL',
                       focusIndexByChapter: { ...(prev.focusIndexByChapter || {}), [activeKey]: 0 },
                     }));
                 }}

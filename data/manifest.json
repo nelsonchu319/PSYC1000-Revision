@@ -1,398 +1,676 @@
 {
-  "courseTitle": "General Psychology Final Exam Revision",
-  "textbook": "OpenStax Psychology 2e",
-  "examSpec": {
-    "part1Count": 24,
-    "part1Weight": 60,
-    "part2MinCount": 4,
-    "part2MaxCount": 6,
-    "part2Weight": 40,
-    "defaultDurationMinutes": 75
-  },
-  "capstonePack": {
-    "id": "capstone",
-    "titleEn": "Cross-Chapter Capstone Scenarios",
-    "titleZh": "跨章節綜合情境大魔王題包",
-    "descriptionZh": "橫跨全書 16 章的高難度綜合情境題，專攻多章串聯（生物×障礙×治療、學習×焦慮維持、發展×人格、社會×研究倫理、壓力×記憶×神經系統），內含 2 題「全不選」終極地雷。",
-    "questionsPath": "data/questions/cross_chapter.json",
-    "questionCounts": { "part1": 16, "part2": 8, "total": 24 }
-  },
-  "trapTypes": {
-    "concept_swap": {
-      "labelZh": "易混淆概念對調",
-      "labelEn": "Concept Swap",
-      "color": "rose"
-    },
-    "one_word_poison": {
-      "labelZh": "混入異類詞／半對半錯",
-      "labelEn": "One-Word Poison",
-      "color": "amber"
-    },
-    "absolute_wording": {
-      "labelZh": "絕對化字眼陷阱",
-      "labelEn": "Absolute Wording",
-      "color": "orange"
-    },
-    "direction_reversal": {
-      "labelZh": "順序／機制反轉",
-      "labelEn": "Direction Reversal",
-      "color": "purple"
-    },
-    "double_negative": {
-      "labelZh": "否定題幹／字眼圈套",
-      "labelEn": "Negative / Wordplay",
-      "color": "cyan"
-    },
-    "none_true_trap": {
-      "labelZh": "Part II 全不選陷阱",
-      "labelEn": "None-Are-True Trap",
-      "color": "indigo"
-    }
-  },
-  "chapters": [
-    {
-      "id": "ch01",
-      "number": 1,
-      "titleEn": "Introduction to Psychology",
-      "titleZh": "心理學導論",
-      "inMidterm": true,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch01.txt",
-      "studyGuidePath": "data/study_guides/ch01.json",
-      "questionsPath": "data/questions/ch01.json",
-      "pages": "19–46",
-      "wordCount": 12115,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "1.1 What Is Psychology?",
-        "1.2 History of Psychology",
-        "1.3 Contemporary Psychology",
-        "1.4 Careers in Psychology"
-      ]
-    },
-    {
-      "id": "ch02",
-      "number": 2,
-      "titleEn": "Psychological Research",
-      "titleZh": "心理學研究方法",
-      "inMidterm": true,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch02.txt",
-      "studyGuidePath": "data/study_guides/ch02.json",
-      "questionsPath": "data/questions/ch02.json",
-      "pages": "47–82",
-      "wordCount": 17575,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "2.1 Why Is Research Important?",
-        "2.2 Approaches to Research",
-        "2.3 Analyzing Findings",
-        "2.4 Ethics"
-      ]
-    },
-    {
-      "id": "ch03",
-      "number": 3,
-      "titleEn": "Biopsychology",
-      "titleZh": "生物心理學",
-      "inMidterm": true,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch03.txt",
-      "studyGuidePath": "data/study_guides/ch03.json",
-      "questionsPath": "data/questions/ch03.json",
-      "pages": "83–120",
-      "wordCount": 16071,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "3.1 Human Genetics",
-        "3.2 Cells of the Nervous System",
-        "3.3 Parts of the Nervous System",
-        "3.4 The Brain and Spinal Cord",
-        "3.5 The Endocrine System"
-      ]
-    },
-    {
-      "id": "ch04",
-      "number": 4,
-      "titleEn": "States of Consciousness",
-      "titleZh": "意識狀態",
-      "inMidterm": false,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch04.txt",
-      "studyGuidePath": "data/study_guides/ch04.json",
-      "questionsPath": "data/questions/ch04.json",
-      "pages": "121–156",
-      "wordCount": 16172,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "4.1 What Is Consciousness?",
-        "4.2 Sleep and Why We Sleep",
-        "4.3 Stages of Sleep",
-        "4.4 Sleep Problems and Disorders",
-        "4.5 Substance Use and Abuse",
-        "4.6 Other States of Consciousness"
-      ]
-    },
-    {
-      "id": "ch05",
-      "number": 5,
-      "titleEn": "Sensation and Perception",
-      "titleZh": "感覺與知覺",
-      "inMidterm": true,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch05.txt",
-      "studyGuidePath": "data/study_guides/ch05.json",
-      "questionsPath": "data/questions/ch05.json",
-      "pages": "157–192",
-      "wordCount": 14492,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "5.1 Sensation versus Perception",
-        "5.2 Waves and Wavelengths",
-        "5.3 Vision",
-        "5.4 Hearing",
-        "5.5 The Other Senses",
-        "5.6 Gestalt Principles of Perception"
-      ]
-    },
-    {
-      "id": "ch06",
-      "number": 6,
-      "titleEn": "Learning",
-      "titleZh": "學習心理學",
-      "inMidterm": true,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch06.txt",
-      "studyGuidePath": "data/study_guides/ch06.json",
-      "questionsPath": "data/questions/ch06.json",
-      "pages": "193–224",
-      "wordCount": 15272,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "6.1 What Is Learning?",
-        "6.2 Classical Conditioning",
-        "6.3 Operant Conditioning",
-        "6.4 Observational Learning (Modeling)"
-      ]
-    },
-    {
-      "id": "ch07",
-      "number": 7,
-      "titleEn": "Thinking and Intelligence",
-      "titleZh": "思維與智力",
-      "inMidterm": false,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch07.txt",
-      "studyGuidePath": "data/study_guides/ch07.json",
-      "questionsPath": "data/questions/ch07.json",
-      "pages": "225–258",
-      "wordCount": 16364,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "7.1 What Is Cognition?",
-        "7.2 Language",
-        "7.3 Problem Solving",
-        "7.4 What Are Intelligence and Creativity?",
-        "7.5 Measures of Intelligence",
-        "7.6 The Source of Intelligence"
-      ]
-    },
-    {
-      "id": "ch08",
-      "number": 8,
-      "titleEn": "Memory",
-      "titleZh": "記憶",
-      "inMidterm": true,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch08.txt",
-      "studyGuidePath": "data/study_guides/ch08.json",
-      "questionsPath": "data/questions/ch08.json",
-      "pages": "259–290",
-      "wordCount": 15059,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "8.1 How Memory Functions",
-        "8.2 Parts of the Brain Involved with Memory",
-        "8.3 Problems with Memory",
-        "8.4 Ways to Enhance Memory"
-      ]
-    },
-    {
-      "id": "ch09",
-      "number": 9,
-      "titleEn": "Lifespan Development",
-      "titleZh": "畢生發展",
-      "inMidterm": false,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch09.txt",
-      "studyGuidePath": "data/study_guides/ch09.json",
-      "questionsPath": "data/questions/ch09.json",
-      "pages": "291–332",
-      "wordCount": 21873,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "9.1 What Is Lifespan Development?",
-        "9.2 Lifespan Theories",
-        "9.3 Stages of Development",
-        "9.4 Death and Dying"
-      ]
-    },
-    {
-      "id": "ch10",
-      "number": 10,
-      "titleEn": "Emotion and Motivation",
-      "titleZh": "情緒與動機",
-      "inMidterm": false,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch10.txt",
-      "studyGuidePath": "data/study_guides/ch10.json",
-      "questionsPath": "data/questions/ch10.json",
-      "pages": "333–370",
-      "wordCount": 16551,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "10.1 Motivation",
-        "10.2 Hunger and Eating",
-        "10.3 Sexual Behavior, Sexuality, and Gender Identity",
-        "10.4 Emotion"
-      ]
-    },
-    {
-      "id": "ch11",
-      "number": 11,
-      "titleEn": "Personality",
-      "titleZh": "人格心理學",
-      "inMidterm": false,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch11.txt",
-      "studyGuidePath": "data/study_guides/ch11.json",
-      "questionsPath": "data/questions/ch11.json",
-      "pages": "371–410",
-      "wordCount": 16765,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "11.1 What Is Personality?",
-        "11.2 Freud and the Psychodynamic Perspective",
-        "11.3 Neo-Freudians: Adler, Erikson, Jung, and Horney",
-        "11.4 Learning Approaches",
-        "11.5 Humanistic Approaches",
-        "11.6 Biological Approaches",
-        "11.7 Trait Theorists",
-        "11.8 Cultural Understandings of Personality",
-        "11.9 Personality Assessment"
-      ]
-    },
-    {
-      "id": "ch12",
-      "number": 12,
-      "titleEn": "Social Psychology",
-      "titleZh": "社會心理學",
-      "inMidterm": false,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch12.txt",
-      "studyGuidePath": "data/study_guides/ch12.json",
-      "questionsPath": "data/questions/ch12.json",
-      "pages": "411–456",
-      "wordCount": 23191,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "12.1 What Is Social Psychology?",
-        "12.2 Self-presentation",
-        "12.3 Attitudes and Persuasion",
-        "12.4 Conformity, Compliance, and Obedience",
-        "12.5 Prejudice and Discrimination",
-        "12.6 Aggression",
-        "12.7 Prosocial Behavior"
-      ]
-    },
-    {
-      "id": "ch13",
-      "number": 13,
-      "titleEn": "Industrial-Organizational Psychology",
-      "titleZh": "工業與組織心理學",
-      "inMidterm": false,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch13.txt",
-      "studyGuidePath": "data/study_guides/ch13.json",
-      "questionsPath": "data/questions/ch13.json",
-      "pages": "457–494",
-      "wordCount": 18400,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "13.1 What Is I-O Psychology?",
-        "13.2 Industrial Psychology",
-        "13.3 Organizational Psychology",
-        "13.4 Human Factors Psychology"
-      ]
-    },
-    {
-      "id": "ch14",
-      "number": 14,
-      "titleEn": "Stress, Lifestyle, and Health",
-      "titleZh": "壓力、生活方式與健康",
-      "inMidterm": false,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch14.txt",
-      "studyGuidePath": "data/study_guides/ch14.json",
-      "questionsPath": "data/questions/ch14.json",
-      "pages": "495–546",
-      "wordCount": 24923,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "14.1 What Is Stress?",
-        "14.2 Stressors",
-        "14.3 Stress and Illness",
-        "14.4 Regulation of Stress",
-        "14.5 The Pursuit of Happiness"
-      ]
-    },
-    {
-      "id": "ch15",
-      "number": 15,
-      "titleEn": "Psychological Disorders",
-      "titleZh": "心理障礙",
-      "inMidterm": false,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch15.txt",
-      "studyGuidePath": "data/study_guides/ch15.json",
-      "questionsPath": "data/questions/ch15.json",
-      "pages": "547–608",
-      "wordCount": 32931,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "15.1 What Are Psychological Disorders?",
-        "15.2 Diagnosing and Classifying",
-        "15.3 Perspectives",
-        "15.4 Anxiety Disorders",
-        "15.5 OCD",
-        "15.6 PTSD",
-        "15.7 Mood Disorders",
-        "15.8 Schizophrenia",
-        "15.9 Dissociative Disorders",
-        "15.10 Childhood Disorders",
-        "15.11 Personality Disorders"
-      ]
-    },
-    {
-      "id": "ch16",
-      "number": 16,
-      "titleEn": "Therapy and Treatment",
-      "titleZh": "心理治療與處遇",
-      "inMidterm": false,
-      "ready": true,
-      "rawFile": "data/raw_chapters/ch16.txt",
-      "studyGuidePath": "data/study_guides/ch16.json",
-      "questionsPath": "data/questions/ch16.json",
-      "pages": "609–644",
-      "wordCount": 15445,
-      "questionCounts": { "part1": 15, "part2": 6, "total": 21 },
-      "sections": [
-        "16.1 Mental Health Treatment: Past and Present",
-        "16.2 Types of Treatment",
-        "16.3 Treatment Modalities",
-        "16.4 Substance-Related Disorders",
-        "16.5 Sociocultural Model"
-      ]
-    }
-  ]
+    "courseTitle":  "General Psychology Final Exam Revision",
+    "textbook":  "OpenStax Psychology 2e",
+    "examSpec":  {
+                     "part1Count":  24,
+                     "part1Weight":  60,
+                     "part2MinCount":  4,
+                     "part2MaxCount":  6,
+                     "part2Weight":  40,
+                     "defaultDurationMinutes":  75
+                 },
+    "capstonePack":  {
+                         "id":  "capstone",
+                         "titleEn":  "Cross-Chapter Capstone Scenarios",
+                         "titleZh":  "跨章節綜合情境大魔王題包",
+                         "descriptionZh":  "橫跨全書 16 章的高難度綜合情境題，專攻多章串聯（生物×障礙×治療、學習×焦慮維持、發展×人格、社會×研究倫理、壓力×記憶×神經系統），內含 2 題「全不選」終極地雷。",
+                         "questionsPath":  "data/questions/cross_chapter.json",
+                         "questionCounts":  {
+                                                "part1":  16,
+                                                "part2":  8,
+                                                "total":  24,
+                                                "inNotes":  7,
+                                                "exclusive":  0
+                                            }
+                     },
+    "trapTypes":  {
+                      "concept_swap":  {
+                                           "labelZh":  "易混淆概念對調",
+                                           "labelEn":  "Concept Swap",
+                                           "color":  "rose"
+                                       },
+                      "one_word_poison":  {
+                                              "labelZh":  "混入異類詞／半對半錯",
+                                              "labelEn":  "One-Word Poison",
+                                              "color":  "amber"
+                                          },
+                      "absolute_wording":  {
+                                               "labelZh":  "絕對化字眼陷阱",
+                                               "labelEn":  "Absolute Wording",
+                                               "color":  "orange"
+                                           },
+                      "direction_reversal":  {
+                                                 "labelZh":  "順序／機制反轉",
+                                                 "labelEn":  "Direction Reversal",
+                                                 "color":  "purple"
+                                             },
+                      "double_negative":  {
+                                              "labelZh":  "否定題幹／字眼圈套",
+                                              "labelEn":  "Negative / Wordplay",
+                                              "color":  "cyan"
+                                          },
+                      "none_true_trap":  {
+                                             "labelZh":  "Part II 全不選陷阱",
+                                             "labelEn":  "None-Are-True Trap",
+                                             "color":  "indigo"
+                                         }
+                  },
+    "chapters":  [
+                     {
+                         "id":  "ch01",
+                         "number":  1,
+                         "titleEn":  "Introduction to Psychology",
+                         "titleZh":  "心理學導論",
+                         "inMidterm":  true,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch01.txt",
+                         "studyGuidePath":  "data/study_guides/ch01.json",
+                         "questionsPath":  "data/questions/ch01.json",
+                         "pages":  "19–46",
+                         "wordCount":  12115,
+                         "questionCounts":  {
+                                                "part1":  18,
+                                                "part2":  8,
+                                                "total":  26,
+                                                "inNotes":  12,
+                                                "exclusive":  5
+                                            },
+                         "sections":  [
+                                          "1.1 What Is Psychology?",
+                                          "1.2 History of Psychology",
+                                          "1.3 Contemporary Psychology",
+                                          "1.4 Careers in Psychology"
+                                      ],
+                         "lecturePages":  76,
+                         "conceptCounts":  {
+                                               "total":  17,
+                                               "exclusive":  5
+                                           },
+                         "finalWeightGroup":  "part1_midterm",
+                         "inSyllabus":  true,
+                         "syllabusNote":  null,
+                         "lectureLabel":  "L01",
+                         "topicNumber":  1
+                     },
+                     {
+                         "id":  "ch02",
+                         "number":  2,
+                         "titleEn":  "Psychological Research",
+                         "titleZh":  "心理學研究方法",
+                         "inMidterm":  true,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch02.txt",
+                         "studyGuidePath":  "data/study_guides/ch02.json",
+                         "questionsPath":  "data/questions/ch02.json",
+                         "pages":  "47–82",
+                         "wordCount":  17575,
+                         "questionCounts":  {
+                                                "part1":  18,
+                                                "part2":  8,
+                                                "total":  26,
+                                                "inNotes":  14,
+                                                "exclusive":  5
+                                            },
+                         "sections":  [
+                                          "2.1 Why Is Research Important?",
+                                          "2.2 Approaches to Research",
+                                          "2.3 Analyzing Findings",
+                                          "2.4 Ethics"
+                                      ],
+                         "lecturePages":  72,
+                         "conceptCounts":  {
+                                               "total":  17,
+                                               "exclusive":  5
+                                           },
+                         "finalWeightGroup":  "part1_midterm",
+                         "inSyllabus":  true,
+                         "syllabusNote":  null,
+                         "lectureLabel":  "L02",
+                         "topicNumber":  2
+                     },
+                     {
+                         "id":  "ch03",
+                         "number":  3,
+                         "titleEn":  "Biopsychology",
+                         "titleZh":  "生物心理學",
+                         "inMidterm":  true,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch03.txt",
+                         "studyGuidePath":  "data/study_guides/ch03.json",
+                         "questionsPath":  "data/questions/ch03.json",
+                         "pages":  "83–120",
+                         "wordCount":  16071,
+                         "questionCounts":  {
+                                                "part1":  18,
+                                                "part2":  8,
+                                                "total":  26,
+                                                "inNotes":  10,
+                                                "exclusive":  5
+                                            },
+                         "sections":  [
+                                          "3.1 Human Genetics",
+                                          "3.2 Cells of the Nervous System",
+                                          "3.3 Parts of the Nervous System",
+                                          "3.4 The Brain and Spinal Cord",
+                                          "3.5 The Endocrine System"
+                                      ],
+                         "lecturePages":  65,
+                         "conceptCounts":  {
+                                               "total":  17,
+                                               "exclusive":  5
+                                           },
+                         "finalWeightGroup":  "part1_midterm",
+                         "inSyllabus":  true,
+                         "syllabusNote":  null,
+                         "lectureLabel":  "L06",
+                         "topicNumber":  6
+                     },
+                     {
+                         "id":  "ch04",
+                         "number":  4,
+                         "titleEn":  "States of Consciousness",
+                         "titleZh":  "意識狀態",
+                         "inMidterm":  false,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch04.txt",
+                         "studyGuidePath":  "data/study_guides/ch04.json",
+                         "questionsPath":  "data/questions/ch04.json",
+                         "pages":  "121–156",
+                         "wordCount":  16172,
+                         "questionCounts":  {
+                                                "part1":  15,
+                                                "part2":  6,
+                                                "total":  21,
+                                                "inNotes":  0,
+                                                "exclusive":  0
+                                            },
+                         "sections":  [
+                                          "4.1 What Is Consciousness?",
+                                          "4.2 Sleep and Why We Sleep",
+                                          "4.3 Stages of Sleep",
+                                          "4.4 Sleep Problems and Disorders",
+                                          "4.5 Substance Use and Abuse",
+                                          "4.6 Other States of Consciousness"
+                                      ],
+                         "lecturePages":  null,
+                         "conceptCounts":  {
+                                               "total":  11,
+                                               "exclusive":  0
+                                           },
+                         "finalWeightGroup":  "non_syllabus",
+                         "inSyllabus":  false,
+                         "syllabusNote":  "非 PSYC1000A 課程範圍（課外補充保留）",
+                         "lectureLabel":  null,
+                         "topicNumber":  null
+                     },
+                     {
+                         "id":  "ch05",
+                         "number":  5,
+                         "titleEn":  "Sensation and Perception",
+                         "titleZh":  "感覺與知覺",
+                         "inMidterm":  true,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch05.txt",
+                         "studyGuidePath":  "data/study_guides/ch05.json",
+                         "questionsPath":  "data/questions/ch05.json",
+                         "pages":  "157–192",
+                         "wordCount":  14492,
+                         "questionCounts":  {
+                                                "part1":  18,
+                                                "part2":  8,
+                                                "total":  26,
+                                                "inNotes":  13,
+                                                "exclusive":  5
+                                            },
+                         "sections":  [
+                                          "5.1 Sensation versus Perception",
+                                          "5.2 Waves and Wavelengths",
+                                          "5.3 Vision",
+                                          "5.4 Hearing",
+                                          "5.5 The Other Senses",
+                                          "5.6 Gestalt Principles of Perception"
+                                      ],
+                         "lecturePages":  67,
+                         "conceptCounts":  {
+                                               "total":  17,
+                                               "exclusive":  5
+                                           },
+                         "finalWeightGroup":  "part1_midterm",
+                         "inSyllabus":  true,
+                         "syllabusNote":  null,
+                         "lectureLabel":  "L03",
+                         "topicNumber":  3
+                     },
+                     {
+                         "id":  "ch06",
+                         "number":  6,
+                         "titleEn":  "Learning",
+                         "titleZh":  "學習心理學",
+                         "inMidterm":  true,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch06.txt",
+                         "studyGuidePath":  "data/study_guides/ch06.json",
+                         "questionsPath":  "data/questions/ch06.json",
+                         "pages":  "193–224",
+                         "wordCount":  15272,
+                         "questionCounts":  {
+                                                "part1":  18,
+                                                "part2":  8,
+                                                "total":  26,
+                                                "inNotes":  16,
+                                                "exclusive":  5
+                                            },
+                         "sections":  [
+                                          "6.1 What Is Learning?",
+                                          "6.2 Classical Conditioning",
+                                          "6.3 Operant Conditioning",
+                                          "6.4 Observational Learning (Modeling)"
+                                      ],
+                         "lecturePages":  50,
+                         "conceptCounts":  {
+                                               "total":  17,
+                                               "exclusive":  5
+                                           },
+                         "finalWeightGroup":  "part1_midterm",
+                         "inSyllabus":  true,
+                         "syllabusNote":  null,
+                         "lectureLabel":  "L04",
+                         "topicNumber":  4
+                     },
+                     {
+                         "id":  "ch07",
+                         "number":  7,
+                         "titleEn":  "Thinking and Intelligence",
+                         "titleZh":  "思維與智力",
+                         "inMidterm":  false,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch07.txt",
+                         "studyGuidePath":  "data/study_guides/ch07.json",
+                         "questionsPath":  "data/questions/ch07.json",
+                         "pages":  "225–258",
+                         "wordCount":  16364,
+                         "questionCounts":  {
+                                                "part1":  20,
+                                                "part2":  8,
+                                                "total":  28,
+                                                "inNotes":  13,
+                                                "exclusive":  7
+                                            },
+                         "sections":  [
+                                          "7.1 What Is Cognition?",
+                                          "7.2 Language",
+                                          "7.3 Problem Solving",
+                                          "7.4 What Are Intelligence and Creativity?",
+                                          "7.5 Measures of Intelligence",
+                                          "7.6 The Source of Intelligence"
+                                      ],
+                         "lecturePages":  63,
+                         "conceptCounts":  {
+                                               "total":  17,
+                                               "exclusive":  6
+                                           },
+                         "finalWeightGroup":  "part2_post_midterm",
+                         "inSyllabus":  true,
+                         "syllabusNote":  null,
+                         "lectureLabel":  "L07",
+                         "topicNumber":  7
+                     },
+                     {
+                         "id":  "ch08",
+                         "number":  8,
+                         "titleEn":  "Memory",
+                         "titleZh":  "記憶",
+                         "inMidterm":  true,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch08.txt",
+                         "studyGuidePath":  "data/study_guides/ch08.json",
+                         "questionsPath":  "data/questions/ch08.json",
+                         "pages":  "259–290",
+                         "wordCount":  15059,
+                         "questionCounts":  {
+                                                "part1":  18,
+                                                "part2":  8,
+                                                "total":  26,
+                                                "inNotes":  9,
+                                                "exclusive":  5
+                                            },
+                         "sections":  [
+                                          "8.1 How Memory Functions",
+                                          "8.2 Parts of the Brain Involved with Memory",
+                                          "8.3 Problems with Memory",
+                                          "8.4 Ways to Enhance Memory"
+                                      ],
+                         "lecturePages":  51,
+                         "conceptCounts":  {
+                                               "total":  17,
+                                               "exclusive":  5
+                                           },
+                         "finalWeightGroup":  "part1_midterm",
+                         "inSyllabus":  true,
+                         "syllabusNote":  null,
+                         "lectureLabel":  "L05",
+                         "topicNumber":  5
+                     },
+                     {
+                         "id":  "ch09",
+                         "number":  9,
+                         "titleEn":  "Lifespan Development",
+                         "titleZh":  "畢生發展",
+                         "inMidterm":  false,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch09.txt",
+                         "studyGuidePath":  "data/study_guides/ch09.json",
+                         "questionsPath":  "data/questions/ch09.json",
+                         "pages":  "291–332",
+                         "wordCount":  21873,
+                         "questionCounts":  {
+                                                "part1":  20,
+                                                "part2":  8,
+                                                "total":  28,
+                                                "inNotes":  15,
+                                                "exclusive":  7
+                                            },
+                         "sections":  [
+                                          "9.1 What Is Lifespan Development?",
+                                          "9.2 Lifespan Theories",
+                                          "9.3 Stages of Development",
+                                          "9.4 Death and Dying"
+                                      ],
+                         "lecturePages":  48,
+                         "conceptCounts":  {
+                                               "total":  17,
+                                               "exclusive":  6
+                                           },
+                         "finalWeightGroup":  "part2_post_midterm",
+                         "inSyllabus":  true,
+                         "syllabusNote":  null,
+                         "lectureLabel":  "L08",
+                         "topicNumber":  8
+                     },
+                     {
+                         "id":  "ch10",
+                         "number":  10,
+                         "titleEn":  "Emotion and Motivation",
+                         "titleZh":  "情緒與動機",
+                         "inMidterm":  false,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch10.txt",
+                         "studyGuidePath":  "data/study_guides/ch10.json",
+                         "questionsPath":  "data/questions/ch10.json",
+                         "pages":  "333–370",
+                         "wordCount":  16551,
+                         "questionCounts":  {
+                                                "part1":  15,
+                                                "part2":  6,
+                                                "total":  21,
+                                                "inNotes":  0,
+                                                "exclusive":  0
+                                            },
+                         "sections":  [
+                                          "10.1 Motivation",
+                                          "10.2 Hunger and Eating",
+                                          "10.3 Sexual Behavior, Sexuality, and Gender Identity",
+                                          "10.4 Emotion"
+                                      ],
+                         "lecturePages":  null,
+                         "conceptCounts":  {
+                                               "total":  12,
+                                               "exclusive":  0
+                                           },
+                         "finalWeightGroup":  "non_syllabus",
+                         "inSyllabus":  false,
+                         "syllabusNote":  "非 PSYC1000A 課程範圍（課外補充保留）",
+                         "lectureLabel":  null,
+                         "topicNumber":  null
+                     },
+                     {
+                         "id":  "ch11",
+                         "number":  11,
+                         "titleEn":  "Personality",
+                         "titleZh":  "人格心理學",
+                         "inMidterm":  false,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch11.txt",
+                         "studyGuidePath":  "data/study_guides/ch11.json",
+                         "questionsPath":  "data/questions/ch11.json",
+                         "pages":  "371–410",
+                         "wordCount":  16765,
+                         "questionCounts":  {
+                                                "part1":  20,
+                                                "part2":  8,
+                                                "total":  28,
+                                                "inNotes":  16,
+                                                "exclusive":  7
+                                            },
+                         "sections":  [
+                                          "11.1 What Is Personality?",
+                                          "11.2 Freud and the Psychodynamic Perspective",
+                                          "11.3 Neo-Freudians: Adler, Erikson, Jung, and Horney",
+                                          "11.4 Learning Approaches",
+                                          "11.5 Humanistic Approaches",
+                                          "11.6 Biological Approaches",
+                                          "11.7 Trait Theorists",
+                                          "11.8 Cultural Understandings of Personality",
+                                          "11.9 Personality Assessment"
+                                      ],
+                         "lecturePages":  44,
+                         "conceptCounts":  {
+                                               "total":  18,
+                                               "exclusive":  6
+                                           },
+                         "finalWeightGroup":  "part2_post_midterm",
+                         "inSyllabus":  true,
+                         "syllabusNote":  null,
+                         "lectureLabel":  "L09",
+                         "topicNumber":  9
+                     },
+                     {
+                         "id":  "ch12",
+                         "number":  12,
+                         "titleEn":  "Social Psychology",
+                         "titleZh":  "社會心理學",
+                         "inMidterm":  false,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch12.txt",
+                         "studyGuidePath":  "data/study_guides/ch12.json",
+                         "questionsPath":  "data/questions/ch12.json",
+                         "pages":  "411–456",
+                         "wordCount":  23191,
+                         "questionCounts":  {
+                                                "part1":  20,
+                                                "part2":  8,
+                                                "total":  28,
+                                                "inNotes":  19,
+                                                "exclusive":  7
+                                            },
+                         "sections":  [
+                                          "12.1 What Is Social Psychology?",
+                                          "12.2 Self-presentation",
+                                          "12.3 Attitudes and Persuasion",
+                                          "12.4 Conformity, Compliance, and Obedience",
+                                          "12.5 Prejudice and Discrimination",
+                                          "12.6 Aggression",
+                                          "12.7 Prosocial Behavior"
+                                      ],
+                         "lecturePages":  42,
+                         "conceptCounts":  {
+                                               "total":  19,
+                                               "exclusive":  6
+                                           },
+                         "finalWeightGroup":  "part2_post_midterm",
+                         "inSyllabus":  true,
+                         "syllabusNote":  null,
+                         "lectureLabel":  "L10",
+                         "topicNumber":  10
+                     },
+                     {
+                         "id":  "ch13",
+                         "number":  13,
+                         "titleEn":  "Industrial-Organizational Psychology",
+                         "titleZh":  "工業與組織心理學",
+                         "inMidterm":  false,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch13.txt",
+                         "studyGuidePath":  "data/study_guides/ch13.json",
+                         "questionsPath":  "data/questions/ch13.json",
+                         "pages":  "457–494",
+                         "wordCount":  18400,
+                         "questionCounts":  {
+                                                "part1":  15,
+                                                "part2":  6,
+                                                "total":  21,
+                                                "inNotes":  0,
+                                                "exclusive":  0
+                                            },
+                         "sections":  [
+                                          "13.1 What Is I-O Psychology?",
+                                          "13.2 Industrial Psychology",
+                                          "13.3 Organizational Psychology",
+                                          "13.4 Human Factors Psychology"
+                                      ],
+                         "lecturePages":  null,
+                         "conceptCounts":  {
+                                               "total":  12,
+                                               "exclusive":  0
+                                           },
+                         "finalWeightGroup":  "non_syllabus",
+                         "inSyllabus":  false,
+                         "syllabusNote":  "非 PSYC1000A 課程範圍（課外補充保留）",
+                         "lectureLabel":  null,
+                         "topicNumber":  null
+                     },
+                     {
+                         "id":  "ch14",
+                         "number":  14,
+                         "titleEn":  "Stress, Lifestyle, and Health",
+                         "titleZh":  "壓力、生活方式與健康",
+                         "inMidterm":  false,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch14.txt",
+                         "studyGuidePath":  "data/study_guides/ch14.json",
+                         "questionsPath":  "data/questions/ch14.json",
+                         "pages":  "495–546",
+                         "wordCount":  24923,
+                         "questionCounts":  {
+                                                "part1":  20,
+                                                "part2":  8,
+                                                "total":  28,
+                                                "inNotes":  13,
+                                                "exclusive":  7
+                                            },
+                         "sections":  [
+                                          "14.1 What Is Stress?",
+                                          "14.2 Stressors",
+                                          "14.3 Stress and Illness",
+                                          "14.4 Regulation of Stress",
+                                          "14.5 The Pursuit of Happiness"
+                                      ],
+                         "lecturePages":  44,
+                         "conceptCounts":  {
+                                               "total":  18,
+                                               "exclusive":  6
+                                           },
+                         "finalWeightGroup":  "part2_post_midterm",
+                         "inSyllabus":  true,
+                         "syllabusNote":  null,
+                         "lectureLabel":  "L12",
+                         "topicNumber":  12
+                     },
+                     {
+                         "id":  "ch15",
+                         "number":  15,
+                         "titleEn":  "Psychological Disorders",
+                         "titleZh":  "心理障礙",
+                         "inMidterm":  false,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch15.txt",
+                         "studyGuidePath":  "data/study_guides/ch15.json",
+                         "questionsPath":  "data/questions/ch15.json",
+                         "pages":  "547–608",
+                         "wordCount":  32931,
+                         "questionCounts":  {
+                                                "part1":  20,
+                                                "part2":  8,
+                                                "total":  28,
+                                                "inNotes":  17,
+                                                "exclusive":  7
+                                            },
+                         "sections":  [
+                                          "15.1 What Are Psychological Disorders?",
+                                          "15.2 Diagnosing and Classifying",
+                                          "15.3 Perspectives",
+                                          "15.4 Anxiety Disorders",
+                                          "15.5 OCD",
+                                          "15.6 PTSD",
+                                          "15.7 Mood Disorders",
+                                          "15.8 Schizophrenia",
+                                          "15.9 Dissociative Disorders",
+                                          "15.10 Childhood Disorders",
+                                          "15.11 Personality Disorders"
+                                      ],
+                         "lecturePages":  58,
+                         "conceptCounts":  {
+                                               "total":  20,
+                                               "exclusive":  6
+                                           },
+                         "finalWeightGroup":  "part2_post_midterm",
+                         "inSyllabus":  true,
+                         "syllabusNote":  null,
+                         "lectureLabel":  "L11",
+                         "topicNumber":  11
+                     },
+                     {
+                         "id":  "ch16",
+                         "number":  16,
+                         "titleEn":  "Therapy and Treatment",
+                         "titleZh":  "心理治療與處遇",
+                         "inMidterm":  false,
+                         "ready":  true,
+                         "rawFile":  "data/raw_chapters/ch16.txt",
+                         "studyGuidePath":  "data/study_guides/ch16.json",
+                         "questionsPath":  "data/questions/ch16.json",
+                         "pages":  "609–644",
+                         "wordCount":  15445,
+                         "questionCounts":  {
+                                                "part1":  15,
+                                                "part2":  6,
+                                                "total":  21,
+                                                "inNotes":  0,
+                                                "exclusive":  0
+                                            },
+                         "sections":  [
+                                          "16.1 Mental Health Treatment: Past and Present",
+                                          "16.2 Types of Treatment",
+                                          "16.3 Treatment Modalities",
+                                          "16.4 Substance-Related Disorders",
+                                          "16.5 Sociocultural Model"
+                                      ],
+                         "lecturePages":  null,
+                         "conceptCounts":  {
+                                               "total":  12,
+                                               "exclusive":  0
+                                           },
+                         "finalWeightGroup":  "supplementary_crossover",
+                         "inSyllabus":  false,
+                         "syllabusNote":  "L11 p.3 必讀附帶章節（講義僅於 L11 p.31, p.51 涵蓋 MDD 藥物/CBT 與 ASD 介入）",
+                         "lectureLabel":  null,
+                         "topicNumber":  null
+                     }
+                 ],
+    "finalExamSpec":  {
+                          "courseCode":  "PSYC1000A",
+                          "term":  "2026–27 Term 1",
+                          "instructor":  "Vince Ngan",
+                          "examDate":  "2026-12-21",
+                          "examTime":  "09:30–11:30",
+                          "durationMinutes":  120,
+                          "totalQuestions":  72,
+                          "part1Count":  60,
+                          "part2Count":  12,
+                          "topics1to6Weight":  0.38,
+                          "topics7to12Weight":  0.62,
+                          "topics1to6RangeLabel":  "35–40%",
+                          "topics7to12RangeLabel":  "60–65%",
+                          "studyFocusNote":  "Primarily on lecture notes (L01 p.11, L05 p.2); Type-II options scored independently as T/F (L05 p.5)."
+                      }
 }

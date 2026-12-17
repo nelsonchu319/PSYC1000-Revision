@@ -10,6 +10,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.1",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.3, p.5–6",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -56,6 +63,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -103,6 +118,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.23–24",
+        "isExclusive": false
+      },
       "trapTypes": [
         "direction_reversal",
         "concept_swap"
@@ -150,6 +172,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.16",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -196,6 +225,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.27–28",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -242,6 +278,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.36",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -317,6 +360,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.36",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -364,6 +414,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -411,6 +469,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.44",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -458,6 +523,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.40–41",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -533,6 +605,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "one_word_poison"
@@ -580,6 +660,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -627,6 +715,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.4",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.48",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -673,6 +768,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "double_negative",
         "one_word_poison"
@@ -720,6 +823,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "6.1–6.4",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.8, p.15, p.35–36, p.46–48",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -790,6 +900,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "6.1–6.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "one_word_poison",
         "direction_reversal"
@@ -846,6 +964,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "6.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal"
       ],
@@ -902,6 +1028,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "6.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -957,6 +1091,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "6.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "absolute_wording",
@@ -1012,6 +1154,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "6.2–6.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -1068,6 +1218,13 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "6.1–6.4",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.15, p.36, p.39–41, p.44",
+        "isExclusive": false
+      },
       "trapTypes": [
         "none_true_trap",
         "concept_swap",
@@ -1115,6 +1272,293 @@
       ],
       "correctAnswers": [],
       "takeawayZh": "本題為仿 Midterm Q30「全不選（None are true）」高階陷阱題！五個選項各自暗藏一處學習心理學核心誤解（NR 定義、古典時間順序、次級增強物、FI/VR 極端對調、Shaping 不再獎舊步驟）。"
+    },
+    {
+      "id": "ch06-ln-p1-01",
+      "chapterId": "ch06",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L04",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.4, p.8–9",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Consider three everyday phenomena discussed in Lecture 4: (1) A student moving into a dormitory next to a highway stops noticing the constant traffic hum after a few nights; (2) After being startled by a sudden loud firecracker outside her window, a commuter reacts with heightened irritation to ordinary cigarette smoke and minor background noises; (3) A healthy 6-month-old infant begins sitting up independently without formal training. Respectively, these three examples illustrate:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sensitization, habituation, and operant conditioning.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（前兩者互換且第三項錯置）。對重複不變刺激逐漸忽略是 Habituation，受強刺激後反應變劇烈才是 Sensitization；嬰兒坐起屬生理成熟而非操作制約。"
+        },
+        {
+          "id": "B",
+          "text": "Habituation, sensitization, and biological maturation (not learning).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！對應 L04 p.4 與 p.8–9：(1) 重複呈現不變單一刺激而反應減弱＝Habituation；(2) 經歷強刺激後反應升高＝Sensitization（兩者皆屬非關聯學習）；(3) 嬰兒坐起（baby sitting up）是基因驅動的生理成熟，而非經驗學習！"
+        },
+        {
+          "id": "C",
+          "text": "Extinction, spontaneous recovery, and classical conditioning.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（混淆非關聯與關聯學習）。消弱與自發恢復涉及雙刺激配對（CS–UCS）的關聯學習，而習慣化與敏感化只針對單一刺激的反應幅度改變。"
+        },
+        {
+          "id": "D",
+          "text": "Stimulus discrimination, stimulus generalization, and observational learning.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念錯置）。對持續車流聲充耳不聞是 Habituation，受驚後對煙味噪音更敏感是 Sensitization，均屬非關聯學習。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L04 p.4 & p.8–9 獨家必辨：單一刺激重複→反應降＝Habituation；遇強刺激→反應升＝Sensitization（皆屬 Non-associative learning）；嬰兒坐起＝Maturation（非學習）！"
+    },
+    {
+      "id": "ch06-ln-p1-02",
+      "chapterId": "ch06",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L04",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.22, p.25–26, p.29",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "On Sunday 1, Leo visits his grandmother while coming down with a stomach flu and drinks her distinctive herbal tea just before feeling terribly sick. On Sunday 2, completely recovered from the flu, he visits again and is served the exact same herbal tea alongside freshly baked chocolate chip cookies—and feels sick to his stomach again. Later, he strongly dislikes the herbal tea yet feels no aversion at all to chocolate chip cookies. Which classical conditioning principle from Lecture 4 best explains this outcome?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stimulus substitution, because Leo's nervous system treats the chocolate chip cookies as if they were the original stomach flu.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（講義明確反駁）。L04 p.22 強調動物並非將 CS 當作 UCS（反駁 stimulus substitution），且題幹指出 Leo 對餅乾「毫無厭惡」。"
+        },
+        {
+          "id": "B",
+          "text": "Blocking, because the previously formed herbal-tea–illness association prevented a new association between the cookies and illness from forming.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全對應 L04 p.25–26 講義原版案例（等同 Bell → Cheese 之後 Bell + Lightbulb → Cheese 阻斷 Lightbulb）：因為「草藥茶→生病」已先建立強烈預測聯結，第二週同時出現的「巧克力餅乾」不具額外預測力而被阻斷（Blocking）！"
+        },
+        {
+          "id": "C",
+          "text": "Spontaneous recovery, because merely pairing the cookies with illness once is always sufficient to produce permanent cookie aversion.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（違反 L04 p.29 結論）。講義明確指出「單純配對 CS 與 UCS 並不足以形成制約（NOT sufficient）」，且本例未涉及消弱後休息復發。"
+        },
+        {
+          "id": "D",
+          "text": "Sensitization, because exposure to two pleasant foods on Sunday 2 eliminated all prior non-associative memories.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（學習機制錯置）。敏感化是對單一刺激反應變強，而本題是既有聯結阻擋新聯結形成（Blocking）。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L04 p.22, p.25–26, p.29 核心觀念：CS 與 UCS 僅配對並不足夠，關鍵在於「可預測性」；既有強聯結（草藥茶／鈴聲）會產生 **Blocking**，阻斷新刺激（餅乾／燈泡）形成制約！"
+    },
+    {
+      "id": "ch06-ln-p1-03",
+      "chapterId": "ch06",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L04",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.23–24",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "In the full Garcia and Koelling (1966) double-dissociation experiment shown in Lecture 4, two groups of rats drink saccharin-flavored ('sweet') water that simultaneously triggers bright lights and clicking sounds. Group 1 receives an electric foot shock (2-second delay), whereas Group 2 is exposed to X-rays that induce delayed nausea. Days later, when offered a choice between plain sweet water and bright-noisy unflavored water, what do the two groups avoid?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Group 1 (shocked) avoids saccharin-flavored sweet water; Group 2 (nauseated) avoids bright-noisy unflavored water.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（兩組結果完全反轉）。外部足部電擊與外部聲光連結，內部 X 光噁心才與食物甜味連結！"
+        },
+        {
+          "id": "B",
+          "text": "Both groups avoid saccharin-flavored sweet water equally while ignoring bright lights and clicking sounds.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（忽略電擊組結果）。被電擊的大鼠並未避開甜水，而是學會避開伴隨閃光與咔嗒聲的水！"
+        },
+        {
+          "id": "C",
+          "text": "Group 1 (shocked) avoids bright-noisy unflavored water; Group 2 (nauseated) avoids saccharin-flavored sweet water.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準還原 L04 p.24 完整 2×2 雙重分離圖表：受足部電擊（2 秒延遲）的大鼠避開「亮光＋聲響無味水」，受 X 光引發噁心的大鼠避開「糖精甜水」，反映演化上的生物準備度！"
+        },
+        {
+          "id": "D",
+          "text": "Neither group develops any avoidance because taste aversion requires at least 20 consecutive pairings with zero time delay.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（與 L04 p.23 相反）。條件味覺厭惡的演化意義正是打破傳統巴夫洛夫規則，僅需「單次配對」且即使跨越「長延遲」也能建立！"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "L04 p.24 完整 Garcia & Koelling 雙重分離：Foot shock（外部痛覺）→ 避開 Bright-noisy water；X-ray nausea（內部腸胃不適）→ 避開 Saccharin sweet water！"
+    },
+    {
+      "id": "ch06-ln-p2-01",
+      "chapterId": "ch06",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L04",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.37, p.39–43",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "According to Lecture 4's analysis of reinforcement physiology, delay discounting, gacha gaming, and social media, which of the following statements are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In gacha/lootbox mobile games, the random item-pull mechanic exploits a variable-ratio (VR) schedule while daily login rewards operate on a fixed-interval (FI) schedule.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L04 p.42 明確將抽卡（lootbox/gacha）歸類為如拉霸機般的變動比率（VR）時程，而「每日登入獎勵（daily login rewards）」屬於固定時距（FI）增強！"
+        },
+        {
+          "id": "B",
+          "text": "A gacha game's 'pity system' (guaranteeing a rare reward after X failed attempts) eliminates players' gambler's fallacy and sunk-cost fallacy so they stop spending money.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（效果完全相反）。L04 p.42 指出「保底系統（pity system）」表面看似慷慨，實則「助長（fuels）」賭徒謬誤與沉沒成本謬誤（「都花這麼多了，再抽一次就保底」），刺激更多消費！"
+        },
+        {
+          "id": "C",
+          "text": "In brain 'pleasure center' (dopamine) self-stimulation studies, starving rats repeatedly chose electrical brain shocks over food until collapsing from exhaustion.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L04 p.37 講述大腦「愉悅中樞」與多巴胺研究：飢餓大鼠寧願不斷換取特定腦區電刺激也拒絕進食，直到力竭倒下（猴子亦然）。"
+        },
+        {
+          "id": "D",
+          "text": "Checking your smartphone for notifications during a lecture is classified in Lecture 4 as a fixed-ratio (FR) schedule, whereas completing coursework for university credits is a variable-interval (VI) schedule.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩例互換）。L04 p.40 表格明確標示：上課看手機（通知何時來不可預測）＝Variable interval (VI)；完成指定份量作業拿學分＝Fixed ratio (FR)！"
+        },
+        {
+          "id": "E",
+          "text": "Social media platforms exploit conditioning by delivering likes/engagement as positive reinforcement and using opaque algorithms that encourage users to keep scrolling endlessly in search of favorite content.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L04 p.43 明確指出社群網站以按讚與正面互動作為正向增強，並透過「不透明演算法（opaque algorithm）」誘使使用者不停滑動以尋找喜愛的貼文。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "E"
+      ],
+      "takeawayZh": "L04 數位制約高分組（A、C、E）：Gacha 抽卡＝VR、每日簽到＝FI、上課看手機＝VI、作業換學分＝FR；保底系統反而「助長」沉沒成本與賭徒謬誤！"
+    },
+    {
+      "id": "ch06-ln-p2-02",
+      "chapterId": "ch06",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L04",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 4,
+        "lecture": "L04",
+        "pages": "p.15–16, p.33–34, p.46, p.48",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements accurately reflect the classic experiments and examples presented in Lecture 4? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Pavlov's extinction and spontaneous recovery graph (L04 p.16), the second spontaneous recovery after a 24-hour rest produces a much stronger salivary response than the original acquisition peak.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（幅度反轉）。L04 p.16 曲線顯示兩次 24 小時休息後的自發恢復皆弱於習得高峰，且第二次自發恢復（~3 滴）比第一次（~6 滴）更微弱！"
+        },
+        {
+          "id": "B",
+          "text": "In Thorndike's puzzle box, cats' escape times dropped gradually in a jagged trial-and-error curve across roughly 24 successive trials rather than plunging instantly to zero after a single insight.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L04 p.33–34 呈現貓在桑代克迷籠約 24 次連續試次中的逃脫時間圖（0–240 秒），呈現漸進鋸齒狀下降的嘗試錯誤學習曲線。"
+        },
+        {
+          "id": "C",
+          "text": "Observational learning can occur only when the observer personally receives a direct, first-person primary reinforcer immediately after watching a model.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（與核心定義相反）。L04 p.46 明確強調觀察學習的關鍵機制正是「在觀察者未親身接受直接第一人稱增強／後果的情況下發生（occurs without observer personally receiving direct, first-person reinforcement）」。"
+        },
+        {
+          "id": "D",
+          "text": "In 1950s Japan, a macaque named Imo learned to wash sand off sweet potatoes in the ocean, and the behavior was imitated by her troop and transmitted across generations, illustrating cultural inheritance via observational learning.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L04 p.46 以 1950 年代日本獼猴 Imo 在海中清洗番薯獲猴群模仿並世代流傳的實例，說明觀察學習可促成文化傳承（culture inheritance）。"
+        },
+        {
+          "id": "E",
+          "text": "In Lecture 4's discussion of Bandura's modeling framework, 'iPad Kids' imitating behaviors from online tablet videos are learning primarily from live models rather than symbolic models.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（楷模類型錯置）。L04 p.48 明確將透過 iPad 影片、遊戲與社群貼文呈現的示範歸類為「象徵楷模（Symbolic Model）」，而非現場真人楷模（Live Model）。"
+        }
+      ],
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "takeawayZh": "雙真題（B、D）：記牢 L04 細節——自發恢復一次比一次弱（~6→~3 滴）、Thorndike 迷籠呈漸進鋸齒曲線、日本獼猴 Imo 洗番薯示範文化傳承、iPad 影片屬 Symbolic Model！"
     }
   ]
 }

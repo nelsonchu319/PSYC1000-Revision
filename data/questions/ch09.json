@@ -10,7 +10,16 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.2 Lifespan Theories (Piaget)",
-      "trapTypes": ["concept_swap"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.15, 20, 26",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "Two-year-old Leo knows his family's golden retriever as a 'dog.' On his first farm visit, he points at a fluffy four-legged sheep and exclaims, 'Dog!' After his father explains that sheep give wool and say 'baa,' Leo narrows his dog schema and forms a separate schema for sheep. Meanwhile, his 9-year-old sister easily recognizes that pouring juice from a tall thin glass into a short wide bowl leaves the volume unchanged and that it can be poured back to restore the original height. Which set of Piagetian concepts best explains (1) Leo calling the sheep 'dog,' (2) Leo creating a separate sheep schema, and (3) his sister's reasoning, respectively?",
       "options": [
@@ -43,7 +52,9 @@
           "explanationZh": "正確！(1) 用舊基模直接解釋新經驗（四腳毛茸茸＝狗）＝ Assimilation（同化）；(2) 依新資訊修改既有基模並另建「羊」基模 ＝ Accommodation（調適）；(3) 9 歲處於具體運思期（7–11 歲），已掌握改變容器外觀量不變的守恆（conservation）及倒回原杯即可復原的可逆性（reversibility）。"
         }
       ],
-      "correctAnswers": ["D"],
+      "correctAnswers": [
+        "D"
+      ],
       "takeawayZh": "Piaget 兩大防混淆金律：套舊框＝Assimilation、改新框＝Accommodation；物體恆存（0–2 歲感覺動作期）≠ 守恆與可逆性（7–11 歲具體運思期）！"
     },
     {
@@ -52,7 +63,17 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.2 Lifespan Theories (Erikson)",
-      "trapTypes": ["concept_swap"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "Match four individuals to Erik Erikson's psychosocial developmental tasks: (1) A 2-year-old insists on picking out her own mismatched socks and declares, 'Me do it!'; (2) A 4-year-old excitedly plans a pretend restaurant game with friends, though overly controlling parents make her feel bad for taking charge; (3) A 9-year-old compares his math and soccer performance against classmates to see how he measures up; (4) A 48-year-old mentors junior colleagues and volunteers at a youth center to contribute to the next generation. Which sequence is most accurate?",
       "options": [
@@ -85,7 +106,9 @@
           "explanationZh": "(2) 與 (3) 互換！3–6 歲是 Initiative vs. guilt，7–11 歲小學才是 Industry vs. inferiority。"
         }
       ],
-      "correctAnswers": ["C"],
+      "correctAnswers": [
+        "C"
+      ],
       "takeawayZh": "Erikson 童年三步跳必背：1–3 歲 Autonomy（自己穿衣）→ 3–6 歲 Initiative（主動策畫遊戲）→ 7–11 歲 Industry（同儕學業運動比拼）；中年 30–64 歲＝Generativity！"
     },
     {
@@ -94,7 +117,19 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.2 Lifespan Theories (Kohlberg & Gilligan)",
-      "trapTypes": ["concept_swap", "one_word_poison", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison",
+        "direction_reversal"
+      ],
       "difficulty": "hard",
       "stem": "In discussing Kohlberg's Heinz dilemma, Mei argues that Heinz should NOT steal the drug because if he is arrested and jailed, he and his dying wife will be separated when she needs him most; meanwhile, Jason argues that Heinz SHOULD steal the drug because the universal value of human life overrides property rights. Which statement best evaluates their responses based on Kohlberg and Carol Gilligan?",
       "options": [
@@ -127,7 +162,9 @@
           "explanationZh": "完全寫反 Gilligan 的論點！Gilligan 主張女孩與女性更重視「保持連結與人際關係的重要性」，而非無視關係只看抽象法條。"
         }
       ],
-      "correctAnswers": ["B"],
+      "correctAnswers": [
+        "B"
+      ],
       "takeawayZh": "道德發展三大高頻細節：(1) Kohlberg 只看「推理理由」不看是/否；(2) 道德推理 ≠ 道德行為，且高階推理者日常仍可能用前習俗理由；(3) Gilligan 批樣本偏誤，女性重視人際關懷非缺陷。"
     },
     {
@@ -136,7 +173,18 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.3 Stages of Development (Prenatal & Teratogens)",
-      "trapTypes": ["concept_swap", "one_word_poison", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.4–5, 8",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison",
+        "direction_reversal"
+      ],
       "difficulty": "hard",
       "stem": "Which of the following statements about prenatal development and teratogens is most accurate according to Chapter 9?",
       "options": [
@@ -169,7 +217,9 @@
           "explanationZh": "事實錯誤！尼古丁會穿過胎盤降低胎兒血氧（致早產、低體重、死產、SIDS），且幾乎所有處方藥與多數成藥（OTC medications）、以及 HIV／德國麻疹病毒皆屬致畸原。"
         }
       ],
-      "correctAnswers": ["B"],
+      "correctAnswers": [
+        "B"
+      ],
       "takeawayZh": "產前階段必背錨點：Germinal (1–2w，分裂未著床) → Embryonic (3–8w，著床、胎盤、心跳、器官、神經管) → Fetal (9–40w，24w 聽覺與存活機會)；孕期酒精零安全劑量！"
     },
     {
@@ -178,16 +228,50 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.3 Stages of Development (Attachment)",
-      "trapTypes": ["concept_swap"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.39",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "Four 15-month-old toddlers are observed in Mary Ainsworth's Strange Situation procedure, as summarized below. Which mapping of attachment styles and typical caregiver patterns is most accurate?",
       "table": {
-        "headers": ["Toddler", "With Parent Present", "When Parent Leaves", "When Parent Returns"],
+        "headers": [
+          "Toddler",
+          "With Parent Present",
+          "When Parent Leaves",
+          "When Parent Returns"
+        ],
         "rows": [
-          ["Toby", "Explores toys freely using parent as base", "Distressed", "Happy and readily comforted"],
-          ["Mia", "Unresponsive to parent; treats same as stranger", "Does not seem to care", "Slow to show any positive reaction"],
-          ["Lucas", "Too fearful to explore; clingy", "Extremely disturbed and angry", "Rejects comfort attempts; very hard to soothe"],
-          ["Chloe", "Erratic pacing around room", "Disoriented", "Freezes and tries to run away from parent"]
+          [
+            "Toby",
+            "Explores toys freely using parent as base",
+            "Distressed",
+            "Happy and readily comforted"
+          ],
+          [
+            "Mia",
+            "Unresponsive to parent; treats same as stranger",
+            "Does not seem to care",
+            "Slow to show any positive reaction"
+          ],
+          [
+            "Lucas",
+            "Too fearful to explore; clingy",
+            "Extremely disturbed and angry",
+            "Rejects comfort attempts; very hard to soothe"
+          ],
+          [
+            "Chloe",
+            "Erratic pacing around room",
+            "Disoriented",
+            "Freezes and tries to run away from parent"
+          ]
         ]
       },
       "options": [
@@ -220,7 +304,9 @@
           "explanationZh": "把 Toby（安全探索＋重逢開心）與 Lucas（恐懼生氣＋排斥安撫）顛倒了。"
         }
       ],
-      "correctAnswers": ["A"],
+      "correctAnswers": [
+        "A"
+      ],
       "takeawayZh": "陌生情境重逢反應秒殺法：開心獲安撫＝Secure；冷淡不理＝Avoidant（冷漠照顧者）；邊黏邊推難安撫＝Resistant（不一致照顧者）；僵直亂跑逃開＝Disorganized（受虐兒）。"
     },
     {
@@ -229,7 +315,17 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.3 Stages of Development (Parenting Styles)",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.40",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "Compare two parenting approaches: (1) Parents establish reasonable bedtime rules, explain the reasons behind them, show warmth, and make an exception for a late swim during a family vacation; (2) Parents act like affectionate friends who set almost no rules and rarely use punishment. Which classification and empirical finding is most accurate?",
       "options": [
@@ -262,7 +358,9 @@
           "explanationZh": "不僅把 (1) 與 (2) 互換，更反轉了教養與氣質的雙向性：課本指出隨和型兒童會誘發溫暖教養，困難型兒童則可能誘發父母焦躁或疏離（Sanson & Rothbart, 1995）。"
         }
       ],
-      "correctAnswers": ["B"],
+      "correctAnswers": [
+        "B"
+      ],
       "takeawayZh": "教養風格兩大反直覺高頻細節：(1) 第一代華裔美籍兒在 Authoritarian 教養下學業與 Authoritative 一樣好；(2) Permissive 教養雖缺自律但伴隨高自尊、好社交與低憂鬱！"
     },
     {
@@ -271,7 +369,18 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.3 Stages of Development (Adolescence & Adulthood)",
-      "trapTypes": ["double_negative", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "double_negative",
+        "direction_reversal"
+      ],
       "difficulty": "medium",
       "stem": "Which of the following statements about adolescence and adulthood is NOT accurate according to Chapter 9?",
       "options": [
@@ -304,7 +413,9 @@
           "explanationZh": "此項陳述「正確」（Bayley & Oden, 1955; Forstmann et al., 2011），故不符合 NOT 的要求。"
         }
       ],
-      "correctAnswers": ["C"],
+      "correctAnswers": [
+        "C"
+      ],
       "takeawayZh": "社會情緒選擇理論一句話記死：「人越老，朋友數量變少，但留下的情感更深厚！」"
     },
     {
@@ -313,7 +424,19 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.4 Death and Dying",
-      "trapTypes": ["concept_swap", "one_word_poison", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison",
+        "direction_reversal"
+      ],
       "difficulty": "hard",
       "stem": "A terminally ill patient enrolls in home-based hospice care and signs legal documents specifying that (1) medical personnel must not attempt revival if his breathing or heart stops, and (2) his sister is legally designated to make medical decisions if he becomes incapacitated. Which statement accurately identifies these two instruments and empirical hospice findings?",
       "options": [
@@ -346,7 +469,9 @@
           "explanationZh": "文件對應錯誤且家屬負擔方向反轉：研究證實安寧療護能「減輕家屬的照護負擔（burden of care is reduced, McMillan et al., 2006）」。"
         }
       ],
-      "correctAnswers": ["B"],
+      "correctAnswers": [
+        "B"
+      ],
       "takeawayZh": "安寧療護必背細節：Cicely Saunders（1967 英國首創）vs Florence Wald（1974 美國首創）；安寧病患滿意度高、減輕家屬負擔、且「平均活得更久」！"
     },
     {
@@ -355,7 +480,18 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.1 What Is Lifespan Development? (Domains & Core Debates)",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "A developmental researcher tracks children's gradual annual increases in height, contrasts how Western toddlers walk around 12 months while Aché toddlers in Paraguay walk around 23–25 months yet climb 25-foot trees by age 9, and examines how parent-child conversation volume predicts vocabulary by age 3. Which set of concepts from Section 9.1 best characterizes these three observations?",
       "options": [
@@ -388,7 +524,9 @@
           "explanationZh": "三項皆反！身高屬連續發展；9.1 指出生物里程碑（如青春期）相對具跨文化普適性；Hart & Risley 正好發現高／低收入家庭在 3 歲前存在顯著詞彙落差。"
         }
       ],
-      "correctAnswers": ["A"],
+      "correctAnswers": [
+        "A"
+      ],
       "takeawayZh": "9.1 三大爭議秒辨：身高累積＝Continuous；階段突躍＝Discontinuous；Aché 族晚走但 9 歲更強＝Many courses；Hart & Risley 3,000 萬字鴻溝＝Nurture 影響。"
     },
     {
@@ -397,16 +535,51 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.2 Lifespan Theories (Piaget Stages & Postformal Thought)",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.17, 19, 26–27, 42",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "A student builds a review table summarizing Piaget's cognitive stages and proposed postformal thought, shown below. Only ONE row accurately matches the stage, age range, and defining cognitive hallmark. Which row is completely accurate?",
       "table": {
-        "headers": ["Row", "Stage", "Typical Age", "Defining Cognitive Feature"],
+        "headers": [
+          "Row",
+          "Stage",
+          "Typical Age",
+          "Defining Cognitive Feature"
+        ],
         "rows": [
-          ["Row 1", "Sensorimotor", "0–2 years", "Masters liquid conservation and logical reversibility"],
-          ["Row 2", "Preoperational", "2–6/7 years", "Uses symbolic pretend play and easily takes others' spatial perspectives"],
-          ["Row 3", "Formal operational", "7–11 years", "Integrates emotion with logic depending on social context"],
-          ["Row 4", "Postformal thought", "Adulthood (proposed 5th stage)", "Makes context-dependent decisions by integrating logic with emotion"]
+          [
+            "Row 1",
+            "Sensorimotor",
+            "0–2 years",
+            "Masters liquid conservation and logical reversibility"
+          ],
+          [
+            "Row 2",
+            "Preoperational",
+            "2–6/7 years",
+            "Uses symbolic pretend play and easily takes others' spatial perspectives"
+          ],
+          [
+            "Row 3",
+            "Formal operational",
+            "7–11 years",
+            "Integrates emotion with logic depending on social context"
+          ],
+          [
+            "Row 4",
+            "Postformal thought",
+            "Adulthood (proposed 5th stage)",
+            "Makes context-dependent decisions by integrating logic with emotion"
+          ]
         ]
       },
       "options": [
@@ -439,7 +612,9 @@
           "explanationZh": "正確！許多現代發展心理學家在 Piaget 四階段外增設第 5 階段「後形式思維（postformal thought）」，指成年人面對現實衝突時能視情境（如同事 vs 伴侶）靈活整合邏輯與情緒！"
         }
       ],
-      "correctAnswers": ["D"],
+      "correctAnswers": [
+        "D"
+      ],
       "takeawayZh": "Piaget 4+1 階段快查：0–2 Sensorimotor（物體恆存）→ 2–6 Preoperational（自我中心、缺守恆）→ 7–11 Concrete（守恆、可逆）→ 11+ Formal（抽象假設）→ 成人 Postformal（依情境整合邏輯與情緒）。"
     },
     {
@@ -448,7 +623,17 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.3 Stages of Development (Newborn Reflexes, Senses & Brain)",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.6, 10–12, 44",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "medium",
       "stem": "A pediatrician evaluates a 1-week-old newborn and explains early neurological growth to the parents: (1) gently stroking the baby's cheek causes her to turn toward the touch and suck; (2) when placed between two gauze pads, the infant turns toward her biological mother's scent; (3) over childhood and adolescence, unused synaptic connections are eliminated while the frontal lobes continue maturing into the early 20s. Which summary accurately labels (1), (2), and (3)?",
       "options": [
@@ -481,7 +666,9 @@
           "explanationZh": "多重數字與概念錯誤！新生兒反射約 4–5 個月消失；MacFarlane 測的是嗅覺；腦容量 2 歲達 55%、6 歲才達 90%，且移除多餘突觸稱 pruning 而非 blooming。"
         }
       ],
-      "correctAnswers": ["C"],
+      "correctAnswers": [
+        "C"
+      ],
       "takeawayZh": "新生兒關鍵細節：Rooting（碰頰吸吮）vs Moro（墜落張臂）；視覺最晚熟但偏人臉、嗅覺 1 週認母味（MacFarlane）；2 歲腦達 55%、6 歲 90%、額葉 20 出頭成熟；Pruning＝提升效率！"
     },
     {
@@ -490,7 +677,17 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.3 Stages of Development (Early Cognition & Self-Concept)",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.23, 33",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "medium",
       "stem": "Three developmental lab tasks are administered across early childhood: (1) A 3-month-old stares significantly longer when a toy truck appears to roll straight through a solid box than when it stops behind the box; (2) An 18-month-old with a red dab of rouge on his nose looks in a mirror and reaches to touch his own nose; (3) A 4-year-old shown that a crayon box actually holds candy correctly predicts that her brother—who has not looked inside—will think it contains crayons. Which sequence identifies the researchers or concepts demonstrated by (1), (2), and (3)?",
       "options": [
@@ -523,7 +720,9 @@
           "explanationZh": "跨節概念混搭！Ainsworth 測依附、Kohlberg 測道德推理、形式運思期在 11 歲以後，皆不符本題三項經典認知里程碑。"
         }
       ],
-      "correctAnswers": ["A"],
+      "correctAnswers": [
+        "A"
+      ],
       "takeawayZh": "早年認知三里程碑精確對照：3 個月 Baillargeon（卡車穿箱挑戰 Piaget）→ 18 個月 Amsterdam（鏡子摸自己鼻子）→ 3–5 歲 Theory of Mind（蠟筆盒錯誤信念任務）。"
     },
     {
@@ -532,16 +731,47 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.3 Stages of Development (Parenting, Temperament & Identity)",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "hard",
       "stem": "A seminar reviews four studies on parenting, temperament, and racial/ecological identity from Section 9.3, summarized below. Which row accurately reflects the textbook's account?",
       "table": {
-        "headers": ["Row", "Researcher / Framework", "Key Finding or Core Claim"],
+        "headers": [
+          "Row",
+          "Researcher / Framework",
+          "Key Finding or Core Claim"
+        ],
         "rows": [
-          ["Row 1", "Sanson & Rothbart (1995)", "Parenting style acts strictly one-way; a child's innate temperament never alters parental behavior"],
-          ["Row 2", "Kenneth & Mamie Clark (1950)", "Black children in segregated schools overwhelmingly preferred Black dolls over White dolls"],
-          ["Row 3", "Inez Beverly Prosser (1930s)", "Black children in integrated schools showed higher self-concept than those in segregated schools"],
-          ["Row 4", "Margaret Beale Spencer (PVEST)", "Integrates phenomenology and Bronfenbrenner's ecological systems theory to explain how minority youths make meaning of experiences"]
+          [
+            "Row 1",
+            "Sanson & Rothbart (1995)",
+            "Parenting style acts strictly one-way; a child's innate temperament never alters parental behavior"
+          ],
+          [
+            "Row 2",
+            "Kenneth & Mamie Clark (1950)",
+            "Black children in segregated schools overwhelmingly preferred Black dolls over White dolls"
+          ],
+          [
+            "Row 3",
+            "Inez Beverly Prosser (1930s)",
+            "Black children in integrated schools showed higher self-concept than those in segregated schools"
+          ],
+          [
+            "Row 4",
+            "Margaret Beale Spencer (PVEST)",
+            "Integrates phenomenology and Bronfenbrenner's ecological systems theory to explain how minority youths make meaning of experiences"
+          ]
         ]
       },
       "options": [
@@ -574,7 +804,9 @@
           "explanationZh": "正確！Margaret Beale Spencer 提出的 PVEST（Phenomenological Variant of Ecological Systems Theory）結合現象學與 Bronfenbrenner 生態系統論，探討少數族裔青少年如何解讀並賦予自身生活經驗意義。"
         }
       ],
-      "correctAnswers": ["D"],
+      "correctAnswers": [
+        "D"
+      ],
       "takeawayZh": "9.3 易忽略人物精準辨析：Sanson & Rothbart＝教養×氣質雙向；Clark 娃娃實驗＝多選白娃娃；Prosser＝隔離學校非裔兒自我概念較高；Spencer＝PVEST（現象學＋Bronfenbrenner 生態系統論）。"
     },
     {
@@ -583,7 +815,18 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.3 Stages of Development (Puberty, Empathy & Emerging Adulthood)",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "Which of the following statements accurately describes biological puberty markers, adolescent social cognition, and emerging adulthood according to Section 9.3?",
       "options": [
@@ -616,7 +859,9 @@
           "explanationZh": "雙重錯誤！初經（約 12–13 歲）與初精（約 13–14 歲）屬於青春期早期的「生物里程碑」，絕非 22 歲才發生的文化建構。"
         }
       ],
-      "correctAnswers": ["C"],
+      "correctAnswers": [
+        "C"
+      ],
       "takeawayZh": "青春期與成年初顯期細節：認知同理心（女 ~13、男 ~15 開始升）；受支持的跨性別兒少焦慮憂鬱率未高於對照組（Olson et al., 2016）；Emerging adulthood（18–20 中葉）屬現代西方文化產物。"
     },
     {
@@ -625,7 +870,18 @@
       "part": "I",
       "type": "single",
       "sectionRef": "9.3–9.4 Adulthood Aging, Work & Grief",
-      "trapTypes": ["direction_reversal", "absolute_wording"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "absolute_wording"
+      ],
       "difficulty": "medium",
       "stem": "A 68-year-old retired engineer remains mentally sharp by learning piano, walking daily, following a Mediterranean diet, and focusing her social calendar on three lifelong friends and her grandchildren. Meanwhile, her 52-year-old son—currently at his peak career earnings—considers switching jobs because he lacks autonomy and meaningful social interaction at work. Which interpretation best aligns with Sections 9.3 and 9.4?",
       "options": [
@@ -658,7 +914,9 @@
           "explanationZh": "Erikson 階段完全錯置！52 歲中年處於「生產／繁衍 vs 停滯（Generativity vs. stagnation, 30–64 歲）」；68 歲老年處於「統整 vs 絕望（Integrity vs. despair, 65+ 歲）」。"
         }
       ],
-      "correctAnswers": ["A"],
+      "correctAnswers": [
+        "A"
+      ],
       "takeawayZh": "成年與老化三大重點：地中海飲食＋心智／體能活動護腦（鉛鐵鋅增風險）；Carstensen 朋友變少但更親密；中年工作滿意度重「趣味、自主、人際」勝過純薪水。"
     },
     {
@@ -667,7 +925,17 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "9.1 & 9.3 Cross-Cultural Motor, Brain & Early Cognition",
-      "trapTypes": ["direction_reversal", "one_word_poison"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.10, 12, 23, 33, 44",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "Which of the following statements about early physical, neurological, and cognitive development are supported by research in Chapter 9? (Select all that apply; there may be more than one or no correct answers.)",
       "options": [
@@ -707,7 +975,11 @@
           "explanationZh": "正確！3–5 歲兒童脫離早期自我中心，透過錯誤信念任務（如蠟筆盒實驗）展現心智理論。"
         }
       ],
-      "correctAnswers": ["A", "C", "E"],
+      "correctAnswers": [
+        "A",
+        "C",
+        "E"
+      ],
       "takeawayZh": "關鍵年齡數字快查：3 個月＝Baillargeon 物體實心概念；18 個月＝鏡子紅點自我辨識；3–5 歲＝心智理論（TOM）；20 出頭／25 歲＝額葉完全成熟。"
     },
     {
@@ -716,7 +988,18 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "9.2–9.3 Reflexes, Harlow, Postformal, Teen Brain & Emerging Adulthood",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "hard",
       "stem": "Which of the following statements accurately reflect research on infancy, postformal thought, the adolescent brain, and emerging adulthood? (Select all that apply.)",
       "options": [
@@ -756,7 +1039,11 @@
           "explanationZh": "正確！Arnett (2000) 指出成年初顯期源於西方工業化社會的高等教育延長、壽命增加與晚婚文化（對比馬拉威 14–15 歲即被視為成人）。"
         }
       ],
-      "correctAnswers": ["B", "C", "E"],
+      "correctAnswers": [
+        "B",
+        "C",
+        "E"
+      ],
       "takeawayZh": "極細膩的現代神經科學考點：Galvan et al. (2007) 的 fMRI 顯示青少年腦獎賞中樞活性連結「risk-taking」，而非「impulsivity」或「risk perception」！"
     },
     {
@@ -765,7 +1052,18 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "9.1, 9.3–9.4 Socioeconomic, Attachment Critique, Adulthood & Grief",
-      "trapTypes": ["direction_reversal", "absolute_wording"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "absolute_wording"
+      ],
       "difficulty": "medium",
       "stem": "Which of the following statements accurately reflect empirical findings across the lifespan in Chapter 9? (Select all that apply.)",
       "options": [
@@ -805,7 +1103,12 @@
           "explanationZh": "正確！小肌群精細協調（手指／眼睛）＝Fine motor skills；大肌群肢體動作（手臂／腿部）＝Gross motor skills。"
         }
       ],
-      "correctAnswers": ["A", "B", "D", "E"],
+      "correctAnswers": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
       "takeawayZh": "Part II 掃雷訣竅：看到「has never been criticized / uniformly in every culture」這類極端絕對字眼，99% 是錯的！"
     },
     {
@@ -814,7 +1117,21 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "9.1–9.4 Comprehensive High-Vigilance Review",
-      "trapTypes": ["none_true_trap", "concept_swap", "direction_reversal", "one_word_poison", "absolute_wording"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "none_true_trap",
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison",
+        "absolute_wording"
+      ],
       "difficulty": "hard",
       "stem": "Which of the following statement(s) is true according to Chapter 9 on developmental domains, prenatal growth, Erikson's stages, puberty, and death and dying? (Note: There may be more than one correct answer, or NO correct answers.)",
       "options": [
@@ -863,7 +1180,19 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "9.3 Prenatal Development, Teratogens & Maternal Policy",
-      "trapTypes": ["concept_swap", "direction_reversal", "one_word_poison"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "Which of the following statements about prenatal milestones, teratogens, and public policy are accurate according to Section 9.3? (Select all that apply; there may be more than one or no correct answers.)",
       "options": [
@@ -903,7 +1232,10 @@
           "explanationZh": "錯誤（關鍵期實證反轉）！Ashley et al. (1999) 靈長類研究正好證實「單在懷孕第 19 或 20 天」接觸酒精就足以引發顯著的 FASD 顏面異常。"
         }
       ],
-      "correctAnswers": ["A", "B"],
+      "correctAnswers": [
+        "A",
+        "B"
+      ],
       "takeawayZh": "9.3 產前核心 2 正解：A（胚種期逾半未活過兩週、尚未著床）與 B（胎兒期 24 週具聽覺與早產存活機會）；C/D/E 皆為方向反轉陷阱！"
     },
     {
@@ -912,7 +1244,19 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "9.2–9.4 High-Precision Cross-Section Lifespan Review",
-      "trapTypes": ["concept_swap", "direction_reversal", "one_word_poison"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "Read all five statements carefully. Which statement(s) accurately reflect Chapter 9? (Select all that apply; there may be only one, several, or no correct answers.)",
       "options": [
@@ -952,8 +1296,406 @@
           "explanationZh": "錯誤（混淆 Permissive 與 Uninvolved）！9.3 指出寬容型（permissive）兒童雖缺自律與成績較差，卻有「較高自尊、較佳社交與較低憂鬱」（Darling, 1999）；最低表現與高焦慮退縮的是「忽視型（uninvolved）」。"
         }
       ],
-      "correctAnswers": ["C"],
+      "correctAnswers": [
+        "C"
+      ],
       "takeawayZh": "精準單選型 Part II（僅 1 項正確）：A 反轉 Harlow；B 誤解 Kohlberg 評分法；D 混淆 Avoidant 與 Resistant；E 混淆 Permissive 與 Uninvolved——唯有 C 完全精準！"
+    },
+    {
+      "id": "ch09-ln-p1-01",
+      "chapterId": "ch09",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L08 p.4–6, 8",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.4–6, 8",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "During a prenatal and neonatal clinic briefing based on Lecture 8, a nurse reviews key milestones and reflexes: (1) when cells forming the cerebral cortex begin migrating to their ultimate destination; (2) when myelination of the nervous system begins; (3) the genetic basis of Down syndrome; and (4) the newborn Babinski reflex. Which set of facts is completely accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Gestational month 6; (2) Gestational week 7; (3) Third copy of chromosome 18 decreasing with maternal age; (4) Downward curling of the toes",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "四項全反！(1)(2) 第 7 週才是大腦皮質細胞開始遷徙、第 6 個月才是神經系統髓鞘化（L08 p.4）；(3) 唐氏症是第 21 號染色體且隨母親年齡「增加」（p.5）；(4) Babinski 徵象是腳趾向上翹起與扇形張開（p.6）。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Gestational week 7; (2) Gestational month 6; (3) Full or partial third copy of chromosome 21, more common as maternal age increases; (4) Extensor plantar response (upward fanning of the toes)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！四項細節均精準對應 L08 p.4–6：(1) 孕期第 7 週（Week 7）皮質細胞開始遷徙至最終位置；(2) 孕期第 6 個月（Month 6）神經系統髓鞘化；(3) 唐氏症源於細胞分裂異常造成第 21 號染色體全部或部分第三份複本，且隨母親年齡增加更常見；(4) Babinski 反射表現為伸展蹠反射（腳趾向上翹起並扇形張開），對照正常成人的腳趾向下屈曲。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Gestational week 7; (2) Gestational month 6; (3) Teratogen exposure to alcohol on chromosome 21; (4) Turning the head and sucking when the cheek is stroked",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(3) 與 (4) 概念錯置：唐氏症是第 21 號染色體分裂異常（遺傳染色體變異），非酒精致畸原（酒精導致 FASD/FAS）；輕碰臉頰轉頭吸吮是「尋乳反射（Rooting reflex）」，不是 Babinski 反射。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Gestational week 2 (before implantation); (2) Gestational month 9; (3) Missing copy of chromosome 21 unaffected by maternal age; (4) Spreading and pulling in the arms when startled",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "全數錯誤：第 1–2 週僅為受精卵有絲分裂；唐氏症是「多出一份（第三條）」第 21 號染色體且與母齡正相關；受驚張開並收回雙臂是「莫羅／驚嚇反射（Moro/Startle reflex）」。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L08 p.4–6 必背四點：皮質遷徙＝孕期第 7 週；髓鞘化＝第 6 個月；唐氏症＝第 21 號染色體三體（隨母齡上升）；Babinski 反射＝足底受刺激時腳趾向上扇形張開。"
+    },
+    {
+      "id": "ch09-ln-p1-02",
+      "chapterId": "ch09",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L08 p.9–13",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.9–13",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "In Lecture 8, brain CT scans of a 3-year-old child raised in extreme neglect (alongside the case of Genie) are contrasted with typical infant brain growth and three philosophical perspectives on learning. Which statement accurately matches Lecture 8?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The brain grows from ~350 g at birth to ~1250 g by age 4 (expanding 64% in the first 3 months), infants have ~twice as many synapses as adults, and under the 'use it or lose it' principle an impoverished environment can retain too few connections and contribute to intellectual disability.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全精準！L08 p.9–12 明確呈現：正常嬰兒腦重由出生 ~350g 增至 4 歲 ~1250g，出生後頭 3 個月灰質劇增 64%（達約成人一半大小），且嬰兒擁有約成人兩倍的突觸；依據「用進廢退（use it or lose it）」原則，極度貧乏／忽視環境（如 3 歲極端忽視腦 CT 與 Genie 個案）會因保留過少神經連結而導致智能障礙。"
+        },
+        {
+          "id": "B",
+          "text": "Infants are born with half as many synapses as adults and slowly add them until age 4, while Behaviorists describe children as 'little scientists' actively testing theories of the world.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重反轉！(1) 嬰兒的突觸數量是成人的「兩倍（twice as many）」，而非一半（L08 p.12）；(2) 將兒童視為「小小科學家（little scientists）」的是「建構論者（Constructivists，如 Piaget）」，行為論者（Behaviorists）則主張兒童是白板（blank slate / tabula rasa）（p.13）。"
+        },
+        {
+          "id": "C",
+          "text": "Fetuses cannot hear until after birth, newborns prefer lower-frequency sounds over higher-frequency sounds, and refusing eye contact has no predictive link to later social or language impairments.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "三項方向全反！L08 p.11 指出：(1) 胎兒自「孕期第 7 個月」起聽覺即十分敏銳；(2) 嬰兒偏好「較高頻（higher-frequency）」聲音；(3) 拒絕眼神接觸常「預測日後社交與語言障礙（predicts later social and language impairments）」。"
+        },
+        {
+          "id": "D",
+          "text": "Nativists argue children start as blank slates shaped strictly by stimulation, whereas Constructivists argue brain development is unaffected by environmental deprivation such as extreme neglect.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "學派定義對調且違背 p.9 證據：白板論（blank slate）是 Behaviorists 的主張，Nativists 主張天生具備內建能力（p.13）；且 3 歲極端忽視 CT 掃描正是環境剝奪重創大腦結構的直接證據（p.9）。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "L08 p.9–13 核心數字與觀點：350g→1250g（4歲）、3 個月＋64%、突觸＝成人 2 倍、用進廢退（極端忽視致腦萎縮／智能障礙）、Constructivists＝小小科學家（Piaget）vs Behaviorists＝白板。"
+    },
+    {
+      "id": "ch09-ln-p1-03",
+      "chapterId": "ch09",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L08 p.14, 16, 19, 23, 26",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.14, 16, 19, 23, 26",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Review four Piagetian phenomena from Lecture 8: (1) Why Piaget shifted away from Théodore Simon's IQ approach; (2) A 4-year-old girl named Julia claiming that wind is caused by trees 'waving their arms'; (3) The classic Maxi (Max) chocolate false-belief task; and (4) The typical developmental order in which concrete operational children master conservation. Which option gets ALL FOUR right?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Piaget focused solely on counting correct answers; (2) Centration; (3) Most 3-year-olds pass while 4-year-olds fail; (4) Solid volume → liquid → area → mass → number",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "四項皆誤！(1) 只算答對數的是 Simon，Piaget 關注「相同錯誤背後的推理」；(2) 說樹揮手造風是「泛靈論（Animism）」；(3) 是 4 歲多數成功、3 歲多數失敗；(4) 守恆順序完全倒反！"
+        },
+        {
+          "id": "B",
+          "text": "(1) Piaget noticed children systematically gave the same 'wrong' answers and focused on reasoning; (2) Animism; (3) Most 4-year-olds succeed whereas most 3-year-olds fail; (4) Number → mass → area → liquid → solid volume",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "四項全中！(1) L08 p.14：Piaget 與 Simon 合作時發現兒童常犯相同的錯誤，因此轉向研究推理而非表現分數；(2) L08 p.16, 19：Julia 認為樹揮動手臂製造風，是前運思期「泛靈論（Animism）」的經典例證；(3) L08 p.23：Maxi 巧克力錯誤信念任務中多數 4 歲兒童答對（去綠櫃子找）、多數 3 歲兒童失敗；(4) L08 p.26：具體運思期守恆精熟順序依序為 Number → Mass → Area → Liquid → Solid volume！"
+        },
+        {
+          "id": "C",
+          "text": "(1) Piaget focused on reasoning from systematic wrong answers; (2) Object permanence; (3) Most 7-year-olds fail the Maxi task until formal operations; (4) Liquid → number → solid volume → mass → area",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2)、(3)、(4) 皆錯：樹揮手造風是 Animism 而非物體恆存；Maxi 任務在約 4 歲即多數通過（非等到形式運思期）；守恆最先精熟的是「數量（number）」，最後才是「固體體積（solid volume）」。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Piaget noticed children's systematic wrong answers; (2) Reversibility; (3) Most 4-year-olds fail because of centration; (4) Number → liquid → solid volume → mass → area",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "(2)、(3)、(4) 均錯：Julia 的說法是 Animism（非可逆性）；多數 4 歲兒童「通過」Maxi 錯誤信念任務；正確守恆順序為 Number → Mass → Area → Liquid → Solid volume（質量與面積先於液體與固體體積）。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "Piaget 進階四考點：與 Simon 合作轉看「推理」；Julia 樹揮手造風＝Animism；Maxi 巧克力作業＝4 歲成功、3 歲失敗；守恆精熟序＝Number → Mass → Area → Liquid → Solid volume！"
+    },
+    {
+      "id": "ch09-ln-p1-04",
+      "chapterId": "ch09",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L08 p.26–28, 41–42",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.26–28, 41–42",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Consider three developmental vignettes from Lecture 8: (1) Asked where he would put an extra third eye, 9-year-old Sam says 'right on my forehead,' whereas 14-year-old Maya suggests 'on the palm of my hand so I can peek around corners'; (2) After getting a minor haircut, 15-year-old Chloe refuses to go to school because she is convinced every single student will stare at her all day, and tells her mother, 'Nobody else has ever felt this humiliated!'; (3) A 16-year-old takes a dangerous dare despite knowing the risks. Which framework best explains (1), (2), and (3)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Concrete vs. formal operational thinking on the Third-Eye Question; (2) Imaginary audience ('everyone is staring') and personal fable ('nobody has ever felt this'); (3) The adolescent Mismatch model (hyper-responsive pleasure/reward system overwhelming better judgment)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全精準！(1) L08 p.26, 28：第三隻眼問題中，具體運思期兒童常放在額頭／臉上，形式運思期青少年能抽象發散到手上甚至身外；(2) L08 p.27：青少年自我中心包含「想像觀眾（Imaginary Audience：覺得每個人都在盯著自己）」與「個人神話（Personal Fable：覺得自身感受與遭遇舉世獨一無二）」；(3) L08 p.41：失配模型（Mismatch model）指出青少年大腦對愉悅／獎賞的反應較成人劇烈，使冒險行為壓過理性判斷。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Preoperational animism vs. concrete operational conservation; (2) Personal fable ('everyone is staring') and imaginary audience ('nobody has ever felt this'); (3) Postformal critical thinking",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "多重概念錯置：(1) 第三隻眼問題區分的是「具體運思期 vs 形式運思期」；(2) 將 Imaginary audience 與 Personal fable 的定義剛好對調了；(3) 青春期高風險行為由 Mismatch model 解釋，後形式批判思維出現在成年初顯與青年期（p.42）。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Formal operational vs. concrete operational thinking on the Third-Eye Question; (2) Stranger anxiety and centration; (3) Gray matter peaking at age 25",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "方向反轉且數據錯誤：放額頭是具體運思期（9 歲）、放手上才是形式運思期（14 歲）；青春期灰質增長高峰在「11–12 歲（p.41）」，25 歲是整體大腦達完全成熟之年齡（p.44）。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Concrete vs. formal operational thinking; (2) Imaginary audience only, because adolescents no longer show personal fable once formal operations begin; (3) The Mismatch model showing teens respond less vigorously to reward than adults",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "兩處錯誤：(2) Imaginary audience 與 Personal fable 皆為形式運思期青少年自我中心的兩大成分（p.27）；(3) Mismatch model 指出青少年大腦對愉悅／獎賞反應「更劇烈（more vigorously）」而非較弱（p.41）。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "L08 青春期三寶：Third-Eye（額頭＝Concrete vs 手上／身外＝Formal）；Adolescent Egocentrism（大家都在看＝Imaginary Audience；沒人懂我獨一無二＝Personal Fable）；Mismatch Model（獎賞反應超強壓過理性判斷）。"
+    },
+    {
+      "id": "ch09-ln-p1-05",
+      "chapterId": "ch09",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L08 p.30–34",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.30–34",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "Lecture 8 highlights four landmark infant experiments demonstrating that Piaget underestimated babies' early cognitive abilities. Which pairing of researcher(s), experimental paradigm, and conclusion is COMPLETELY accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eimas et al. (1971) used a continuous artificial nonsense language ('pa bi koo') to show that 7- to 8-month-olds segment words via transitional probabilities.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "學者與實驗張冠李戴！用人造無意義語流（\"pa bi koo\"）與音節轉移機率（\"pretty baby\"）證實 7–8 個月嬰兒能靠「統計學習」斷詞的是「Saffran, Aslin, & Newport (1996)」（L08 p.32），而非 Eimas et al. (1971)。"
+        },
+        {
+          "id": "B",
+          "text": "Saffran, Aslin, and Newport (1996) measured high-amplitude sucking rates (~26 → ~51 → ~32 → ~50 sucks/min) to show infants discriminate the phonemes /ba/ and /pa/.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "學者對調！以高振幅吸吮率習慣化與去習慣化證實嬰兒能區辨 /ba/ 與 /pa/ 音素的是「Eimas, Siqueland, Jusczyk, & Vigorito (1971)」（L08 p.31），不是 Saffran 等人。"
+        },
+        {
+          "id": "C",
+          "text": "Karen Wynn (1992) used toy figures (e.g., Mickey Mouse dolls on a stage) to demonstrate early infant counting/arithmetic, whereas Saffran et al. (1996) demonstrated statistical learning for word segmentation in 7- to 8-month-olds.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全精準！L08 p.34 展示 Karen Wynn (1992) 以舞台上的玩偶（如米老鼠）檢驗嬰兒早期的加減計數能力；L08 p.32 展示 Saffran, Aslin, & Newport (1996) 讓 7–8 個月大嬰兒聆聽連續無意義語流（如 \"pa bi koo\"），依音節轉移機率透過「統計學習（statistical learning）」成功切分單字。"
+        },
+        {
+          "id": "D",
+          "text": "Renée Baillargeon used Mickey Mouse dolls to test infant arithmetic, whereas Karen Wynn (1992) used a toy car rolling down a ramp past a hidden block to test laws of physics.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "兩人典範完全對調！斜坡小車與實心方塊物理實驗屬於「Renée Baillargeon」（L08 p.33）；米老鼠玩偶算術實驗屬於「Karen Wynn (1992)」（L08 p.34）。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "現代嬰兒認知四大實驗絕不錯配：Eimas (1971)＝吸吮 /ba/ vs /pa/；Saffran (1996)＝7–8 個月統計學習斷詞（pa bi koo）；Baillargeon＝斜坡小車物理規律；Karen Wynn (1992)＝玩偶計數算術！"
+    },
+    {
+      "id": "ch09-ln-p2-01",
+      "chapterId": "ch09",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L08 p.10–12, 23, 26, 31–32, 43–44",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.10–12, 23, 26, 31–32, 43–44",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements accurately reflect the empirical findings and quantitative benchmarks presented in Lecture 8? (Select all that apply; there may be more than one or no correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Between birth and the end of the 3rd month, the infant brain grows by 64% (reaching about half of adult brain size), and infants possess roughly twice as many synapses as adults.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全吻合 L08 p.12 數據：出生至第 3 個月底大腦灰質急劇成長 64%（約成人腦一半大小），且嬰兒擁有約成人兩倍的突觸連結。"
+        },
+        {
+          "id": "B",
+          "text": "During Piaget's concrete operational stage, children typically master conservation of solid volume first and conservation of number last.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（順序完全倒反）！L08 p.26 明確標出守恆發展順序為：數量（number）→ 質量（mass）→ 面積（area）→ 液體（liquid）→ 固體體積（solid volume）；數量最先、固體體積最後。"
+        },
+        {
+          "id": "C",
+          "text": "In Eimas et al. (1971), infants habituated to repeated /ba/ sounds sharply increased their sucking rate again when switched to /pa/, demonstrating early speech sound discrimination; in Saffran et al. (1996), 7- to 8-month-olds used transitional probabilities (like 'prih-tee' vs. 'tee-bay') to segment words.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準結合 L08 p.31（Eimas et al., 1971 吸吮去習慣化分辨 /ba/ 與 /pa/）及 L08 p.32（Saffran et al., 1996 以 \"pretty baby\" 音節轉移機率說明 7–8 個月嬰兒統計學習斷詞）。"
+        },
+        {
+          "id": "D",
+          "text": "In midlife, men typically experience reduced sperm quantity with little to no decrease in testosterone; across late adulthood, the brain—having matured around age 25—decreases in weight by roughly 5% by age 80.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準對照 L08 p.43（中年男性精子量下降、睪固酮幾乎無下降）與 L08 p.44（大腦約 25 歲成熟，至 80 歲約減輕 5% 重量）。"
+        },
+        {
+          "id": "E",
+          "text": "On the Maxi chocolate false-belief task, most 3-year-olds correctly infer that Maxi will search the original green cupboard, whereas most 4-year-olds fail because egocentrism peaks at age 4.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（年齡結果顛倒）！L08 p.23 明確指出在 Maxi 巧克力錯誤信念作業中，多數「4 歲兒童成功（推論 Max 會找原本的綠櫃子）」，而多數「3 歲兒童失敗」。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "takeawayZh": "L08 高頻數據驗證清單：3 個月腦大 64%＋2 倍突觸；Eimas /ba/-/pa/ ＋ Saffran 7–8 月統計斷詞；中年男少精但睪固酮幾無降；25 歲成熟、80 歲減重 5%；Maxi 任務 4 歲才多數過關！"
+    },
+    {
+      "id": "ch09-ln-p2-02",
+      "chapterId": "ch09",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L08 p.4, 13, 27–28, 41–42",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 8,
+        "lecture": "L08",
+        "pages": "p.4, 13, 27–28, 41–42",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "none_true_trap",
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Inspect all five statements carefully against Lecture 8. Which statement(s) is/are TRUE? (Select all that apply; note that there may be more than one correct answer, or NO correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "During prenatal development, nervous system myelination begins at gestational week 7, whereas cells forming the cerebral cortex do not begin migrating to their destination until gestational month 6.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（時間點互換）！L08 p.4 剛好相反：大腦皮質細胞遷徙始於「孕期第 7 週（Week 7）」，神經系統髓鞘化始於「孕期第 6 個月（Month 6）」。"
+        },
+        {
+          "id": "B",
+          "text": "Among educational perspectives on nature and nurture, Constructivists view children as passive blank slates shaped strictly by external stimuli, whereas Behaviorists portray children as 'little scientists' building theories.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（學派定義對調）！L08 p.13 指出「Behaviorists」主張兒童是白板（blank slate），「Constructivists（如 Piaget）」才把兒童描繪為不斷建立與測試理論的「小小科學家（little scientists）」。"
+        },
+        {
+          "id": "C",
+          "text": "In adolescent egocentrism, the Personal Fable refers to the belief that everyone is watching and focusing on you, whereas the Imaginary Audience refers to the belief that your feelings and experiences are completely unique.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（兩名詞完全對調）！L08 p.27 定義：深信所有人都在盯著自己是「想像觀眾（Imaginary Audience）」；深信自身經歷與感受獨一無二才是「個人神話（Personal Fable）」。"
+        },
+        {
+          "id": "D",
+          "text": "In the Third-Eye Question, formal operational adolescents strictly place the third eye on the forehead or face, whereas concrete operational children creatively place it on their hands or off the body.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（階段結果反轉）！L08 p.28 指出是「具體運思期（Concrete operational）」兒童傾向放在額頭／臉上，而「形式運思期（Formal operational）」青少年才能進一步抽象推理，放在手上甚至身體之外。"
+        },
+        {
+          "id": "E",
+          "text": "According to Lecture 8's Mismatch model of adolescence, gray matter growth peaks around age 25, and teenagers engage in less risk-taking because their brains respond less strongly to pleasure and reward than adult brains.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（數據與機制雙反轉）！L08 p.41 明確指出青春期灰質增長高峰在「11 至 12 歲（ages 11–12）」，且失配模型解釋青少年「較高」的冒險與尋求刺激行為，主因青少年大腦對愉悅／獎賞的反應「更劇烈（more vigorously）」進而壓過理性判斷。因此本題五選項皆為假（全錯陷阱 none_true_trap）！"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "警覺 CUHK Part II 經典全錯陷阱（None True Trap）！逐條核對 L08 關鍵配對：Wk7 遷徙 / Mo6 髓鞘化；Behaviorist＝白板 / Constructivist＝小科學家；Imaginary Audience＝大家看我 / Personal Fable＝我獨一無二；Third-Eye 額頭＝具體 / 手上＝形式；灰質峰＝11–12 歲且獎賞反應更強！"
     }
   ]
 }

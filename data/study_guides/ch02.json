@@ -137,6 +137,71 @@
       "example": "實驗為避免受試者察覺「衣著對印象評價」的真實目的而暫稱此為「記憶測驗」（deception），結束後立即完整說明真相與資料用途（debriefing）。",
       "examTip": "委員會速配（課文 Review Q21）：**IACUC（含獸醫、每半年實檢）→ Animal research；IRB → Human research**！且未滿 18 歲須由父母或監護人簽署同意書。",
       "pageRef": "pp. 71–74"
+    },
+    {
+      "id": "c02-ln-01",
+      "section": "Notes L02",
+      "isLectureExclusive": true,
+      "lectureRef": "L02 p.4, p.7–10",
+      "termEn": "Three Types of Questions, 8 Ways of Forming Beliefs & Critical Thinking",
+      "termZh": "三類問題、八種信念來源與批判思維架構",
+      "definitionZh": "講義 L02 開篇以成語「指鹿為馬」（p.2）與三對互相矛盾的中英諺語（如「人多好辦事 vs. 人多手腳亂」、「物以類聚 vs. 異性相吸」、「小別勝新婚 vs. 久離情疏」，p.7）說明直覺不可靠，並明確劃分人類面對的三類問題（p.4）：(1) 價值判斷題（Value judgment / Subjective，如「這輛車漂亮嗎？」）；(2) 邏輯分析題（Logical / Analytical，如「1+1=2？」或「P 或非 P」）；(3) 實證問題（Empirical questions，心理學真正聚焦的對象，如「為何人們常對眼前事物視而不見？」）。講義進一步列出人類形成信念的 8 種途徑（p.8）：(1) 直覺、(2) 同儕影響、(3) 權威信任、(4) 脅迫灌輸、(5) 信仰、(6) 理性思維（公理／邏輯／數學／機率）、(7) 第一手實證證據、(8) 第二手實證證據，並指出單靠 1–5 無法可靠回答實證問題，因直覺彼此矛盾且易落入「捷思法與其陷阱（heuristics and their traps）」。",
+      "definitionEn": "Lecture 2 distinguishes three question types (p.4)—Value judgments (subjective), Logical questions (analytical), and Empirical questions (psychology's target)—and enumerates 8 sources of belief (p.8): intuition, peer influences, authority, coercion, faith, rational thought, first-hand empirical evidence, and second-hand empirical evidence. Relying solely on sources 1–5 fails for empirical questions due to contradictory intuitions (illustrated by conflicting folk proverbs, p.7) and heuristic traps, necessitating objectivity and a 5-step critical-thinking mindset (p.9–10).",
+      "example": "「應不應該為正義而戰？」屬價值判斷題；「明天要麼下雨、要麼不下雨」屬邏輯分析題；「哪種心理治療較能提升健康問題患者的韌性？」才是心理學探討的實證問題。",
+      "examTip": "教授獨家高頻考點（L02 p.4 & p.8）：務必區辨三種問題（Value vs. Logical vs. Empirical），以及為何前 5 種信念來源不足以回答實證問題（直覺矛盾＋heuristics traps）！",
+      "pageRef": "Notes L02 p.4, p.7–10"
+    },
+    {
+      "id": "c02-ln-02",
+      "section": "Notes L02",
+      "isLectureExclusive": true,
+      "lectureRef": "L02 p.11–12, p.30, p.49",
+      "termEn": "Faulty Beliefs & Pseudoscience Case Studies: Facilitated Communication, Mozart Effect & Tom Tam",
+      "termZh": "偽科學與錯誤信念案例：輔助溝通、莫札特效應與集體潛意識療法",
+      "definitionZh": "講義 L02 精選三個 OpenStax 未收錄的經典偽科學／過度誇大案例，訓練學生以實驗證據檢驗宣稱：(1) 輔助溝通（Facilitated Communication, p.11, p.30）：宣稱協助者扶著無口語自閉症兒童的手打字可展現隱藏語言天賦，但雙盲測試揭露實際上是協助者無意識主導拼字（講義以「火雞透過輔助溝通祝感恩節快樂」漫畫諷刺）；(2) 莫札特效應（Mozart Effect, p.12）：媒體大肆宣稱聽莫札特可永久提升嬰兒智商，美國喬治亞州（State of Georgia）甚至免費郵寄古典音樂 CD 給每位新生兒；然而原始實證結果既微弱又侷限——僅大學生在聽完後約「10–15 分鐘」內於「摺紙任務（paper-folding task）」略微進步，長期效果罕見重現，且莫札特毫無特殊魔力（聽爵士樂或任何放鬆活動效果相同）；(3) 集體潛意識療法（Collective Unconscious Therapy, Tom Tam 2001, p.49）：宣稱拍打小型塑膠人偶即可透過集體潛意識與「氣能（chi energy）」疏通患者阻塞（2005 年前吸引逾 2,200 人參加「天竺鼠療癒課」），教授藉此示範如何設計嚴謹對照實驗檢驗偽科學宣稱。",
+      "definitionEn": "Lecture 2 examines three landmark faulty-belief cases absent from OpenStax: (1) Facilitated Communication (p.11, p.30), where facilitators unwittingly guided spelling for non-speaking autistic individuals; (2) the Mozart Effect (p.12), which prompted the State of Georgia to mail newborns classical CDs despite actual evidence showing only a trivial ~10–15 minute boost on a paper-folding task in college students—equally produced by jazz or any relaxing activity; and (3) Tom Tam's (2001) Collective Unconscious Therapy (p.49, hitting a plastic model to clear 'chi energy' blockages), used as a challenge to design rigorous experimental tests.",
+      "example": "若某家長花大錢購買「莫札特神童套裝」期待永久提高嬰兒智商，依據 L02 p.12 證據，這忽略了原始研究對象是大學生、效果僅限 10–15 分鐘摺紙空間任務，且任何放鬆音樂都有同樣短暫效果。",
+      "examTip": "Mozart Effect 必背三大實證細節（L02 p.12）：(1) State of Georgia 曾發 CD 給新生兒；(2) 原始發現僅限大學生 **10–15 分鐘**的 **paper-folding task**；(3) 莫札特沒有獨特魔力，爵士樂或放鬆活動效果相同！",
+      "pageRef": "Notes L02 p.11–12, p.30, p.49"
+    },
+    {
+      "id": "c02-ln-03",
+      "section": "Notes L02",
+      "isLectureExclusive": true,
+      "lectureRef": "L02 p.22, p.24–28",
+      "termEn": "Three Criteria of a Good Theory: Falsifiability, Generalizability & Parsimony (Occam's Razor)",
+      "termZh": "好理論三大標準：可證偽性、類推性與簡約原則（奧卡姆剃刀）",
+      "definitionZh": "除了 OpenStax 強調的可證偽性（Falsifiability，L02 p.23 以「所有天鵝都是白的」可證偽對比「隱形天使」與「潛意識壓抑性慾導致精神病」不可證偽）外，講義 L02 p.22–28 明確提出好理論的完整三大標準：(1) 可證偽性（Falsifiable）：明確預言會發生與不會發生的事；(2) 類推性（Generalizable, p.24–25）：能準確涵蓋廣泛觀察並由實驗室延伸至真實世界（如實驗室飛機引擎閃爍變化盲視延伸至校園「換人門板實驗 Simons & Levin door study」）；(3) 簡約原則／奧卡姆剃刀（Parsimony / Occam's Razor, p.22, p.26–28）：引述 William of Occam（c. 1285–1349）名言，當兩個理論同等符合現有證據時，應優先選擇「最少未經證實假設」的較簡潔解釋（例如手機不見優先推論疲累隨手放錯而非外星人偷走；字詞回憶差異優先以「字詞長度」而非「月相」解釋）。關鍵釐清（p.28）：簡約原則「不代表」複雜解釋永遠不可能為真，只是在缺乏必要證據前不應貿然採信多餘假設。",
+      "definitionEn": "Lecture 2 specifies three criteria of a good theory (p.22–28): (1) Falsifiability (e.g., 'All swans are white' vs. unfalsifiable invisible angels or repressed-sexuality psychosis, p.23); (2) Generalizability from lab to real-world settings (airplane flicker change blindness to the Simons & Levin campus door study, p.24–25); and (3) Parsimony / Occam's Razor (William of Occam, c. 1285–1349)—preferring the explanation with fewer unsupported assumptions when two theories fit the evidence equally (e.g., word length over lunar phase in recall, p.26–27), while noting that simpler does NOT mean complex explanations can never be true (p.28).",
+      "example": "記憶實驗發現短單字比長單字更容易回憶：雖然「月相重力干擾大腦」與「字詞長度影響工作記憶負荷」都能事後硬湊，但依據 Occam's Razor 應優先採納假設更少的字詞長度解釋。",
+      "examTip": "高階辨析陷阱（L02 p.28）：若選項說「依據 Occam's Razor，較複雜的科學解釋必定是錯的」，立刻判錯！Parsimony 只指「在同等解釋證據的前提下（all other things being equal）」，避免缺乏證據支持的額外假設！",
+      "pageRef": "Notes L02 p.22, p.24–28"
+    },
+    {
+      "id": "c02-ln-04",
+      "section": "Notes L02",
+      "isLectureExclusive": true,
+      "lectureRef": "L02 p.42, p.50–55",
+      "termEn": "Professor's Signature Experimental Paradigms: Facial Feedback, Suika Game (Experimenter Demand) & Preferential Looking",
+      "termZh": "講義精選實驗典範：臉部回饋（咬筆）、西瓜遊戲（實驗者需求）與偏好注視法",
+      "definitionZh": "講義 L02 採用數個極具代表性的心理學實作案例教授 IV/DV、操作性定義與混淆控制：(1) Facebook 與憂鬱（p.36, p.42）：展示相關研究的三種可能路徑——Facebook→憂鬱、憂鬱→Facebook、或第三變項「沒朋友（No Friends）」同時導致兩者；(2) 臉部回饋實驗（Facial Feedback, p.50–52）：引述 William James「我們因哭泣而難過」名言，操弄自變項為「雙唇夾筆（between lips，抑制微笑肌）」vs.「牙齒咬筆（between teeth，啟動微笑肌）」，依變項為漫畫好笑程度評分（並討論笑聲分貝、自評、心率或膚電等多元操作化方式）；(3) 西瓜遊戲認知訓練批評（Suika Game, p.54）：實驗組每天玩 1 小時持續 10 天、對照組無介入，即使實驗組前測到後測進步，仍須警惕安慰劑效應（placebo effect）與「實驗者需求（experimenter demand：受試者察覺研究者期待而配合表現）」，因此須採雙盲程序；(4) 偏好注視法（Preferential looking, p.55）：在嬰兒認知實驗室透過注視條紋與空白面板的時間差異，示範如何為無口語受試者設計非語言操作性定義。",
+      "definitionEn": "Lecture 2 uses distinctive examples to teach experimental design: (1) Facebook & Depression with 'No Friends' as a third variable (p.42); (2) William James's Facial Feedback paradigm manipulating pen-between-lips (inhibiting smiling) vs. pen-between-teeth (activating smiling muscles) as IV and cartoon funniness as DV (p.50–52); (3) the Suika Game training critique introducing experimenter demand alongside placebo effect and double-blind control (p.54); and (4) Preferential Looking as a non-verbal operationalization in infant cognition labs (p.55).",
+      "example": "在 Suika Game 實驗中，僅讓實驗組每天玩 1 小時遊戲而控制組什麼都不做（no intervention），無法排除實驗組因相信「這套訓練能變聰明」（placebo effect）或猜到研究者想看進步（experimenter demand）而更賣力作答。",
+      "examTip": "記準咬筆方向（L02 p.51）：**Between teeth（牙齒咬筆）＝ 啟動微笑肌**，預測漫畫更有趣；**Between lips（雙唇夾筆）＝ 抑制微笑**！同時熟記 L02 p.54 的 Suika Game 對應 Placebo effect 與 Experimenter demand。",
+      "pageRef": "Notes L02 p.42, p.50–55"
+    },
+    {
+      "id": "c02-ln-05",
+      "section": "Notes L02",
+      "isLectureExclusive": true,
+      "lectureRef": "L02 p.58–62",
+      "termEn": "Attrition Mitigation, Meta-Analysis, Publication Bias & Descriptive/Inferential Statistics (68–95–99% IQ)",
+      "termZh": "流失偏誤對策、統合分析、發表偏誤與統計基礎（68–95–99% 常態 IQ）",
+      "definitionZh": "講義 L02 後半段系統補充了數項 OpenStax 略過或僅簡略帶過的方法統計核心：(1) 流失偏誤與緩解策略（p.58）：縱貫研究若特定次族群退出較快，即產生「流失偏誤（attrition bias）」損及類推力；三大對策為基線「過度抽樣（over-sampling）」、主動「參與者維繫互動（participant engagement）」與「追蹤（tracking）」機制；(2) 統合分析與發表偏誤（p.59）：Meta-analysis 透過統計整合多項同主題既有實驗以得出比單一實驗更清晰的圖像；Publication bias 指已發表文獻未必能代表所有實際完成的研究（顯著結果較易獲刊登）；(3) 信效度標靶細微差異（p.60）：講義採用 Nevit Dilmen 四標靶圖，其中包含「Unreliable, But Valid（落點分散但平均中心對準靶心）」，與 OpenStax 強調的「有效必具信度」略有圖示差異，作答時須留意題目語境；(4) 描述與推論統計（p.61–62）：描述統計含集中趨勢（Mean/Mode/Median）、變異數（Variance）、標準差（SD）與常態分佈（Normal Distribution：±1 SD 涵蓋 **68%**、±2 SD 涵蓋 **95%**、±3 SD 涵蓋 **99%**；魏氏智商 Wechsler IQ 平均數 **M = 100, SD = 15**，故 85–115 佔 68%、70–130 佔 95%、55–145 佔 99%）；推論統計則透過「虛無假設（Null hypothesis：預設兩組無真實差異）」與「統計顯著性（Statistical significance）」將樣本結論推論至母群。",
+      "definitionEn": "Lecture 2 (p.58–62) expands methodology and statistics: attrition bias (selective demographic dropout) mitigated by baseline over-sampling, participant engagement, and tracking (p.58); meta-analysis (statistically combining prior experiments) and publication bias (published literature misrepresenting all conducted work, p.59); descriptive statistics including variance, SD, and the normal distribution 68–95–99% rule illustrated with Wechsler IQ (M = 100, SD = 15, p.61); and inferential statistics centered on the null hypothesis (default assumption of no real difference) and statistical significance (p.62).",
+      "example": "考試允許攜帶計算機！若題目給出魏氏智商 M = 100、SD = 15，問分數介於 70 至 130（100 ± 2×15）約佔多少人口比例，即可直接套用 ±2 SD ≈ 95% 得出答案。",
+      "examTip": "必背常態曲線三組數字與 Wechsler IQ 刻度（L02 p.61）：±1 SD（85–115）≈ **68%**、±2 SD（70–130）≈ **95%**、±3 SD（55–145）≈ **99%**；且 Null hypothesis 永遠預設「**沒有真實差異（no real difference）**」！",
+      "pageRef": "Notes L02 p.58–62"
     }
   ],
   "confusablePairs": [

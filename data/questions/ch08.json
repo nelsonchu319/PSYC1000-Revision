@@ -10,6 +10,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.1",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 5,
+        "lecture": "L05",
+        "pages": "p.22, p.35",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -57,6 +64,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.1",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 5,
+        "lecture": "L05",
+        "pages": "p.21, p.25",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -104,6 +118,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.1",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "concept_swap"
@@ -151,6 +173,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.1",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -221,6 +251,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.1",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -267,6 +305,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -314,6 +360,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "one_word_poison"
@@ -361,6 +415,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -407,6 +469,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 5,
+        "lecture": "L05",
+        "pages": "p.11–12, p.45–47",
+        "isExclusive": false
+      },
       "trapTypes": [
         "direction_reversal",
         "concept_swap"
@@ -454,6 +523,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -501,6 +578,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -576,6 +661,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -622,6 +715,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 5,
+        "lecture": "L05",
+        "pages": "p.42–44",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -668,6 +768,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "double_negative",
         "direction_reversal"
@@ -715,6 +823,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "8.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -785,6 +901,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "8.1",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "one_word_poison"
@@ -841,6 +965,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "8.1–8.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal"
       ],
@@ -897,6 +1029,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "8.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "one_word_poison",
         "direction_reversal"
@@ -952,6 +1092,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "8.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal",
@@ -1007,6 +1155,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "8.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "one_word_poison",
         "direction_reversal"
@@ -1063,6 +1219,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "8.1–8.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "none_true_trap",
         "concept_swap",
@@ -1110,6 +1274,312 @@
       ],
       "correctAnswers": [],
       "takeawayZh": "本題為仿 Midterm Q30「全不選（None are true）」高階陷阱題！五個選項各自暗藏一處 Ch. 8 核心對調（感覺/短期時長、LTM 容量、Construction/Reconstruction、程序記憶歸屬、Acronym/Acrostic）。"
+    },
+    {
+      "id": "ch08-ln-p1-01",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L05",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 5,
+        "lecture": "L05",
+        "pages": "p.15–16",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "In Lecture 5's sensory memory demonstration (the Sperling partial-report paradigm), participants briefly view a 3×4 grid of 12 letters. When asked to report ALL 12 letters (whole report), they report roughly 8–9 letters; however, when an arrow appears right after the display vanishes to cue just ONE row (partial report), they report nearly 4 out of 4 letters on whichever row is cued. What does this result prove, and how long do iconic and echoic sensory memory last according to Lecture 5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sensory memory can only hold 4 letters at a time; iconic (visual) memory lasts ~4 seconds while echoic (auditory) memory lasts ~1 second.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（容量推論與時長全反）。部分報告抽任何一列都能答對近 4/4，證明最初 12 個字母「全部」都在感覺記憶裡；且是 Iconic 約 1 秒、Echoic 約 4 秒！"
+        },
+        {
+          "id": "B",
+          "text": "Sensory memory briefly stores all 12 letters but decays rapidly; iconic (visual) memory lasts ~1 second while echoic (auditory) memory lasts ~4 seconds.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全對應 L05 p.15–16：既然箭頭在字母消失後才隨機指定任一列而受試者都能報出近 4/4，證明所有 12 個字母都曾完整儲存在感覺記憶中，僅因「極快衰退（decays rapidly）」導致整體報告來不及說完；且 Iconic（視覺）≈ 1 秒、Echoic（聽覺）≈ 4 秒！"
+        },
+        {
+          "id": "C",
+          "text": "Sensory memory transfers all 12 letters permanently into long-term memory without attention; both iconic and echoic memory last 15–30 seconds.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（混淆感覺記憶與短期記憶）。15–30 秒是短期記憶（STM）無複誦時的持續時間，而感覺記憶須經「注意（attention）」才進入 STM。"
+        },
+        {
+          "id": "D",
+          "text": "Whole report outperforms partial report because iconic memory is immune to decay for up to one minute.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（結果完全相反）。部分報告的正確比例（近 100%）遠勝整體報告，正反映圖像記憶約 1 秒即快速衰退。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L05 p.15–16 必考感覺記憶：Partial report 近滿分（~4/4）證明全部 12 字母皆短暫存入但「極快衰退」；**Iconic（視覺）≈ 1 秒**、**Echoic（聽覺）≈ 4 秒**！"
+    },
+    {
+      "id": "ch08-ln-p1-02",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L05",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 5,
+        "lecture": "L05",
+        "pages": "p.25–28",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "A cognitive neuroscientist reviews two landmark working-memory studies highlighted in Lecture 5: (1) Conrad (1964) presented letter sequences VISUALLY (e.g., J-P-D-C-Z-P-V-B-G vs. K-E-O-L-X-Z-W-F-I) and analyzed recall error matrices; (2) Todd and Marois (2004, Nature) used fMRI while participants held 1 to 8 colored dots in visual short-term memory (VSTM). What did these two studies demonstrate, respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Visually presented letters produced visual-shape confusions only; fMRI activity in the primary visual cortex kept climbing linearly through 8 items with no plateau.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（兩項結果皆反轉）。Conrad（1964）發現視覺字表產生的是「聽覺／語音混淆（acoustic confusions）」；Todd & Marois（2004）則顯示後頂葉皮質訊號在 3–4 項處即進入平台期！"
+        },
+        {
+          "id": "B",
+          "text": "Visually presented letters yielded acoustic confusion errors (supporting phonological loop encoding); fMRI activity in the posterior parietal cortex plateaued at 3–4 items (establishing the neural VSTM capacity limit).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準對應 L05 p.26–28：Conrad（1964）證明視覺呈現的押韻字母（如 B/C/D/G/P/V）在回憶時產生與聆聽錯誤一致的「聽覺混淆」，證實語音迴路運作；Todd & Marois（2004）的 *Nature* 論文則發現**人類後頂葉皮質（posterior parietal cortex）**VSTM 訊號在 3–4 個物體處觸頂持平！"
+        },
+        {
+          "id": "C",
+          "text": "Visually presented letters bypassed the phonological loop entirely; fMRI activity in the hippocampus plateaued at 7 ± 2 visual objects.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（機制、腦區與數字皆錯）。視覺字母會轉碼進入語音迴路產生聽覺混淆；VSTM 上限是「後頂葉皮質」與「3–4 項」，非海馬迴與 7±2。"
+        },
+        {
+          "id": "D",
+          "text": "Participants made fewer errors on acoustically similar letters (J-P-D-C-V-B-G) than distinct letters; the cerebellum controlled visual-spatial sketchpad capacity.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（錯誤率方向與腦區皆錯）。發音相近字母組混淆錯誤率「更高」，且 VSTM 神經容量上限位於後頂葉皮質（posterior parietal cortex）。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L05 p.26–28 兩大工作記憶神級實證：Conrad（1964）＝視覺字表照樣出現**聽覺混淆**（Phonological loop）；Todd & Marois（2004）＝**Posterior parietal cortex** fMRI 在 **3–4 items** 達容量平台！"
+    },
+    {
+      "id": "ch08-ln-p1-03",
+      "chapterId": "ch08",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L05",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 5,
+        "lecture": "L05",
+        "pages": "p.35, p.37–40",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "Examine the two empirical findings taught in Lecture 5: (1) In Hyde and Jenkins's (1973) 2×2 study (table below), participants either rated word pleasantness or checked letters under incidental vs. intentional learning; (2) In Martin and Aggleton's (1993) scuba-diver experiment, divers learned word lists either on shore or underwater and were tested in either the same or opposite environment. Which conclusion accurately synthesizes BOTH studies?",
+      "table": {
+        "headers": [
+          "Orienting Task (Hyde & Jenkins, 1973)",
+          "Incidental Learning (% Recalled)",
+          "Intentional Learning (% Recalled)"
+        ],
+        "rows": [
+          [
+            "Rate Pleasantness (Deep / Semantic)",
+            "68%",
+            "69%"
+          ],
+          [
+            "Check Letters (Shallow)",
+            "39%",
+            "43%"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sheer intention to memorize dramatically outweighs processing depth, and divers always perform better when tested on shore regardless of where they learned the list.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（雙重反轉）。表中刻意與非刻意僅差 1%–4%，深淺處理卻差近 30%；且水下學習的潛水員在「水下測驗（~5.0）」反而勝過岸上測驗（~3.8）！"
+        },
+        {
+          "id": "B",
+          "text": "Deep semantic processing—not mere intention to learn—drives superior recall (68%–69% vs. 39%–43%), and matching test context to study context boosts retrieval (encoding specificity crossover).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全精準整合 L05 p.37–40：(1) Hyde & Jenkins（1973）證實「處理深度（語意愉悅評估 68%–69%）」遠勝「單純想背的意圖（淺層刻意僅 43%）」；(2) Martin & Aggleton（1993）呈現經典交叉交互作用（岸/岸 ~6.2 > 岸/水 ~3.1；水/水 ~5.0 > 水/岸 ~3.8），證實編碼特定性原則（Encoding specificity）！"
+        },
+        {
+          "id": "C",
+          "text": "Shallow letter-checking eliminates proactive interference, and divers who learned underwater forgot every word when tested underwater due to iconic decay.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（結果完全相反）。淺層檢查字母回憶率最低（39%–43%），且水下學習＋水下考試呈現環境匹配的記憶優勢（~5.0 > 岸上考 ~3.8）。"
+        },
+        {
+          "id": "D",
+          "text": "Because encoding specificity shows exam format never matters, students preparing for multiple-choice exams should avoid practicing multiple-choice questions.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（應用方向相反）。L05 p.40 明確推論：考試特性應決定準備方式——準備選擇題就應多練選擇題，準備申論題就練主動回憶申論答案！"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L05 p.37–40 備考黃金雙律：Hyde & Jenkins 證實「深度語意處理（68–69%）」碾壓「盲目想背（43%）」；Martin & Aggleton 證實「編碼—提取情境匹配（考什麼題型就練什麼題型）」！"
+    },
+    {
+      "id": "ch08-ln-p2-01",
+      "chapterId": "ch08",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L05",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 5,
+        "lecture": "L05",
+        "pages": "p.15–16, p.21, p.26–28, p.41",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "none_true_trap",
+        "direction_reversal",
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about sensory memory, working memory, and distributed practice from Lecture 5 are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "According to Lecture 5's Atkinson–Shiffrin overview, iconic (visual) sensory memory persists for roughly 4 seconds, whereas echoic (auditory) sensory memory decays within about 1 second.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（視覺與聽覺時長對調）。L05 p.16 明確標示：**Iconic（視覺）≈ 1 秒**、**Echoic（聽覺）≈ 4 秒**！"
+        },
+        {
+          "id": "B",
+          "text": "In Conrad's (1964) phonological loop experiment, participants made far fewer recall errors on acoustically similar letters (J-P-D-C-Z-P-V-B-G) because visually presented letters never trigger acoustic confusions.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（結果完全相反）。Conrad（1964）正是發現即使以視覺呈現，發音相近字母仍引發大量「聽覺混淆（acoustic confusions）」而導致更多回憶錯誤！"
+        },
+        {
+          "id": "C",
+          "text": "In Todd and Marois's (2004) fMRI study, visual short-term memory signal in the human posterior parietal cortex rose steadily up to 12 objects without showing any capacity plateau.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（數字與趨勢錯誤）。L05 p.27–28 顯示後頂葉皮質的 VSTM 訊號在 **3–4 個物體**處便觸頂持平（plateau），並非一路上升至 12 個！"
+        },
+        {
+          "id": "D",
+          "text": "In the British postmen study of massed versus distributed practice (L05 p.41), the intensive group (two 2-hour sessions per day) mastered the task in 55 hours, whereas the gradual group (1 hour per day) needed 80 hours.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（兩組時數完全對調！）。L05 p.41 數據正好相反：每天 1 小時的**漸進分散組僅需 55 小時**就追上密集組花 **80 小時**的成果，且數月後保留更佳！"
+        },
+        {
+          "id": "E",
+          "text": "In Lecture 5's memory enhancement strategies, passive rereading consistently produces stronger long-term retention than active retrieval practice (the testing effect).",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（策略效果反轉）。L05 p.35 明確強調「測試效應（Testing Effect）」——主動提取練習遠勝被動重讀！"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "本題為仿 CUHK Type II「全不選（0/5 正確）」高階陷阱題！五個選項各翻轉一個 L05 專屬數據或結論（Iconic 1s / Echoic 4s、Conrad 聽覺混淆、Todd & Marois 3–4 項平台、郵差漸進 55h vs. 密集 80h、Testing Effect 勝過重讀）！"
+    },
+    {
+      "id": "ch08-ln-p2-02",
+      "chapterId": "ch08",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L05",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 5,
+        "lecture": "L05",
+        "pages": "p.7–10, p.23, p.44–48",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements about false memories, eyewitness testimony, and semantic encoding from Lecture 5 are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In the DRM paradigm (Roediger & McDermott, 1995, after Deese, 1959), after studying 15 associates such as Thread, Pin, Eye, Sewing, and Sharp, participants falsely recognized the unpresented critical lure 'Needle' (~0.84) at nearly the same rate as actual Old words (~0.86).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全精準對應 L05 p.48 柱狀圖：Old ~0.86、從未呈現的 Critical Lure（Needle）~0.84、無關 New 僅 ~0.02！"
+        },
+        {
+          "id": "B",
+          "text": "Side-by-side comparisons of Franco Magnani's Pontito paintings and real photographs prove that human eidetic memory operates like an error-free photographic camera.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（結論反轉）。L05 p.7–10 展示四組畫作與實景照對比，恰恰呈現即使細節驚人仍伴隨細微扭曲與重構，說明人類記憶並非毫無誤差的照相機。"
+        },
+        {
+          "id": "C",
+          "text": "Lecture 5 emphasizes that eyewitness accuracy is affected not only by how questions are worded (e.g., 'smashed into' ~65 km/hr vs. 'contacted' ~50 km/hr) but also by ethnicity, with errors especially likely when the accuser and accused differ in ethnicity.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準對應 L05 p.46–47：目擊證詞同時受提問動詞語意（~65 vs. ~50 km/hr）與指控者／被告之族裔差異影響（跨族裔辨識尤易出錯）。"
+        },
+        {
+          "id": "D",
+          "text": "In Bower et al.'s (1975) 'droodles' demonstration, pairing abstract line drawings with meaningful semantic labels dramatically improved recall compared with viewing meaningless shapes alone.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L05 p.23 以 Bower 等人（1975）兩幅抽象塗鴉（如電話亭裡吹長號的矮人、抓到超壯蚯蚓的早起鳥）證明賦予語意標籤能強大提升記憶編碼。"
+        },
+        {
+          "id": "E",
+          "text": "When a student's prior misconception ('effort alone improves learning') makes it harder to learn the new scientific finding ('effort alone has no effect on learning'), Lecture 5 classifies this as retroactive interference.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（干擾方向顛倒）。L05 p.44 明確以該「舊迷思阻礙學習新觀念」案例作為**順向干擾（Proactive interference）**（舊擋新）的典例，而非逆向干擾！"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ],
+      "takeawayZh": "三真題（A、C、D）：DRM 誘餌 Needle 誤認率 ~0.84 逼近真詞 ~0.86；跨族裔目擊誤認率升高；Droodles 驗證語意編碼威力；舊迷思擋新知屬 Proactive interference！"
     }
   ]
 }

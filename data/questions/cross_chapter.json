@@ -54,7 +54,15 @@
       "correctAnswers": [
         "B"
       ],
-      "takeawayZh": "高頻跨章一條龍：Ch.3 DA 受體拮抗劑 × Ch.15 邊緣系統高 DA（正性）vs 前額葉低 DA（負性）× Ch.16 典型抗精神病藥副作用 Tardive dyskinesia！"
+      "takeawayZh": "高頻跨章一條龍：Ch.3 DA 受體拮抗劑 × Ch.15 邊緣系統高 DA（正性）vs 前額葉低 DA（負性）× Ch.16 典型抗精神病藥副作用 Tardive dyskinesia！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p1-02",
@@ -106,7 +114,15 @@
       "correctAnswers": [
         "C"
       ],
-      "takeawayZh": "看到「迴避／洗手／喝酒 → 焦慮下降 → 行為更頻繁」必選 Negative reinforcement（負增強）；看到「放鬆訓練＋焦慮階層」必選 Systematic desensitization（反制約）。"
+      "takeawayZh": "看到「迴避／洗手／喝酒 → 焦慮下降 → 行為更頻繁」必選 Negative reinforcement（負增強）；看到「放鬆訓練＋焦慮階層」必選 Systematic desensitization（反制約）。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p1-03",
@@ -158,7 +174,15 @@
       "correctAnswers": [
         "A"
       ],
-      "takeawayZh": "藥物×神經遞質黃金速記：酒精＋鎮靜劑＝GABA agonist（中樞抑制）；古柯鹼/安非他命＝阻斷 DA 再回收；鴉片類＝模仿 Endorphins（解毒用 Naloxone）；SSRI＝阻斷 5-HT 再回收。"
+      "takeawayZh": "藥物×神經遞質黃金速記：酒精＋鎮靜劑＝GABA agonist（中樞抑制）；古柯鹼/安非他命＝阻斷 DA 再回收；鴉片類＝模仿 Endorphins（解毒用 Naloxone）；SSRI＝阻斷 5-HT 再回收。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p1-04",
@@ -210,7 +234,14 @@
       "correctAnswers": [
         "A"
       ],
-      "takeawayZh": "HPA 軸（下視丘→腦下垂體→腎上腺皮質→Cortisol）橫跨 Ch.3、Ch.14、Ch.15：短期抗壓，長期＝免疫下降＋杏仁核過旺＋左前額葉抑制＋海馬迴受損！"
+      "takeawayZh": "HPA 軸（下視丘→腦下垂體→腎上腺皮質→Cortisol）橫跨 Ch.3、Ch.14、Ch.15：短期抗壓，長期＝免疫下降＋杏仁核過旺＋左前額葉抑制＋海馬迴受損！",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": null,
+        "lecture": "L06, L11, L12",
+        "pages": "L06 p.55–56 · L11 p.28 · L12 p.5, p.8, p.11",
+        "isExclusive": false
+      }
     },
     {
       "id": "cap-p1-05",
@@ -262,7 +293,14 @@
       "correctAnswers": [
         "A"
       ],
-      "takeawayZh": "研究方法與倫理（Ch.2）經常借殼 Ch.12（Milgram/Zimbardo）與 Ch.15（Wakefield 疫苗造假）跨章出題，留心「撤稿原因」、「IRB 保護」、「研究者偏誤」。"
+      "takeawayZh": "研究方法與倫理（Ch.2）經常借殼 Ch.12（Milgram/Zimbardo）與 Ch.15（Wakefield 疫苗造假）跨章出題，留心「撤稿原因」、「IRB 保護」、「研究者偏誤」。",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": null,
+        "lecture": "L02, L10, L11",
+        "pages": "L02 p.39, p.64–65 · L10 p.34, p.36 · L11 p.50",
+        "isExclusive": false
+      }
     },
     {
       "id": "cap-p1-06",
@@ -314,7 +352,15 @@
       "correctAnswers": [
         "B"
       ],
-      "takeawayZh": "失憶大對比必考：腦傷／海馬迴（H.M.）＝器質性順行失憶（外顯壞、程序好）；無腦傷＋創傷遺忘個人史＋離家＝解離性失憶／漫遊（Ch.15 §15.9）！"
+      "takeawayZh": "失憶大對比必考：腦傷／海馬迴（H.M.）＝器質性順行失憶（外顯壞、程序好）；無腦傷＋創傷遺忘個人史＋離家＝解離性失憶／漫遊（Ch.15 §15.9）！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p1-07",
@@ -366,7 +412,15 @@
       "correctAnswers": [
         "A"
       ],
-      "takeawayZh": "氣質 × 障礙對照：高行為抑制（高敏感畏縮）→ 社交焦慮風險 >7 倍；極低自主神經恐懼喚起（皮膚導電度低）→ 反社會型人格障礙（ASPD）！"
+      "takeawayZh": "氣質 × 障礙對照：高行為抑制（高敏感畏縮）→ 社交焦慮風險 >7 倍；極低自主神經恐懼喚起（皮膚導電度低）→ 反社會型人格障礙（ASPD）！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p1-08",
@@ -418,7 +472,14 @@
       "correctAnswers": [
         "B"
       ],
-      "takeawayZh": "「預期扭曲看與記」三章鐵三角：Top-down processing（Ch.5）＋ Schema / Confirmation bias（Ch.7）＋ Misinformation effect（Ch.8 Loftus）！"
+      "takeawayZh": "「預期扭曲看與記」三章鐵三角：Top-down processing（Ch.5）＋ Schema / Confirmation bias（Ch.7）＋ Misinformation effect（Ch.8 Loftus）！",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": null,
+        "lecture": "L03, L05, L07",
+        "pages": "L03 p.35, p.57 · L05 p.45–47 · L07 p.9, p.14",
+        "isExclusive": false
+      }
     },
     {
       "id": "cap-p1-09",
@@ -470,7 +531,15 @@
       "correctAnswers": [
         "A"
       ],
-      "takeawayZh": "動機跨章辨析：預期物質獎賞削弱原本熱愛＝Overjustification effect（Ch.10）；監控獎懲＝Theory X vs 自主內在滿足＝Theory Y（Ch.13）；複雜任務要較低喚起＝Yerkes-Dodson（Ch.10）。"
+      "takeawayZh": "動機跨章辨析：預期物質獎賞削弱原本熱愛＝Overjustification effect（Ch.10）；監控獎懲＝Theory X vs 自主內在滿足＝Theory Y（Ch.13）；複雜任務要較低喚起＝Yerkes-Dodson（Ch.10）。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p1-10",
@@ -522,7 +591,15 @@
       "correctAnswers": [
         "A"
       ],
-      "takeawayZh": "情緒腦路徑速記：視丘（感官中繼站）→ 杏仁核＝快路徑（未經皮質先驚跳）；視丘→皮質→杏仁核＝慢路徑（確認是樹根後認知重評，平息恐懼）！"
+      "takeawayZh": "情緒腦路徑速記：視丘（感官中繼站）→ 杏仁核＝快路徑（未經皮質先驚跳）；視丘→皮質→杏仁核＝慢路徑（確認是樹根後認知重評，平息恐懼）！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p1-11",
@@ -574,7 +651,15 @@
       "correctAnswers": [
         "A"
       ],
-      "takeawayZh": "睡眠×記憶核心：強光→SCN→抑制松果體 Melatonin；咖啡因＝Adenosine 拮抗劑；N3（Delta 慢波）＝深睡修復與陳述性記憶鞏固；REM＝類清醒腦波＋肌肉麻痺！"
+      "takeawayZh": "睡眠×記憶核心：強光→SCN→抑制松果體 Melatonin；咖啡因＝Adenosine 拮抗劑；N3（Delta 慢波）＝深睡修復與陳述性記憶鞏固；REM＝類清醒腦波＋肌肉麻痺！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p1-12",
@@ -626,7 +711,14 @@
       "correctAnswers": [
         "B"
       ],
-      "takeawayZh": "必背對照：Crystallized（知識詞彙，老年穩健）vs Fluid（速度抽象，老年下降）；負面標籤引發焦慮拉低表現＝Stereotype threat（Ch.7/12）！"
+      "takeawayZh": "必背對照：Crystallized（知識詞彙，老年穩健）vs Fluid（速度抽象，老年下降）；負面標籤引發焦慮拉低表現＝Stereotype threat（Ch.7/12）！",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": null,
+        "lecture": "L07, L08, L10",
+        "pages": "L07 p.37, p.55, p.59 · L08 p.44 · L10 p.6, p.39",
+        "isExclusive": false
+      }
     },
     {
       "id": "cap-p1-13",
@@ -678,7 +770,14 @@
       "correctAnswers": [
         "A"
       ],
-      "takeawayZh": "考場必背三合一：內／外控（Ch.11）× 絕望歸因 Stable+Global（Ch.15）× Type A 真正殺手＝Anger/Hostility ＋ 可控用 Problem-focused coping（Ch.14）！"
+      "takeawayZh": "考場必背三合一：內／外控（Ch.11）× 絕望歸因 Stable+Global（Ch.15）× Type A 真正殺手＝Anger/Hostility ＋ 可控用 Problem-focused coping（Ch.14）！",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": null,
+        "lecture": "L09, L11, L12",
+        "pages": "L09 p.27 · L11 p.27 · L12 p.12, p.14, p.16",
+        "isExclusive": false
+      }
     },
     {
       "id": "cap-p1-14",
@@ -730,7 +829,15 @@
       "correctAnswers": [
         "B"
       ],
-      "takeawayZh": "團體與職場三寶必辨：不被個別計分偷懶＝Social loafing；壓抑異見求共識＝Groupthink；知道被觀察就更賣力＝Hawthorne effect！"
+      "takeawayZh": "團體與職場三寶必辨：不被個別計分偷懶＝Social loafing；壓抑異見求共識＝Groupthink；知道被觀察就更賣力＝Hawthorne effect！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p1-15",
@@ -782,7 +889,15 @@
       "correctAnswers": [
         "A"
       ],
-      "takeawayZh": "四大治療關鍵詞一秒辨識：移情/自由聯想/解夢＝精神分析；無條件正向關懷/真實我理想我＝人本 Rogers；非黑即白/認知扭曲＝CBT；暴露/系統減敏/代幣＝行為治療！"
+      "takeawayZh": "四大治療關鍵詞一秒辨識：移情/自由聯想/解夢＝精神分析；無條件正向關懷/真實我理想我＝人本 Rogers；非黑即白/認知扭曲＝CBT；暴露/系統減敏/代幣＝行為治療！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p1-16",
@@ -834,7 +949,15 @@
       "correctAnswers": [
         "B"
       ],
-      "takeawayZh": "雙相症兩大反直覺必背：(1) 只需 ≥1 週躁期即可診斷，「不需要」曾有憂鬱發作；(2) 鋰鹽（Lithium）是「阻斷」正腎上腺素（NE）活性！"
+      "takeawayZh": "雙相症兩大反直覺必背：(1) 只需 ≥1 週躁期即可診斷，「不需要」曾有憂鬱發作；(2) 鋰鹽（Lithium）是「阻斷」正腎上腺素（NE）活性！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p2-01",
@@ -896,7 +1019,15 @@
         "B",
         "C"
       ],
-      "takeawayZh": "跨章神經遞質地圖：SSRI 阻斷 5-HT 再回收；帕金森低 DA vs 思覺失調正性高 DA；ADHD 前額葉低 DA 故用興奮劑；酒精/鎮靜劑＝GABA agonist（抑制劑）。"
+      "takeawayZh": "跨章神經遞質地圖：SSRI 阻斷 5-HT 再回收；帕金森低 DA vs 思覺失調正性高 DA；ADHD 前額葉低 DA 故用興奮劑；酒精/鎮靜劑＝GABA agonist（抑制劑）。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p2-02",
@@ -957,7 +1088,15 @@
         "B",
         "C"
       ],
-      "takeawayZh": "學習論×臨床應用三大地雷：(1) 代幣制度＝操作制約（非古典）；(2) 嫌惡制約／系統減敏＝古典反制約；(3) PTSD＝快速習得＋延遲消弱（非快速消弱）！"
+      "takeawayZh": "學習論×臨床應用三大地雷：(1) 代幣制度＝操作制約（非古典）；(2) 嫌惡制約／系統減敏＝古典反制約；(3) PTSD＝快速習得＋延遲消弱（非快速消弱）！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p2-03",
@@ -1015,7 +1154,14 @@
         }
       ],
       "correctAnswers": [],
-      "takeawayZh": "【全不選（None are true）大魔王陷阱！】五個選項各藏致命反轉：|-0.85| 更強且無因果、閃光燈記憶也會錯、雙盲才雙方不知、Asch 有一異議者從眾暴跌、集體主義較少 FAE——全部皆錯！"
+      "takeawayZh": "【全不選（None are true）大魔王陷阱！】五個選項各藏致命反轉：|-0.85| 更強且無因果、閃光燈記憶也會錯、雙盲才雙方不知、Asch 有一異議者從眾暴跌、集體主義較少 FAE——全部皆錯！",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": null,
+        "lecture": "L02, L05, L10",
+        "pages": "L02 p.39–41, p.54 · L05 p.12, p.45 · L10 p.19, p.32",
+        "isExclusive": false
+      }
     },
     {
       "id": "cap-p2-04",
@@ -1076,7 +1222,15 @@
         "B",
         "C"
       ],
-      "takeawayZh": "發展×人格×障礙必分：Authoritative（開明最佳）vs Authoritarian（專制）；物體恆存（感覺動作）vs 守恆（具體運思）；Schizoid（不想交）vs Avoidant（想交卻怕被拒）。"
+      "takeawayZh": "發展×人格×障礙必分：Authoritative（開明最佳）vs Authoritarian（專制）；物體恆存（感覺動作）vs 守恆（具體運思）；Schizoid（不想交）vs Avoidant（想交卻怕被拒）。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p2-05",
@@ -1136,7 +1290,14 @@
         "A",
         "B"
       ],
-      "takeawayZh": "感官×認知×記憶速記：Cones＝中央窩彩色亮光、Rods＝周邊暗視力；Chunking＋Distributed practice＋Testing effect 最護記憶；大猩猩＝Inattentional blindness。"
+      "takeawayZh": "感官×認知×記憶速記：Cones＝中央窩彩色亮光、Rods＝周邊暗視力；Chunking＋Distributed practice＋Testing effect 最護記憶；大猩猩＝Inattentional blindness。",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": null,
+        "lecture": "L03, L05, L07",
+        "pages": "L03 p.9–11, p.35 · L05 p.20–21, p.35, p.41 · L07 p.19",
+        "isExclusive": false
+      }
     },
     {
       "id": "cap-p2-06",
@@ -1197,7 +1358,15 @@
         "B",
         "C"
       ],
-      "takeawayZh": "動機×壓力×職場必辨：James-Lange（先身後心）vs Cannon-Bard（身心同時）；Primary（判威脅挑戰）vs Secondary（評資源）；享樂適應讓樂透快樂回落！"
+      "takeawayZh": "動機×壓力×職場必辨：James-Lange（先身後心）vs Cannon-Bard（身心同時）；Primary（判威脅挑戰）vs Secondary（評資源）；享樂適應讓樂透快樂回落！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p2-07",
@@ -1255,7 +1424,15 @@
         }
       ],
       "correctAnswers": [],
-      "takeawayZh": "【全不選（None are true）終極防雷！】Broca/Wernicke 對調、DSM-5 減為 237 且全球臨床用 ICD、自殺春季高＋男 4 倍＋報紙＞電視、去機構化資金不足、思覺失調≠DID——五項全錯！"
+      "takeawayZh": "【全不選（None are true）終極防雷！】Broca/Wernicke 對調、DSM-5 減為 237 且全球臨床用 ICD、自殺春季高＋男 4 倍＋報紙＞電視、去機構化資金不足、思覺失調≠DID——五項全錯！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     },
     {
       "id": "cap-p2-08",
@@ -1318,7 +1495,15 @@
         "C",
         "D"
       ],
-      "takeawayZh": "遇到 4 項皆正確的多選題也要有信心全選！只有 E 犯了「always 無文化偏差」的絕對化陷阱（Ch.11 文化人格測驗必考）。"
+      "takeawayZh": "遇到 4 項皆正確的多選題也要有信心全選！只有 E 犯了「always 無文化偏差」的絕對化陷阱（Ch.11 文化人格測驗必考）。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（含 Notes 未收錄章節）"
+      }
     }
   ]
 }

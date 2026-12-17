@@ -137,7 +137,10 @@ export function MistakeNotebook({
               ${manifest.chapters
                 .filter((c) => c.ready)
                 .map(
-                  (c) => html`<option key=${c.id} value=${c.id}>Ch.${c.number} ${c.titleEn}</option>`
+                  (c) =>
+                    html`<option key=${c.id} value=${c.id}>
+                      ${c.topicNumber ? `Topic ${String(c.topicNumber).padStart(2, '0')} · ` : '[課外] '}Ch.${c.number} ${c.titleEn}
+                    </option>`
                 )}
             </select>
 

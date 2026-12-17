@@ -1,959 +1,1312 @@
 {
-  "chapterId": "ch04",
-  "titleEn": "States of Consciousness",
-  "titleZh": "意識狀態",
-  "styleGuideVersion": "CUHK-Midterm-Aligned-v2-Expanded21",
-  "questions": [
-    {
-      "id": "ch04-p1-01",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.1–4.2 Circadian Rhythms, Brain Areas & Sleep Hormones",
-      "trapTypes": ["concept_swap"],
-      "difficulty": "medium",
-      "stem": "In a biological psychology review session, a student maps four brain or endocrine structures to their specific roles in sleep regulation: (1) houses the suprachiasmatic nucleus (SCN) biological clock; (2) secretes melatonin to regulate biological rhythms and immune function; (3) secretes growth hormone, FSH, and LH during sleep; (4) plays an important role in regulating REM sleep. Which sequence accurately identifies (1), (2), (3), and (4), respectively?",
-      "options": [
-        {
-          "id": "A",
-          "text": "(1) Thalamus; (2) Pituitary gland; (3) Pineal gland; (4) Hypothalamus",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "四項全數錯置！SCN 位於下視丘（hypothalamus）而非丘腦；分泌褪黑激素的是松果體（pineal gland）而非腦垂腺；分泌生長激素、FSH、LH 的才是腦垂腺（pituitary gland）；調控 REM 睡眠的則是橋腦（pons）。"
-        },
-        {
-          "id": "B",
-          "text": "(1) Hypothalamus; (2) Pineal gland; (3) Pituitary gland; (4) Pons",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！(1) 下視丘（Hypothalamus）內的 SCN 接收視網膜光訊號作為生理時鐘；(2) 松果體（Pineal gland）於黑暗中分泌褪黑激素；(3) 腦垂腺（Pituitary gland）於睡眠時分泌 FSH、LH 與生長激素；(4) 橋腦（Pons）負責調控 REM 睡眠（下視丘與丘腦則合作調控慢波睡眠）。"
-        },
-        {
-          "id": "C",
-          "text": "(1) Hypothalamus; (2) Pituitary gland; (3) Pineal gland; (4) Thalamus",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "(2)、(3)、(4) 全部對調！最常考的腺體陷阱正是把「松果體（褪黑激素）」與「腦垂腺（生長激素/FSH/LH）」互換；而丘腦（Thalamus）是與下視丘合作調控「慢波睡眠」，非 REM。"
-        },
-        {
-          "id": "D",
-          "text": "(1) Pineal gland; (2) Hypothalamus; (3) Pituitary gland; (4) Pons",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "(1) 與 (2) 互換！SCN 屬於下視丘（Hypothalamus）而非松果體，褪黑激素才是松果體（Pineal gland）分泌。"
-        }
-      ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "必背睡眠解剖配對：SCN＝下視丘；Melatonin＝松果體；GH / FSH / LH＝腦垂腺；慢波睡眠＝下視丘＋丘腦；REM＝橋腦（Pons）。"
-    },
-    {
-      "id": "ch04-p1-02",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.3 Stages of Sleep",
-      "trapTypes": ["concept_swap", "direction_reversal"],
-      "difficulty": "medium",
-      "stem": "In a CUHK sleep laboratory, a researcher records four 30-second EEG epochs from a healthy participant over one night, summarized in the table below. Which mapping of Epochs 1–4 to sleep/wake stages is most accurate?",
-      "table": {
-        "headers": ["Epoch", "Dominant Frequency", "Relative Amplitude", "Distinguishing Features"],
-        "rows": [
-          ["Epoch 1", "13–30 Hz", "Lowest", "High variability; alert wakefulness"],
-          ["Epoch 2", "4–7 Hz", "Moderate", "Interrupted by brief high-freq bursts & sudden very high-amplitude spikes"],
-          ["Epoch 3", "< 3 Hz", "Highest", "Slow, regular waves; very difficult to awaken"],
-          ["Epoch 4", "Wake-like mixed", "Low", "Darting eye movements + voluntary muscle paralysis"]
-        ]
-      },
-      "options": [
-        {
-          "id": "A",
-          "text": "Epoch 1: Beta (Awake); Epoch 2: NREM Stage 2 (spindles & K-complexes); Epoch 3: NREM Stage 3 (Delta / slow-wave); Epoch 4: REM sleep",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！Epoch 1（13–30 Hz 最高頻、最低振幅）＝清醒 Beta 波；Epoch 2（Theta 4–7 Hz 穿插高頻突發睡眠紡錘波與極高振幅 K-複合波）＝NREM Stage 2；Epoch 3（<3 Hz 最低頻、最高振幅 Delta 波）＝NREM Stage 3 慢波深睡；Epoch 4（似清醒腦波＋眼球快動＋肌肉麻痺）＝REM 矛盾睡眠。"
-        },
-        {
-          "id": "B",
-          "text": "Epoch 1: Alpha (NREM Stage 1); Epoch 2: NREM Stage 1 (Theta); Epoch 3: REM sleep; Epoch 4: NREM Stage 3",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "全面錯置！Alpha 波是 8–12 Hz 而非 13–30 Hz；睡眠紡錘波與 K-複合波出現於 Stage 2 而非 Stage 1；Epoch 3 與 Epoch 4 亦將深睡與 REM 互換。"
-        },
-        {
-          "id": "C",
-          "text": "Epoch 1: Beta (Awake); Epoch 2: NREM Stage 3 (spindles & K-complexes); Epoch 3: NREM Stage 2 (Delta); Epoch 4: REM sleep",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "Stage 2 與 Stage 3 特徵互換！Spindles & K-complexes 屬於 Stage 2，而 <3 Hz 的高振幅 Delta 波屬於 Stage 3 慢波睡眠。"
-        },
-        {
-          "id": "D",
-          "text": "Epoch 1: Beta (Awake); Epoch 2: NREM Stage 2 (Alpha); Epoch 3: NREM Stage 3 (Theta); Epoch 4: NREM Stage 1 (paradoxical sleep)",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "腦波名稱與矛盾睡眠歸屬皆誤：Stage 2 背景為 Theta（4–7 Hz），Stage 3 為 Delta（<3 Hz），而「矛盾睡眠（paradoxical sleep）」專指 REM 期而非 Stage 1。"
-        }
-      ],
-      "correctAnswers": ["A"],
-      "takeawayZh": "仿 Midterm Q9/Q17 表格配對題：牢記頻率階梯 Beta (13–30) → Alpha (8–12) → Theta (4–7) → Delta (<3)，以及 Stage 2＝Spindles + K-complexes、REM＝Paradoxical sleep。"
-    },
-    {
-      "id": "ch04-p1-03",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.3 Stages of Sleep (Dreams)",
-      "trapTypes": ["concept_swap"],
-      "difficulty": "medium",
-      "stem": "After a difficult breakup, Yan repeatedly dreams about packing suitcases in an empty apartment. Four theorists interpret her dreams differently: (1) distinguishes the literal suitcase storyline from its hidden unconscious symbolism; (2) links recurring dream symbols to universal archetypes in a shared human repository; (3) argues her dreams empirically reflect important waking life events occupying her thoughts; (4) views dreaming as a brain-constructed 'protoconsciousness' virtual reality synthesized from REM neural firing. Which sequence matches theorists (1)–(4), respectively?",
-      "options": [
-        {
-          "id": "A",
-          "text": "(1) Jung; (2) Freud; (3) Hobson; (4) Cartwright",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "兩對理論家皆互換！(1) 外顯／潛隱內容是 Freud，(2) 集體潛意識與原型是 Jung；(3) 反映重要清醒生活事件（離婚研究實證）是 Rosalind Cartwright，(4) 激活統整／原意識是 Alan Hobson。"
-        },
-        {
-          "id": "B",
-          "text": "(1) Freud; (2) Jung; (3) Cartwright; (4) Hobson",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！(1) Freud（manifest vs. latent content）；(2) Jung（collective unconscious & archetypes）；(3) Rosalind Cartwright（離婚女性追蹤研究證實夢境反映清醒時掛心的事件）；(4) Alan Hobson（activation-synthesis 更新為 protoconsciousness 虛擬實境）。"
-        },
-        {
-          "id": "C",
-          "text": "(1) Freud; (2) Cartwright; (3) Jung; (4) LaBerge",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "(2)、(3)、(4) 錯置：LaBerge (1990) 研究的是「清醒夢（lucid dreams，察覺並控制夢境）」，而非 protoconsciousness 理論（Hobson）。"
-        },
-        {
-          "id": "D",
-          "text": "(1) Hobson; (2) Jung; (3) Freud; (4) Cartwright",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "(1)、(3)、(4) 錯置：Hobson 反對 Freud 的潛意識象徵解夢，主張夢始於神經活動統整與原意識。"
-        }
-      ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "四大做夢人物速記：Freud（Manifest/Latent）、Jung（Archetypes）、Cartwright（實證：清醒重要生活事件）、Hobson（Activation-synthesis / Protoconsciousness）；另記 LaBerge＝Lucid dreams。"
-    },
-    {
-      "id": "ch04-p1-04",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.4 Sleep Problems and Disorders",
-      "trapTypes": ["concept_swap"],
-      "difficulty": "hard",
-      "stem": "Compare three clinical sleep cases: (1) A 68-year-old man frequently kicks, punches, and yells during disturbing dreams, accidentally injuring his spouse while recalling none of the movements upon waking; (2) A 7-year-old boy abruptly sits up screaming in panic, appears awake yet cannot be consoled, remembers nothing afterward, and falls right back asleep; (3) A 24-year-old woman suddenly loses muscle tone in her knees and falls asleep for 10 minutes whenever she bursts out laughing, waking up feeling refreshed. Which set of diagnoses and sleep-phase features is most accurate?",
-      "options": [
-        {
-          "id": "A",
-          "text": "(1) Night terrors (REM); (2) REM sleep behavior disorder (NREM); (3) Central sleep apnea",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "期別與病名全數顛倒！夜驚（Night terrors）發生於 NREM 期，而 RBD 發生於 REM 期；(3) 情緒激動誘發突發睡眠＋肌無力（cataplexy）是猝睡症（narcolepsy）而非呼吸中止症。"
-        },
-        {
-          "id": "B",
-          "text": "(1) REM sleep behavior disorder (failure of REM paralysis); (2) Night terrors (NREM parasomnia); (3) Narcolepsy with cataplexy",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！(1) REM 期應有的肌肉麻痺失效而把惡夢演成暴力動作且事後無記憶 ＝ RBD（與帕金森氏症高度相關）；(2) 發生於 NREM 期、恐慌尖叫、安撫無效、無記憶且迅速回睡 ＝ Night terrors；(3) 情緒激動誘發不可抗拒入睡＋肌張力喪失（cataplexy）且醒來精神煥發 ＝ Narcolepsy！"
-        },
-        {
-          "id": "C",
-          "text": "(1) Somnambulism (NREM); (2) REM nightmares (REM); (3) REM sleep behavior disorder",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "高難度混淆選項！(1) 在惡夢中拳打腳踢並誤傷枕邊人典型屬於 RBD 而非一般夢遊；(2) 一般 REM 噩夢醒後「記得清楚」且可被安撫，安撫無效又無記憶的是 NREM「夜驚」；(3) 清醒時突然喪失肌張力是猝睡症的 cataplexy，與 RBD（睡眠時喪失麻痺）剛好相反！"
-        },
-        {
-          "id": "D",
-          "text": "(1) Narcolepsy with cataplexy; (2) Night terrors (REM); (3) Obstructive sleep apnea",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "(1) 和 (3) 錯置，且 (2) 錯誤把夜驚標為 REM（夜驚發生於 NREM 期）。"
-        }
-      ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "睡眠障礙黃金對照：RBD＝REM 期「該麻痺沒麻痺」；Cataplexy（猝睡症）＝清醒時「不該麻痺卻麻痺」；Night terrors＝NREM 期尖叫無記憶安撫無效（非 REM 噩夢）！"
-    },
-    {
-      "id": "ch04-p1-05",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.4 Sleep Problems and Disorders",
-      "trapTypes": ["concept_swap", "one_word_poison", "direction_reversal"],
-      "difficulty": "hard",
-      "stem": "A sleep clinic evaluates two patients who repeatedly stop breathing for 15–20 seconds during sleep, along with a third patient experiencing chronic sleepwalking (somnambulism) and co-occurring sleep-related breathing problems. Which statement is most accurate based on Chapter 4?",
-      "options": [
-        {
-          "id": "A",
-          "text": "When breathing stops because of disrupted signals from the brain rather than a blocked airway, it is classified as obstructive sleep apnea and has no link to cardiovascular disease.",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "雙重錯誤！大腦呼吸調控訊號中斷屬於「中樞型睡眠呼吸中止症（central sleep apnea）」而非阻塞型；且課本明確指出睡眠呼吸中止症會「加劇心血管疾病（exacerbate cardiovascular disease）」。"
-        },
-        {
-          "id": "B",
-          "text": "Central sleep apnea stems from disrupted brain signals regulating breathing (unlike obstructive apnea's blocked airway); in sleepwalkers with co-occurring breathing problems, treating the breathing disorder markedly reduced sleepwalking whereas benzodiazepines did not alleviate it.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！精準對應 4.4 兩處關鍵細節：(1) Central sleep apnea＝大腦訊號中斷 vs Obstructive sleep apnea＝氣道堵塞（White, 2005）；(2) Guilleminault et al. (2005) 發現苯二氮平類無法改善夢遊，但治好伴隨的睡眠呼吸問題後，所有患者的夢遊均大幅減少！"
-        },
-        {
-          "id": "C",
-          "text": "Sleep apnea occurs exclusively in overweight individuals whose airways collapse, so normal-weight sleepers who loudly snore or gasp for air do not require screening.",
-          "isCorrect": false,
-          "trapType": "absolute_wording",
-          "explanationZh": "絕對化陷阱！雖然過重者較常見，但課本 4.4 特別強調「Anyone, regardless of their weight（不論體重為何）」只要大聲打鼾或睡中喘氣都應接受檢查，且中樞型並非氣道塌陷。"
-        },
-        {
-          "id": "D",
-          "text": "Benzodiazepines reliably cure somnambulism by inducing REM sleep, whereas CPAP masks treat sleep apnea by delivering amphetamine-like stimulants to keep airways open.",
-          "isCorrect": false,
-          "trapType": "one_word_poison",
-          "explanationZh": "多重錯誤！苯二氮平類並未有效緩解夢遊；CPAP 是靠氣泵輸送持續正壓「空氣」撐開氣道，而不是輸送安非他命（安非他命類用於治療猝睡症）。"
-        }
-      ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "細節得分關鍵：Obstructive＝氣道堵塞、Central＝大腦訊號中斷；夢遊合併呼吸問題時，治療呼吸問題比吃 Benzodiazepines 有效（Guilleminault et al., 2005）。"
-    },
-    {
-      "id": "ch04-p1-06",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.5 Substance Use and Abuse",
-      "trapTypes": ["concept_swap", "direction_reversal"],
-      "difficulty": "hard",
-      "stem": "Although caffeine, nicotine, cocaine, and amphetamines are all classified as stimulants, they act on distinct neurotransmitter systems—just as hallucinogens vary in their synaptic targets. Which set of drugs and primary neurotransmitter mechanisms is most accurate?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Caffeine: adenosine antagonist; Nicotine: acetylcholine receptors; LSD: serotonin agonist; PCP & ketamine: NMDA glutamate receptor antagonists.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！四組極易混的神經傳導受體完全精準：咖啡因阻斷促眠的腺苷受體（adenosine antagonist）；尼古丁作用於乙醯膽鹼受體（ACh）；LSD 與 mescaline 為血清素致效劑（serotonin agonist）；PCP 與 ketamine 為 NMDA 麩胺酸受體拮抗劑（antagonist）。"
-        },
-        {
-          "id": "B",
-          "text": "Caffeine: dopamine reuptake blocker; Nicotine: GABA agonist; LSD: NMDA glutamate antagonist; PCP & ketamine: serotonin agonists.",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "四組全數調包！阻斷多巴胺再回收的是古柯鹼／安非他命；GABA 致效劑是酒精與苯二氮平類；LSD 與 PCP/Ketamine 的受體機制剛好寫反！"
-        },
-        {
-          "id": "C",
-          "text": "Caffeine: adenosine agonist; Nicotine: endogenous opioid agonist; Cocaine: GABA agonist; Alcohol: dopamine antagonist.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "致效劑／拮抗劑方向反轉＋受體錯置！腺苷本身「促進睡眠」，若咖啡因是腺苷「致效劑」會讓人想睡，咖啡因是「拮抗劑（antagonist）」才能提神；酒精才是 GABA 致效劑。"
-        },
-        {
-          "id": "D",
-          "text": "Amphetamines: block dopamine reuptake without stimulating release; Caffeine: serotonin antagonist; Benzodiazepines: glutamate agonists.",
-          "isCorrect": false,
-          "trapType": "one_word_poison",
-          "explanationZh": "細微混毒陷阱！只阻斷多巴胺再回收的是古柯鹼，安非他命則是「同時阻斷再回收並促進多巴胺釋放（in addition to stimulating its release）」；咖啡因主作用於腺苷；苯二氮平類是 GABA 致效劑。"
-        }
-      ],
-      "correctAnswers": ["A"],
-      "takeawayZh": "藥物受體終極對照表：抑制劑＝GABA agonist；古柯鹼＝DA reuptake blocker；安非他命＝DA reuptake blocker + release；咖啡因＝Adenosine antagonist；尼古丁＝ACh receptors；LSD＝Serotonin agonist；PCP/Ketamine＝NMDA glutamate antagonist。"
-    },
-    {
-      "id": "ch04-p1-07",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.5 Substance Use and Abuse",
-      "trapTypes": ["double_negative", "direction_reversal"],
-      "difficulty": "hard",
-      "stem": "Which of the following statements about substance use disorders, drug withdrawal, and psychoactive medications is NOT accurate according to Chapter 4?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Withdrawal symptoms are typically opposite to the effects of the drug, and withdrawal from long-term heavy alcohol or barbiturate use can be life-threatening without medical supervision.",
-          "isCorrect": false,
-          "trapType": null,
-          "explanationZh": "此項陳述「正確」，故不符合 NOT 的要求。中樞抑制劑（特別是長期高劑量酒精與巴比妥酸鹽）戒斷會引發危險亢奮並可能致命，須在醫療監護下戒斷。"
-        },
-        {
-          "id": "B",
-          "text": "Psychological dependence (drug craving) was added to DSM-5 diagnostic criteria because physical dependence (tolerance and withdrawal) alone can occur with non-abused prescribed medications.",
-          "isCorrect": false,
-          "trapType": null,
-          "explanationZh": "此項陳述「正確」（4.5 原文精確觀點），單靠生理依賴無法充分判定物質使用障礙，故不符合 NOT 的要求。"
-        },
-        {
-          "id": "C",
-          "text": "Opioid withdrawal (such as discontinuing heroin or oxycodone) is generally life-threatening, whereas alcohol withdrawal typically causes only uncomfortable flu-like symptoms that are not life-threatening.",
-          "isCorrect": true,
-          "trapType": "double_negative",
-          "explanationZh": "正確！本題選「不正確（NOT accurate）」的敘述——此選項把兩者的戒斷致死性完全寫反！課本明確指出：鴉片類（Opioids）戒斷雖如重感冒般極度痛苦，卻「不會致命（not life-threatening, Julien 2005）」；相反地，長期高劑量「酒精與巴比妥酸鹽」的戒斷才可能危及生命（life-threatening）！"
-        },
-        {
-          "id": "D",
-          "text": "Stimulant medications such as amphetamines are paradoxically prescribed for ADHD because they increase neurotransmitter activity in brain areas involved in impulse control, including the prefrontal cortex and basal ganglia.",
-          "isCorrect": false,
-          "trapType": null,
-          "explanationZh": "此項陳述「正確」（4.5 原文對 ADHD 興奮劑療效機制的完整解釋），故不符合 NOT 的要求。"
-        }
-      ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "極易答錯的常識反直覺考點：會直接「戒斷致死」的是長期重度「酒精／巴比妥酸鹽」；鴉片類致死主因是「過量（overdose 呼吸抑制）」，戒斷本身雖極痛苦（類重感冒）卻通常不致死！"
-    },
-    {
-      "id": "ch04-p1-08",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.6 Other States of Consciousness",
-      "trapTypes": ["concept_swap", "one_word_poison"],
-      "difficulty": "medium",
-      "stem": "In Ernest Hilgard's classic ice-water experiment, hypnotized participants were told they would feel no pain while their arm was submerged in ice water, yet were told they could press a button if they felt pain. Although they verbally reported feeling no pain, they pressed the button. How do the two major theories of hypnosis differ in explaining hypnotic behavior?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Dissociation theory interprets Hilgard's finding as a genuinely dissociated state of consciousness, whereas social-cognitive theory views hypnotic behavior as performing a social role rather than an altered state.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！Hilgard 的冰水實驗支持解離論（dissociation view：意識分離為「口頭不痛」與「按鈕覺痛」兩層）；相對地，Coe & Sarbin 的社會認知論否認催眠為特殊解離狀態，主張受試者只是在履行「被催眠者」的社會角色期待。"
-        },
-        {
-          "id": "B",
-          "text": "Social-cognitive theory cites Hilgard's ice-water study as proof of a dissociated state of consciousness, whereas dissociation theory argues that hypnotized people are merely acting out cultural scripts.",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "兩大催眠理論立場完全對調！支持解離意識的是 Dissociation theory（Hilgard），主張扮演社會角色期待的才是 Social-cognitive theory（Coe & Sarbin）。"
-        },
-        {
-          "id": "C",
-          "text": "Both theories agree that fewer than 10% of people are even moderately hypnotizable and that hypnosis requires the same solitary self-practice used in meditation.",
-          "isCorrect": false,
-          "trapType": "one_word_poison",
-          "explanationZh": "雙重錯誤！研究顯示「大多數人至少具中度可催眠性（most people are at least moderately hypnotizable, Kihlstrom 2013）」；且催眠通常由治療師與個案互動進行，可獨自執行（alone）的是冥想（meditation）。"
-        },
-        {
-          "id": "D",
-          "text": "Hilgard's study proved that hypnosis completely blocks nociceptive signals from reaching the brain and dramatically enhances eyewitness memory accuracy.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "雙重錯誤！受試者按下了疼痛按鈕正表示大腦仍有處理痛覺（只是意識解離）；且課本明確指出催眠對記憶或技能的提升效果「非常有限（very modest, Raz 2011）」。"
-        }
-      ],
-      "correctAnswers": ["A"],
-      "takeawayZh": "催眠必考對照：Hilgard 冰水實驗＝Dissociation theory（意識解離）；Coe & Sarbin＝Social-cognitive theory（扮演社會角色）；記憶增強效果「極有限」。"
-    },
-    {
-      "id": "ch04-p1-09",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.1 What Is Consciousness? (Circadian Alignment & Chronotypes)",
-      "trapTypes": ["concept_swap", "direction_reversal"],
-      "difficulty": "medium",
-      "stem": "After flying eastward across eight time zones from London to Hong Kong, a flight attendant who naturally prefers late evenings ('night owl') suffers severe fatigue and insomnia for several days. According to Section 4.1, which explanation and evidence-based intervention is most accurate?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Her evening preference reflects a circadian disorder rather than a normal chronotype, and staying indoors away from bright morning light will accelerate SCN realignment.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "雙重錯誤！偏好早起或晚睡屬於正常的個人「時型（chronotype）」差異而非疾病；且視交叉上核（SCN）仰賴視網膜感光重新校準，避開恰當時機的光線只會延緩調整。"
-        },
-        {
-          "id": "B",
-          "text": "Jet lag occurs because crossing time zones permanently shrinks the pineal gland, so her melatonin cycle can only be reset through high-dose barbiturates.",
-          "isCorrect": false,
-          "trapType": "one_word_poison",
-          "explanationZh": "機制與介入皆錯！時差源於內在晝夜節律與外在環境光暗線索脫節，並非松果體萎縮；巴比妥酸鹽為高風險中樞抑制劑，絕非調整時差的合適手段。"
-        },
-        {
-          "id": "C",
-          "text": "Her evening preference is a normal chronotype, her symptoms reflect jet lag (circadian misalignment with external light-dark cues), and timed exposure to bright light can help realign her internal SCN clock.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！4.1 明確指出：早鳥／夜貓子屬個人「時型（chronotype）」；跨時區導致內在晝夜節律與外界光暗不同步稱為時差（jet lag）；因 SCN 直接接收視網膜光訊號，配合時機的強光照射（bright light exposure）與休息時避光能有效重新校準生理時鐘。"
-        },
-        {
-          "id": "D",
-          "text": "Because human circadian rhythms are controlled solely by homeostatic sleep rebound rather than external light cues, bright light exposure has no effect on jet lag or shift work.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "雙重錯誤！睡眠同時受「晝夜節律（光線驅動 SCN）」與「恆定調節（睡眠反彈）」雙系統控制，光照對調整時差與輪班失調具明確實證效果（Huang et al., 2013）。"
-        }
-      ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "時型（Chronotype）＝正常早晚作息偏好；時差（Jet lag）與輪班（Rotating shift work）皆屬晝夜節律失調，可用「強光療法＋避光」重校 SCN。"
-    },
-    {
-      "id": "ch04-p1-10",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.2–4.3 Sleep Theories & EEG Quality Evidence",
-      "trapTypes": ["direction_reversal", "one_word_poison"],
-      "difficulty": "hard",
-      "stem": "A psychology seminar reviews four empirical findings on why organisms sleep and what determines restorative sleep quality, summarized in the table below. Which conclusion is best supported by this evidence?",
-      "table": {
-        "headers": ["Study", "Method / Sample", "Key Empirical Finding"],
-        "rows": [
-          ["Capellini et al. (2008)", "Cross-species comparative analysis", "Negative correlation between species' energetic demands and sleep duration"],
-          ["Lesku et al. (2006)", "Predation risk across mammals", "Species facing higher predatory risk sleep less; no clear link with deep-sleep hours"],
-          ["Huber et al. (2004); Stickgold (2005)", "Human learning + sleep labs", "Slow-wave sleep after new learning significantly boosts task performance and memory"],
-          ["Stone et al. (2008)", "Polysomnography of Stage 3", "Higher alpha-wave intrusion during NREM Stage 3 predicts feeling unrefreshed"]
-        ]
-      },
-      "options": [
-        {
-          "id": "A",
-          "text": "Comparative data strongly validate the evolutionary energy-conservation hypothesis, while slow-wave sleep plays little role in human memory consolidation.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "兩段結論完全寫反！Capellini et al. 發現能量需求與睡眠時長呈「負相關」，反駁簡單節能說；而 Huber et al. 與 Stickgold 正好證明慢波睡眠顯著強化記憶鞏固。"
-        },
-        {
-          "id": "B",
-          "text": "Mammals facing intense predatory danger evolved longer slow-wave sleep durations to hide safely in the dark, confirming the predation-avoidance hypothesis.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "與 Lesku et al. (2006) 結果相反！高天敵風險物種反而「睡得更少（sleep less）」，且捕食風險與深睡時長並無明確關聯，顯示單純避敵假說過於簡化。"
-        },
-        {
-          "id": "C",
-          "text": "Because alpha waves signify restorative deep sleep, elevated alpha activity during NREM Stage 3 maximizes memory consolidation and morning alertness.",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "概念錯置與方向反轉！NREM Stage 3 主導波是低頻高振幅的 Delta 波；Stone et al. (2008) 指出若 Stage 3 混入較多 Alpha 波，受試者醒來反而覺得「沒睡飽（unrefreshed）」。"
-        },
-        {
-          "id": "D",
-          "text": "Simple evolutionary energy-conservation and predation-avoidance hypotheses lack strong comparative support, whereas cognitive memory-consolidation theories are well supported and Stage 3 alpha intrusion undermines subjective restfulness.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！精準整合表內四項實證：(1) 演化節能與避敵說在跨物種資料中缺乏強支持甚至呈反向關聯；(2) 學習後的慢波睡眠能強化記憶與表現；(3) Stage 3 出現較多 Alpha 波會讓睡眠失去提神效果。"
-        }
-      ],
-      "correctAnswers": ["D"],
-      "takeawayZh": "睡眠功能實證總結：演化節能說與避敵說證據薄弱（甚至負相關），認知與記憶鞏固理論證據最強；Stage 3 混入 Alpha 波則會導致「睡再久仍累」。"
-    },
-    {
-      "id": "ch04-p1-11",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.3 Stages of Sleep (REM Rebound & Lucid Dreaming)",
-      "trapTypes": ["concept_swap", "direction_reversal"],
-      "difficulty": "medium",
-      "stem": "During a sleep study, participants in Group X are repeatedly awakened every time their EEG and EOG show REM onset for two consecutive nights, then allowed to sleep undisturbed on Night 3. Meanwhile, another participant reports realizing mid-dream that she is dreaming and deliberately deciding to fly over campus. Which concepts best describe Group X's Night 3 sleep pattern and the second participant's experience?",
-      "options": [
-        {
-          "id": "A",
-          "text": "REM rebound (indicating homeostatic regulation of REM sleep, which also aids emotional processing); lucid dreaming (studied by Stephen LaBerge).",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！被刻意剝奪 REM 睡眠後，隔晚不受干擾時 REM 比例大幅增加稱為「REM 反彈（REM rebound）」，證明 REM 受恆定機制調節，且有助處理負面情緒與學習記憶；做夢時意識到自己在做夢並能操控夢境則為「清醒夢（lucid dreaming, LaBerge 1990）」。"
-        },
-        {
-          "id": "B",
-          "text": "REM sleep behavior disorder (caused by failed muscle paralysis); manifest dream repression (described by Sigmund Freud).",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "雙重錯置！RBD 是 REM 期缺乏肌肉麻痺導致夢中拳打腳踢，非剝奪後的代償反彈；意識並控制夢境稱為清醒夢（lucid dreaming），非佛洛伊德的外顯潛抑。"
-        },
-        {
-          "id": "C",
-          "text": "Circadian phase reversal (driven by pineal melatonin depletion); collective unconscious archetypes (proposed by Carl Jung).",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "雙重錯置！剝奪 REM 後的補眠反彈反映「恆定調節（homeostatic regulation）」而非晝夜節律翻轉；主動操控夢境也不屬於榮格的集體潛意識原型。"
-        },
-        {
-          "id": "D",
-          "text": "NREM slow-wave rebound (showing REM is unregulated by homeostasis); somnambulistic hallucination (occurring only in NREM Stage 1).",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "方向反轉！REM 剝奪後會出現明確的 REM 反彈，恰恰證明 REM 睡眠「同樣受到恆定機制調節（homeostatically regulated）」；且清醒夢發生在 REM 做夢階段而非 Stage 1 夢遊。"
-        }
-      ],
-      "correctAnswers": ["A"],
-      "takeawayZh": "REM 剝奪 → 隔晚 REM 比例上升 ＝ REM rebound（證實 REM 受恆定機制調控，且有助降低負面事件情緒負荷）；察覺並控制夢境 ＝ Lucid dreaming（LaBerge, 1990）。"
-    },
-    {
-      "id": "ch04-p1-12",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.4 Sleep Problems and Disorders (Insomnia)",
-      "trapTypes": ["one_word_poison", "direction_reversal"],
-      "difficulty": "medium",
-      "stem": "For the past two months, Marcus has had trouble falling asleep or staying asleep four nights every week. He now dreads bedtime, checks the clock repeatedly, and has started drinking two glasses of wine before bed and taking over-the-counter sleep pills nightly. Based on Section 4.4, which clinical evaluation is most accurate?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Marcus does not meet the clinical threshold for insomnia because symptoms must occur all seven nights per week for at least six consecutive months.",
-          "isCorrect": false,
-          "trapType": "one_word_poison",
-          "explanationZh": "診斷門檻數字陷阱！4.4 明確定義失眠的臨床標準為「每週至少 3 晚，持續至少 1 個月（at least three nights a week for at least one month）」，Marcus（每週 4 晚、持續 2 個月）已完全符合！"
-        },
-        {
-          "id": "B",
-          "text": "His nightly wine helps consolidate REM sleep, while chronic sleep-pill use safely restores natural NREM-REM architecture without risking dependence.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "兩項效果完全相反！睡前飲酒會破壞 REM 並導致頻繁夜醒；長期依賴安眠藥不但會產生依賴性，更會改變自然睡眠週期並長期加重失眠。"
-        },
-        {
-          "id": "C",
-          "text": "His anxious clock-watching reflects cataplexy rather than insomnia, so stimulant therapy should be initiated immediately to break his sleep debt.",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "概念錯置！焦慮看時鐘導致越想睡越亢奮是失眠的「惡性循環（self-perpetuating cycle）」，與猝睡症的猝倒（cataplexy）無關，更不可用興奮劑治療失眠。"
-        },
-        {
-          "id": "D",
-          "text": "Marcus meets insomnia criteria (at least three nights weekly for one month), faces an anxiety-arousal cycle worsened by alcohol and pills, and would benefit most from CBT.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！完全吻合 4.4 失眠要點：每週 ≥3 晚且持續 ≥1 個月；怕睡不著的焦慮引發高度亢奮形成惡性循環；睡前酒精與常規安眠藥只會破壞睡眠結構；實證最有效且無依賴風險的介入是認知行為治療（CBT）。"
-        }
-      ],
-      "correctAnswers": ["D"],
-      "takeawayZh": "失眠診斷門檻必背：「每週至少 3 晚 × 持續至少 1 個月」；怕睡不著 → 焦慮亢奮 → 更難入睡（惡性循環）；首選介入＝CBT，避開睡前酒精與長期安眠藥。"
-    },
-    {
-      "id": "ch04-p1-13",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.5 Substance Use and Abuse (Drug Profiles & Treatments)",
-      "trapTypes": ["concept_swap", "one_word_poison"],
-      "difficulty": "hard",
-      "stem": "A pharmacology review table lists four clinical drug profiles from Chapter 4, but only ONE row contains completely accurate information across all three columns. Which row is completely accurate?",
-      "table": {
-        "headers": ["Row", "Substance / Agent", "Primary Synaptic Mechanism", "Clinical / Chapter 4 Fact"],
-        "rows": [
-          ["Row 1", "Barbiturates & Alcohol", "GABA antagonists (block Cl- influx)", "Withdrawal is mildly flu-like and rarely dangerous"],
-          ["Row 2", "Amphetamines (e.g., Adderall)", "Block dopamine reuptake only (no release)", "Contraindicated in ADHD because they reduce PFC control"],
-          ["Row 3", "Methadone vs. Naloxone", "Synthetic opioid vs. opioid overdose-reversal agent", "Methadone eases ongoing withdrawal; naloxone reverses fatal overdose"],
-          ["Row 4", "Caffeine (Kromann & Nielson, 2012)", "Acetylcholine receptor agonist", "Never produces substance dependence because it is legal"]
-        ]
-      },
-      "options": [
-        {
-          "id": "A",
-          "text": "Row 1 is completely accurate.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "Row 1 雙重反轉！酒精與巴比妥酸鹽是「GABA 致效劑（開啟 Cl⁻ 通道）」，且長期重度使用後的戒斷「可能危及生命（life-threatening）」。"
-        },
-        {
-          "id": "B",
-          "text": "Row 2 is completely accurate.",
-          "isCorrect": false,
-          "trapType": "one_word_poison",
-          "explanationZh": "Row 2 雙重錯誤！安非他命「同時阻斷多巴胺再回收並促進釋放（not reuptake only）」；且正是因為它提升前額葉與基底核的衝動控制神經活性，才被用於治療 ADHD。"
-        },
-        {
-          "id": "C",
-          "text": "Row 3 is completely accurate.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！Row 3 三欄全對：美沙酮（Methadone）為欣快感較低的合成鴉片類，於美沙酮診所長期協助減緩戒斷症狀；納洛酮（Naloxone）則是緊急逆轉鴉片類過量呼吸抑制的救命藥物。"
-        },
-        {
-          "id": "D",
-          "text": "Row 4 is completely accurate.",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "Row 4 雙重錯誤！咖啡因是「腺苷拮抗劑（adenosine antagonist）」（乙醯膽鹼受體是尼古丁）；且 Kromann & Nielson (2012) 報告的正是首例每日喝 3 公升汽水導致重度咖啡因依賴與憂鬱惡化的臨床個案！"
-        }
-      ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "逐欄檢核術：GABA agonist 開 Cl⁻ 通道；安非他命＝阻回收＋促釋放（治 ADHD）；Methadone 緩解戒斷 vs Naloxone 逆轉過量；咖啡因＝腺苷拮抗劑且過量亦可成癮（Kromann & Nielson, 2012）。"
-    },
-    {
-      "id": "ch04-p1-14",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.4 Sleep Problems and Disorders (SIDS, RLS & Narcolepsy)",
-      "trapTypes": ["direction_reversal", "one_word_poison"],
-      "difficulty": "medium",
-      "stem": "A pediatric and sleep medicine clinic counsels three families: (1) new parents asking how to reduce Sudden Infant Death Syndrome (SIDS) risk; (2) an older adult with diabetes who feels crawling discomfort in his legs every evening while sitting still, relieved immediately when he walks around; (3) a 50-year-old woman with narcolepsy who experiences unilateral right-sided cataplexy without hallucinations and did not improve on stimulants alone. Which clinical summary best aligns with Section 4.4?",
-      "options": [
-        {
-          "id": "A",
-          "text": "SIDS affects female infants more often than male infants and is prevented by prone (stomach) sleeping; the older adult has RBD; narcolepsy always includes vivid hallucinations and always responds to stimulants alone.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "三項全錯！SIDS 男嬰風險高於女嬰且必須「仰睡（on their backs）」；靜止時腿部不適、走動可緩解且與糖尿病相關的是不寧腿症候群（RLS）；McCarty (2010) 個案正好顯示猝睡症未必有幻覺且單用興奮劑可能無效。"
-        },
-        {
-          "id": "B",
-          "text": "New parents should keep caps on newborns to prevent hypothermia; the older adult has central sleep apnea; narcolepsy is caused by excessive hypocretin levels in the hypothalamus.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "三項全反！預防 SIDS 應「避免給睡中嬰兒戴帽」以防過熱（hyperthermia）；老人的症狀為 RLS；猝睡症與腦內下視丘泌素（hypocretin）「不足（reduced）」有關，而非過多。"
-        },
-        {
-          "id": "C",
-          "text": "SIDS risk is unrelated to household smoking; the older adult's leg sensations worsen when he walks around; narcolepsy is currently cured by direct hypocretin-replacement pills.",
-          "isCorrect": false,
-          "trapType": "one_word_poison",
-          "explanationZh": "三項皆誤！家中吸菸是 SIDS 重要危險因子；RLS 的特徵是「移動雙腿可獲得緩解」；且 4.4 明確指出現有興奮劑藥物「尚未直接作用於 hypocretin 系統（do not directly affect the hypocretin system）」。"
-        },
-        {
-          "id": "D",
-          "text": "Infants should sleep on their backs in smoke-free, cap-free cribs without soft bedding; the older adult fits restless leg syndrome; the woman mirrors McCarty's (2010) variable narcolepsy case needing combined medication.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！完整對應 4.4 三大臨床細節：(1) SIDS 防範＝仰睡、無菸環境、不戴帽防過熱、無毛毯防撞床圍；(2) 靜止腿部不適、移動緩解且關聯糖尿病／腎病＝不寧腿症候群（RLS）；(3) McCarty (2010) 50 歲女性單側猝倒且無幻覺個案，單用興奮劑無效，合併抗憂鬱劑後才顯著改善。"
-        }
-      ],
-      "correctAnswers": ["D"],
-      "takeawayZh": "4.4 細節三連擊：SIDS（男嬰高於女嬰、仰睡、不戴帽、無鬆軟物）；RLS（靜止不適、動腿緩解、連糖尿病／腎病）；Narcolepsy（缺 hypocretin、症狀與療效個別差異大，如 McCarty 2010）。"
-    },
-    {
-      "id": "ch04-p1-15",
-      "chapterId": "ch04",
-      "part": "I",
-      "type": "single",
-      "sectionRef": "4.6 Other States of Consciousness (Meditation & Mindfulness)",
-      "trapTypes": ["concept_swap", "absolute_wording"],
-      "difficulty": "medium",
-      "stem": "A university wellness center introduces a daily mindfulness meditation workshop for students experiencing exam stress and mild hypertension. How does Chapter 4 contrast meditation with hypnosis and characterize the medical evidence for meditation?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Unlike hypnosis, meditation cannot be performed alone and requires a licensed clinician to induce a dissociated trance state.",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "兩者特徵寫反！通常由治療師與個案互動進行的是催眠（hypnosis）；冥想（meditation）正好可以由個人「獨自執行（performed alone）」。"
-        },
-        {
-          "id": "B",
-          "text": "Meditation has no historical ties to religion, and the American Heart Association officially recommends it as a standalone substitute for blood-pressure medication.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "雙重錯誤！4.6 明確指出冥想根源於宗教傳統；且美國心臟協會（AHA, Brook et al. 2013）僅認為冥想可「搭配傳統療法」使用，目前「尚無足夠數據做出正式推薦」，絕非取代藥物。"
-        },
-        {
-          "id": "C",
-          "text": "Meditation has religious roots and can be practiced alone for stress relief, while the AHA says it may supplement hypertension care though data remain insufficient for formal recommendation.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！精準呈現 4.6 課文立場：冥想源自宗教傳統、可獨自進行（不同於催眠常由治療師引導），正念冥想有助減壓、改善睡眠與止痛；AHA (2013) 則採審慎態度——可與傳統高血壓治療「並用」，但目前尚不足以做出正式推薦。"
-        },
-        {
-          "id": "D",
-          "text": "Mindfulness meditation works by blocking awareness of internal bodily sensations entirely, whereas hypnosis works exclusively through religious chanting.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "定義顛倒！正念冥想（mindfulness）強調「覺察並專注於內在歷程或外在當下對象（focusing attention on an internal process or external object）」，而非阻斷內在覺察；催眠也不依賴宗教吟誦。"
-        }
-      ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "冥想 vs 催眠關鍵分野：冥想＝源於宗教、可獨自練習、正念覺察當下；AHA 對冥想降血壓立場＝可「搭配傳統治療」，但「尚無足夠數據正式推薦」。"
-    },
-    {
-      "id": "ch04-p2-01",
-      "chapterId": "ch04",
-      "part": "II",
-      "type": "multi",
-      "sectionRef": "4.1–4.2 Circadian Rhythms, Sleep Debt & Sleep Theories",
-      "trapTypes": ["direction_reversal", "one_word_poison"],
-      "difficulty": "medium",
-      "stem": "A team of hospital nurses working rotating shifts (early morning Monday, overnight Tuesday, evening Wednesday) report persistent exhaustion, irritability, and falling asleep within two minutes whenever they lie down on their days off. Which of the following statements are consistent with sleep research in Chapter 4? (Select all that apply; there may be more than one or no correct answers.)",
-      "options": [
-        {
-          "id": "A",
-          "text": "Falling asleep unusually quickly during subsequent sleep opportunities demonstrates homeostatic sleep rebound and suggests accumulated sleep debt.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！長期缺眠累積睡眠債（sleep debt），使人躺下時極快入睡（shorter sleep latency），展現睡眠的恆定調節機制「睡眠反彈（sleep rebound）」。"
-        },
-        {
-          "id": "B",
-          "text": "Higher core body temperature during the circadian cycle is associated with peak sleepiness in the early morning, whereas lower body temperature is associated with peak afternoon alertness.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "錯誤（溫度與警覺度方向反轉）！4.1 明確指出：較高體溫（下午達峰）對應「警覺（alertness）」，較低體溫（清晨最低點）對應「嗜睡（sleepiness）」（Figure 4.2）。"
-        },
-        {
-          "id": "C",
-          "text": "Strategic exposure to bright light during working shifts and dark exposure during off-duty hours can help realign circadian rhythms and reduce insomnia or depressive symptoms.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！因生理時鐘（SCN）受光線驅動，Huang et al. (2013) 證實值班時照強光、休息時避光有助改善輪班者的失眠、焦慮與憂鬱症狀。"
-        },
-        {
-          "id": "D",
-          "text": "Cross-species comparative research strongly confirms the evolutionary energy-conservation hypothesis, demonstrating a strong positive correlation between species' energetic demands and sleep duration.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "錯誤（實證方向反轉）！4.2 明確指出節能假說缺乏研究支持，Capellini et al. (2008) 甚至發現能量需求與睡眠時長之間呈「負相關（negative correlation）」！"
-        },
-        {
-          "id": "E",
-          "text": "Severe sleep deprivation can impair cognitive and motor functioning as much as—or more than—alcohol intoxication, and staying awake for 48 consecutive hours can cause hallucinations.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！Williamson & Feyer (2000) 指出睡眠剝奪對認知與動作的損害可比擬甚至超越酒醉；連續清醒 48 小時即可能出現幻覺（4.1）。"
-        }
-      ],
-      "correctAnswers": ["A", "C", "E"],
-      "takeawayZh": "牢記兩大易反轉數據：(1) 高體溫＝警覺、低體溫＝想睡；(2) 演化節能與避敵說缺乏強實證（能量需求與睡眠甚至呈負相關），記憶與認知鞏固理論才有強力實證支持。"
-    },
-    {
-      "id": "ch04-p2-02",
-      "chapterId": "ch04",
-      "part": "II",
-      "type": "multi",
-      "sectionRef": "4.3–4.4 Sleep Stages, EEG & Insomnia Treatment",
-      "trapTypes": ["direction_reversal", "concept_swap"],
-      "difficulty": "medium",
-      "stem": "Which of the following statements about sleep stages, brain wave activity, and insomnia management are correct? (Select all that apply.)",
-      "options": [
-        {
-          "id": "A",
-          "text": "People awakened from NREM Stage 1 sleep frequently report that they had not been asleep, whereas people showing elevated alpha wave activity during NREM Stage 3 often wake feeling unrefreshed regardless of sleep duration.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！Stage 1 為過渡淺眠期，被叫醒者常自認沒睡著；而 Stone et al. (2008) 發現若在 Stage 3 深睡期夾雜較多 Alpha 波，即使睡再久醒來仍覺得沒睡飽。"
-        },
-        {
-          "id": "B",
-          "text": "During NREM Stage 2 sleep, sleep spindles are rapid bursts of higher-frequency waves linked to learning and memory, while K-complexes are very high-amplitude patterns that may occur in response to environmental stimuli.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！Stage 2 的兩大標誌性波形及其功能（spindles → 學習記憶；K-complexes → 對外界刺激的警覺橋樑）完全符合 4.3 原文。"
-        },
-        {
-          "id": "C",
-          "text": "Having an alcoholic drink shortly before bedtime is recommended as a healthy way to deepen REM sleep and prevent middle-of-the-night awakenings.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "錯誤（效果完全相反）！4.4 Everyday Connection 明確警告：酒精雖讓人自以為容易入睡，實則會「破壞 REM 睡眠並導致頻繁夜醒（disrupts REM sleep and leads to frequent awakenings）」。"
-        },
-        {
-          "id": "D",
-          "text": "Cognitive-behavioral therapy (CBT) has been shown to be quite effective for treating insomnia, whereas routine use of sleep medications can cause dependence, alter the sleep cycle, and increase insomnia over time.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！4.4 指出 CBT 透過壓力管理與修正不良睡眠習慣高度有效；相反地，安眠藥應謹慎少用，否則會產生依賴、改變睡眠結構並長期加劇失眠。"
-        },
-        {
-          "id": "E",
-          "text": "As a healthy sleeper progresses from alert wakefulness into NREM Stage 3 slow-wave sleep, EEG brain waves progressively increase in frequency (Hz) while decreasing in amplitude.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "錯誤（頻率與振幅方向寫反）！隨睡眠加深（Beta → Alpha → Theta → Delta），腦波是頻率「下降（decrease in frequency）」、振幅「上升（increase in amplitude）」！"
-        }
-      ],
-      "correctAnswers": ["A", "B", "D"],
-      "takeawayZh": "腦波口訣「睡越深、波越慢、波越高」（頻率降、振幅升）；酒精會破壞 REM 且導致夜醒，切勿被日常迷思誤導！"
-    },
-    {
-      "id": "ch04-p2-03",
-      "chapterId": "ch04",
-      "part": "II",
-      "type": "multi",
-      "sectionRef": "4.4–4.5 Sleep Disorders, SIDS & Substance Categories",
-      "trapTypes": ["direction_reversal", "concept_swap", "one_word_poison"],
-      "difficulty": "hard",
-      "stem": "Which of the following statements accurately reflect research on sleep disorders and psychoactive drugs? (Select all that apply.)",
-      "options": [
-        {
-          "id": "A",
-          "text": "REM sleep behavior disorder (RBD) is so robustly associated with neurodegenerative diseases such as Parkinson's disease that clinicians view it as a potential diagnostic aid.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！4.4 指出 RBD 與帕金森氏症等神經退化疾病的關聯極為強健（Ferini-Strambi, 2011），被視為潛在輔助診斷線索。"
-        },
-        {
-          "id": "B",
-          "text": "To minimize the risk of Sudden Infant Death Syndrome (SIDS), caregivers should place infants to sleep on their stomachs wearing warm caps with soft blankets and padded crib bumpers.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "錯誤（安全指引全數反轉）！預防 SIDS 應讓嬰兒「仰睡（on their backs）」，「不可」戴帽子以防過熱（hyperthermia），且嬰兒床內「不可」放毛毯、枕頭或防撞床圍等窒息風險物！"
-        },
-        {
-          "id": "C",
-          "text": "Because methadone is an emergency overdose-reversal drug like naloxone, it is used exclusively to revive patients experiencing fatal heroin overdoses rather than to ease ongoing withdrawal.",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "錯誤（藥物用途對調）！美沙酮（Methadone）是較低欣快感的合成鴉片，用於美沙酮診所長期「緩解戒斷症狀（manage withdrawal）」；緊急逆轉過量呼吸抑制的藥物才是 Naloxone！"
-        },
-        {
-          "id": "D",
-          "text": "Restless leg syndrome causes uncomfortable leg sensations during periods of inactivity that are relieved by moving the legs, and it is associated with chronic kidney disease and diabetes.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！4.4 指出不寧腿症候群（RLS）於靜止或入睡時腿部不適、刻意移動雙腿可緩解，且與慢性腎病及糖尿病等內科疾病相關。"
-        },
-        {
-          "id": "E",
-          "text": "In general, hallucinogens are not thought to carry the same high potential for abuse as stimulants, depressants, or opioids, and they vary widely in which neurotransmitter systems they affect.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！4.5 原文明確指出迷幻劑影響的神經傳導系統差異極大（如血清素 vs NMDA 麩胺酸），且整體而言不具備與其他三類藥物同等級的高濫用潛力。"
-        }
-      ],
-      "correctAnswers": ["A", "D", "E"],
-      "takeawayZh": "快速檢核：SIDS＝仰睡＋不戴帽＋無鬆軟物；Methadone＝緩解戒斷 vs Naloxone＝緊急逆轉過量；RBD ↔ 帕金森氏症。"
-    },
-    {
-      "id": "ch04-p2-04",
-      "chapterId": "ch04",
-      "part": "II",
-      "type": "multi",
-      "sectionRef": "4.1, 4.4–4.6 Comprehensive High-Vigilance Review",
-      "trapTypes": ["none_true_trap", "direction_reversal", "absolute_wording", "one_word_poison"],
-      "difficulty": "hard",
-      "stem": "Which of the following statement(s) is true according to Chapter 4 on circadian biology, sleep disorders, psychoactive substances, and altered states of consciousness? (Note: There may be more than one correct answer, or NO correct answers.)",
-      "options": [
-        {
-          "id": "A",
-          "text": "Melatonin release from the pineal gland is stimulated by bright daylight exposure and inhibited by darkness at night.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "錯誤（光暗調控反轉）！4.1 明確指出褪黑激素的分泌是由「黑暗刺激、光線抑制（stimulated by darkness and inhibited by light）」。"
-        },
-        {
-          "id": "B",
-          "text": "Narcoleptic sleep attacks are triggered almost exclusively by quiet boredom and typically leave sufferers feeling groggy and unrefreshed upon waking.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "錯誤（雙重反轉）！4.4 特別指出猝睡症發作令人意外地常由「高度情緒喚起或壓力（heightened arousal or stress）」誘發，且發作結束醒來時患者通常感到「精神煥發（feel refreshed）」！"
-        },
-        {
-          "id": "C",
-          "text": "Central nervous system depressants such as alcohol, barbiturates, and benzodiazepines calm neural activity by acting as GABA antagonists that block negatively charged chloride (Cl-) ions from entering neurons.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "錯誤（致效劑／拮抗劑機制反轉）！酒精、巴比妥酸鹽與苯二氮平類都是「GABA 致效劑（agonists）」，它們會「開啟」氯離子通道讓帶負電的 Cl⁻ 流入神經元使神經元更不易放電（Figure 4.15）。"
-        },
-        {
-          "id": "D",
-          "text": "Vaping (e-cigarettes) delivers liquid nicotine without tobacco smoke and has been scientifically confirmed as a safe alternative free from severe lung disease risks.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "錯誤（過時說法陷阱）！4.5 明確指出電子煙雖然「起初（originally）」曾被宣稱為安全替代品，但現已證實「非常危險，已導致嚴重肺部疾病與死亡（Shmerling, 2019）」。"
-        },
-        {
-          "id": "E",
-          "text": "Empirical reviews show that hypnosis produces dramatic enhancements in memory recall, and the American Heart Association officially recommends meditation as a proven standalone replacement for hypertension medication.",
-          "isCorrect": false,
-          "trapType": "absolute_wording",
-          "explanationZh": "錯誤（過度誇大與絕對化）！催眠對記憶或技能的提升「非常有限（very modest, Raz 2011）」；美國心臟協會（AHA）僅表示冥想可「搭配傳統治療」使用，且目前「尚無足夠數據做出正式推薦（not sufficient data, Brook et al. 2013）」。"
-        }
-      ],
-      "correctAnswers": [],
-      "takeawayZh": "⚠️ 高戒心「全不選（None are true）」綜合陷阱題！這 5 句每一句都精準踩在 Ch. 4 最容易記反的細節（褪黑激素光暗、猝睡症誘因與醒後感受、GABA agonist 開氯通道、電子煙危害、催眠記憶與 AHA 立場），答案是 0 項全錯！"
-    },
-    {
-      "id": "ch04-p2-05",
-      "chapterId": "ch04",
-      "part": "II",
-      "type": "multi",
-      "sectionRef": "4.5 Substance Use and Abuse (Opioids, Stimulants & Dependence)",
-      "trapTypes": ["concept_swap", "direction_reversal", "one_word_poison"],
-      "difficulty": "hard",
-      "stem": "Which of the following statements about opioids, stimulants, and substance dependence are accurate according to Section 4.5? (Select all that apply; there may be more than one or no correct answers.)",
-      "options": [
-        {
-          "id": "A",
-          "text": "Natural opium-poppy derivatives such as morphine and codeine are termed synthetic opioids, whereas laboratory-made fentanyl and methadone are termed natural opiates.",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "錯誤（名詞對調）！源自天然罌粟的嗎啡與可待因稱「Opiates」；實驗室合成的芬太尼、羥考酮與美沙酮才是「Synthetic opioids」。"
-        },
-        {
-          "id": "B",
-          "text": "Patients prescribed opioid painkillers can develop physical addiction in less than a week, and rebound pain during withdrawal is frequently mistaken for the original medical condition, motivating continued drug use.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！4.5 原文明確提醒：處方鴉片類止痛藥不到一週即可造成身體依賴，而戒斷引發的疼痛反彈常被誤認為原傷病未癒，進而驅動患者持續服藥（NIH, 2019）。"
-        },
-        {
-          "id": "C",
-          "text": "Chronic abuse of stimulants such as cocaine and amphetamines progressively increases baseline levels of monoamine neurotransmitters (dopamine, norepinephrine, and serotonin), preventing depressed mood during crashes.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "錯誤（神經傳導方向反轉）！4.5 明確指出重複濫用興奮劑會「耗竭（depletion）」單胺類神經傳導物質（多巴胺、正腎上腺素、血清素），導致藥效退去時出現情緒低落與強迫性再度尋藥！"
-        },
-        {
-          "id": "D",
-          "text": "Because caffeine is legal and relatively mild, clinical research confirms it cannot trigger severe substance dependence or worsen depressive symptoms even at extreme daily doses.",
-          "isCorrect": false,
-          "trapType": "absolute_wording",
-          "explanationZh": "錯誤（絕對化陷阱）！Kromann & Nielson (2012) 記載的每日飲用 3 公升含咖啡因汽水個案即符合所有物質依賴標準，且嚴重惡化憂鬱與代謝健康，減量後才好轉。"
-        },
-        {
-          "id": "E",
-          "text": "Drug tolerance occurs when a user requires progressively larger doses to achieve effects previously experienced at lower doses, which can escalate intake to dangerous overdose levels.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！精準符合 4.5 對耐受性（tolerance）與其導致危險過量風險的定義。"
-        }
-      ],
-      "correctAnswers": ["B", "E"],
-      "takeawayZh": "4.5 細節防雷：Opiates（天然）vs Synthetic opioids（合成）；處方鴉片 <1 週即可生理成癮；長期濫用興奮劑會「耗竭」單胺類（DA/NE/5-HT）而非提升基準值。"
-    },
-    {
-      "id": "ch04-p2-06",
-      "chapterId": "ch04",
-      "part": "II",
-      "type": "multi",
-      "sectionRef": "4.1–4.6 High-Precision Cross-Section Discrimination",
-      "trapTypes": ["one_word_poison", "concept_swap", "direction_reversal"],
-      "difficulty": "hard",
-      "stem": "Examine the five statements below carefully. Which statement(s) accurately reflect research in Chapter 4? (Select all that apply; there may be only one, several, or no correct answers.)",
-      "options": [
-        {
-          "id": "A",
-          "text": "During REM sleep, complete paralysis extends to both voluntary skeletal muscles and involuntary muscles controlling circulation and respiration.",
-          "isCorrect": false,
-          "trapType": "one_word_poison",
-          "explanationZh": "錯誤（單字混毒）！REM 睡眠只會麻痺隨意骨骼肌，「維持循環與呼吸的肌肉並不受麻痺影響（except those that make circulation and respiration possible）」，否則人在 REM 期會窒息死亡！"
-        },
-        {
-          "id": "B",
-          "text": "Sleep spindles and K-complexes are the hallmark EEG features of NREM Stage 3 slow-wave sleep, whereas delta waves define NREM Stage 1.",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "錯誤（階段錯置）！睡眠紡錘波與 K-複合波出現在「NREM Stage 2」，Delta 波則是「NREM Stage 3」的主導腦波（Stage 1 是 Alpha 轉 Theta）。"
-        },
-        {
-          "id": "C",
-          "text": "In Rosalind Cartwright's empirical research on divorcing women, waking thoughts about former spouses showed zero correlation with the content of their REM dreams.",
-          "isCorrect": false,
-          "trapType": "direction_reversal",
-          "explanationZh": "錯誤（研究結果反轉）！Cartwright et al. (2006) 正好發現白天想念前夫的頻率與前夫出現在 REM 夢境中的次數呈「顯著正相關」，支持夢境反映清醒重要生活事件。"
-        },
-        {
-          "id": "D",
-          "text": "Hypnosis typically involves four components—guiding focus onto one thing, promoting comfort and relaxation, fostering openness to the process, and encouraging imagination—and most people are at least moderately hypnotizable.",
-          "isCorrect": true,
-          "trapType": null,
-          "explanationZh": "正確！完全吻合 4.6 原文對催眠四大要素與可催眠性比例（most people are at least moderately hypnotizable, Kihlstrom 2013）的描述。"
-        },
-        {
-          "id": "E",
-          "text": "The pineal gland secretes growth hormone, FSH, and LH during sleep, whereas the pituitary gland secretes melatonin in response to darkness.",
-          "isCorrect": false,
-          "trapType": "concept_swap",
-          "explanationZh": "錯誤（兩大內分泌腺體對調）！分泌生長激素、FSH、LH 的是「腦垂腺（pituitary gland）」；在黑暗中分泌褪黑激素的才是「松果體（pineal gland）」！"
-        }
-      ],
-      "correctAnswers": ["D"],
-      "takeawayZh": "精準單選型 Part II（僅 1 項正確）：A 錯在呼吸循環肌不受 REM 麻痺；B 錯置 Stage 2/3；C 反轉 Cartwright 正相關結果；E 互換松果體與腦垂腺——唯有 D 完全正確！"
-    }
-  ]
+    "chapterId":  "ch04",
+    "titleEn":  "States of Consciousness",
+    "titleZh":  "意識狀態",
+    "styleGuideVersion":  "CUHK-Midterm-Aligned-v2-Expanded21",
+    "questions":  [
+                      {
+                          "id":  "ch04-p1-01",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.1–4.2 Circadian Rhythms, Brain Areas \u0026 Sleep Hormones",
+                          "trapTypes":  [
+                                            "concept_swap"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "In a biological psychology review session, a student maps four brain or endocrine structures to their specific roles in sleep regulation: (1) houses the suprachiasmatic nucleus (SCN) biological clock; (2) secretes melatonin to regulate biological rhythms and immune function; (3) secretes growth hormone, FSH, and LH during sleep; (4) plays an important role in regulating REM sleep. Which sequence accurately identifies (1), (2), (3), and (4), respectively?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "(1) Thalamus; (2) Pituitary gland; (3) Pineal gland; (4) Hypothalamus",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "四項全數錯置！SCN 位於下視丘（hypothalamus）而非丘腦；分泌褪黑激素的是松果體（pineal gland）而非腦垂腺；分泌生長激素、FSH、LH 的才是腦垂腺（pituitary gland）；調控 REM 睡眠的則是橋腦（pons）。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "(1) Hypothalamus; (2) Pineal gland; (3) Pituitary gland; (4) Pons",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！(1) 下視丘（Hypothalamus）內的 SCN 接收視網膜光訊號作為生理時鐘；(2) 松果體（Pineal gland）於黑暗中分泌褪黑激素；(3) 腦垂腺（Pituitary gland）於睡眠時分泌 FSH、LH 與生長激素；(4) 橋腦（Pons）負責調控 REM 睡眠（下視丘與丘腦則合作調控慢波睡眠）。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "(1) Hypothalamus; (2) Pituitary gland; (3) Pineal gland; (4) Thalamus",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "(2)、(3)、(4) 全部對調！最常考的腺體陷阱正是把「松果體（褪黑激素）」與「腦垂腺（生長激素/FSH/LH）」互換；而丘腦（Thalamus）是與下視丘合作調控「慢波睡眠」，非 REM。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "(1) Pineal gland; (2) Hypothalamus; (3) Pituitary gland; (4) Pons",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "(1) 與 (2) 互換！SCN 屬於下視丘（Hypothalamus）而非松果體，褪黑激素才是松果體（Pineal gland）分泌。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "B"
+                                             ],
+                          "takeawayZh":  "必背睡眠解剖配對：SCN＝下視丘；Melatonin＝松果體；GH / FSH / LH＝腦垂腺；慢波睡眠＝下視丘＋丘腦；REM＝橋腦（Pons）。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-02",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.3 Stages of Sleep",
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "direction_reversal"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "In a CUHK sleep laboratory, a researcher records four 30-second EEG epochs from a healthy participant over one night, summarized in the table below. Which mapping of Epochs 1–4 to sleep/wake stages is most accurate?",
+                          "table":  {
+                                        "headers":  [
+                                                        "Epoch",
+                                                        "Dominant Frequency",
+                                                        "Relative Amplitude",
+                                                        "Distinguishing Features"
+                                                    ],
+                                        "rows":  [
+                                                     [
+                                                         "Epoch 1",
+                                                         "13–30 Hz",
+                                                         "Lowest",
+                                                         "High variability; alert wakefulness"
+                                                     ],
+                                                     [
+                                                         "Epoch 2",
+                                                         "4–7 Hz",
+                                                         "Moderate",
+                                                         "Interrupted by brief high-freq bursts \u0026 sudden very high-amplitude spikes"
+                                                     ],
+                                                     [
+                                                         "Epoch 3",
+                                                         "\u003c 3 Hz",
+                                                         "Highest",
+                                                         "Slow, regular waves; very difficult to awaken"
+                                                     ],
+                                                     [
+                                                         "Epoch 4",
+                                                         "Wake-like mixed",
+                                                         "Low",
+                                                         "Darting eye movements + voluntary muscle paralysis"
+                                                     ]
+                                                 ]
+                                    },
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Epoch 1: Beta (Awake); Epoch 2: NREM Stage 2 (spindles \u0026 K-complexes); Epoch 3: NREM Stage 3 (Delta / slow-wave); Epoch 4: REM sleep",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！Epoch 1（13–30 Hz 最高頻、最低振幅）＝清醒 Beta 波；Epoch 2（Theta 4–7 Hz 穿插高頻突發睡眠紡錘波與極高振幅 K-複合波）＝NREM Stage 2；Epoch 3（\u003c3 Hz 最低頻、最高振幅 Delta 波）＝NREM Stage 3 慢波深睡；Epoch 4（似清醒腦波＋眼球快動＋肌肉麻痺）＝REM 矛盾睡眠。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Epoch 1: Alpha (NREM Stage 1); Epoch 2: NREM Stage 1 (Theta); Epoch 3: REM sleep; Epoch 4: NREM Stage 3",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "全面錯置！Alpha 波是 8–12 Hz 而非 13–30 Hz；睡眠紡錘波與 K-複合波出現於 Stage 2 而非 Stage 1；Epoch 3 與 Epoch 4 亦將深睡與 REM 互換。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Epoch 1: Beta (Awake); Epoch 2: NREM Stage 3 (spindles \u0026 K-complexes); Epoch 3: NREM Stage 2 (Delta); Epoch 4: REM sleep",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "Stage 2 與 Stage 3 特徵互換！Spindles \u0026 K-complexes 屬於 Stage 2，而 \u003c3 Hz 的高振幅 Delta 波屬於 Stage 3 慢波睡眠。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Epoch 1: Beta (Awake); Epoch 2: NREM Stage 2 (Alpha); Epoch 3: NREM Stage 3 (Theta); Epoch 4: NREM Stage 1 (paradoxical sleep)",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "腦波名稱與矛盾睡眠歸屬皆誤：Stage 2 背景為 Theta（4–7 Hz），Stage 3 為 Delta（\u003c3 Hz），而「矛盾睡眠（paradoxical sleep）」專指 REM 期而非 Stage 1。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "A"
+                                             ],
+                          "takeawayZh":  "仿 Midterm Q9/Q17 表格配對題：牢記頻率階梯 Beta (13–30) → Alpha (8–12) → Theta (4–7) → Delta (\u003c3)，以及 Stage 2＝Spindles + K-complexes、REM＝Paradoxical sleep。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-03",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.3 Stages of Sleep (Dreams)",
+                          "trapTypes":  [
+                                            "concept_swap"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "After a difficult breakup, Yan repeatedly dreams about packing suitcases in an empty apartment. Four theorists interpret her dreams differently: (1) distinguishes the literal suitcase storyline from its hidden unconscious symbolism; (2) links recurring dream symbols to universal archetypes in a shared human repository; (3) argues her dreams empirically reflect important waking life events occupying her thoughts; (4) views dreaming as a brain-constructed \u0027protoconsciousness\u0027 virtual reality synthesized from REM neural firing. Which sequence matches theorists (1)–(4), respectively?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "(1) Jung; (2) Freud; (3) Hobson; (4) Cartwright",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "兩對理論家皆互換！(1) 外顯／潛隱內容是 Freud，(2) 集體潛意識與原型是 Jung；(3) 反映重要清醒生活事件（離婚研究實證）是 Rosalind Cartwright，(4) 激活統整／原意識是 Alan Hobson。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "(1) Freud; (2) Jung; (3) Cartwright; (4) Hobson",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！(1) Freud（manifest vs. latent content）；(2) Jung（collective unconscious \u0026 archetypes）；(3) Rosalind Cartwright（離婚女性追蹤研究證實夢境反映清醒時掛心的事件）；(4) Alan Hobson（activation-synthesis 更新為 protoconsciousness 虛擬實境）。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "(1) Freud; (2) Cartwright; (3) Jung; (4) LaBerge",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "(2)、(3)、(4) 錯置：LaBerge (1990) 研究的是「清醒夢（lucid dreams，察覺並控制夢境）」，而非 protoconsciousness 理論（Hobson）。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "(1) Hobson; (2) Jung; (3) Freud; (4) Cartwright",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "(1)、(3)、(4) 錯置：Hobson 反對 Freud 的潛意識象徵解夢，主張夢始於神經活動統整與原意識。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "B"
+                                             ],
+                          "takeawayZh":  "四大做夢人物速記：Freud（Manifest/Latent）、Jung（Archetypes）、Cartwright（實證：清醒重要生活事件）、Hobson（Activation-synthesis / Protoconsciousness）；另記 LaBerge＝Lucid dreams。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-04",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.4 Sleep Problems and Disorders",
+                          "trapTypes":  [
+                                            "concept_swap"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "Compare three clinical sleep cases: (1) A 68-year-old man frequently kicks, punches, and yells during disturbing dreams, accidentally injuring his spouse while recalling none of the movements upon waking; (2) A 7-year-old boy abruptly sits up screaming in panic, appears awake yet cannot be consoled, remembers nothing afterward, and falls right back asleep; (3) A 24-year-old woman suddenly loses muscle tone in her knees and falls asleep for 10 minutes whenever she bursts out laughing, waking up feeling refreshed. Which set of diagnoses and sleep-phase features is most accurate?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "(1) Night terrors (REM); (2) REM sleep behavior disorder (NREM); (3) Central sleep apnea",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "期別與病名全數顛倒！夜驚（Night terrors）發生於 NREM 期，而 RBD 發生於 REM 期；(3) 情緒激動誘發突發睡眠＋肌無力（cataplexy）是猝睡症（narcolepsy）而非呼吸中止症。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "(1) REM sleep behavior disorder (failure of REM paralysis); (2) Night terrors (NREM parasomnia); (3) Narcolepsy with cataplexy",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！(1) REM 期應有的肌肉麻痺失效而把惡夢演成暴力動作且事後無記憶 ＝ RBD（與帕金森氏症高度相關）；(2) 發生於 NREM 期、恐慌尖叫、安撫無效、無記憶且迅速回睡 ＝ Night terrors；(3) 情緒激動誘發不可抗拒入睡＋肌張力喪失（cataplexy）且醒來精神煥發 ＝ Narcolepsy！"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "(1) Somnambulism (NREM); (2) REM nightmares (REM); (3) REM sleep behavior disorder",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "高難度混淆選項！(1) 在惡夢中拳打腳踢並誤傷枕邊人典型屬於 RBD 而非一般夢遊；(2) 一般 REM 噩夢醒後「記得清楚」且可被安撫，安撫無效又無記憶的是 NREM「夜驚」；(3) 清醒時突然喪失肌張力是猝睡症的 cataplexy，與 RBD（睡眠時喪失麻痺）剛好相反！"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "(1) Narcolepsy with cataplexy; (2) Night terrors (REM); (3) Obstructive sleep apnea",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "(1) 和 (3) 錯置，且 (2) 錯誤把夜驚標為 REM（夜驚發生於 NREM 期）。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "B"
+                                             ],
+                          "takeawayZh":  "睡眠障礙黃金對照：RBD＝REM 期「該麻痺沒麻痺」；Cataplexy（猝睡症）＝清醒時「不該麻痺卻麻痺」；Night terrors＝NREM 期尖叫無記憶安撫無效（非 REM 噩夢）！",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-05",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.4 Sleep Problems and Disorders",
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "one_word_poison",
+                                            "direction_reversal"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "A sleep clinic evaluates two patients who repeatedly stop breathing for 15–20 seconds during sleep, along with a third patient experiencing chronic sleepwalking (somnambulism) and co-occurring sleep-related breathing problems. Which statement is most accurate based on Chapter 4?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "When breathing stops because of disrupted signals from the brain rather than a blocked airway, it is classified as obstructive sleep apnea and has no link to cardiovascular disease.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "雙重錯誤！大腦呼吸調控訊號中斷屬於「中樞型睡眠呼吸中止症（central sleep apnea）」而非阻塞型；且課本明確指出睡眠呼吸中止症會「加劇心血管疾病（exacerbate cardiovascular disease）」。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Central sleep apnea stems from disrupted brain signals regulating breathing (unlike obstructive apnea\u0027s blocked airway); in sleepwalkers with co-occurring breathing problems, treating the breathing disorder markedly reduced sleepwalking whereas benzodiazepines did not alleviate it.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！精準對應 4.4 兩處關鍵細節：(1) Central sleep apnea＝大腦訊號中斷 vs Obstructive sleep apnea＝氣道堵塞（White, 2005）；(2) Guilleminault et al. (2005) 發現苯二氮平類無法改善夢遊，但治好伴隨的睡眠呼吸問題後，所有患者的夢遊均大幅減少！"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sleep apnea occurs exclusively in overweight individuals whose airways collapse, so normal-weight sleepers who loudly snore or gasp for air do not require screening.",
+                                              "isCorrect":  false,
+                                              "trapType":  "absolute_wording",
+                                              "explanationZh":  "絕對化陷阱！雖然過重者較常見，但課本 4.4 特別強調「Anyone, regardless of their weight（不論體重為何）」只要大聲打鼾或睡中喘氣都應接受檢查，且中樞型並非氣道塌陷。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Benzodiazepines reliably cure somnambulism by inducing REM sleep, whereas CPAP masks treat sleep apnea by delivering amphetamine-like stimulants to keep airways open.",
+                                              "isCorrect":  false,
+                                              "trapType":  "one_word_poison",
+                                              "explanationZh":  "多重錯誤！苯二氮平類並未有效緩解夢遊；CPAP 是靠氣泵輸送持續正壓「空氣」撐開氣道，而不是輸送安非他命（安非他命類用於治療猝睡症）。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "B"
+                                             ],
+                          "takeawayZh":  "細節得分關鍵：Obstructive＝氣道堵塞、Central＝大腦訊號中斷；夢遊合併呼吸問題時，治療呼吸問題比吃 Benzodiazepines 有效（Guilleminault et al., 2005）。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-06",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.5 Substance Use and Abuse",
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "direction_reversal"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "Although caffeine, nicotine, cocaine, and amphetamines are all classified as stimulants, they act on distinct neurotransmitter systems—just as hallucinogens vary in their synaptic targets. Which set of drugs and primary neurotransmitter mechanisms is most accurate?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Caffeine: adenosine antagonist; Nicotine: acetylcholine receptors; LSD: serotonin agonist; PCP \u0026 ketamine: NMDA glutamate receptor antagonists.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！四組極易混的神經傳導受體完全精準：咖啡因阻斷促眠的腺苷受體（adenosine antagonist）；尼古丁作用於乙醯膽鹼受體（ACh）；LSD 與 mescaline 為血清素致效劑（serotonin agonist）；PCP 與 ketamine 為 NMDA 麩胺酸受體拮抗劑（antagonist）。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Caffeine: dopamine reuptake blocker; Nicotine: GABA agonist; LSD: NMDA glutamate antagonist; PCP \u0026 ketamine: serotonin agonists.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "四組全數調包！阻斷多巴胺再回收的是古柯鹼／安非他命；GABA 致效劑是酒精與苯二氮平類；LSD 與 PCP/Ketamine 的受體機制剛好寫反！"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Caffeine: adenosine agonist; Nicotine: endogenous opioid agonist; Cocaine: GABA agonist; Alcohol: dopamine antagonist.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "致效劑／拮抗劑方向反轉＋受體錯置！腺苷本身「促進睡眠」，若咖啡因是腺苷「致效劑」會讓人想睡，咖啡因是「拮抗劑（antagonist）」才能提神；酒精才是 GABA 致效劑。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Amphetamines: block dopamine reuptake without stimulating release; Caffeine: serotonin antagonist; Benzodiazepines: glutamate agonists.",
+                                              "isCorrect":  false,
+                                              "trapType":  "one_word_poison",
+                                              "explanationZh":  "細微混毒陷阱！只阻斷多巴胺再回收的是古柯鹼，安非他命則是「同時阻斷再回收並促進多巴胺釋放（in addition to stimulating its release）」；咖啡因主作用於腺苷；苯二氮平類是 GABA 致效劑。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "A"
+                                             ],
+                          "takeawayZh":  "藥物受體終極對照表：抑制劑＝GABA agonist；古柯鹼＝DA reuptake blocker；安非他命＝DA reuptake blocker + release；咖啡因＝Adenosine antagonist；尼古丁＝ACh receptors；LSD＝Serotonin agonist；PCP/Ketamine＝NMDA glutamate antagonist。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-07",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.5 Substance Use and Abuse",
+                          "trapTypes":  [
+                                            "double_negative",
+                                            "direction_reversal"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "Which of the following statements about substance use disorders, drug withdrawal, and psychoactive medications is NOT accurate according to Chapter 4?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Withdrawal symptoms are typically opposite to the effects of the drug, and withdrawal from long-term heavy alcohol or barbiturate use can be life-threatening without medical supervision.",
+                                              "isCorrect":  false,
+                                              "trapType":  null,
+                                              "explanationZh":  "此項陳述「正確」，故不符合 NOT 的要求。中樞抑制劑（特別是長期高劑量酒精與巴比妥酸鹽）戒斷會引發危險亢奮並可能致命，須在醫療監護下戒斷。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Psychological dependence (drug craving) was added to DSM-5 diagnostic criteria because physical dependence (tolerance and withdrawal) alone can occur with non-abused prescribed medications.",
+                                              "isCorrect":  false,
+                                              "trapType":  null,
+                                              "explanationZh":  "此項陳述「正確」（4.5 原文精確觀點），單靠生理依賴無法充分判定物質使用障礙，故不符合 NOT 的要求。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Opioid withdrawal (such as discontinuing heroin or oxycodone) is generally life-threatening, whereas alcohol withdrawal typically causes only uncomfortable flu-like symptoms that are not life-threatening.",
+                                              "isCorrect":  true,
+                                              "trapType":  "double_negative",
+                                              "explanationZh":  "正確！本題選「不正確（NOT accurate）」的敘述——此選項把兩者的戒斷致死性完全寫反！課本明確指出：鴉片類（Opioids）戒斷雖如重感冒般極度痛苦，卻「不會致命（not life-threatening, Julien 2005）」；相反地，長期高劑量「酒精與巴比妥酸鹽」的戒斷才可能危及生命（life-threatening）！"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Stimulant medications such as amphetamines are paradoxically prescribed for ADHD because they increase neurotransmitter activity in brain areas involved in impulse control, including the prefrontal cortex and basal ganglia.",
+                                              "isCorrect":  false,
+                                              "trapType":  null,
+                                              "explanationZh":  "此項陳述「正確」（4.5 原文對 ADHD 興奮劑療效機制的完整解釋），故不符合 NOT 的要求。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "C"
+                                             ],
+                          "takeawayZh":  "極易答錯的常識反直覺考點：會直接「戒斷致死」的是長期重度「酒精／巴比妥酸鹽」；鴉片類致死主因是「過量（overdose 呼吸抑制）」，戒斷本身雖極痛苦（類重感冒）卻通常不致死！",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-08",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.6 Other States of Consciousness",
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "In Ernest Hilgard\u0027s classic ice-water experiment, hypnotized participants were told they would feel no pain while their arm was submerged in ice water, yet were told they could press a button if they felt pain. Although they verbally reported feeling no pain, they pressed the button. How do the two major theories of hypnosis differ in explaining hypnotic behavior?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Dissociation theory interprets Hilgard\u0027s finding as a genuinely dissociated state of consciousness, whereas social-cognitive theory views hypnotic behavior as performing a social role rather than an altered state.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！Hilgard 的冰水實驗支持解離論（dissociation view：意識分離為「口頭不痛」與「按鈕覺痛」兩層）；相對地，Coe \u0026 Sarbin 的社會認知論否認催眠為特殊解離狀態，主張受試者只是在履行「被催眠者」的社會角色期待。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Social-cognitive theory cites Hilgard\u0027s ice-water study as proof of a dissociated state of consciousness, whereas dissociation theory argues that hypnotized people are merely acting out cultural scripts.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "兩大催眠理論立場完全對調！支持解離意識的是 Dissociation theory（Hilgard），主張扮演社會角色期待的才是 Social-cognitive theory（Coe \u0026 Sarbin）。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Both theories agree that fewer than 10% of people are even moderately hypnotizable and that hypnosis requires the same solitary self-practice used in meditation.",
+                                              "isCorrect":  false,
+                                              "trapType":  "one_word_poison",
+                                              "explanationZh":  "雙重錯誤！研究顯示「大多數人至少具中度可催眠性（most people are at least moderately hypnotizable, Kihlstrom 2013）」；且催眠通常由治療師與個案互動進行，可獨自執行（alone）的是冥想（meditation）。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Hilgard\u0027s study proved that hypnosis completely blocks nociceptive signals from reaching the brain and dramatically enhances eyewitness memory accuracy.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "雙重錯誤！受試者按下了疼痛按鈕正表示大腦仍有處理痛覺（只是意識解離）；且課本明確指出催眠對記憶或技能的提升效果「非常有限（very modest, Raz 2011）」。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "A"
+                                             ],
+                          "takeawayZh":  "催眠必考對照：Hilgard 冰水實驗＝Dissociation theory（意識解離）；Coe \u0026 Sarbin＝Social-cognitive theory（扮演社會角色）；記憶增強效果「極有限」。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-09",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.1 What Is Consciousness? (Circadian Alignment \u0026 Chronotypes)",
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "direction_reversal"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "After flying eastward across eight time zones from London to Hong Kong, a flight attendant who naturally prefers late evenings (\u0027night owl\u0027) suffers severe fatigue and insomnia for several days. According to Section 4.1, which explanation and evidence-based intervention is most accurate?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Her evening preference reflects a circadian disorder rather than a normal chronotype, and staying indoors away from bright morning light will accelerate SCN realignment.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "雙重錯誤！偏好早起或晚睡屬於正常的個人「時型（chronotype）」差異而非疾病；且視交叉上核（SCN）仰賴視網膜感光重新校準，避開恰當時機的光線只會延緩調整。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Jet lag occurs because crossing time zones permanently shrinks the pineal gland, so her melatonin cycle can only be reset through high-dose barbiturates.",
+                                              "isCorrect":  false,
+                                              "trapType":  "one_word_poison",
+                                              "explanationZh":  "機制與介入皆錯！時差源於內在晝夜節律與外在環境光暗線索脫節，並非松果體萎縮；巴比妥酸鹽為高風險中樞抑制劑，絕非調整時差的合適手段。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Her evening preference is a normal chronotype, her symptoms reflect jet lag (circadian misalignment with external light-dark cues), and timed exposure to bright light can help realign her internal SCN clock.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！4.1 明確指出：早鳥／夜貓子屬個人「時型（chronotype）」；跨時區導致內在晝夜節律與外界光暗不同步稱為時差（jet lag）；因 SCN 直接接收視網膜光訊號，配合時機的強光照射（bright light exposure）與休息時避光能有效重新校準生理時鐘。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Because human circadian rhythms are controlled solely by homeostatic sleep rebound rather than external light cues, bright light exposure has no effect on jet lag or shift work.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "雙重錯誤！睡眠同時受「晝夜節律（光線驅動 SCN）」與「恆定調節（睡眠反彈）」雙系統控制，光照對調整時差與輪班失調具明確實證效果（Huang et al., 2013）。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "C"
+                                             ],
+                          "takeawayZh":  "時型（Chronotype）＝正常早晚作息偏好；時差（Jet lag）與輪班（Rotating shift work）皆屬晝夜節律失調，可用「強光療法＋避光」重校 SCN。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-10",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.2–4.3 Sleep Theories \u0026 EEG Quality Evidence",
+                          "trapTypes":  [
+                                            "direction_reversal",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "A psychology seminar reviews four empirical findings on why organisms sleep and what determines restorative sleep quality, summarized in the table below. Which conclusion is best supported by this evidence?",
+                          "table":  {
+                                        "headers":  [
+                                                        "Study",
+                                                        "Method / Sample",
+                                                        "Key Empirical Finding"
+                                                    ],
+                                        "rows":  [
+                                                     [
+                                                         "Capellini et al. (2008)",
+                                                         "Cross-species comparative analysis",
+                                                         "Negative correlation between species\u0027 energetic demands and sleep duration"
+                                                     ],
+                                                     [
+                                                         "Lesku et al. (2006)",
+                                                         "Predation risk across mammals",
+                                                         "Species facing higher predatory risk sleep less; no clear link with deep-sleep hours"
+                                                     ],
+                                                     [
+                                                         "Huber et al. (2004); Stickgold (2005)",
+                                                         "Human learning + sleep labs",
+                                                         "Slow-wave sleep after new learning significantly boosts task performance and memory"
+                                                     ],
+                                                     [
+                                                         "Stone et al. (2008)",
+                                                         "Polysomnography of Stage 3",
+                                                         "Higher alpha-wave intrusion during NREM Stage 3 predicts feeling unrefreshed"
+                                                     ]
+                                                 ]
+                                    },
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Comparative data strongly validate the evolutionary energy-conservation hypothesis, while slow-wave sleep plays little role in human memory consolidation.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "兩段結論完全寫反！Capellini et al. 發現能量需求與睡眠時長呈「負相關」，反駁簡單節能說；而 Huber et al. 與 Stickgold 正好證明慢波睡眠顯著強化記憶鞏固。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Mammals facing intense predatory danger evolved longer slow-wave sleep durations to hide safely in the dark, confirming the predation-avoidance hypothesis.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "與 Lesku et al. (2006) 結果相反！高天敵風險物種反而「睡得更少（sleep less）」，且捕食風險與深睡時長並無明確關聯，顯示單純避敵假說過於簡化。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Because alpha waves signify restorative deep sleep, elevated alpha activity during NREM Stage 3 maximizes memory consolidation and morning alertness.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "概念錯置與方向反轉！NREM Stage 3 主導波是低頻高振幅的 Delta 波；Stone et al. (2008) 指出若 Stage 3 混入較多 Alpha 波，受試者醒來反而覺得「沒睡飽（unrefreshed）」。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Simple evolutionary energy-conservation and predation-avoidance hypotheses lack strong comparative support, whereas cognitive memory-consolidation theories are well supported and Stage 3 alpha intrusion undermines subjective restfulness.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！精準整合表內四項實證：(1) 演化節能與避敵說在跨物種資料中缺乏強支持甚至呈反向關聯；(2) 學習後的慢波睡眠能強化記憶與表現；(3) Stage 3 出現較多 Alpha 波會讓睡眠失去提神效果。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "D"
+                                             ],
+                          "takeawayZh":  "睡眠功能實證總結：演化節能說與避敵說證據薄弱（甚至負相關），認知與記憶鞏固理論證據最強；Stage 3 混入 Alpha 波則會導致「睡再久仍累」。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-11",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.3 Stages of Sleep (REM Rebound \u0026 Lucid Dreaming)",
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "direction_reversal"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "During a sleep study, participants in Group X are repeatedly awakened every time their EEG and EOG show REM onset for two consecutive nights, then allowed to sleep undisturbed on Night 3. Meanwhile, another participant reports realizing mid-dream that she is dreaming and deliberately deciding to fly over campus. Which concepts best describe Group X\u0027s Night 3 sleep pattern and the second participant\u0027s experience?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "REM rebound (indicating homeostatic regulation of REM sleep, which also aids emotional processing); lucid dreaming (studied by Stephen LaBerge).",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！被刻意剝奪 REM 睡眠後，隔晚不受干擾時 REM 比例大幅增加稱為「REM 反彈（REM rebound）」，證明 REM 受恆定機制調節，且有助處理負面情緒與學習記憶；做夢時意識到自己在做夢並能操控夢境則為「清醒夢（lucid dreaming, LaBerge 1990）」。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "REM sleep behavior disorder (caused by failed muscle paralysis); manifest dream repression (described by Sigmund Freud).",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "雙重錯置！RBD 是 REM 期缺乏肌肉麻痺導致夢中拳打腳踢，非剝奪後的代償反彈；意識並控制夢境稱為清醒夢（lucid dreaming），非佛洛伊德的外顯潛抑。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Circadian phase reversal (driven by pineal melatonin depletion); collective unconscious archetypes (proposed by Carl Jung).",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "雙重錯置！剝奪 REM 後的補眠反彈反映「恆定調節（homeostatic regulation）」而非晝夜節律翻轉；主動操控夢境也不屬於榮格的集體潛意識原型。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "NREM slow-wave rebound (showing REM is unregulated by homeostasis); somnambulistic hallucination (occurring only in NREM Stage 1).",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "方向反轉！REM 剝奪後會出現明確的 REM 反彈，恰恰證明 REM 睡眠「同樣受到恆定機制調節（homeostatically regulated）」；且清醒夢發生在 REM 做夢階段而非 Stage 1 夢遊。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "A"
+                                             ],
+                          "takeawayZh":  "REM 剝奪 → 隔晚 REM 比例上升 ＝ REM rebound（證實 REM 受恆定機制調控，且有助降低負面事件情緒負荷）；察覺並控制夢境 ＝ Lucid dreaming（LaBerge, 1990）。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-12",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.4 Sleep Problems and Disorders (Insomnia)",
+                          "trapTypes":  [
+                                            "one_word_poison",
+                                            "direction_reversal"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "For the past two months, Marcus has had trouble falling asleep or staying asleep four nights every week. He now dreads bedtime, checks the clock repeatedly, and has started drinking two glasses of wine before bed and taking over-the-counter sleep pills nightly. Based on Section 4.4, which clinical evaluation is most accurate?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Marcus does not meet the clinical threshold for insomnia because symptoms must occur all seven nights per week for at least six consecutive months.",
+                                              "isCorrect":  false,
+                                              "trapType":  "one_word_poison",
+                                              "explanationZh":  "診斷門檻數字陷阱！4.4 明確定義失眠的臨床標準為「每週至少 3 晚，持續至少 1 個月（at least three nights a week for at least one month）」，Marcus（每週 4 晚、持續 2 個月）已完全符合！"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "His nightly wine helps consolidate REM sleep, while chronic sleep-pill use safely restores natural NREM-REM architecture without risking dependence.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "兩項效果完全相反！睡前飲酒會破壞 REM 並導致頻繁夜醒；長期依賴安眠藥不但會產生依賴性，更會改變自然睡眠週期並長期加重失眠。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "His anxious clock-watching reflects cataplexy rather than insomnia, so stimulant therapy should be initiated immediately to break his sleep debt.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "概念錯置！焦慮看時鐘導致越想睡越亢奮是失眠的「惡性循環（self-perpetuating cycle）」，與猝睡症的猝倒（cataplexy）無關，更不可用興奮劑治療失眠。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Marcus meets insomnia criteria (at least three nights weekly for one month), faces an anxiety-arousal cycle worsened by alcohol and pills, and would benefit most from CBT.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！完全吻合 4.4 失眠要點：每週 ≥3 晚且持續 ≥1 個月；怕睡不著的焦慮引發高度亢奮形成惡性循環；睡前酒精與常規安眠藥只會破壞睡眠結構；實證最有效且無依賴風險的介入是認知行為治療（CBT）。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "D"
+                                             ],
+                          "takeawayZh":  "失眠診斷門檻必背：「每週至少 3 晚 × 持續至少 1 個月」；怕睡不著 → 焦慮亢奮 → 更難入睡（惡性循環）；首選介入＝CBT，避開睡前酒精與長期安眠藥。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-13",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.5 Substance Use and Abuse (Drug Profiles \u0026 Treatments)",
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "A pharmacology review table lists four clinical drug profiles from Chapter 4, but only ONE row contains completely accurate information across all three columns. Which row is completely accurate?",
+                          "table":  {
+                                        "headers":  [
+                                                        "Row",
+                                                        "Substance / Agent",
+                                                        "Primary Synaptic Mechanism",
+                                                        "Clinical / Chapter 4 Fact"
+                                                    ],
+                                        "rows":  [
+                                                     [
+                                                         "Row 1",
+                                                         "Barbiturates \u0026 Alcohol",
+                                                         "GABA antagonists (block Cl- influx)",
+                                                         "Withdrawal is mildly flu-like and rarely dangerous"
+                                                     ],
+                                                     [
+                                                         "Row 2",
+                                                         "Amphetamines (e.g., Adderall)",
+                                                         "Block dopamine reuptake only (no release)",
+                                                         "Contraindicated in ADHD because they reduce PFC control"
+                                                     ],
+                                                     [
+                                                         "Row 3",
+                                                         "Methadone vs. Naloxone",
+                                                         "Synthetic opioid vs. opioid overdose-reversal agent",
+                                                         "Methadone eases ongoing withdrawal; naloxone reverses fatal overdose"
+                                                     ],
+                                                     [
+                                                         "Row 4",
+                                                         "Caffeine (Kromann \u0026 Nielson, 2012)",
+                                                         "Acetylcholine receptor agonist",
+                                                         "Never produces substance dependence because it is legal"
+                                                     ]
+                                                 ]
+                                    },
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Row 1 is completely accurate.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "Row 1 雙重反轉！酒精與巴比妥酸鹽是「GABA 致效劑（開啟 Cl⁻ 通道）」，且長期重度使用後的戒斷「可能危及生命（life-threatening）」。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Row 2 is completely accurate.",
+                                              "isCorrect":  false,
+                                              "trapType":  "one_word_poison",
+                                              "explanationZh":  "Row 2 雙重錯誤！安非他命「同時阻斷多巴胺再回收並促進釋放（not reuptake only）」；且正是因為它提升前額葉與基底核的衝動控制神經活性，才被用於治療 ADHD。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Row 3 is completely accurate.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！Row 3 三欄全對：美沙酮（Methadone）為欣快感較低的合成鴉片類，於美沙酮診所長期協助減緩戒斷症狀；納洛酮（Naloxone）則是緊急逆轉鴉片類過量呼吸抑制的救命藥物。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Row 4 is completely accurate.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "Row 4 雙重錯誤！咖啡因是「腺苷拮抗劑（adenosine antagonist）」（乙醯膽鹼受體是尼古丁）；且 Kromann \u0026 Nielson (2012) 報告的正是首例每日喝 3 公升汽水導致重度咖啡因依賴與憂鬱惡化的臨床個案！"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "C"
+                                             ],
+                          "takeawayZh":  "逐欄檢核術：GABA agonist 開 Cl⁻ 通道；安非他命＝阻回收＋促釋放（治 ADHD）；Methadone 緩解戒斷 vs Naloxone 逆轉過量；咖啡因＝腺苷拮抗劑且過量亦可成癮（Kromann \u0026 Nielson, 2012）。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-14",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.4 Sleep Problems and Disorders (SIDS, RLS \u0026 Narcolepsy)",
+                          "trapTypes":  [
+                                            "direction_reversal",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "A pediatric and sleep medicine clinic counsels three families: (1) new parents asking how to reduce Sudden Infant Death Syndrome (SIDS) risk; (2) an older adult with diabetes who feels crawling discomfort in his legs every evening while sitting still, relieved immediately when he walks around; (3) a 50-year-old woman with narcolepsy who experiences unilateral right-sided cataplexy without hallucinations and did not improve on stimulants alone. Which clinical summary best aligns with Section 4.4?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "SIDS affects female infants more often than male infants and is prevented by prone (stomach) sleeping; the older adult has RBD; narcolepsy always includes vivid hallucinations and always responds to stimulants alone.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "三項全錯！SIDS 男嬰風險高於女嬰且必須「仰睡（on their backs）」；靜止時腿部不適、走動可緩解且與糖尿病相關的是不寧腿症候群（RLS）；McCarty (2010) 個案正好顯示猝睡症未必有幻覺且單用興奮劑可能無效。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "New parents should keep caps on newborns to prevent hypothermia; the older adult has central sleep apnea; narcolepsy is caused by excessive hypocretin levels in the hypothalamus.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "三項全反！預防 SIDS 應「避免給睡中嬰兒戴帽」以防過熱（hyperthermia）；老人的症狀為 RLS；猝睡症與腦內下視丘泌素（hypocretin）「不足（reduced）」有關，而非過多。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "SIDS risk is unrelated to household smoking; the older adult\u0027s leg sensations worsen when he walks around; narcolepsy is currently cured by direct hypocretin-replacement pills.",
+                                              "isCorrect":  false,
+                                              "trapType":  "one_word_poison",
+                                              "explanationZh":  "三項皆誤！家中吸菸是 SIDS 重要危險因子；RLS 的特徵是「移動雙腿可獲得緩解」；且 4.4 明確指出現有興奮劑藥物「尚未直接作用於 hypocretin 系統（do not directly affect the hypocretin system）」。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Infants should sleep on their backs in smoke-free, cap-free cribs without soft bedding; the older adult fits restless leg syndrome; the woman mirrors McCarty\u0027s (2010) variable narcolepsy case needing combined medication.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！完整對應 4.4 三大臨床細節：(1) SIDS 防範＝仰睡、無菸環境、不戴帽防過熱、無毛毯防撞床圍；(2) 靜止腿部不適、移動緩解且關聯糖尿病／腎病＝不寧腿症候群（RLS）；(3) McCarty (2010) 50 歲女性單側猝倒且無幻覺個案，單用興奮劑無效，合併抗憂鬱劑後才顯著改善。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "D"
+                                             ],
+                          "takeawayZh":  "4.4 細節三連擊：SIDS（男嬰高於女嬰、仰睡、不戴帽、無鬆軟物）；RLS（靜止不適、動腿緩解、連糖尿病／腎病）；Narcolepsy（缺 hypocretin、症狀與療效個別差異大，如 McCarty 2010）。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p1-15",
+                          "chapterId":  "ch04",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "4.6 Other States of Consciousness (Meditation \u0026 Mindfulness)",
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "absolute_wording"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "A university wellness center introduces a daily mindfulness meditation workshop for students experiencing exam stress and mild hypertension. How does Chapter 4 contrast meditation with hypnosis and characterize the medical evidence for meditation?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Unlike hypnosis, meditation cannot be performed alone and requires a licensed clinician to induce a dissociated trance state.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "兩者特徵寫反！通常由治療師與個案互動進行的是催眠（hypnosis）；冥想（meditation）正好可以由個人「獨自執行（performed alone）」。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Meditation has no historical ties to religion, and the American Heart Association officially recommends it as a standalone substitute for blood-pressure medication.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "雙重錯誤！4.6 明確指出冥想根源於宗教傳統；且美國心臟協會（AHA, Brook et al. 2013）僅認為冥想可「搭配傳統療法」使用，目前「尚無足夠數據做出正式推薦」，絕非取代藥物。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Meditation has religious roots and can be practiced alone for stress relief, while the AHA says it may supplement hypertension care though data remain insufficient for formal recommendation.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！精準呈現 4.6 課文立場：冥想源自宗教傳統、可獨自進行（不同於催眠常由治療師引導），正念冥想有助減壓、改善睡眠與止痛；AHA (2013) 則採審慎態度——可與傳統高血壓治療「並用」，但目前尚不足以做出正式推薦。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Mindfulness meditation works by blocking awareness of internal bodily sensations entirely, whereas hypnosis works exclusively through religious chanting.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "定義顛倒！正念冥想（mindfulness）強調「覺察並專注於內在歷程或外在當下對象（focusing attention on an internal process or external object）」，而非阻斷內在覺察；催眠也不依賴宗教吟誦。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "C"
+                                             ],
+                          "takeawayZh":  "冥想 vs 催眠關鍵分野：冥想＝源於宗教、可獨自練習、正念覺察當下；AHA 對冥想降血壓立場＝可「搭配傳統治療」，但「尚無足夠數據正式推薦」。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p2-01",
+                          "chapterId":  "ch04",
+                          "part":  "II",
+                          "type":  "multi",
+                          "sectionRef":  "4.1–4.2 Circadian Rhythms, Sleep Debt \u0026 Sleep Theories",
+                          "trapTypes":  [
+                                            "direction_reversal",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "A team of hospital nurses working rotating shifts (early morning Monday, overnight Tuesday, evening Wednesday) report persistent exhaustion, irritability, and falling asleep within two minutes whenever they lie down on their days off. Which of the following statements are consistent with sleep research in Chapter 4? (Select all that apply; there may be more than one or no correct answers.)",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Falling asleep unusually quickly during subsequent sleep opportunities demonstrates homeostatic sleep rebound and suggests accumulated sleep debt.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！長期缺眠累積睡眠債（sleep debt），使人躺下時極快入睡（shorter sleep latency），展現睡眠的恆定調節機制「睡眠反彈（sleep rebound）」。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Higher core body temperature during the circadian cycle is associated with peak sleepiness in the early morning, whereas lower body temperature is associated with peak afternoon alertness.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "錯誤（溫度與警覺度方向反轉）！4.1 明確指出：較高體溫（下午達峰）對應「警覺（alertness）」，較低體溫（清晨最低點）對應「嗜睡（sleepiness）」（Figure 4.2）。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Strategic exposure to bright light during working shifts and dark exposure during off-duty hours can help realign circadian rhythms and reduce insomnia or depressive symptoms.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！因生理時鐘（SCN）受光線驅動，Huang et al. (2013) 證實值班時照強光、休息時避光有助改善輪班者的失眠、焦慮與憂鬱症狀。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Cross-species comparative research strongly confirms the evolutionary energy-conservation hypothesis, demonstrating a strong positive correlation between species\u0027 energetic demands and sleep duration.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "錯誤（實證方向反轉）！4.2 明確指出節能假說缺乏研究支持，Capellini et al. (2008) 甚至發現能量需求與睡眠時長之間呈「負相關（negative correlation）」！"
+                                          },
+                                          {
+                                              "id":  "E",
+                                              "text":  "Severe sleep deprivation can impair cognitive and motor functioning as much as—or more than—alcohol intoxication, and staying awake for 48 consecutive hours can cause hallucinations.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！Williamson \u0026 Feyer (2000) 指出睡眠剝奪對認知與動作的損害可比擬甚至超越酒醉；連續清醒 48 小時即可能出現幻覺（4.1）。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "A",
+                                                 "C",
+                                                 "E"
+                                             ],
+                          "takeawayZh":  "牢記兩大易反轉數據：(1) 高體溫＝警覺、低體溫＝想睡；(2) 演化節能與避敵說缺乏強實證（能量需求與睡眠甚至呈負相關），記憶與認知鞏固理論才有強力實證支持。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p2-02",
+                          "chapterId":  "ch04",
+                          "part":  "II",
+                          "type":  "multi",
+                          "sectionRef":  "4.3–4.4 Sleep Stages, EEG \u0026 Insomnia Treatment",
+                          "trapTypes":  [
+                                            "direction_reversal",
+                                            "concept_swap"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "Which of the following statements about sleep stages, brain wave activity, and insomnia management are correct? (Select all that apply.)",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "People awakened from NREM Stage 1 sleep frequently report that they had not been asleep, whereas people showing elevated alpha wave activity during NREM Stage 3 often wake feeling unrefreshed regardless of sleep duration.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！Stage 1 為過渡淺眠期，被叫醒者常自認沒睡著；而 Stone et al. (2008) 發現若在 Stage 3 深睡期夾雜較多 Alpha 波，即使睡再久醒來仍覺得沒睡飽。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "During NREM Stage 2 sleep, sleep spindles are rapid bursts of higher-frequency waves linked to learning and memory, while K-complexes are very high-amplitude patterns that may occur in response to environmental stimuli.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！Stage 2 的兩大標誌性波形及其功能（spindles → 學習記憶；K-complexes → 對外界刺激的警覺橋樑）完全符合 4.3 原文。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Having an alcoholic drink shortly before bedtime is recommended as a healthy way to deepen REM sleep and prevent middle-of-the-night awakenings.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "錯誤（效果完全相反）！4.4 Everyday Connection 明確警告：酒精雖讓人自以為容易入睡，實則會「破壞 REM 睡眠並導致頻繁夜醒（disrupts REM sleep and leads to frequent awakenings）」。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Cognitive-behavioral therapy (CBT) has been shown to be quite effective for treating insomnia, whereas routine use of sleep medications can cause dependence, alter the sleep cycle, and increase insomnia over time.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！4.4 指出 CBT 透過壓力管理與修正不良睡眠習慣高度有效；相反地，安眠藥應謹慎少用，否則會產生依賴、改變睡眠結構並長期加劇失眠。"
+                                          },
+                                          {
+                                              "id":  "E",
+                                              "text":  "As a healthy sleeper progresses from alert wakefulness into NREM Stage 3 slow-wave sleep, EEG brain waves progressively increase in frequency (Hz) while decreasing in amplitude.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "錯誤（頻率與振幅方向寫反）！隨睡眠加深（Beta → Alpha → Theta → Delta），腦波是頻率「下降（decrease in frequency）」、振幅「上升（increase in amplitude）」！"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "A",
+                                                 "B",
+                                                 "D"
+                                             ],
+                          "takeawayZh":  "腦波口訣「睡越深、波越慢、波越高」（頻率降、振幅升）；酒精會破壞 REM 且導致夜醒，切勿被日常迷思誤導！",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p2-03",
+                          "chapterId":  "ch04",
+                          "part":  "II",
+                          "type":  "multi",
+                          "sectionRef":  "4.4–4.5 Sleep Disorders, SIDS \u0026 Substance Categories",
+                          "trapTypes":  [
+                                            "direction_reversal",
+                                            "concept_swap",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "Which of the following statements accurately reflect research on sleep disorders and psychoactive drugs? (Select all that apply.)",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "REM sleep behavior disorder (RBD) is so robustly associated with neurodegenerative diseases such as Parkinson\u0027s disease that clinicians view it as a potential diagnostic aid.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！4.4 指出 RBD 與帕金森氏症等神經退化疾病的關聯極為強健（Ferini-Strambi, 2011），被視為潛在輔助診斷線索。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "To minimize the risk of Sudden Infant Death Syndrome (SIDS), caregivers should place infants to sleep on their stomachs wearing warm caps with soft blankets and padded crib bumpers.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "錯誤（安全指引全數反轉）！預防 SIDS 應讓嬰兒「仰睡（on their backs）」，「不可」戴帽子以防過熱（hyperthermia），且嬰兒床內「不可」放毛毯、枕頭或防撞床圍等窒息風險物！"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Because methadone is an emergency overdose-reversal drug like naloxone, it is used exclusively to revive patients experiencing fatal heroin overdoses rather than to ease ongoing withdrawal.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "錯誤（藥物用途對調）！美沙酮（Methadone）是較低欣快感的合成鴉片，用於美沙酮診所長期「緩解戒斷症狀（manage withdrawal）」；緊急逆轉過量呼吸抑制的藥物才是 Naloxone！"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Restless leg syndrome causes uncomfortable leg sensations during periods of inactivity that are relieved by moving the legs, and it is associated with chronic kidney disease and diabetes.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！4.4 指出不寧腿症候群（RLS）於靜止或入睡時腿部不適、刻意移動雙腿可緩解，且與慢性腎病及糖尿病等內科疾病相關。"
+                                          },
+                                          {
+                                              "id":  "E",
+                                              "text":  "In general, hallucinogens are not thought to carry the same high potential for abuse as stimulants, depressants, or opioids, and they vary widely in which neurotransmitter systems they affect.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！4.5 原文明確指出迷幻劑影響的神經傳導系統差異極大（如血清素 vs NMDA 麩胺酸），且整體而言不具備與其他三類藥物同等級的高濫用潛力。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "A",
+                                                 "D",
+                                                 "E"
+                                             ],
+                          "takeawayZh":  "快速檢核：SIDS＝仰睡＋不戴帽＋無鬆軟物；Methadone＝緩解戒斷 vs Naloxone＝緊急逆轉過量；RBD ↔ 帕金森氏症。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p2-04",
+                          "chapterId":  "ch04",
+                          "part":  "II",
+                          "type":  "multi",
+                          "sectionRef":  "4.1, 4.4–4.6 Comprehensive High-Vigilance Review",
+                          "trapTypes":  [
+                                            "none_true_trap",
+                                            "direction_reversal",
+                                            "absolute_wording",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "Which of the following statement(s) is true according to Chapter 4 on circadian biology, sleep disorders, psychoactive substances, and altered states of consciousness? (Note: There may be more than one correct answer, or NO correct answers.)",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Melatonin release from the pineal gland is stimulated by bright daylight exposure and inhibited by darkness at night.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "錯誤（光暗調控反轉）！4.1 明確指出褪黑激素的分泌是由「黑暗刺激、光線抑制（stimulated by darkness and inhibited by light）」。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Narcoleptic sleep attacks are triggered almost exclusively by quiet boredom and typically leave sufferers feeling groggy and unrefreshed upon waking.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "錯誤（雙重反轉）！4.4 特別指出猝睡症發作令人意外地常由「高度情緒喚起或壓力（heightened arousal or stress）」誘發，且發作結束醒來時患者通常感到「精神煥發（feel refreshed）」！"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Central nervous system depressants such as alcohol, barbiturates, and benzodiazepines calm neural activity by acting as GABA antagonists that block negatively charged chloride (Cl-) ions from entering neurons.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "錯誤（致效劑／拮抗劑機制反轉）！酒精、巴比妥酸鹽與苯二氮平類都是「GABA 致效劑（agonists）」，它們會「開啟」氯離子通道讓帶負電的 Cl⁻ 流入神經元使神經元更不易放電（Figure 4.15）。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Vaping (e-cigarettes) delivers liquid nicotine without tobacco smoke and has been scientifically confirmed as a safe alternative free from severe lung disease risks.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "錯誤（過時說法陷阱）！4.5 明確指出電子煙雖然「起初（originally）」曾被宣稱為安全替代品，但現已證實「非常危險，已導致嚴重肺部疾病與死亡（Shmerling, 2019）」。"
+                                          },
+                                          {
+                                              "id":  "E",
+                                              "text":  "Empirical reviews show that hypnosis produces dramatic enhancements in memory recall, and the American Heart Association officially recommends meditation as a proven standalone replacement for hypertension medication.",
+                                              "isCorrect":  false,
+                                              "trapType":  "absolute_wording",
+                                              "explanationZh":  "錯誤（過度誇大與絕對化）！催眠對記憶或技能的提升「非常有限（very modest, Raz 2011）」；美國心臟協會（AHA）僅表示冥想可「搭配傳統治療」使用，且目前「尚無足夠數據做出正式推薦（not sufficient data, Brook et al. 2013）」。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+
+                                             ],
+                          "takeawayZh":  "⚠️ 高戒心「全不選（None are true）」綜合陷阱題！這 5 句每一句都精準踩在 Ch. 4 最容易記反的細節（褪黑激素光暗、猝睡症誘因與醒後感受、GABA agonist 開氯通道、電子煙危害、催眠記憶與 AHA 立場），答案是 0 項全錯！",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p2-05",
+                          "chapterId":  "ch04",
+                          "part":  "II",
+                          "type":  "multi",
+                          "sectionRef":  "4.5 Substance Use and Abuse (Opioids, Stimulants \u0026 Dependence)",
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "direction_reversal",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "Which of the following statements about opioids, stimulants, and substance dependence are accurate according to Section 4.5? (Select all that apply; there may be more than one or no correct answers.)",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Natural opium-poppy derivatives such as morphine and codeine are termed synthetic opioids, whereas laboratory-made fentanyl and methadone are termed natural opiates.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "錯誤（名詞對調）！源自天然罌粟的嗎啡與可待因稱「Opiates」；實驗室合成的芬太尼、羥考酮與美沙酮才是「Synthetic opioids」。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Patients prescribed opioid painkillers can develop physical addiction in less than a week, and rebound pain during withdrawal is frequently mistaken for the original medical condition, motivating continued drug use.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！4.5 原文明確提醒：處方鴉片類止痛藥不到一週即可造成身體依賴，而戒斷引發的疼痛反彈常被誤認為原傷病未癒，進而驅動患者持續服藥（NIH, 2019）。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Chronic abuse of stimulants such as cocaine and amphetamines progressively increases baseline levels of monoamine neurotransmitters (dopamine, norepinephrine, and serotonin), preventing depressed mood during crashes.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "錯誤（神經傳導方向反轉）！4.5 明確指出重複濫用興奮劑會「耗竭（depletion）」單胺類神經傳導物質（多巴胺、正腎上腺素、血清素），導致藥效退去時出現情緒低落與強迫性再度尋藥！"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Because caffeine is legal and relatively mild, clinical research confirms it cannot trigger severe substance dependence or worsen depressive symptoms even at extreme daily doses.",
+                                              "isCorrect":  false,
+                                              "trapType":  "absolute_wording",
+                                              "explanationZh":  "錯誤（絕對化陷阱）！Kromann \u0026 Nielson (2012) 記載的每日飲用 3 公升含咖啡因汽水個案即符合所有物質依賴標準，且嚴重惡化憂鬱與代謝健康，減量後才好轉。"
+                                          },
+                                          {
+                                              "id":  "E",
+                                              "text":  "Drug tolerance occurs when a user requires progressively larger doses to achieve effects previously experienced at lower doses, which can escalate intake to dangerous overdose levels.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！精準符合 4.5 對耐受性（tolerance）與其導致危險過量風險的定義。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "B",
+                                                 "E"
+                                             ],
+                          "takeawayZh":  "4.5 細節防雷：Opiates（天然）vs Synthetic opioids（合成）；處方鴉片 \u003c1 週即可生理成癮；長期濫用興奮劑會「耗竭」單胺類（DA/NE/5-HT）而非提升基準值。",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      },
+                      {
+                          "id":  "ch04-p2-06",
+                          "chapterId":  "ch04",
+                          "part":  "II",
+                          "type":  "multi",
+                          "sectionRef":  "4.1–4.6 High-Precision Cross-Section Discrimination",
+                          "trapTypes":  [
+                                            "one_word_poison",
+                                            "concept_swap",
+                                            "direction_reversal"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "Examine the five statements below carefully. Which statement(s) accurately reflect research in Chapter 4? (Select all that apply; there may be only one, several, or no correct answers.)",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "During REM sleep, complete paralysis extends to both voluntary skeletal muscles and involuntary muscles controlling circulation and respiration.",
+                                              "isCorrect":  false,
+                                              "trapType":  "one_word_poison",
+                                              "explanationZh":  "錯誤（單字混毒）！REM 睡眠只會麻痺隨意骨骼肌，「維持循環與呼吸的肌肉並不受麻痺影響（except those that make circulation and respiration possible）」，否則人在 REM 期會窒息死亡！"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Sleep spindles and K-complexes are the hallmark EEG features of NREM Stage 3 slow-wave sleep, whereas delta waves define NREM Stage 1.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "錯誤（階段錯置）！睡眠紡錘波與 K-複合波出現在「NREM Stage 2」，Delta 波則是「NREM Stage 3」的主導腦波（Stage 1 是 Alpha 轉 Theta）。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "In Rosalind Cartwright\u0027s empirical research on divorcing women, waking thoughts about former spouses showed zero correlation with the content of their REM dreams.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "錯誤（研究結果反轉）！Cartwright et al. (2006) 正好發現白天想念前夫的頻率與前夫出現在 REM 夢境中的次數呈「顯著正相關」，支持夢境反映清醒重要生活事件。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Hypnosis typically involves four components—guiding focus onto one thing, promoting comfort and relaxation, fostering openness to the process, and encouraging imagination—and most people are at least moderately hypnotizable.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！完全吻合 4.6 原文對催眠四大要素與可催眠性比例（most people are at least moderately hypnotizable, Kihlstrom 2013）的描述。"
+                                          },
+                                          {
+                                              "id":  "E",
+                                              "text":  "The pineal gland secretes growth hormone, FSH, and LH during sleep, whereas the pituitary gland secretes melatonin in response to darkness.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "錯誤（兩大內分泌腺體對調）！分泌生長激素、FSH、LH 的是「腦垂腺（pituitary gland）」；在黑暗中分泌褪黑激素的才是「松果體（pineal gland）」！"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "D"
+                                             ],
+                          "takeawayZh":  "精準單選型 Part II（僅 1 項正確）：A 錯在呼吸循環肌不受 REM 麻痺；B 錯置 Stage 2/3；C 反轉 Cartwright 正相關結果；E 互換松果體與腦垂腺——唯有 D 完全正確！",
+                          "lectureRef":  {
+                                             "inNotes":  false,
+                                             "topic":  null,
+                                             "lecture":  null,
+                                             "pages":  null,
+                                             "isExclusive":  false,
+                                             "label":  "課本補充（Notes 未收錄）"
+                                         }
+                      }
+                  ]
 }

@@ -118,6 +118,13 @@ export function QuestionCard({
   const correctSet = new Set(question.correctAnswers || []);
   const selectedSet = new Set(activeSelected);
   const isNoneCorrect = isPartII && correctSet.size === 0;
+  const lecRef = question.lectureRef || null;
+  const lecPagesText =
+    lecRef && lecRef.inNotes
+      ? lecRef.pages && /^L\d{2}/.test(lecRef.pages)
+        ? lecRef.pages
+        : `${lecRef.lecture || ''}${lecRef.pages ? ` · ${lecRef.pages}` : ''}`.trim()
+      : '';
 
   return html`
     <div className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm overflow-hidden transition-all">
@@ -140,6 +147,18 @@ export function QuestionCard({
           <span className="text-xs text-slate-500 dark:text-slate-400">
             ${question.sectionRef}
           </span>
+          ${lecRef &&
+          (lecRef.inNotes
+            ? lecRef.isExclusive
+              ? html`<span className="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300 dark:bg-amber-950/70 dark:text-amber-200 dark:border-amber-700/80">
+                  ★ Notes ${lecRef.lecture} 獨家／深化${lecRef.pages ? ` · ${lecRef.pages}` : ''}
+                </span>`
+              : html`<span className="inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-800 border border-teal-200 dark:bg-teal-950/70 dark:text-teal-300 dark:border-teal-800/70">
+                  Notes ${lecPagesText}
+                </span>`
+            : html`<span className="inline-flex items-center gap-1 text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-500 border border-slate-200 dark:bg-slate-800/90 dark:text-slate-400 dark:border-slate-700">
+                ${lecRef.label || '課本補充（Notes 未收錄）'}
+              </span>`)}
           ${mistakeStreak !== null &&
           html`<span className="text-xs font-medium px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300">
             重做連續答對：${mistakeStreak}/2

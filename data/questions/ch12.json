@@ -10,7 +10,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.1 What Is Social Psychology?",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "medium",
       "stem": "When Ka Wing earns an A in General Psychology, he attributes his grade to his sharp analytical mind and disciplined study habits. When he receives a C- in Statistics the same week, he blames the professor's unfair grading rubric and the noisy exam hall. Meanwhile, when his roommate receives a C- in Statistics, Ka Wing assumes his roommate is simply lazy. Which pair of biases best explains (1) Ka Wing's explanations for his own two exam results and (2) his explanation for his roommate's C-, respectively?",
       "options": [
@@ -43,8 +46,17 @@
           "explanationZh": "概念錯置：公正世界假設（just-world hypothesis）指相信好人有好報、壞人受懲罰（常導致檢討受害者）；光環效應（halo effect）指用單一整體正面印象（如外表）美化他人品格，兩者皆不符合本題雙重歸因模式。"
         }
       ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "速辨口訣：看到「自己成功＝內在、自己失敗＝外在」→ Self-serving bias；看到「他人表現差＝他個性懶/差」→ Fundamental attribution error（並留心題幹中的 respectively 順序！）。"
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "速辨口訣：看到「自己成功＝內在、自己失敗＝外在」→ Self-serving bias；看到「他人表現差＝他個性懶/差」→ Fundamental attribution error（並留心題幹中的 respectively 順序！）。",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.17–19",
+        "isExclusive": false
+      }
     },
     {
       "id": "ch12-p1-02",
@@ -52,7 +64,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.1 What Is Social Psychology?",
-      "trapTypes": ["direction_reversal", "absolute_wording"],
+      "trapTypes": [
+        "direction_reversal",
+        "absolute_wording"
+      ],
       "difficulty": "medium",
       "stem": "In a cross-cultural visual memory experiment modeled on Masuda and Nisbett (2001), participants view animated aquarium scenes showing focal fish swimming in detailed underwater environments. Later, the focal fish are tested either against their original background or a novel background. Which pattern of findings and cultural attribution tendency best aligns with research on individualistic versus collectivistic cultures?",
       "options": [
@@ -85,8 +100,18 @@
           "explanationZh": "絕對化錯誤！教科書專節討論「Is the Fundamental Attribution Error a Universal Phenomenon?」，明確指出研究顯示 FAE 並非在所有文化中以相同強度普遍出現。"
         }
       ],
-      "correctAnswers": ["A"],
-      "takeawayZh": "必背 Table 12.1 對應：Individualistic = Autonomy / Dispositional / Analytic / 較易 FAE；Collectivistic = Group harmony / Situational / Holistic / 較不易 FAE。"
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "必背 Table 12.1 對應：Individualistic = Autonomy / Dispositional / Analytic / 較易 FAE；Collectivistic = Group harmony / Situational / Holistic / 較不易 FAE。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch12-p1-03",
@@ -94,7 +119,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.2 Self-presentation",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "In Philip Zimbardo's (1971) Stanford Prison Experiment, college students assigned to play guards rapidly began harassing students assigned to play prisoners, and Zimbardo himself adopted the mindset of a real prison supervisor. Which statement best captures a major methodological criticism raised by later researchers (e.g., Bartels, 2019; Reicher & Haslam, 2006)?",
       "options": [
@@ -127,8 +155,17 @@
           "explanationZh": "關鍵細節錯誤！該實驗原定進行數週，但因參與者行為急劇惡化，僅進行了「6 天（six days）」就被迫提前中止。"
         }
       ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "大學心理學考題不只考經典實驗結論，更愛考「現代方法學批評與複製失敗」（Stanford Prison Experiment 必記：6 天中止、隨機分派、指導語期待效應、Reicher & Haslam 2006 複製失敗）。"
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "大學心理學考題不只考經典實驗結論，更愛考「現代方法學批評與複製失敗」（Stanford Prison Experiment 必記：6 天中止、隨機分派、指導語期待效應、Reicher & Haslam 2006 複製失敗）。",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.33–34",
+        "isExclusive": false
+      }
     },
     {
       "id": "ch12-p1-04",
@@ -136,7 +173,9 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.3 Attitudes and Persuasion",
-      "trapTypes": ["concept_swap"],
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "To join an exclusive CUHK student society, Alex endures three weeks of exhausting late-night interviews, difficult case drills, and embarrassing trivia tasks. After being admitted, he discovers that the weekly meetings are surprisingly dull and poorly organized—yet he enthusiastically tells his friends that it is the most rewarding club on campus. Which concept and classic study best explain Alex's attitude?",
       "options": [
@@ -169,8 +208,18 @@
           "explanationZh": "概念錯置！資訊性社會影響發生在情境模糊、依賴群體獲取正確資訊時，無法解釋為何 Alex 明知會議無聊卻仍大力稱讚。"
         }
       ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "看到「辛苦入會／自己組裝 IKEA 家具／修高負擔課程後反而評價更高」→ 立刻聯想 Cognitive dissonance 下的 Justification of effort（Aronson & Mills, 1959）。"
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "看到「辛苦入會／自己組裝 IKEA 家具／修高負擔課程後反而評價更高」→ 立刻聯想 Cognitive dissonance 下的 Justification of effort（Aronson & Mills, 1959）。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch12-p1-05",
@@ -178,7 +227,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.3 Attitudes and Persuasion",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "easy",
       "stem": "A laptop company markets a high-end workstation to computer science majors who are analytical and highly motivated to compare technical specifications. Rather than hiring a pop idol, the ad presents verified CPU benchmark scores, battery endurance data, and thermal test results. According to the Elaboration Likelihood Model, which persuasion route is being used, and what outcome is expected if the arguments are strong?",
       "options": [
@@ -211,8 +263,17 @@
           "explanationZh": "條件與結果雙反轉！中央路徑需要受眾「專注且願意深度思考」，分心會阻礙中央路徑；且中央路徑帶來的是「持久」而非短暫的態度改變。"
         }
       ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "ELM 黃金配對：Central = 邏輯數據 + 動機分析受眾 + 持久改變；Peripheral = 名人/情緒/置入 + 低費力 + 較短暫改變。"
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "ELM 黃金配對：Central = 邏輯數據 + 動機分析受眾 + 持久改變；Peripheral = 名人/情緒/置入 + 低費力 + 較短暫改變。",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.25",
+        "isExclusive": false
+      }
     },
     {
       "id": "ch12-p1-06",
@@ -220,17 +281,38 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.4 Conformity, Compliance, and Obedience",
-      "trapTypes": ["direction_reversal", "absolute_wording"],
+      "trapTypes": [
+        "direction_reversal",
+        "absolute_wording"
+      ],
       "difficulty": "medium",
       "stem": "The table below summarizes the percentage of participants who delivered the maximum 450-volt shock across five variations of Stanley Milgram's (1963, 1965) obedience experiments. Which conclusion is best supported by this pattern of results?",
       "table": {
-        "headers": ["Experimental Condition", "Participants Delivering Maximum Shock (450V)"],
+        "headers": [
+          "Experimental Condition",
+          "Participants Delivering Maximum Shock (450V)"
+        ],
         "rows": [
-          ["Original Yale lab (learner in adjacent room)", "65%"],
-          ["Off-campus rundown office building", "48%"],
-          ["Learner seated in the same room as teacher", "40%"],
-          ["Teacher holds learner's hand onto shock plate", "30%"],
-          ["Experimenter issues orders by telephone", "23%"]
+          [
+            "Original Yale lab (learner in adjacent room)",
+            "65%"
+          ],
+          [
+            "Off-campus rundown office building",
+            "48%"
+          ],
+          [
+            "Learner seated in the same room as teacher",
+            "40%"
+          ],
+          [
+            "Teacher holds learner's hand onto shock plate",
+            "30%"
+          ],
+          [
+            "Experimenter issues orders by telephone",
+            "23%"
+          ]
         ]
       },
       "options": [
@@ -263,8 +345,17 @@
           "explanationZh": "絕對化與事實錯誤！移至校外辦公樓後仍有將近一半（48%）的受試者電至 450V，絕非「完全消除（eliminated entirely）」。"
         }
       ],
-      "correctAnswers": ["A"],
-      "takeawayZh": "仿 Midterm Q9 的實驗表格題：答題時務必先檢查表格趨勢，並警惕與數據矛盾的絕對字眼（entirely / purely / every）。"
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "仿 Midterm Q9 的實驗表格題：答題時務必先檢查表格趨勢，並警惕與數據矛盾的絕對字眼（entirely / purely / every）。",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.36–37",
+        "isExclusive": false
+      }
     },
     {
       "id": "ch12-p1-07",
@@ -272,7 +363,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.5 Prejudice and Discrimination",
-      "trapTypes": ["double_negative", "concept_swap"],
+      "trapTypes": [
+        "double_negative",
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "Which of the following situations does NOT represent discrimination (as strictly distinguished from stereotypes and prejudice in social psychology)?",
       "options": [
@@ -305,8 +399,17 @@
           "explanationZh": "此項「是」歧視（Discrimination）——正是課本 12.5 引用的歷史實例：哈佛大學拒絕頒發博士學位給 Mary Whiton Calkins，屬於實際行動上的壓迫與差別待遇。"
         }
       ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "仿 Midterm Q16 的 NOT 反向題！牢記 ABC 對應：Stereotype＝想法（Cognitive）、Prejudice＝感受（Affective）、Discrimination＝實際行為（Behavioral）。沒付諸差別行動就不是 Discrimination。"
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "仿 Midterm Q16 的 NOT 反向題！牢記 ABC 對應：Stereotype＝想法（Cognitive）、Prejudice＝感受（Affective）、Discrimination＝實際行為（Behavioral）。沒付諸差別行動就不是 Discrimination。",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.8",
+        "isExclusive": false
+      }
     },
     {
       "id": "ch12-p1-08",
@@ -314,7 +417,9 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.7 Prosocial Behavior",
-      "trapTypes": ["concept_swap"],
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "Consider three relationships: (1) Maya and Noah share deep emotional trust and have been loyal best friends for 15 years, with no sexual attraction; (2) Leo and Chloe met on exchange, feel intense physical attraction and emotional closeness, but have made no commitment to stay together afterward; (3) Sam and Taylor stay legally married for decades out of duty, even though their emotional closeness and physical spark have vanished. According to Sternberg's (1986) triangular theory of love, which mapping is most accurate?",
       "options": [
@@ -347,8 +452,18 @@
           "explanationZh": "(1) 錯置：Consummate love（完美之愛）必須同時具備親密、激情、承諾三項，而 Maya & Noah 明確標示「no sexual attraction（無激情）」。"
         }
       ],
-      "correctAnswers": ["A"],
-      "takeawayZh": "仿 Midterm Q17 的多案例配對題！答題策略：先列出每個案例具備的 I / P / C 成分（(1) I+C、(2) I+P、(3) C），再逐一核對選項最不易失手。"
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "仿 Midterm Q17 的多案例配對題！答題策略：先列出每個案例具備的 I / P / C 成分（(1) I+C、(2) I+P、(3) C），再逐一核對選項最不易失手。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch12-p1-09",
@@ -356,7 +471,9 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.1 What Is Social Psychology? (Attribution Biases & Quizmaster Study)",
-      "trapTypes": ["concept_swap"],
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "Consider three attribution phenomena: (1) In Ross, Amabile, and Steinmetz's (1977) Quizmaster study, observers rated randomly assigned question-writers as smarter than contestants despite knowing the question-writers had a situational advantage; (2) When Ryan snaps at a cashier, he blames his exhausting 12-hour shift, yet when another customer snaps, he assumes the customer is rude; (3) After hearing that a neighbor lost her home to fraud, a colleague remarks, 'She must have been careless—bad things only happen to people who bring them on themselves.' Which sequence best labels (1), (2), and (3)?",
       "options": [
@@ -389,8 +506,17 @@
           "explanationZh": "三項錯置！光環效應（halo effect）指以單一正面整體印象（如外表）美化他人品格；自我服務偏誤專指自己成功歸內在、失敗歸外在。"
         }
       ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "12.1 四大偏誤速分：高估他人特質（Quizmaster）＝FAE；對己情境／對人特質＝Actor-observer；己勝內因／己敗外因＝Self-serving；檢討受害者＝Just-world hypothesis！"
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "12.1 四大偏誤速分：高估他人特質（Quizmaster）＝FAE；對己情境／對人特質＝Actor-observer；己勝內因／己敗外因＝Self-serving；檢討受害者＝Just-world hypothesis！",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.17–18",
+        "isExclusive": false
+      }
     },
     {
       "id": "ch12-p1-10",
@@ -398,16 +524,39 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.2–12.3 Roles, Scripts, Dissonance & Persuasion",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "Review the four social-psychology concepts and textbook examples summarized in the table below. Only ONE row is completely accurate across all columns. Which row is accurate?",
       "table": {
-        "headers": ["Row", "Concept", "Textbook Mechanism / Example"],
+        "headers": [
+          "Row",
+          "Concept",
+          "Textbook Mechanism / Example"
+        ],
         "rows": [
-          ["Row 1", "Social role vs. Script", "Making eye contact with a U.S. waiter vs. saying 'psst' in Brazil illustrates a social role rather than a cultural script"],
-          ["Row 2", "Cognitive dissonance (Festinger, 1957)", "Can be reduced only by changing one's actual behavior, never by adding a new justifying cognition"],
-          ["Row 3", "Yale attitude change approach", "Blatant one-sided messages persuade high-self-esteem audiences over age 50 most easily"],
-          ["Row 4", "Foot-in-the-door technique (Freedman & Fraser, 1966)", "Relies on the principle of consistency: homeowners who agreed to a small window sign were far more likely later to accept a large ugly lawn sign"]
+          [
+            "Row 1",
+            "Social role vs. Script",
+            "Making eye contact with a U.S. waiter vs. saying 'psst' in Brazil illustrates a social role rather than a cultural script"
+          ],
+          [
+            "Row 2",
+            "Cognitive dissonance (Festinger, 1957)",
+            "Can be reduced only by changing one's actual behavior, never by adding a new justifying cognition"
+          ],
+          [
+            "Row 3",
+            "Yale attitude change approach",
+            "Blatant one-sided messages persuade high-self-esteem audiences over age 50 most easily"
+          ],
+          [
+            "Row 4",
+            "Foot-in-the-door technique (Freedman & Fraser, 1966)",
+            "Relies on the principle of consistency: homeowners who agreed to a small window sign were far more likely later to accept a large ugly lawn sign"
+          ]
         ]
       },
       "options": [
@@ -440,8 +589,17 @@
           "explanationZh": "正確！登門檻效應（Foot-in-the-door）利用人性維持前後一致的「一致性原則（principle of consistency）」：Freedman & Fraser (1966) 證實先答應貼小標語的屋主，日後同意豎立醜陋大看板的比例大幅提高！"
         }
       ],
-      "correctAnswers": ["D"],
-      "takeawayZh": "12.2–12.3 速核：巴西餐廳「psst」＝Script；降失調三法（改行為／改認知／加新認知）；Yale 模型＝含蓄雙面＋中等自尊＋18–25 歲；Foot-in-the-door＝一致性原則（小請求→大請求）。"
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "12.2–12.3 速核：巴西餐廳「psst」＝Script；降失調三法（改行為／改認知／加新認知）；Yale 模型＝含蓄雙面＋中等自尊＋18–25 歲；Foot-in-the-door＝一致性原則（小請求→大請求）。",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.24, p.27, p.29",
+        "isExclusive": false
+      }
     },
     {
       "id": "ch12-p1-11",
@@ -449,7 +607,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.4 Conformity, Compliance, and Obedience",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "medium",
       "stem": "In Solomon Asch's (1955) classic line-length experiments, the correct line match was completely unambiguous, yet 76% of participants conformed to the confederates' wrong answer at least once. How did social psychologists classify this behavior, and what distinguished it from Milgram's obedience studies?",
       "options": [
@@ -482,8 +643,17 @@
           "explanationZh": "雙重反轉！Asch 屬於規範性影響，且改為私下作答（private response）後從眾率大幅下降（Deutsch & Gerard, 1955）。"
         }
       ],
-      "correctAnswers": ["A"],
-      "takeawayZh": "三大社會影響一眼切分：無權威配合同儕＝Conformity（Asch：76% 至少一次、規範性影響、7 人上限、1 異議者破局）；答應請求／表面配合＝Compliance；服從權威命令＝Obedience（Milgram）。"
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "三大社會影響一眼切分：無權威配合同儕＝Conformity（Asch：76% 至少一次、規範性影響、7 人上限、1 異議者破局）；答應請求／表面配合＝Compliance；服從權威命令＝Obedience（Milgram）。",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.31–32, p.36",
+        "isExclusive": false
+      }
     },
     {
       "id": "ch12-p1-12",
@@ -491,7 +661,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.4 Group Dynamics (Groupthink, Social Loafing & Deindividuation)",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "hard",
       "stem": "A company task force wants to avoid groupthink during strategic planning while reducing social loafing on routine team assignments. Meanwhile, police study why normally law-abiding fans vandalize property while masked inside a massive nighttime stadium crowd. Which combination of strategies and explanations is best supported by Section 12.4?",
       "options": [
@@ -524,8 +697,17 @@
           "explanationZh": "正確！三項完全吻合 12.4：(1) 預防團體迷思＝廣納外部意見、秘密投票、領導者最後才表態；(2) 降低社會懈怠＝個別績效評估、自評，或以 Harding (2018) flocking method 將動機與時間相近者分組；(3) 群眾中因匿名感降低自我意識與責任感而失控＝去個人化（deindividuation）。"
         }
       ],
-      "correctAnswers": ["D"],
-      "takeawayZh": "12.4 群體防雷三件套：防 Groupthink＝外援＋秘密投票＋領導最後表態；防 Social loafing＝個別評估＋Flocking 分組（且女性與集體主義文化較少懈怠）；匿名失控＝Deindividuation。"
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "12.4 群體防雷三件套：防 Groupthink＝外援＋秘密投票＋領導最後表態；防 Social loafing＝個別評估＋Flocking 分組（且女性與集體主義文化較少懈怠）；匿名失控＝Deindividuation。",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.38–39",
+        "isExclusive": false
+      }
     },
     {
       "id": "ch12-p1-13",
@@ -533,16 +715,39 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.5–12.6 Prejudice Mechanisms & Reduction",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "A review table summarizes four classic mechanisms or empirical findings on prejudice and discrimination from Sections 12.5 and 12.6. Which row is completely accurate?",
       "table": {
-        "headers": ["Row", "Concept / Study", "Accurate Mechanism or Empirical Finding"],
+        "headers": [
+          "Row",
+          "Concept / Study",
+          "Accurate Mechanism or Empirical Finding"
+        ],
         "rows": [
-          ["Row 1", "Self-fulfilling prophecy (Hebl et al., 2002)", "Interviewers simply ignore applicants' strong answers without changing how warmly they treat the applicants"],
-          ["Row 2", "Scapegoating", "Occurs when an out-group receives unfair credit for an in-group's economic success"],
-          ["Row 3", "Rudman (1998) Double Bind & Crisp & Turner (2009)", "Self-promoting female applicants were viewed as competent yet less likable/hirable; imagining positive intergroup contact can help reduce prejudice"],
-          ["Row 4", "Sherif's Robbers Cave (1961)", "Simply placing rival groups in the same dining hall without shared tasks immediately eliminated intergroup hostility"]
+          [
+            "Row 1",
+            "Self-fulfilling prophecy (Hebl et al., 2002)",
+            "Interviewers simply ignore applicants' strong answers without changing how warmly they treat the applicants"
+          ],
+          [
+            "Row 2",
+            "Scapegoating",
+            "Occurs when an out-group receives unfair credit for an in-group's economic success"
+          ],
+          [
+            "Row 3",
+            "Rudman (1998) Double Bind & Crisp & Turner (2009)",
+            "Self-promoting female applicants were viewed as competent yet less likable/hirable; imagining positive intergroup contact can help reduce prejudice"
+          ],
+          [
+            "Row 4",
+            "Sherif's Robbers Cave (1961)",
+            "Simply placing rival groups in the same dining hall without shared tasks immediately eliminated intergroup hostility"
+          ]
         ]
       },
       "options": [
@@ -575,8 +780,18 @@
           "explanationZh": "與強盜洞實驗史實相反！僅讓兩組敵對男童單純同處餐廳接觸並未化解敵意（甚至互丟食物），直到引入需要雙方互賴合作的「超序目標（superordinate goals）」才真正降低偏見！"
         }
       ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "偏見深化 vs 化解精準配對：改變對方實際行為＝Self-fulfilling prophecy（Hebl 2002）；受挫怪外群體＝Scapegoating；女性自薦雙重束縛＝Rudman (1998)；化偏見＝Superordinate goals + Jigsaw + 想像正向互動。"
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "偏見深化 vs 化解精準配對：改變對方實際行為＝Self-fulfilling prophecy（Hebl 2002）；受挫怪外群體＝Scapegoating；女性自薦雙重束縛＝Rudman (1998)；化偏見＝Superordinate goals + Jigsaw + 想像正向互動。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch12-p1-14",
@@ -584,7 +799,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.6 Aggression, Cyberbullying & Bystander Research",
-      "trapTypes": ["direction_reversal", "one_word_poison"],
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "Which of the following statements accurately reflects textbook findings on frustration-aggression theory, cyberbullying, and modern historical re-examination of the 1964 Kitty Genovese case?",
       "options": [
@@ -617,8 +835,18 @@
           "explanationZh": "正確！精準涵蓋 12.6 三處細節：(1) Dollard et al. (1939) 挫折—攻擊理論；(2) 網路霸凌具匿名與無處可逃特性，且女生更常同時為加害者與受害者；(3) Kassin (2017) 澄清 Kitty Genovese 案媒體誇大了無人施救，但 Latané & Darley 證實的責任分散情境效應依然穩健。"
         }
       ],
-      "correctAnswers": ["D"],
-      "takeawayZh": "12.6 必記冷門細節：網路霸凌中「女生」更常兼任加害與受害者；Kassin (2017) 澄清 Kitty Genovese 案確有鄰居介入報警，但實驗室中的責任分散（情境因素）依然成立！"
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "12.6 必記冷門細節：網路霸凌中「女生」更常兼任加害與受害者；Kassin (2017) 澄清 Kitty Genovese 案確有鄰居介入報警，但實驗室中的責任分散（情境因素）依然成立！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch12-p1-15",
@@ -626,7 +854,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "12.7 Prosocial Behavior (Attraction & Relationship Maintenance)",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "medium",
       "stem": "In her first semester at CUHK, Hannah becomes close friends with her next-door dorm neighbor who shares her political views and musical tastes. Over time, both take turns sharing personal fears and supporting each other equally. Which sequence of Chapter 12 concepts best explains (1) the single most important factor initiating their friendship, (2) their shared attitudes and tastes, and (3) their mutual sharing of intimate thoughts?",
       "options": [
@@ -659,8 +890,18 @@
           "explanationZh": "首要因子順序寫反！課本明確指出「接近性（proximity）」是促成關係形成的最重要因素，相似性次之；且匹配假設專指挑選吸引力與自己相當的伴侶。"
         }
       ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "12.7 人際關係四支柱：形成第一要件＝Proximity（接近性）；第二要件＝Similarity / Homophily（無證據支持異性相吸）；維繫關鍵＝Reciprocity（互惠）＋Self-disclosure（自我揭露）。"
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "12.7 人際關係四支柱：形成第一要件＝Proximity（接近性）；第二要件＝Similarity / Homophily（無證據支持異性相吸）；維繫關鍵＝Reciprocity（互惠）＋Self-disclosure（自我揭露）。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch12-p2-01",
@@ -668,7 +909,10 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "12.4 Conformity, Compliance, and Obedience",
-      "trapTypes": ["concept_swap", "absolute_wording"],
+      "trapTypes": [
+        "concept_swap",
+        "absolute_wording"
+      ],
       "difficulty": "medium",
       "stem": "During a crowded lecture at CUHK, faint mist drifts through an air vent. Unsure whether it is real smoke or an air-conditioning malfunction, Mei glances at her classmates; seeing everyone calmly taking notes, she stays seated. That evening, during a public show-of-hands vote in a 7-person club committee on a logo she privately dislikes, she raises her hand with the 6-person majority. Which of the following statements are consistent with social influence principles? (Select all that apply; there may be more than one or no correct answers.)",
       "options": [
@@ -708,8 +952,19 @@
           "explanationZh": "正確！Deutsch & Gerard (1955) 指出公開作答（public）比私下作答（private）更容易產生從眾，這也是為何民主選舉採用秘密投票。"
         }
       ],
-      "correctAnswers": ["A", "C", "E"],
-      "takeawayZh": "Asch 與社會影響三大必考細節：規範性 vs 資訊性動機、人數上限約 7 人、單一異議者破局、私下投票降從眾。"
+      "correctAnswers": [
+        "A",
+        "C",
+        "E"
+      ],
+      "takeawayZh": "Asch 與社會影響三大必考細節：規範性 vs 資訊性動機、人數上限約 7 人、單一異議者破局、私下投票降從眾。",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.31–32",
+        "isExclusive": false
+      }
     },
     {
       "id": "ch12-p2-02",
@@ -717,7 +972,11 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "12.4 Conformity, Compliance, and Obedience",
-      "trapTypes": ["concept_swap", "direction_reversal", "absolute_wording"],
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal",
+        "absolute_wording"
+      ],
       "difficulty": "hard",
       "stem": "A 12-member student committee meets to decide whether to launch an ambitious campus festival. Their charismatic president announces her enthusiastic endorsement right at the beginning and invites no outside consultants. Doubtful members keep silent to preserve harmony, and after an hour of one-sided discussion, the committee approves an even riskier budget than anyone originally favored. Meanwhile, on a simple poster-folding task where individual output is pooled and untracked, several members put in minimal effort. Which of the following statements are correct? (Select all that apply.)",
       "options": [
@@ -757,8 +1016,19 @@
           "explanationZh": "錯誤（概念對調）！去個人化（deindividuation）的核心前提是處於群眾中感到「匿名（anonymity）」，進而降低自我意識與責任感（如暴動群眾）；彼此熟識面對面卻自我審查屬於團體迷思而非去個人化。"
         }
       ],
-      "correctAnswers": ["A", "B", "D"],
-      "takeawayZh": "Part II 高頻殺手細節：Social loafing 只在「簡單、無法單獨評估」的集體任務中造成表現下滑；遇到「複雜困難任務」結果剛好相反！"
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "takeawayZh": "Part II 高頻殺手細節：Social loafing 只在「簡單、無法單獨評估」的集體任務中造成表現下滑；遇到「複雜困難任務」結果剛好相反！",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.38–39",
+        "isExclusive": false
+      }
     },
     {
       "id": "ch12-p2-03",
@@ -766,7 +1036,10 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "12.5–12.6 Prejudice, Aggression & Bystander Effect",
-      "trapTypes": ["one_word_poison", "concept_swap"],
+      "trapTypes": [
+        "one_word_poison",
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "Which of the following statements accurately reflect research findings on prejudice, aggression, bullying, and helping behavior? (Select all that apply.)",
       "options": [
@@ -806,8 +1079,21 @@
           "explanationZh": "正確！這正是旁觀者效應（bystander effect）的核心機制：目擊者越多，責任分散（diffusion of responsibility）越嚴重，每個人都以為別人已經報警或會出手。"
         }
       ],
-      "correctAnswers": ["A", "B", "C", "E"],
-      "takeawayZh": "仿 Midterm Q27A 陷阱：Part II 經常把兩個子句寫在同一選項裡，只要其中半句暗藏錯誤（如單次打人＝霸凌、男女攻擊方式寫反），整個選項就是錯的！"
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "takeawayZh": "仿 Midterm Q27A 陷阱：Part II 經常把兩個子句寫在同一選項裡，只要其中半句暗藏錯誤（如單次打人＝霸凌、男女攻擊方式寫反），整個選項就是錯的！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch12-p2-04",
@@ -815,7 +1101,12 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "12.7 Prosocial Behavior",
-      "trapTypes": ["none_true_trap", "concept_swap", "direction_reversal", "absolute_wording"],
+      "trapTypes": [
+        "none_true_trap",
+        "concept_swap",
+        "direction_reversal",
+        "absolute_wording"
+      ],
       "difficulty": "hard",
       "stem": "Which of the following statement(s) is true according to psychological research on attraction, altruism, and close relationships? (Note: There may be more than one correct answer, or NO correct answers.)",
       "options": [
@@ -856,7 +1147,15 @@
         }
       ],
       "correctAnswers": [],
-      "takeawayZh": "⚠️ 仿 Midterm Q30（fMRI 全不選）的高難度陷阱題！本題正確答案為「全不選（None are true）」。面對 Part II 切記逐句獨立判定 True/False，千萬不要因為心理壓力而硬湊一個選項！"
+      "takeawayZh": "⚠️ 仿 Midterm Q30（fMRI 全不選）的高難度陷阱題！本題正確答案為「全不選（None are true）」。面對 Part II 切記逐句獨立判定 True/False，千萬不要因為心理壓力而硬湊一個選項！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch12-p2-05",
@@ -864,7 +1163,11 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "12.3 Attitudes, Cognitive Dissonance & Yale Persuasion",
-      "trapTypes": ["direction_reversal", "concept_swap", "one_word_poison"],
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "Which of the following statements about attitudes, cognitive dissonance, and persuasion are accurate according to Section 12.3? (Select all that apply; there may be more than one or no correct answers.)",
       "options": [
@@ -904,8 +1207,18 @@
           "explanationZh": "錯誤（縮寫張冠李戴＋絕對化）！態度 ABC 三成分是「情感（Affective）、行為（Behavioral）、認知（Cognitive）」，且態度同時受個人生活經驗與外在社會力量塑形。"
         }
       ],
-      "correctAnswers": ["A", "D"],
-      "takeawayZh": "12.3 精準 2 正解：A（認知失調三解方）與 D（Yale 模型：中等自尊、18–25 歲、含蓄雙面訊息）；B/C/E 分別踩中 ELM 對調、Heckert 努力合理化反轉與 ABC 縮寫混毒！"
+      "correctAnswers": [
+        "A",
+        "D"
+      ],
+      "takeawayZh": "12.3 精準 2 正解：A（認知失調三解方）與 D（Yale 模型：中等自尊、18–25 歲、含蓄雙面訊息）；B/C/E 分別踩中 ELM 對調、Heckert 努力合理化反轉與 ABC 縮寫混毒！",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.23–25, p.27",
+        "isExclusive": false
+      }
     },
     {
       "id": "ch12-p2-06",
@@ -913,7 +1226,11 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "12.1–12.6 High-Precision Cross-Section Discrimination",
-      "trapTypes": ["one_word_poison", "direction_reversal", "concept_swap"],
+      "trapTypes": [
+        "one_word_poison",
+        "direction_reversal",
+        "concept_swap"
+      ],
       "difficulty": "hard",
       "stem": "Evaluate all five statements below carefully. Which statement(s) accurately reflect research in Chapter 12? (Select all that apply; there may be only one, several, or no correct answers.)",
       "options": [
@@ -953,8 +1270,414 @@
           "explanationZh": "錯誤（絕對化反轉）！12.1 明確指出現代社會人格心理學（social-personality psychology）並不否定個人特質，而是強調「內在特質與外在情境的交互作用（interaction）」。"
         }
       ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "精準單選型 Part II（僅 1 項正確）：A 反轉 Milgram 現代複製高服從率；C 錯述 SPE 篩檢／隨機／6 天；D 反轉 Quizmaster 結論；E 過度絕對化否定特質×情境交互——唯有 B 完全精準！"
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "精準單選型 Part II（僅 1 項正確）：A 反轉 Milgram 現代複製高服從率；C 錯述 SPE 篩檢／隨機／6 天；D 反轉 Quizmaster 結論；E 過度絕對化否定特質×情境交互——唯有 B 完全精準！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
+    },
+    {
+      "id": "ch12-ln-p1-01",
+      "chapterId": "ch12",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L10 (First Impressions & Zero-Acquaintance)",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.4–6",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "Before an academic advising session at CUHK, a professor spends two minutes glancing at a student's dorm desk and immediately forms an impression of the student's personality—and when the student initially answers one question hesitantly, that early hesitation continues to dominate the professor's overall judgment even after several brilliant remarks later in the meeting. Which combination of concepts and studies from Lecture 10 best explains these phenomena?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Norman & Goldberg (1966) bedroom-inspection study; cross-cultural consensus on intelligence and wealth; recency effect",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "研究與概念全部錯置！觀察臥室／辦公空間的是 Gosling et al. (2002)（Norman & Goldberg 1966 是陌生人靜坐 20 分鐘不說話）；跨文化第一印象共識維度是 warmth 與 dominance；早期資訊權重較高是 primacy effect 而非 recency effect。"
+        },
+        {
+          "id": "B",
+          "text": "Gosling et al. (2002) zero-acquaintance study; cross-cultural consensus on conscientiousness and openness; self-handicapping",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "後半錯植！Gosling et al. (2002) 正確，但講義指出第一印象具強烈跨文化共識的兩個適應性維度是 warmth（溫暖）與 dominance（主導性），且早期表現壓過後期資訊屬於 primacy effect 而非 self-handicapping。"
+        },
+        {
+          "id": "C",
+          "text": "Gosling et al. (2002) zero-acquaintance study; cross-cultural consensus on warmth and dominance; primacy effect",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！L10 p.4–6 明確指出：(1) Gosling et al. (2002) 證實觀察者僅檢視他人的臥室或辦公空間即可在零認識（zero-acquaintance）下準確推論人格；(2) 第一印象在不到一秒內形成，對 warmth 與 dominance 具高度跨文化共識；(3) 早期資訊比後期資訊對判斷具更大影響力即為首因效應（primacy effect）。"
+        },
+        {
+          "id": "D",
+          "text": "Norman & Goldberg (1966) 20-minute structured interview; halo effect; illusory correlation",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "細節錯誤！Norman & Goldberg (1966) 並非結構式訪談，而是讓陌生人「完全不交談（without speaking）」靜坐 20 分鐘即對人格特質達成共識；且題幹描述的是早期印象壓過後期資訊（primacy effect），而非 illusory correlation。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "L10 p.4–6 必背對應：第一印象跨文化共識＝Warmth & Dominance；靜坐 20 分鐘不說話＝Norman & Goldberg (1966)；看臥室／辦公室＝Gosling et al. (2002)；早期資訊權重高＝Primacy Effect。"
+    },
+    {
+      "id": "ch12-ln-p1-02",
+      "chapterId": "ch12",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L10 (Implicit Association Test & Psychopathy)",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.11–15",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "In the Implicit Association Test (IAT) research presented in Lecture 10—including the Violent-IAT study comparing murderers and non-murderers who scored either low or high in psychopathy—which interpretation of the IAT procedure and empirical findings is MOST accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Psychopathic murderers showed significantly HIGHER Violent-IAT scores (~570 ms) than low-psychopathy murderers, proving they possess stronger conscious hostility toward violence.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "典型方向反轉陷阱！L10 p.15 圖表顯示高精神病態殺人犯（High-Psychopathy Murderers）的 Violent-IAT 分數反而「較低」（約 360 ms，相較於低精神病態殺人犯約 570 ms），代表其對暴力缺乏自動負面聯結，且 IAT 測量的是無意識反應時間而非意識敵意。"
+        },
+        {
+          "id": "B",
+          "text": "The IAT uses reaction times across five classification sequences (including a reversed target-concept phase), and high-psychopathy murderers exhibited LOWER Violent-IAT scores (~360 ms), reflecting a weaker implicit negative association with violence.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！L10 p.11–15 詳細展示 Banaji、Nosek 與 Greenwald 的五階段 IAT 反應時間流程（含第 4 階段反轉目標概念與第 5 階段反轉聯合任務），並以 Ted Bundy 為例呈現暴力 IAT 圖表：高精神病態殺人犯的 IAT 效應值顯著較低（約 360 ms vs. 低精神病態殺人犯約 570 ms），反映其內隱對暴力的負面聯結較弱。"
+        },
+        {
+          "id": "C",
+          "text": "Because the IAT relies on self-report questionnaires asking respondents to rate social groups openly, individuals who endorse egalitarian values consistently score zero bias.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "測驗原理錯誤！IAT 並非外顯自陳問卷，而是透過「反應時間（reaction times）」測得無意識聯結；L10 p.14 明確指出即使受試者外顯支持平等，多數西方樣本仍展現明顯的內隱偏好。"
+        },
+        {
+          "id": "D",
+          "text": "In standard IAT studies, members of stigmatized minority groups never show implicit biases favoring majority groups because personal group identity overrides unconscious cultural associations.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "絕對化錯誤！L10 p.14 明確指出內隱刻板印象極為普遍，連「受汙名群體（even among stigmatized groups）」自身也常表現出相同的內隱偏好，且運作於意識控制之外。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "高頻陷阱提醒：Violent-IAT 分數越「低」（~360 ms），代表對暴力的內隱負面排斥越弱——這正是高精神病態殺人犯的特徵（L10 p.15）！"
+    },
+    {
+      "id": "ch12-ln-p1-03",
+      "chapterId": "ch12",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L10 (Correspondence Bias, Self-Handicapping & Culture)",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.16–20",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Consider two real-world scenarios discussed in Lecture 10: (1) Fearing she might fail an intimidating organic chemistry final, Chloe deliberately stays up until 4:00 a.m. watching dramas the night before so that if she fails, she can blame exhaustion rather than her ability; (2) In 2004, Japanese civilians taken hostage in Iraq returned home only to face harsh domestic backlash for 'causing trouble' to society, with their families bowing in public apology. Which pairing best explains (1) and (2)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Correspondence bias (Fritz Heider); (2) Proof that collectivistic cultures always excuse individuals using purely situational attributions",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "兩項皆錯！(1) 事先製造失敗藉口是 self-handicapping（Correspondence bias 是 FAE 的同義詞）；(2) 2004 日本人質事件恰恰證明集體主義文化並非總是採純粹情境開脫，反而會因社會和諧與個人責任規範而譴責當事人。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Actor-observer bias; (2) Just-world hypothesis driven by individualistic autonomy norms",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "概念錯置！(1) 是主動在任務前製造障礙以保護自尊的 self-handicapping；(2) 日本人質返國遭批反映的是「集體主義（collectivistic）」強調社會和諧與避免添麻煩的文化規範，而非個人主義自主規範。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Self-serving bias after receiving an unexpected A; (2) Fundamental attribution error eliminated by collectivistic culture",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "細節不符！(1) 發生在考試「之前」刻意拖延／熬夜設障，稱為 self-handicapping（而非考後的 self-serving bias）；(2) 該案例呈現的是集體主義規範下的個人責任歸咎，而非 FAE 被消除。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Self-handicapping (creating a pre-task obstacle as a ready-made external excuse); (2) Collectivistic norms emphasizing social harmony and personal accountability overriding purely situational explanations",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！L10 p.19 定義自我設限（Self-handicapping）為在任務前刻意製造障礙（如拖延、熬夜）以提供失敗時現成的外在藉口；L10 p.20 以 2004 年日本伊拉克人質案例說明，集體主義文化對社會和諧與個人責任的強調，有時會凌駕單純的情境歸因。"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "區分細節：事後把成功歸內、失敗歸外＝Self-serving bias；事前先搞砸準備好藉口＝Self-handicapping（L10 p.19）；日本 2004 人質案展現集體主義「社會和諧＋個人責任」的複雜度（L10 p.20）。"
+    },
+    {
+      "id": "ch12-ln-p1-04",
+      "chapterId": "ch12",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L10 (Festinger & Carlsmith 1959)",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.26–27",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "In Festinger and Carlsmith's (1959) classic experiment, participants spent an hour performing a monotonous peg-turning task and were then paid either $1 or $20 to tell the next participant that the task was fun and exciting. Afterward, which group genuinely rated the peg-turning task as MORE enjoyable, and what psychological principle explains this result?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The $1 group rated it more enjoyable, because $1 provided insufficient external justification for lying, creating cognitive dissonance that led them to shift their internal attitude.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！L10 p.26–27 詳述 Festinger & Carlsmith (1959) 的不足理由效應（Insufficient-Justification Effect）：僅獲 $1 的受試者缺乏足夠外在誘因來合理化「對無聊任務說謊」，產生強烈認知失調，只好說服自己「這任務其實蠻有趣的」來消除不適。"
+        },
+        {
+          "id": "B",
+          "text": "The $20 group rated it more enjoyable, because larger monetary reinforcement strengthened their positive attitude via operant conditioning.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "直覺反轉陷阱！拿 $20 的人擁有極充分的外在理由（「我是為了 20 美元才說謊的」），幾乎沒有認知失調，因此私下仍老實認為轉木釘非常無聊。"
+        },
+        {
+          "id": "C",
+          "text": "Both groups rated the task equally dull, because monetary payment always blocks cognitive dissonance regardless of the amount offered.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "與實驗結果相反！金額大小正是關鍵操弄變項：$20 足以充當外在理由避免失調，但 $1 過於微薄反而引發最強烈的態度轉變。"
+        },
+        {
+          "id": "D",
+          "text": "The $1 group rated it more enjoyable because $1 triggered peripheral-route persuasion through high source credibility.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "機制張冠李戴！$1 組態度改變源於內在的認知失調與不足理由效應（Insufficient-Justification Effect），而非 ELM 的周邊路徑說服。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "反直覺經典考點：報酬越「小」（$1），外在理由越不足 → 認知失調越強 → 越需要改變內在態度（「其實蠻好玩的」），即 Insufficient-Justification Effect（L10 p.26–27）。"
+    },
+    {
+      "id": "ch12-ln-p1-05",
+      "chapterId": "ch12",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L10 (Cialdini Compliance Tactics & Fear Appeals)",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.28–29",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "A salesperson uses three distinct persuasion tactics on campus: (1) Showing a cramped, overpriced studio apartment first so that a modestly priced second apartment looks remarkably appealing; (2) Getting a student to sign a commitment for a $199/month gym membership before revealing a mandatory $120 monthly 'facility fee'; (3) Offering an online course at $600 and—before the student can respond—immediately adding two free mock exams and lowering the price to $450. Which sequence accurately names (1), (2), and (3)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Foot-in-the-door; (2) That's-not-all technique; (3) Low-ball technique",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "三項全錯！(1) 先看差選項襯托好選項是 Contrast Effect；(2) 先取得承諾再揭露隱藏費用是 Low-ball；(3) 對方回應前主動加碼優惠才是 That's-not-all。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Social proof; (2) Contrast effect; (3) Reciprocity",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "概念錯置！Social proof 是利用「大家都在做」的從眾規範；(2) 承諾後加收隱藏費用是典型的 Low-ball / Bait-and-Switch；(3) 對方開口前先加碼降價是 That's-not-all。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Contrast effect; (2) Low-ball / bait-and-switch technique; (3) That's-not-all technique",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！完全對應 L10 p.28–29：(1) Contrast effect 先展示較無吸引力的選項使後續選項顯得更好；(2) Low-ball / bait-and-switch 先鎖定承諾再揭露隱藏成本或更改條件；(3) That's-not-all 在顧客回應前主動加贈好康或降價以促成順從。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Contrast effect; (2) Foot-in-the-door technique; (3) Fear appeal",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "(2) 與 (3) 錯誤！Foot-in-the-door 是先答應小請求再提大請求（而非針對同一交易隱藏費用）；Fear appeal 是利用適度恐懼加上明確行動步驟來改變態度（L10 p.29）。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "Cialdini 順從四招速記（L10 p.28–29）：先差後好＝Contrast；小求變大求＝Foot-in-the-Door；簽約後加價＝Low-Ball；還沒答應先送贈品降價＝That's-Not-All。"
+    },
+    {
+      "id": "ch12-ln-p2-01",
+      "chapterId": "ch12",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L10 (Prejudice Persistence, Conformity, SPE, Milgram & Group Effort)",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.10, p.32, p.34, p.37, p.39",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Evaluate the following five statements based strictly on Lecture 10 (Social Psychology). Which statement(s) are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Subtyping preserves stereotypes by dismissing positive encounters with individual out-group members as mere 'exceptions.'",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L10 p.10 明確定義 Subtyping ('Exceptions')：將與刻板印象不符的正面個體視為「例外」，藉此讓原有的整體刻板印象保持不變。"
+        },
+        {
+          "id": "B",
+          "text": "Social facilitation refers to the tendency for an audience to improve performance on complex, unfamiliar tasks while impairing performance on simple, well-practiced tasks.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "方向完全反轉！L10 p.39 指出社會助長（Social Facilitation）是在他人在場時，「簡單／熟練任務（simple/well-practiced）」表現更好，而「複雜／不熟悉任務（complex/unfamiliar）」反而可能表現變差。"
+        },
+        {
+          "id": "C",
+          "text": "In Milgram's situational variations, the presence of a disobedient companion dropped obedience to roughly 10%, whereas the presence of an obedient companion raised obedience to roughly 93%.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L10 p.37 柱狀圖明確列出 Milgram 六種情境：Condition 5 有反抗同伴時服從率驟降至約 10%，Condition 6 有服從同伴時則飆升至約 93%。"
+        },
+        {
+          "id": "D",
+          "text": "Archival analyses of the Stanford Prison Experiment revealed that hostile guard interactions occurred in over 75% of all recorded footage, proving extreme abuse was nonstop.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "數字誇大錯誤！L10 p.34 明確指出 SPE 三大批評之一是數據不全且低傷害率：在現存錄影紀錄中，敵意獄卒互動僅佔約 4%（~4%），並非超過 75%。"
+        },
+        {
+          "id": "E",
+          "text": "In Asch's (1951) line-judgment studies, conformity rises sharply with group size and plateaus around 3–5 confederates, and collectivistic cultural norms tend to increase conformity.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L10 p.32 曲線圖與重點皆明確指出：Asch 從眾率在約 3–5 名同謀者時即達高原（1人 4% → 2人 14% → 3人 32% → 7人 37% → 15人 36%），且集體主義文化規範會提高從眾。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "E"
+      ],
+      "takeawayZh": "L10 必背精確數據與方向：Subtyping＝例外化；Social facilitation＝簡單變好／複雜變差；Milgram 反抗同伴 ~10% vs 服從同伴 ~93%；SPE 敵意畫面僅 ~4%；Asch 3–5 人趨平。"
+    },
+    {
+      "id": "ch12-ln-p2-02",
+      "chapterId": "ch12",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L10 (Zero-Acquaintance, Bias, IAT & Compliance)",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 10,
+        "lecture": "L10",
+        "pages": "p.5, p.10, p.14, p.28–29",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "one_word_poison",
+        "absolute_wording",
+        "concept_swap"
+      ],
+      "difficulty": "medium",
+      "stem": "Which of the following statements accurately reflect Lecture 10 findings on social perception, prejudice persistence, implicit bias, and persuasion? (Select all that apply; 0 to 5 options may be correct.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Norman and Goldberg's (1966) zero-acquaintance study, strangers had to hold a 20-minute get-to-know-you conversation before reaching consensus on personality traits.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "關鍵細節錯誤！L10 p.5 強調零認識研究是「無需互動」：Norman & Goldberg (1966) 讓陌生人一起坐著 20 分鐘「完全不說話（without speaking）」，卻仍達成與當事人自評相符的人格共識。"
+        },
+        {
+          "id": "B",
+          "text": "Illusory correlations help sustain prejudice by causing people to overestimate links between minority groups and negative behaviors while overlooking situational factors.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L10 p.10 明確定義虛幻相關與歸因（Illusory Correlations and Attribution）：過度高估少數群體與負面行為之間的關聯，同時忽視情境因素。"
+        },
+        {
+          "id": "C",
+          "text": "Implicit Association Test (IAT) studies demonstrate that members of stigmatized groups are completely free of unconscious bias against their own group.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "絕對化錯誤！L10 p.14 結論明確指出內隱刻板印象無所不在，「即使在受汙名群體中亦然（even among stigmatized groups）」，且運作於意識控制之外。"
+        },
+        {
+          "id": "D",
+          "text": "Fear appeals are most effective in changing behavior when they arouse moderate fear accompanied by clear, actionable steps people can take.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！L10 p.29 明確指出恐懼訴求（Fear Appeals）在激發「適度恐懼（moderate fear）」並提供「明確可行的行動步驟（clear, actionable steps）」時最具說服力。"
+        },
+        {
+          "id": "E",
+          "text": "Showing a buyer an unattractive, overpriced house first so the next house seems like a bargain exemplifies the that's-not-all technique rather than the contrast effect.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "技巧名稱對調！L10 p.28 定義先呈現較不具吸引力的選項使後續選項顯得更好的技巧為對比效應（Contrast Effects）；That's-not-all 則是在對方回應前主動加碼贈品或折扣（p.29）。"
+        }
+      ],
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "takeawayZh": "逐項排雷：Norman & Goldberg＝不說話 20 分鐘；Illusory correlation＝高估少數×負面；IAT 偏誤連受汙名群體皆有；Fear appeals＝適度恐懼＋具體行動步驟；先差後好＝Contrast Effect。"
     }
   ]
 }

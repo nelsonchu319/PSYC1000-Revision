@@ -137,6 +137,71 @@
       "example": "父親一邊抽菸一邊嚴厲訓斥兒子「絕對不准抽菸」，依 Bandura 觀察學習原則，兒子極可能模仿父親的實際行為而非聽從口頭禁令。",
       "examTip": "記憶兩組數字與一場論戰：30% 受虐兒成施虐父母、高中畢業前接觸 ~200,000 暴力畫面；媒體暴力論戰＝Anderson（支持因果連結）vs. Ferguson（強調忽略心理健康與家庭風險因子）。",
       "pageRef": "pp. 215–218"
+    },
+    {
+      "id": "c06-ln-01",
+      "section": "Notes L04",
+      "isLectureExclusive": true,
+      "lectureRef": "L04 p.2, p.4, p.8–9",
+      "termEn": "Non-Associative Learning: Habituation & Sensitization (vs. Maturation)",
+      "termZh": "非關聯學習：習慣化與敏感化（對比生理成熟）",
+      "definitionZh": "講義將學習分類為三大支：非關聯學習（Non-associative learning）、關聯學習（Associative learning：古典制約屬潛意識路徑、操作制約屬意識路徑）與觀察學習（Observational learning）。非關聯學習不涉及連結兩個事件，而是記憶中的內隱變化，表現為「對單一刺激（single stimulus）的反應強度改變」：(1) 習慣化（Habituation）：當單一刺激反覆呈現且無變化時，學會不再對其產生反應（tuning things out）；(2) 敏感化（Sensitization）：在經歷一次強烈刺激後，對後續刺激產生更強烈的反應（如旁人對二手煙味愈發敏感厭惡）。此外，講義特別提醒「嬰兒坐起來（baby sitting up）」屬於基因驅動的生理成熟（maturation），而非經驗導致的學習。",
+      "definitionEn": "Non-associative learning involves implicit changes in the magnitude of responses to a single stimulus rather than linking two events: Habituation is learning not to respond to a stimulus presented repeatedly without change, whereas Sensitization is an increased reaction to a stimulus following exposure to a strong stimulus. By contrast, milestones like a baby sitting up reflect biological maturation rather than learning.",
+      "example": "剛搬到地鐵站旁覺得列車聲很吵，一週後毫無察覺＝Habituation；經歷一次極大雷聲驚嚇後，連門輕輕關上的聲音都嚇一跳＝Sensitization；嬰兒滿六個月自然學會坐起來＝Maturation（非學習）。",
+      "examTip": "OpenStax 課本完全沒寫 Habituation 與 Sensitization，卻是 L04 p.2、p.8–9 的專屬考點！看到「單一刺激（single stimulus）反應減弱或增強」立刻鎖定 Non-associative learning！",
+      "pageRef": "Notes L04 p.2, p.4, p.8–9"
+    },
+    {
+      "id": "c06-ln-02",
+      "section": "Notes L04",
+      "isLectureExclusive": true,
+      "lectureRef": "L04 p.22, p.25–26, p.29",
+      "termEn": "Predictability (Refuting Stimulus Substitution) & Kamin Blocking",
+      "termZh": "可預測性（反駁刺激替代說）與阻斷效應（Blocking）",
+      "definitionZh": "講義 L04 p.22 與 p.29 明確反駁「刺激替代說（stimulus substitution）」——動物「並非」把 CS 當成 UCS 本身對待；同時強調「僅僅在時間上接近或配對 CS 與 UCS 並不足以形成古典制約（Pairing UCS and CS is NOT sufficient）」。真正讓古典制約成立的關鍵是「可預測性（predictability）」：第一個刺激必須能可靠預測第二個刺激（因此考試前喝水不會讓人以後看到水就焦慮）。最經典的證據是「阻斷效應（Blocking）」：既有聯結會阻擋新聯結的形成。實驗圖示（p.25）：階段一（鈴聲 → 起司）；階段二（鈴聲＋燈泡 → 起司）；測驗時單獨亮燈泡無法誘發反應，因為鈴聲早已充分預測起司。講義經典生活案例（p.26）：週日喝了奶奶的草藥茶（herbal tea）又因流感胃痛→隔週感冒好了再配著同一種草藥茶吃巧克力餅乾（chocolate chip cookies）又胃痛，結果因既有的「草藥茶→不適」聯結產生阻斷，阻止了對巧克力餅乾形成厭惡！",
+      "definitionEn": "Classical conditioning is not simple stimulus substitution, and mere temporal pairing of CS and UCS is insufficient—learning requires predictability. In Blocking, a previously established CS–UCS association prevents a new association from forming (Phase 1: Bell → Cheese; Phase 2: Bell + Lightbulb → Cheese; Test: Lightbulb fails to elicit a CR; likewise, a prior herbal-tea–illness association blocks conditioning an aversion to chocolate chip cookies served with the same tea).",
+      "example": "先學「鈴聲預測起司」，之後同時呈現「鈴聲＋燈泡」配起司，燈泡因未提供任何額外預測價值而被阻斷（Blocking），單獨開燈無法引發制約反應。",
+      "examTip": "記住講義兩大專屬考例：(1) 考前喝水不致日後怕水＝缺乏 Predictability；(2) 奶奶的「草藥茶＋巧克力餅乾」案例＝Blocking（舊線索草藥茶阻斷新線索餅乾的習得）！",
+      "pageRef": "Notes L04 p.22, p.25–26, p.29"
+    },
+    {
+      "id": "c06-ln-03",
+      "section": "Notes L04",
+      "isLectureExclusive": true,
+      "lectureRef": "L04 p.15–16, p.23–24",
+      "termEn": "Garcia & Koelling (1966) Full 2×2 Double-Dissociation & Pavlov's Metronome Curves",
+      "termZh": "Garcia & Koelling 完整 2×2 雙重分離設計與巴夫洛夫節拍器曲線",
+      "definitionZh": "相較於課本僅著重味覺—生病單側，L04 p.24 完整呈現 Garcia & Koelling（1966）的「雙重分離（double dissociation）」2×2 設計：大鼠飲用糖精甜水（saccharin-flavored 'SWEET' water）時同時伴隨亮光與咔嗒聲（bright light + clicking sound）。一組大鼠在 2 秒延遲後接受「足部電擊（foot shock）」，另一組接受引發噁心的「X 光照射（X-rays producing nausea）」。數日後讓大鼠在「無聲光甜水」與「有聲光無味清水」間二選一：結果被電擊組只避開「聲光無味水（不避甜水）」，被 X 光誘發噁心組則只避開「糖精甜水（不避聲光）」！這挑戰了巴夫洛夫短時距配對法則，證明味覺厭惡可「單次配對（single pairing）且跨越長延遲（extended time delay）」形成。此外，L04 p.15–16 指出巴夫洛夫原實驗採用「節拍器聲（metronome）」，並以圖示呈現兩次間隔 24 小時的「第一與第二次自發恢復（First & Second spontaneous recovery）」，每次恢復的唾液量均比前一次更弱（~6 滴 → ~3 滴）且再度迅速消弱。",
+      "definitionEn": "Garcia and Koelling's (1966) full double-dissociation design paired saccharin-flavored sweet water plus bright lights and clicking sounds with either foot shock (2 s delay) or X-ray–induced nausea: shocked rats later avoided bright-noisy water, whereas nauseated rats avoided sweet water, proving evolutionary preparedness and single-trial, long-delay taste aversion. L04 also notes Pavlov's metronome CS and diminishing First (~6 drops) vs. Second (~3 drops) spontaneous recovery curves after 24-hour rests.",
+      "example": "遭受足部電擊（外部皮膚疼痛）的大鼠演化上傾向把危險歸因於外部聲光而非食物味道；反之遭 X 光致噁心（內部腸胃不適）的大鼠則歸因於甜味而非聲光。",
+      "examTip": "雙重分離（2×2）必背配對：**Foot shock → 避開 Bright-noisy water**；**X-ray nausea → 避開 Saccharin sweet water**！別只背半套！",
+      "pageRef": "Notes L04 p.15–16, p.23–24"
+    },
+    {
+      "id": "c06-ln-04",
+      "section": "Notes L04",
+      "isLectureExclusive": true,
+      "lectureRef": "L04 p.31, p.37, p.39–43",
+      "termEn": "Brain 'Pleasure Center', Delay Discounting & Digital Conditioning (Gacha, Biases & Social Media)",
+      "termZh": "大腦「愉悅中樞」、時間折扣與數位制約（抽卡手遊、認知偏誤與社群演算法）",
+      "definitionZh": "L04 深度剖析操作制約的生理基礎與數位成癮機制：(1) 大腦「愉悅中樞（pleasure center）」與多巴胺（p.37）：經典顱內自我電刺激顯示，飢餓大鼠寧可不斷按壓槓桿獲得腦部獎賞電擊也不願吃食物，直至筋疲力竭倒下（猴子亦然）；(2) 稀缺性（Scarcity：限量版更具價值）與時間／延遲折扣（Temporal/delay discounting：比較「今天拿 $1,000」或「明年拿 $10,000」，p.39）；(3) 抽卡／戰利品箱手遊（Gacha/lootbox，如《原神》、《崩壞：星穹鐵道》、《FGO》，p.31, p.42）：結合**變動比率（VR）**隨機抽卡、**賭徒謬誤（Gambler's fallacy）**與**沉沒成本謬誤（Sunk-cost fallacy：「已經花了好幾百，再抽一次就好」）**、看似慷慨實則助長偏誤的**「保底系統（pity system）」**（連敗 X 次必出大獎），以及屬於**固定時距（FI）**的**「每日登入獎勵（daily login rewards）」**；(4) 社群媒體（p.43）：按讚互動＝正向增強，而**不透明演算法（opaque algorithm）**促使使用者不斷無限滑動尋找喜愛內容（上課偷看手機亦屬變動時距 VI，p.40）。",
+      "definitionEn": "L04 links operant conditioning to brain dopamine 'pleasure centers' (starving rats choosing brain-stimulation shocks over food until exhaustion), scarcity and delay discounting ('$1000 today vs. $10000 next year?'), and digital addictions: gacha/lootbox games combine variable-ratio pulls, gambler's fallacy, sunk-cost fallacy, 'pity systems' (fueling bias), and fixed-interval daily login rewards, while social media exploits positive reinforcement (likes) and opaque algorithms driving endless scrolling.",
+      "example": "手遊玩家心想「都已經 70 抽沒中 SSR 了，下十抽一定出而且前面花這麼多錢不能白費」（賭徒謬誤＋沉沒成本謬誤＋保底機制），同時每天準時上線領簽到禮（FI）。",
+      "examTip": "L04 p.40 & p.42 必考配對：Gacha 抽卡＝VR；每日登入獎勵＝FI；上課看手機＝VI；做功課拿學分＝FR；保底機制（pity system）並非保護玩家，而是助長沉沒成本與賭徒謬誤！",
+      "pageRef": "Notes L04 p.31, p.37, p.39–43"
+    },
+    {
+      "id": "c06-ln-05",
+      "section": "Notes L04",
+      "isLectureExclusive": true,
+      "lectureRef": "L04 p.33–34, p.44, p.46, p.48",
+      "termEn": "Thorndike's Puzzle Box Curve, Token Economy (GPA) & Cultural Inheritance (Imo the Macaque)",
+      "termZh": "桑代克迷籠學習曲線、代幣經濟（GPA）與文化傳承（日本獼猴 Imo）",
+      "definitionZh": "L04 補充三大操作與觀察學習經典實證：(1) 桑代克迷籠（Thorndike's puzzle box，p.33–34）：貓被關入迷籠中透過不斷「嘗試錯誤（trial-and-error）」逃脫，約 24 次連續試次的逃脫時間（0–240 秒）呈現**漸進式鋸齒狀下降（gradual jagged decline）**，由此推導出效果律（Law of Effect，p.35）；(2) 代幣經濟（Token economy，p.44）：在控制環境中以次級增強物（代幣，如大學成績單與 **GPA**）獎勵理想行為，日後兌換初級增強物或實質回報；(3) 觀察學習與文化傳承（p.46）：核心在於觀察者「無須親身接受直接第一人稱增強或後果」即可學習；1950 年代日本獼猴 **Imo** 學會把沾滿沙的番薯放進海水中清洗，隨後獲整個猴群模仿並跨世代傳承，成為動物界文化遺傳（cultural inheritance）的經典實證。另講義以「iPad Kids」與香港男童當街斥罵父母的新聞片段示範 Symbolic modeling 與模仿四步驟（Attention→Retention→Reproduction→Motivation，p.48）。",
+      "definitionEn": "Thorndike's puzzle box (p.33–34) tracked cats' escape latency across ~24 trials, revealing a gradual jagged trial-and-error learning curve that grounded the Law of Effect. Token economies use secondary reinforcers such as university GPA/transcripts (p.44). Observational learning occurs without direct first-person reinforcement and even enables cultural inheritance—illustrated by 1950s Japanese macaque Imo washing sandy sweet potatoes in the ocean, which spread across generations (p.46).",
+      "example": "大學生為了拉高本身不能直接吃喝的 GPA（次級增強物／代幣）而努力讀書，以兌換畢業後的獎學金或理想工作；日本獼猴群代代相傳洗番薯行為則是觀察學習促成文化傳承。",
+      "examTip": "小心細節陷阱：Thorndike 迷籠貓的學習曲線是「漸進鋸齒下降（gradual trial-and-error）」，而非一次頓悟垂直驟降；1950s 日本洗番薯獼猴名為 **Imo**！",
+      "pageRef": "Notes L04 p.33–34, p.44, p.46, p.48"
     }
   ],
   "confusablePairs": [

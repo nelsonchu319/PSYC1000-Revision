@@ -156,8 +156,9 @@ export function TrapDetector({
 }) {
   const trapState = appState.trapState || {};
   const preset = trapState.preset || 'part2_only';
-  const scopeChoice = trapState.scopeChoice || 'all';
+  const scopeChoice = trapState.scopeChoice || 'official_final';
   const statusFilter = trapState.statusFilter || 'ALL';
+  const notesFilter = trapState.notesFilter || 'ALL';
   const customPart = trapState.customPart || 'ALL';
   const customTraps = Array.isArray(trapState.customTraps)
     ? trapState.customTraps
@@ -197,25 +198,32 @@ export function TrapDetector({
   }, [questionsByChapter]);
 
   const getScopedQuestions = useCallback(
-    (scope) => {
+    (scope, nFilter = notesFilter) => {
       const capId = manifest && manifest.capstonePack ? manifest.capstonePack.id : null;
       let chIds;
-      if (scope === 'all') {
+      if (scope === 'official_final') {
+        chIds = readyChapters.filter((c) => c.inSyllabus).map((c) => c.id);
+      } else if (scope === 'all') {
         chIds = readyChapters.map((c) => c.id);
         if (capId && questionsByChapter[capId]) chIds.push(capId);
       } else if (scope === 'post_midterm') {
-        chIds = readyChapters.filter((c) => !c.inMidterm).map((c) => c.id);
+        chIds = readyChapters
+          .filter((c) => c.finalWeightGroup === 'part2_post_midterm')
+          .map((c) => c.id);
       } else {
         chIds = [scope];
       }
-      return chIds.flatMap((id) => questionsByChapter[id] || []);
+      const raw = chIds.flatMap((id) => questionsByChapter[id] || []);
+      if (nFilter === 'IN_NOTES') return raw.filter((q) => q.lectureRef && q.lectureRef.inNotes);
+      if (nFilter === 'EXCLUSIVE') return raw.filter((q) => q.lectureRef && q.lectureRef.isExclusive);
+      return raw;
     },
-    [readyChapters, manifest, questionsByChapter]
+    [readyChapters, manifest, questionsByChapter, notesFilter]
   );
 
   const scopedQuestions = useMemo(
-    () => getScopedQuestions(scopeChoice),
-    [getScopedQuestions, scopeChoice]
+    () => getScopedQuestions(scopeChoice, notesFilter),
+    [getScopedQuestions, scopeChoice, notesFilter]
   );
 
   // Pool KPI counts for current scope
@@ -265,12 +273,13 @@ export function TrapDetector({
       const nextPreset = overrides.preset !== undefined ? overrides.preset : preset;
       const nextScope = overrides.scopeChoice !== undefined ? overrides.scopeChoice : scopeChoice;
       const nextStatus = overrides.statusFilter !== undefined ? overrides.statusFilter : statusFilter;
+      const nextNotes = overrides.notesFilter !== undefined ? overrides.notesFilter : notesFilter;
       const nextCustomPart = overrides.customPart !== undefined ? overrides.customPart : customPart;
       const nextCustomTraps =
         overrides.customTraps !== undefined ? overrides.customTraps : customTraps;
       const nextLimit = overrides.sprintLimit !== undefined ? overrides.sprintLimit : sprintLimit;
 
-      const scoped = getScopedQuestions(nextScope);
+      const scoped = getScopedQuestions(nextScope, nextNotes);
       const pool = computeMatchedPool(
         scoped,
         nextPreset,
@@ -294,6 +303,7 @@ export function TrapDetector({
       preset,
       scopeChoice,
       statusFilter,
+      notesFilter,
       customPart,
       customTraps,
       sprintLimit,
@@ -428,7 +438,9 @@ export function TrapDetector({
         <div className="flex flex-wrap items-center justify-between gap-2 px-1">
           <div className="flex flex-wrap items-center gap-1.5 text-xs">
             <span className="font-mono font-bold px-2 py-0.5 rounded-md bg-slate-200/90 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
-              ${chInfo ? `Ch.${String(chInfo.number).padStart(2, '0')} ${chInfo.titleZh}` : q.chapterId}
+              ${chInfo
+                ? `${chInfo.topicNumber ? `Topic ${String(chInfo.topicNumber).padStart(2, '0')} · ` : ''}Ch.${String(chInfo.number).padStart(2, '0')} ${chInfo.titleZh}`
+                : q.chapterId}
             </span>
             ${showAutopsy &&
             (q.trapTypes || []).map((tKey) => {
@@ -616,18 +628,46 @@ export function TrapDetector({
               aria-label="選擇特訓章節範圍"
               className="text-xs font-bold bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2 text-slate-900 dark:text-slate-100"
             >
-              <option value="all">全範圍 Cumulative (Ch. 1–16 + 跨章大魔王)</option>
-              <option value="post_midterm">Post-Midterm (Ch. 4, 7, 9–16)</option>
+              <option value="official_final">Final 官方 12 課 (Topics 1–12)</option>
+              <option value="post_midterm">Post-Midterm 重點 (Topics 7–12 · 60–65%)</option>
+              <option value="all">全書 Ch. 1–16 ＋ 跨章大魔王</option>
               ${manifest &&
               manifest.capstonePack &&
               html`<option value=${manifest.capstonePack.id}>★ 僅 跨章綜合大魔王 (24 題)</option>`}
-              ${readyChapters.map(
-                (ch) => html`
-                  <option key=${ch.id} value=${ch.id}>
-                    僅 Ch.${String(ch.number).padStart(2, '0')} ${ch.titleZh}
-                  </option>
-                `
-              )}
+              <optgroup label="官方 12 課 (Topics 1–12)">
+                ${readyChapters
+                  .filter((c) => c.inSyllabus)
+                  .sort((a, b) => (a.topicNumber || 99) - (b.topicNumber || 99))
+                  .map(
+                    (ch) => html`
+                      <option key=${ch.id} value=${ch.id}>
+                        Topic ${String(ch.topicNumber).padStart(2, '0')} (${ch.lectureLabel}) · Ch.${String(ch.number).padStart(2, '0')} ${ch.titleZh}
+                      </option>
+                    `
+                  )}
+              </optgroup>
+              <optgroup label="課外補充章節">
+                ${readyChapters
+                  .filter((c) => !c.inSyllabus)
+                  .map(
+                    (ch) => html`
+                      <option key=${ch.id} value=${ch.id}>
+                        [課外] Ch.${String(ch.number).padStart(2, '0')} ${ch.titleZh}
+                      </option>
+                    `
+                  )}
+              </optgroup>
+            </select>
+
+            <select
+              value=${notesFilter}
+              onChange=${(e) => rebuildAndSaveDeck({ notesFilter: e.target.value }, false)}
+              aria-label="篩選 Notes 題源"
+              className="text-xs font-bold bg-amber-50 dark:bg-amber-950/50 border border-amber-300 dark:border-amber-800 rounded-xl px-3 py-2 text-amber-900 dark:text-amber-200"
+            >
+              <option value="ALL">Notes 篩選：全部題目</option>
+              <option value="IN_NOTES">僅 Notes 涵蓋題</option>
+              <option value="EXCLUSIVE">只刷教授獨家／深化題</option>
             </select>
 
             <select

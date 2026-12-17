@@ -10,7 +10,9 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.1 Mental Health Treatment: Past and Present",
-      "trapTypes": ["concept_swap"],
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "For a CUHK exhibition on the history of mental health care, a curator matches four historical milestones to their correct terms or figures: (1) drilling a small hole in a person's skull to release evil spirits; (2) unchaining patients and talking humanely to them at Paris's La Salpêtrière in 1795; (3) lobbying U.S. state legislatures and Congress in the 19th century to create the first American mental asylums; (4) closing large asylums in the 1960s so patients could be treated locally in community centers. Which sequence accurately matches (1)–(4), respectively?",
       "options": [
@@ -43,8 +45,18 @@
           "explanationZh": "(1) 與 (3) 錯誤！古代頭骨鑿孔是 Trephining（電擊屬 20 世紀初療法）；遊說美國國會設立精神病院的是 Dorothea Dix，Mary Cover Jones 則是 1924 年首創暴露治療的「行為治療之母」。"
         }
       ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "心理治療史四大地標速配：鑿頭骨＝Trephining；1795 巴黎解鍊＝Philippe Pinel；19 世紀美國遊說建院＝Dorothea Dix；1963 關閉大型病院回歸社區＝Deinstitutionalization。"
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "心理治療史四大地標速配：鑿頭骨＝Trephining；1795 巴黎解鍊＝Philippe Pinel；19 世紀美國遊說建院＝Dorothea Dix；1963 關閉大型病院回歸社區＝Deinstitutionalization。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-02",
@@ -52,7 +64,11 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.1 Mental Health Treatment: Past and Present",
-      "trapTypes": ["concept_swap", "direction_reversal", "one_word_poison"],
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "After a domestic violence conviction, Ray is ordered by a judge to attend weekly anger-management counseling as a condition of parole. Meanwhile, his neighbor Tina voluntarily visits an outpatient clinic for severe depression; her psychiatrist assesses that Tina is NOT an imminent danger to herself or others. Based on Section 16.1, which statement best characterizes Ray's treatment, Tina's likely level of care, and insurance rules under the 2008 Parity Act?",
       "options": [
@@ -85,8 +101,18 @@
           "explanationZh": "三處全反！Tina 主動就醫屬自願治療（voluntary）；現代住院平均不足 2 週；且全美「超過 85%（over 85%）」的聯邦心理專業短缺區位於鄉村，而非少於 15%！"
         }
       ],
-      "correctAnswers": ["A"],
-      "takeawayZh": "現代體制四要點：法院／假釋強制＝Involuntary；現代住院平均＜2 週且僅限「迫近威脅（imminent threat）」；2008 Parity Act 確保心理與生理保險平等；＞85% 短缺區在鄉村！"
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "現代體制四要點：法院／假釋強制＝Involuntary；現代住院平均＜2 週且僅限「迫近威脅（imminent threat）」；2008 Parity Act 確保心理與生理保險平等；＞85% 短缺區在鄉村！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-03",
@@ -94,7 +120,9 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.2 Types of Treatment (Psychoanalysis & Play Therapy)",
-      "trapTypes": ["concept_swap"],
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "Consider three clinical moments in psychodynamic-oriented therapy: (1) While instructed to relax and report whatever thoughts cross his mind, Marcus abruptly goes silent and changes the topic whenever a painful childhood humiliation surfaces; (2) After two years of psychoanalysis, Crystal begins treating her analyst as a father figure, projecting her unresolved longing for paternal love onto him; (3) Six-year-old Leo freely arranges miniature family dolls in a sandtray to enact his inner distress while the clinician quietly observes without suggesting topics. Which sequence accurately identifies (1), (2), and (3), respectively?",
       "options": [
@@ -127,8 +155,18 @@
           "explanationZh": "(1) 並未提及詮釋夢境，而是自由聯想中出現阻抗；(2) Counterconditioning 是行為治療古典制約技術，將對父親的情感投射於分析師是精神分析的 Transference。"
         }
       ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "精神分析四大詞＋遊戲治療二分：想到啥說啥＝Free association；卡住逃避痛苦記憶＝Resistance；把對父母的愛恨投射給治療師＝Transference；讓孩子自由玩只觀察＝Nondirective play therapy（主動提問結構引導＝Directive）。"
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "精神分析四大詞＋遊戲治療二分：想到啥說啥＝Free association；卡住逃避痛苦記憶＝Resistance；把對父母的愛恨投射給治療師＝Transference；讓孩子自由玩只觀察＝Nondirective play therapy（主動提問結構引導＝Directive）。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-04",
@@ -136,7 +174,9 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.2 Types of Treatment (Behavior Therapy)",
-      "trapTypes": ["concept_swap"],
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "hard",
       "stem": "A behavioral clinic implements four distinct learning-based interventions: (1) Eight-year-old Emmie sleeps on a moisture-sensitive pad that sounds an alarm upon wetness until urinary relaxation triggers waking; (2) A patient with alcohol dependence takes Antabuse so that drinking alcohol causes severe nausea and vomiting; (3) Jayden practices progressive muscle relaxation while progressing step-by-step up an anxiety hierarchy of elevator scenes; (4) Psychiatric ward patients receive plastic tokens for making beds and socializing, which they later exchange for extra TV time. Which pairing of technique AND conditioning principle best matches (1)–(4)?",
       "options": [
@@ -169,8 +209,18 @@
           "explanationZh": "正確！(1) 尿床警報墊藉 Pavlov 古典制約建立膀胱放鬆→醒來連結；(2) Antabuse 配酒致噁心嘔吐＝厭惡制約（古典反制約）；(3) 漸進放鬆＋電梯焦慮階層＝Wolpe 系統減敏法（古典反制約）；(4) 鋪床社交給籌碼換特權＝Token economy（Skinner 操作制約）。"
         }
       ],
-      "correctAnswers": ["D"],
-      "takeawayZh": "行為治療分類黃金切線：古典制約＝尿床警報墊＋反制約兩兄弟（厭惡制約 Antabuse、暴露／系統減敏／VRET）；操作制約＝代幣制度（Token economy）！"
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "行為治療分類黃金切線：古典制約＝尿床警報墊＋反制約兩兄弟（厭惡制約 Antabuse、暴露／系統減敏／VRET）；操作制約＝代幣制度（Token economy）！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-05",
@@ -178,7 +228,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.2 Types of Treatment (Exposure Therapy & VRET)",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "To help a child overcome a severe fear of dogs, a therapist places a calm, caged puppy across the room while the child eats his favorite snack, gradually moving the cage closer over several weeks until the child pets the puppy calmly. Meanwhile, another therapist treats combat veterans' PTSD using a simulated Middle Eastern city headset ('Virtual Iraq') because recreating actual combat is unsafe and impractical. Which historical pioneer, psychological principle, and modern clinical outcome best describe these two cases?",
       "options": [
@@ -211,8 +264,18 @@
           "explanationZh": "學派錯置＋過度限定！Rogers 屬於人本非指導式治療，與暴露反制約無關；且 VRET 不只治幽閉恐懼與恐飛（aviophobia），亦廣泛有效於公開演講恐懼與 PTSD（Gerardi et al., 2010）。"
         }
       ],
-      "correctAnswers": ["A"],
-      "takeawayZh": "必辨暴露治療三代傳承：Mary Cover Jones (1924，小彼得與兔子，行為治療之母) → Joseph Wolpe (1958，系統減敏法：焦慮階層＋漸進放鬆) → 現代 VRET（Virtual Iraq 約 80% 顯著改善 PTSD）。"
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "必辨暴露治療三代傳承：Mary Cover Jones (1924，小彼得與兔子，行為治療之母) → Joseph Wolpe (1958，系統減敏法：焦慮階層＋漸進放鬆) → 現代 VRET（Virtual Iraq 約 80% 顯著改善 PTSD）。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-06",
@@ -220,7 +283,9 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.2 Types of Treatment (Cognitive Therapy & CBT)",
-      "trapTypes": ["concept_swap"],
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "In a CBT session at CUHK, a clinician helps three students label their automatic cognitive distortions: (1) After leaving a voicemail inviting a new acquaintance for coffee and hearing nothing for three days, Chloe immediately assumes, 'She dislikes me and never wants to be my friend,' ignoring the possibility that her friend is busy or lost her phone; (2) After being turned down by one classmate for a study partner, Jason thinks, 'I am incompetent, unlikable, and nobody will ever want to work with me'; (3) Seeing every outcome in strict black-and-white extremes, Kenneth thinks after a breakup, 'Either I stay with her or I am doomed to be completely alone forever.' Which sequence of distortions AND CBT pioneer pairing is most accurate?",
       "options": [
@@ -253,8 +318,18 @@
           "explanationZh": "(2)、(3) 及理論焦點皆錯！CBT 恰恰「更聚焦當下問題（present issues）」而非童年或過去潛意識創傷（那是精神分析的焦點）。"
         }
       ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "CBT 扭曲與人物精記：無證據臆測別人討厭自己＝Jumping to conclusions；小事放大全面否定＝Overgeneralization；非黑即白極端＝All-or-nothing；Beck＝認知治療、Ellis＝RET（聚焦「現在」＋ABC 模型）！"
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "CBT 扭曲與人物精記：無證據臆測別人討厭自己＝Jumping to conclusions；小事放大全面否定＝Overgeneralization；非黑即白極端＝All-or-nothing；Beck＝認知治療、Ellis＝RET（聚焦「現在」＋ABC 模型）！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-07",
@@ -262,7 +337,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.2 Types of Treatment (Humanistic / Client-Centered Therapy)",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "medium",
       "stem": "Sonia meets with a therapist because she feels stuck between her parents' career expectations and her own artistic ambitions. Her therapist carefully avoids calling her a 'patient,' focuses on Sonia's conscious thoughts about her present and future rather than probing her infancy, refrains from giving advice or interpreting hidden motives, and gently restates and clarifies Sonia's feelings while conveying complete warmth and nonjudgmental acceptance. Which therapeutic approach and specific techniques are illustrated?",
       "options": [
@@ -295,8 +373,18 @@
           "explanationZh": "指導程度相反！策略式治療（Strategic）由治療師高度主導並設計詳細解方；本題治療師刻意採取「非指導式（nondirective）」，協助 Sonia 自行掌握人生決定權。"
         }
       ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "看到五大關鍵訊號立刻秒選 Carl Rogers 案主中心治療：稱「Client」非 Patient、聚焦「意識＋現在未來」、Nondirective（不給建議不詮釋）、Active listening（重述釐清）、Unconditional positive regard！"
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "看到五大關鍵訊號立刻秒選 Carl Rogers 案主中心治療：稱「Client」非 Patient、聚焦「意識＋現在未來」、Nondirective（不給建議不詮釋）、Active listening（重述釐清）、Unconditional positive regard！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-08",
@@ -304,15 +392,35 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.2 Types of Treatment (Evaluating Psychotherapy & EBPP)",
-      "trapTypes": ["direction_reversal", "absolute_wording", "one_word_poison"],
+      "trapTypes": [
+        "direction_reversal",
+        "absolute_wording",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "A clinical psychology review compares empirical outcome findings on depression and psychotherapy effectiveness summarized in the table below (based on DeRubeis et al., 2005; Shedler, 2010; Wampold, 2007). Which conclusion is best supported by Section 16.2?",
       "table": {
-        "headers": ["Study / Review", "Comparison / Variable Examined", "Key Empirical Result"],
+        "headers": [
+          "Study / Review",
+          "Comparison / Variable Examined",
+          "Key Empirical Result"
+        ],
         "rows": [
-          ["DeRubeis et al. (2005)", "CBT vs. Antidepressant Meds vs. Placebo (Depression)", "43% CBT vs. 50% Meds vs. 25% Placebo"],
-          ["Shedler (2010) / Abbass et al.", "Psychodynamic Therapy vs. CBT & Other Approaches", "Comparable efficacy; no single orientation superior"],
-          ["Wampold (2007)", "Clinician Training/Experience Level vs. Outcome", "No significant correlation; relationship is critical"]
+          [
+            "DeRubeis et al. (2005)",
+            "CBT vs. Antidepressant Meds vs. Placebo (Depression)",
+            "43% CBT vs. 50% Meds vs. 25% Placebo"
+          ],
+          [
+            "Shedler (2010) / Abbass et al.",
+            "Psychodynamic Therapy vs. CBT & Other Approaches",
+            "Comparable efficacy; no single orientation superior"
+          ],
+          [
+            "Wampold (2007)",
+            "Clinician Training/Experience Level vs. Outcome",
+            "No significant correlation; relationship is critical"
+          ]
         ]
       },
       "options": [
@@ -345,8 +453,18 @@
           "explanationZh": "正確！完整契合表格與 16.2 原文：(1) CBT（43%）與精神動力療效相當且顯著優於安慰劑（25%），沒有任何單一學派完勝他派；(2) 治療師年資／訓練未顯著預測結果，案主與治療師關係至關重要；(3) APA 實證實務（EBPP）整合最佳實證研究、臨床專業與案主特質／文化／偏好。"
         }
       ],
-      "correctAnswers": ["D"],
-      "takeawayZh": "心理治療療效實證三大鐵律：(1) 顯著優於安慰劑（43% CBT / 50% 藥 vs 25% 安慰劑）；(2) 無單一學派壓倒性稱王；(3) 治療師年資訓練無顯著預測力，「治療關係（therapeutic relationship）」才是王道！"
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "心理治療療效實證三大鐵律：(1) 顯著優於安慰劑（43% CBT / 50% 藥 vs 25% 安慰劑）；(2) 無單一學派壓倒性稱王；(3) 治療師年資訓練無顯著預測力，「治療關係（therapeutic relationship）」才是王道！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-09",
@@ -354,16 +472,43 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.2 Types of Treatment (Psychotropic Medications — Table 16.2)",
-      "trapTypes": ["concept_swap"],
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "hard",
       "stem": "A psychiatry resident reviews four patients' prescriptions and side-effect profiles summarized in the table below (modeled on Table 16.2). Which mapping of Patients 1–4 to their exact medication class and example brand is most accurate?",
       "table": {
-        "headers": ["Patient", "Target Disorder / Symptoms", "Primary Mechanism", "Notable Side-Effect Profile"],
+        "headers": [
+          "Patient",
+          "Target Disorder / Symptoms",
+          "Primary Mechanism",
+          "Notable Side-Effect Profile"
+        ],
         "rows": [
-          ["Patient 1", "Schizophrenia positive symptoms (hallucinations, delusions)", "Blocks dopamine", "Long-term tardive dyskinesia (involuntary face/tongue tremors)"],
-          ["Patient 2", "Schizophrenia negative & positive symptoms (apathy, withdrawal)", "Targets both dopamine & serotonin receptors", "Increased risk of obesity, diabetes & elevated cholesterol"],
-          ["Patient 3", "Bipolar disorder (mania and depression)", "Stabilizes extreme mood swings", "Excessive thirst, irregular heartbeat, rash, swelling"],
-          ["Patient 4", "Panic / OCD anxiety and agitation", "Depresses central nervous system activity", "Drowsiness, dizziness, fatigue (non-benzodiazepine option)"]
+          [
+            "Patient 1",
+            "Schizophrenia positive symptoms (hallucinations, delusions)",
+            "Blocks dopamine",
+            "Long-term tardive dyskinesia (involuntary face/tongue tremors)"
+          ],
+          [
+            "Patient 2",
+            "Schizophrenia negative & positive symptoms (apathy, withdrawal)",
+            "Targets both dopamine & serotonin receptors",
+            "Increased risk of obesity, diabetes & elevated cholesterol"
+          ],
+          [
+            "Patient 3",
+            "Bipolar disorder (mania and depression)",
+            "Stabilizes extreme mood swings",
+            "Excessive thirst, irregular heartbeat, rash, swelling"
+          ],
+          [
+            "Patient 4",
+            "Panic / OCD anxiety and agitation",
+            "Depresses central nervous system activity",
+            "Drowsiness, dizziness, fatigue (non-benzodiazepine option)"
+          ]
         ]
       },
       "options": [
@@ -396,8 +541,18 @@
           "explanationZh": "(1) 與 (3) 錯置！阻斷多巴胺治思覺失調正性症狀、致 Tardive dyskinesia 的是典型抗精神病藥（Haldol/Thorazine）；治雙相症且有劇渴／心律不整／水腫副作用的是情緒穩定劑（Lithium/Depakote）。"
         }
       ],
-      "correctAnswers": ["A"],
-      "takeawayZh": "Table 16.2 藥理速記密碼：Tardive dyskinesia＝典型抗精神病藥（Haldol/Thorazine）；肥胖糖尿病＋DA/血清素＝非典型（Abilify/Risperdal/Clozaril）；劇渴水腫＝情緒穩定劑（Lithium/Depakote）；非苯二氮平抗焦慮＝Buspar（苯二氮平＝Xanax/Valium/Ativan）！"
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "Table 16.2 藥理速記密碼：Tardive dyskinesia＝典型抗精神病藥（Haldol/Thorazine）；肥胖糖尿病＋DA/血清素＝非典型（Abilify/Risperdal/Clozaril）；劇渴水腫＝情緒穩定劑（Lithium/Depakote）；非苯二氮平抗焦慮＝Buspar（苯二氮平＝Xanax/Valium/Ativan）！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-10",
@@ -405,7 +560,11 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.2 Types of Treatment (Biomedical Procedures: ECT & TMS)",
-      "trapTypes": ["concept_swap", "one_word_poison", "direction_reversal"],
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison",
+        "direction_reversal"
+      ],
       "difficulty": "medium",
       "stem": "After failing to respond to multiple SSRIs, SNRIs, and psychotherapy for severe major depression, a patient discusses two non-medication biomedical options with her psychiatrist. Which comparison of electroconvulsive therapy (ECT) and transcranial magnetic stimulation (TMS) is most accurate?",
       "options": [
@@ -438,8 +597,18 @@
           "explanationZh": "史實與機制雙錯！ECT 並未被禁，至今仍在麻醉防護下使用且改善率達 85%；TMS 使用的是「磁場（magnetic fields）」刺激神經細胞，而非高壓電擊誘發癲癇。"
         }
       ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "腦刺激雙雄對照：ECT＝麻醉下電流誘發癲癇、約 85% 改善、副作用「記憶喪失（last resort）」；TMS＝2008 FDA 核准、以「磁場」刺激神經細胞治難治型憂鬱！"
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "腦刺激雙雄對照：ECT＝麻醉下電流誘發癲癇、約 85% 改善、副作用「記憶喪失（last resort）」；TMS＝2008 FDA 核准、以「磁場」刺激神經細胞治難治型憂鬱！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-11",
@@ -447,7 +616,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.3 Treatment Modalities (Intake & Group Therapy)",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "During a first meeting at a community clinic, a therapist gathers information about a client's presenting problem, support network, and insurance, explains fees and confidentiality limits, and co-creates measurable treatment goals. Later, the clinic assigns a 9-year-old child whose parent is undergoing chemotherapy to a group explaining cancer treatments and hair loss, while assigning adult sexual offenders to a specialized peer therapy group. Which combination of concepts from Section 16.3 best matches these three clinical practices?",
       "options": [
@@ -480,8 +652,18 @@
           "explanationZh": "末句完全寫反！McGrath et al. (2009) 明確指出性侵害加害者往往「比對治療師更願意接受其他團體成員的行為回饋（more willingly from other group members than from therapists）」！"
         }
       ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "16.3 細節三連發：首次面談＝Intake（保密有法律例外）；兒童團體須配對年齡與問題，具教學主題者＝Psycho-educational group；性侵害加害者推薦團體治療（經濟、同儕開放、更易接受同儕回饋；但團體仍有成員外洩秘密的風險）。"
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "16.3 細節三連發：首次面談＝Intake（保密有法律例外）；兒童團體須配對年齡與問題，具教學主題者＝Psycho-educational group；性侵害加害者推薦團體治療（經濟、同儕開放、更易接受同儕回饋；但團體仍有成員外洩秘密的風險）。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-12",
@@ -489,7 +671,9 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.3 Treatment Modalities (Couples & Family Therapy)",
-      "trapTypes": ["concept_swap"],
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "Match three relational therapy cases to their exact modality and orientation in Section 16.3: (1) A married couple locked in explosive arguments works with a clinician using primarily cognitive-behavioral techniques to improve listening and conflict skills—and to decide whether staying together is best; (2) A clinician meets with an entire household to examine who makes the rules, why the father undermines the mother's discipline, and why their 10-year-old still sleeps in the parents' bed; (3) Faced with a teenager's sudden school refusal that needs urgent resolution, a clinician actively guides each session and designs a detailed, short-term problem-solving plan for every family member.",
       "options": [
@@ -522,8 +706,18 @@
           "explanationZh": "正確！(1) 伴侶治療核心取向為 CBT（Rathus & Sanderson, 1999），既可修補衝突也可協助評估是否分開；(2) 結構式家族治療（Structural family therapy）聚焦界線、規則制定、誰同床睡與決策結構；(3) 策略式家族治療（Strategic family therapy, Madanes）聚焦短期內解決特定問題，由治療師積極引導並為成員設計具體解方。"
         }
       ],
-      "correctAnswers": ["D"],
-      "takeawayZh": "關係治療必辨口訣：伴侶治療主流＝CBT；檢視「界線、規則、誰跟誰睡」＝Structural family therapy；「短期特定問題＋治療師設計詳盡步驟」＝Strategic family therapy！"
+      "correctAnswers": [
+        "D"
+      ],
+      "takeawayZh": "關係治療必辨口訣：伴侶治療主流＝CBT；檢視「界線、規則、誰跟誰睡」＝Structural family therapy；「短期特定問題＋治療師設計詳盡步驟」＝Strategic family therapy！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-13",
@@ -531,7 +725,11 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.4 Substance-Related and Addictive Disorders",
-      "trapTypes": ["direction_reversal", "one_word_poison", "concept_swap"],
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison",
+        "concept_swap"
+      ],
       "difficulty": "hard",
       "stem": "Nineteen-year-old Ryan has struggled with both methamphetamine addiction and severe major depression for two years, relapsing twice after brief 3-week detox stays. Based on Section 16.4, which treatment formulation best reflects empirical principles for addiction and MICA (mentally ill and chemically addicted) comorbidity?",
       "options": [
@@ -564,8 +762,18 @@
           "explanationZh": "雙重反轉！NIDA (2012) 強調成癮治療遠比「監禁或不治療」更具成本效益，且行為治療搭配藥物是共病核心；此外 16.4 明言戒毒（detox）既困難又危險，且部分戒毒替代藥物「本身也可能同樣具成癮性（just as addictive）」！"
         }
       ],
-      "correctAnswers": ["A"],
-      "takeawayZh": "成癮治療五大黃金數據：(1) 永久改寫「前額葉皮質」；(2) 復發率 40%–60%；(3) 有效最低療程「≥3 個月」＋Holistic；(4) MICA 共病「同時治療」（Bupropion 兼具抗鬱／戒菸／減安非他命渴求潛力）；(5) 治療比監禁更具成本效益，青少年須家庭參與！"
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "成癮治療五大黃金數據：(1) 永久改寫「前額葉皮質」；(2) 復發率 40%–60%；(3) 有效最低療程「≥3 個月」＋Holistic；(4) MICA 共病「同時治療」（Bupropion 兼具抗鬱／戒菸／減安非他命渴求潛力）；(5) 治療比監禁更具成本效益，青少年須家庭參與！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-14",
@@ -573,15 +781,34 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.5 The Sociocultural Model and Therapy Utilization",
-      "trapTypes": ["direction_reversal", "absolute_wording"],
+      "trapTypes": [
+        "direction_reversal",
+        "absolute_wording"
+      ],
       "difficulty": "hard",
       "stem": "A public health briefing summarizes empirical findings on ethnic minority mental health utilization from Section 16.5 (Richman et al., 2007; Marques et al., 2011; Jang et al., 2009) in the table below. Which conclusion is best supported by these findings and Sue's (2001, 2004) sociocultural model?",
       "table": {
-        "headers": ["Study", "Population / Condition", "Key Empirical Finding"],
+        "headers": [
+          "Study",
+          "Population / Condition",
+          "Key Empirical Finding"
+        ],
         "rows": [
-          ["Richman et al. (2007)", "Ethnic minorities vs. White middle-class Americans", "Lower service utilization persists even controlling for income, insurance & access"],
-          ["Marques et al. (2011)", "Eating disorders across racial groups", "Higher bulimia prevalence in Hispanic & African American women, yet far lower treatment"],
-          ["Jang et al. (2009)", "462 older Korean Americans (> age 60, Florida)", "71% viewed depression as personal weakness; 14% family shame; 0 Korean-speaking clinicians"]
+          [
+            "Richman et al. (2007)",
+            "Ethnic minorities vs. White middle-class Americans",
+            "Lower service utilization persists even controlling for income, insurance & access"
+          ],
+          [
+            "Marques et al. (2011)",
+            "Eating disorders across racial groups",
+            "Higher bulimia prevalence in Hispanic & African American women, yet far lower treatment"
+          ],
+          [
+            "Jang et al. (2009)",
+            "462 older Korean Americans (> age 60, Florida)",
+            "71% viewed depression as personal weakness; 14% family shame; 0 Korean-speaking clinicians"
+          ]
         ]
       },
       "options": [
@@ -614,8 +841,18 @@
           "explanationZh": "剛好把文化能力的定義寫反！Sue (2004) 明確警告只強調個人獨立決策的歐美中心療法對集體主義華人案主可能無效，多元文化諮商須將案主的文化經驗與價值整合進治療目標與策略中。"
         }
       ],
-      "correctAnswers": ["B"],
-      "takeawayZh": "16.5 社會文化三大鐵證：(1) 控制收入保險後族裔落差仍存在（Richman）；(2) 西語／非裔女性暴食症盛行率更高卻就醫更少（Marques）；(3) 韓裔長輩 71% 視憂鬱為軟弱、14% 家族蒙羞、零韓語治療師（Jang）→ 必備 Cultural competence！"
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "16.5 社會文化三大鐵證：(1) 控制收入保險後族裔落差仍存在（Richman）；(2) 西語／非裔女性暴食症盛行率更高卻就醫更少（Marques）；(3) 韓裔長輩 71% 視憂鬱為軟弱、14% 家族蒙羞、零韓語治療師（Jang）→ 必備 Cultural competence！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p1-15",
@@ -623,7 +860,10 @@
       "part": "I",
       "type": "single",
       "sectionRef": "16.1–16.4 Delivery, Rural Access & Addiction Modalities",
-      "trapTypes": ["double_negative", "direction_reversal"],
+      "trapTypes": [
+        "double_negative",
+        "direction_reversal"
+      ],
       "difficulty": "hard",
       "stem": "Which of the following statements about mental health service utilization, treatment modalities, and addiction recovery is NOT supported by Chapter 16?",
       "options": [
@@ -656,8 +896,18 @@
           "explanationZh": "此項「獲得支持」（不符合 NOT 要求）！16.4 引用 NIDA (2012) 明言成癮治療遠比監禁或不治療更具成本效益。"
         }
       ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "極易踩雷的細節辨析：團體治療是成癮處遇「最普及（most widespread）」的模式，但實證上「並未比個別治療更有效（neither is more effective, Weiss et al., 2004）」！"
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "極易踩雷的細節辨析：團體治療是成癮處遇「最普及（most widespread）」的模式，但實證上「並未比個別治療更有效（neither is more effective, Weiss et al., 2004）」！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p2-01",
@@ -665,7 +915,10 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "16.1 Mental Health Treatment: Past and Present",
-      "trapTypes": ["direction_reversal", "one_word_poison"],
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "Which of the following statements accurately reflect the history and current delivery of mental health treatment in Section 16.1? (Select all that apply; there may be more than one or no correct answers.)",
       "options": [
@@ -705,8 +958,20 @@
           "explanationZh": "正確！16.1 明確指出全美逾 85% 短缺區在鄉村，基層醫療醫師與執法人員常被迫充當第一線心理健康應對者，雖較缺乏專業心理人員之受訓背景。"
         }
       ],
-      "correctAnswers": ["A", "B", "E"],
-      "takeawayZh": "快速覆核 16.1 核心數字：1954 抗精神病藥、1963 法案、住院降 92%、收容所無家者 26%、緩刑假釋高 2–4 倍、現代住院＜2 週（$800–$1,000/晚）、逾 85% 短缺區在鄉村！"
+      "correctAnswers": [
+        "A",
+        "B",
+        "E"
+      ],
+      "takeawayZh": "快速覆核 16.1 核心數字：1954 抗精神病藥、1963 法案、住院降 92%、收容所無家者 26%、緩刑假釋高 2–4 倍、現代住院＜2 週（$800–$1,000/晚）、逾 85% 短缺區在鄉村！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p2-02",
@@ -714,7 +979,10 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "16.2 Types of Treatment (Psychotherapies & EBPP)",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "hard",
       "stem": "Which of the following statements accurately characterize major psychotherapies and evidence-based practice in psychology (EBPP)? (Select all that apply.)",
       "options": [
@@ -754,8 +1022,21 @@
           "explanationZh": "正確！16.2 引用 Shedler (2010)、Abbass et al. (2006) 與 Chorpita et al. (2011) 明確指出精神動力治療與 CBT 療效相當，尚無研究發現單一心理治療取向普遍勝過他派。"
         }
       ],
-      "correctAnswers": ["A", "C", "D", "E"],
-      "takeawayZh": "本題為 4 項正確題型！唯有選項 B 把精神分析的夢境詮釋與指導式建議張冠李戴到 Carl Rogers 的非指導式案主中心治療。"
+      "correctAnswers": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "takeawayZh": "本題為 4 項正確題型！唯有選項 B 把精神分析的夢境詮釋與指導式建議張冠李戴到 Carl Rogers 的非指導式案主中心治療。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p2-03",
@@ -763,7 +1044,11 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "16.2 Types of Treatment (Biomedical Therapies)",
-      "trapTypes": ["absolute_wording", "concept_swap", "one_word_poison"],
+      "trapTypes": [
+        "absolute_wording",
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "Evaluate the following statements about psychotropic medications and biomedical procedures in Section 16.2. Which statement(s) is accurate? (Select all that apply.)",
       "options": [
@@ -803,8 +1088,19 @@
           "explanationZh": "錯誤（過度誇張 all 50 states）！16.2 明確指出精神科藥物主要由醫師（含精神科醫師）開立，全美僅有「路易斯安那州（Louisiana）與新墨西哥州（New Mexico）」允許心理師開立部分精神科藥物！"
         }
       ],
-      "correctAnswers": ["B", "D"],
-      "takeawayZh": "生物治療必防三箭：(1) 藥物僅緩解症狀「不治本」，合併心理治療最佳；(2) 典型（純阻 DA／正性／Tardive dyskinesia）vs 非典型（DA+血清素／負性正性／肥胖糖尿病）切勿對調；(3) 僅 Louisiana 與 New Mexico 允許心理師開藥！"
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "takeawayZh": "生物治療必防三箭：(1) 藥物僅緩解症狀「不治本」，合併心理治療最佳；(2) 典型（純阻 DA／正性／Tardive dyskinesia）vs 非典型（DA+血清素／負性正性／肥胖糖尿病）切勿對調；(3) 僅 Louisiana 與 New Mexico 允許心理師開藥！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p2-04",
@@ -812,7 +1108,12 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "16.3–16.4 Modalities & Substance-Related Disorders",
-      "trapTypes": ["absolute_wording", "concept_swap", "direction_reversal", "one_word_poison"],
+      "trapTypes": [
+        "absolute_wording",
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "Carefully evaluate the five statements below regarding treatment modalities and substance-related disorders. Which statement(s) is completely accurate according to Sections 16.3–16.4? (Select all that apply.)",
       "options": [
@@ -852,8 +1153,18 @@
           "explanationZh": "錯誤（後半句完全寫反）！16.4 強調對青少年吸毒者而言「全家參與治療至關重要（vital）」，研究發現父母參與愈高、青少年用藥減量愈大，且參與治療的母親心理健康與對孩子的溫暖度均更佳（Bertrand et al., 2013）！"
         }
       ],
-      "correctAnswers": ["C"],
-      "takeawayZh": "⚠️ 高精準「僅 1 項正確」陷阱題！A 踩保密絕對化陷阱、B 誤把伴侶治療當精神分析且否定和平分手、D 違反 MICA「同時治療」原則、E 反轉青少年成癮家庭參與的重要性，唯有 C 全句無毒！"
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "⚠️ 高精準「僅 1 項正確」陷阱題！A 踩保密絕對化陷阱、B 誤把伴侶治療當精神分析且否定和平分手、D 違反 MICA「同時治療」原則、E 反轉青少年成癮家庭參與的重要性，唯有 C 全句無毒！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p2-05",
@@ -861,7 +1172,10 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "16.5 The Sociocultural Model and Therapy Utilization",
-      "trapTypes": ["direction_reversal", "one_word_poison"],
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "Which of the following statements accurately reflect Section 16.5 on the sociocultural model, cultural competence, and barriers to mental health utilization? (Select all that apply.)",
       "options": [
@@ -901,8 +1215,20 @@
           "explanationZh": "錯誤（事實完全相反）！16.5 明確指出許多非裔美國人傾向自立（self-reliant）或仰賴靈性實踐，且「黑人教會（Black church）」扮演了心理健康服務的重要替代角色，提供促進身心福祉的預防與處遇型方案（Blank et al., 2002）。"
         }
       ],
-      "correctAnswers": ["A", "B", "D"],
-      "takeawayZh": "16.5 必背三大實證反差：(1) 控制收入保險落差仍在；(2) 西語／非裔女性暴食症較高卻較少就醫；(3) 黑人教會積極扮演替代支持系統，韓裔長輩則受個人軟弱（71%）／家族蒙羞（14%）與語言斷層所困。"
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ],
+      "takeawayZh": "16.5 必背三大實證反差：(1) 控制收入保險落差仍在；(2) 西語／非裔女性暴食症較高卻較少就醫；(3) 黑人教會積極扮演替代支持系統，韓裔長輩則受個人軟弱（71%）／家族蒙羞（14%）與語言斷層所困。",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     },
     {
       "id": "ch16-p2-06",
@@ -910,7 +1236,12 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "16.2–16.5 Cross-Section High-Precision Review",
-      "trapTypes": ["none_true_trap", "direction_reversal", "concept_swap", "one_word_poison"],
+      "trapTypes": [
+        "none_true_trap",
+        "direction_reversal",
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "Which of the following statement(s) is true regarding psychotherapy research, family therapy, behavioral techniques, psychotropic drugs, and cultural barriers? (Note: There may be more than one correct answer, or NO correct answers.)",
       "options": [
@@ -951,7 +1282,15 @@
         }
       ],
       "correctAnswers": [],
-      "takeawayZh": "⚠️ 高戒心「全不選（None are true）」陷阱題（仿 Midterm Q30）！A 反轉 Wampold 治療關係核心結論；B 對調 Structural 與 Strategic 家族治療；C 對調古典反制約與操作代幣制；D 把 Buspar／CNS 抑制／SSRI 全數張冠李戴；E 反轉韓裔研究 71% 與零韓語治療師數據，五項皆錯！"
+      "takeawayZh": "⚠️ 高戒心「全不選（None are true）」陷阱題（仿 Midterm Q30）！A 反轉 Wampold 治療關係核心結論；B 對調 Structural 與 Strategic 家族治療；C 對調古典反制約與操作代幣制；D 把 Buspar／CNS 抑制／SSRI 全數張冠李戴；E 反轉韓裔研究 71% 與零韓語治療師數據，五項皆錯！",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      }
     }
   ]
 }

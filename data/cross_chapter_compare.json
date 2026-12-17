@@ -1,8 +1,139 @@
 {
-  "version": "1.0",
-  "titleZh": "跨章節綜合比較總表（Cross-Chapter Compare）",
-  "subtitleZh": "專攻 Cumulative Final 最愛跨章混考的 6 大核心脈絡：腦區／腺體、神經傳導與用藥、六大學派全景、發展階段對照、經典實驗現代修正、跨章撞名術語。",
+  "version": "2.0",
+  "titleZh": "跨章節綜合比較與教授獨家總表（Cross-Chapter Compare）",
+  "subtitleZh": "收錄「★ 12 課教授獨家考點急救總表」＋ 6 大跨章核心脈絡（腦區／腺體、神經傳導與用藥、六大學派全景、發展階段對照、經典實驗現代修正、跨章撞名術語），支援 Active Recall 遮罩自測。",
   "tables": [
+    {
+      "id": "lecture_exclusives",
+      "titleEn": "★ 12-Lecture Professor-Exclusive Cram Sheet (CUHK PSYC1000A)",
+      "titleZh": "★ 12 課教授獨家考點急救總表（Notes 獨有／課本未收錄）",
+      "badge": "★ Final 必背",
+      "summaryZh": "逐頁核對 Vince Ngan 教授全部 12 份上堂 PDF（680 頁）後濃縮出的「課本沒有、但 Notes 重點強調」獨家考點！Topic 07–12 佔 Final 60–65%，考前建議優先開 Active Recall 遮罩默背。",
+      "columns": ["課次／對應章節", "Final 權重", "教授獨家核心考點（附精確 Notes 頁碼）", "考前秒殺口訣與必防陷阱"],
+      "recallColIndex": 2,
+      "rows": [
+        {
+          "id": "le-01",
+          "chapters": ["ch01"],
+          "cells": [
+            "Topic 01 · L01\nCh.01 心理學導論",
+            "Topics 1–6\n(35–40%)",
+            "① 心理學 4 大目標：Describe, Explain, Predict, Control/Modify（p.29）；② 前科學淵源：Trepanation 顱骨鑽孔、Descartes 二元論、Locke「白板說 tabula rasa」、Gall 顱相學 Phrenology、Fechner 心理物理學與 JND（p.35–37）；③ Thorndike 效果律（p.45）、Ramón y Cajal 神經元學說與 Brodmann 皮層分區（p.47）；④ Boyack et al. (2005)「Psychology as a Hub Science 樞紐科學」（p.49）；⑤ 文獻檢索：Boolean 布林運算（AND/OR/NOT）、Web of Science / PsycINFO 與 APA 格式（p.61–66）。",
+            "Hub Science 七大樞紐之一＝心理學；Boolean 縮小範圍用 AND、擴大用 OR、排除用 NOT；Cajal＝神經元學說（獨立細胞而非連續網狀）。"
+          ]
+        },
+        {
+          "id": "le-02",
+          "chapters": ["ch02"],
+          "cells": [
+            "Topic 02 · L02\nCh.02 研究方法",
+            "Topics 1–6\n(35–40%)",
+            "① 3 種問題類型與 8 種信念來源（p.4, 8）；② 偽科學案例：Facilitated Communication（輔助溝通實為協助者意念運動）與 Mozart Effect 莫札特效應誇大（p.11–12）；③ Parsimony 簡約原則／Occam's Razor 奧卡姆剃刀（p.22, 26–28）；④ 變化盲視 Change Blindness 的可推論性（p.24–25）；⑤ Tom Tam 集體潛意識療法、咬筆實驗 Facial Feedback（牙齒咬筆笑 vs 嘴唇夾筆皺眉，p.49–52）；⑥ 實驗者需求特徵（Experimenter demand, p.54）、嬰兒偏好注視法（p.55）、流失偏誤 Attrition 緩解（p.58）、統合分析 Meta-analysis 與發表偏誤 Publication bias（p.59）、常態分佈 68–95–99 法則與 Wechsler IQ（M=100, SD=15, p.61–62）。",
+            "Occam's Razor＝同等解釋力下選最簡單假設；Publication bias（檔案櫃效應）＝陽性顯著結果更易刊登，會讓 Meta-analysis 高估效果量！"
+          ]
+        },
+        {
+          "id": "le-03",
+          "chapters": ["ch05"],
+          "cells": [
+            "Topic 03 · L03\nCh.05 感覺與知覺",
+            "Topics 1–6\n(35–40%)",
+            "①「藍黑/白金裙 The Dress」（p.5）；② 錐細胞 1:1 連接（高解析）vs 桿細胞高度匯聚 convergence（高暗光敏感, p.10）；③ 雙視覺路徑：Ventral/Temporal「What 辨識」vs Dorsal/Parietal「Where/How 空間與動作」（p.6, 17）；④ Land 的 Retinex 理論與色彩／明度恆常（Lotto 魔術方塊、Adelson 棋盤陰影、Ebbinghaus、Mach bands, p.24–28）；⑤ Purves 2D→3D 反演問題（p.31–34）與 Gestalt 共同命運 Common Fate（p.39）；⑥ 課外深度線索：Accommodation 晶狀體調節、Aerial perspective 空氣透視、陰影、紋理梯度、輻輳 Convergence、運動視差 Motion parallax（p.44–53）；⑦ 柯蒂氏器 Organ of Corti、ISO 226 等響曲線（人類最敏感 2–5 kHz）、絕對音感（p.61–64）與 Ager et al. (2020) 多模態體感分類（p.65）。",
+            "What＝Ventral（顳葉）、Where/How＝Dorsal（頂葉）切勿對調！Adelson 棋盤陰影 A、B 兩格物理亮度其實完全相同（證明大腦主動補償陰影）。"
+          ]
+        },
+        {
+          "id": "le-04",
+          "chapters": ["ch06"],
+          "cells": [
+            "Topic 04 · L04\nCh.06 學習心理學",
+            "Topics 1–6\n(35–40%)",
+            "① 非聯結學習：Habituation 習慣化（重複無害刺激→反應減弱）vs Sensitization 敏感化（強/有害刺激→反應全面放大, p.8–9）；② Predictability 預測性優於單純時間接近（反駁 stimulus-substitution, p.22）與 Kamin Blocking 阻斷效應（先學 CS1→US 後再加 CS2 一起配對，CS2 無法建立條件反射, p.25–26）；③ Garcia & Koelling 完整 2×2 實驗（亮吵水配電擊 vs 甜水配噁心, p.24）；④ Thorndike 迷箱學習曲線（p.33–34）、腦內愉悅中樞顱內電刺激（p.37）、稀缺性與延遲折扣 Delay discounting（p.39）；⑤ 課金抽卡 Gacha／Lootbox 心理機制：變動比率 VR＋賭徒／沉沒成本謬誤＋保底機制 Pity system＋每日登入固定時距 FI，以及社群演算法（p.42–43）；⑥ 日本獼猴 Imo 洗蕃薯的文化傳播（p.46）。",
+            "Kamin Blocking 證明古典制約核心是「預測誤差／資訊價值」而非單純同時出現；手遊抽卡最上癮＝VR 強化＋沉沒成本，每日簽到獎勵＝FI！"
+          ]
+        },
+        {
+          "id": "le-05",
+          "chapters": ["ch08"],
+          "cells": [
+            "Topic 05 · L05\nCh.08 記憶",
+            "Topics 1–6\n(35–40%)",
+            "① Franco Magnani 照相記憶案例（p.7–10）；② Sperling 感覺記憶部分報告 vs 全部報告實驗：圖像記憶 Iconic ~1 秒（其實短時間內容量極大，只是衰減太快）、回聲記憶 Echoic ~4 秒（p.15–17）；③ 序列位置效應 Serial position effect（p.19）與 Bower et al. (1975) Droodles 意義編碼（p.23）；④ Conrad (1964) 證明短期記憶主要採「語音編碼（acoustic confusions，看字卻混成發音相近字母）」（p.26）；⑤ Todd & Marois (2004, Nature) 後頂葉皮層 VSTM 容量達 3–4 項即達高原（p.27–28）；⑥ Hyde & Jenkins (1973) 深層語意處理勝過「有意背誦」（p.37）；⑦ 編碼特定性 Encoding Specificity 與 Martin & Aggleton (1993) 潛水員水下／陸上實驗（p.35, 38–39）；⑧ 測試效應 Testing effect（p.35）、英國郵差分散練習（每天 1 小時共 55h 勝過密集 80h, p.41）、跨種族目擊者效應（p.46）與 Roediger & McDermott (1995) DRM 虛假記憶「Needle」關鍵誘餌（p.48）。",
+            "STM 易混「聽起來像」的字母（Conrad 1964）→ 語音編碼；VSTM 上限 3–4 項在「後頂葉」；Hyde & Jenkins 證明「加工深度」比「刻意想記」重要！"
+          ]
+        },
+        {
+          "id": "le-06",
+          "chapters": ["ch03"],
+          "cells": [
+            "Topic 06 · L06\nCh.03 生物心理學",
+            "Topics 1–6\n(35–40%)",
+            "① 4 大腦部迷思（只用 10%、左右腦人、大腦越大越聰明、成人不生新神經元）與異速腦體重比（p.2–3）；② 二元論 Dualism vs 一元論 Monism（p.6）、7 個空間尺度（p.7）、Hippocrates / Vesalius (1543) / Golgi & Cajal 1906 諾貝爾獎（p.11–13）；③ 腦造影比較：ERP（P1–P3）、單細胞記錄 Hubel & Wiesel、MEG 空間解析度 2–3 mm（優於 EEG 7–10 mm）但造價貴 10–100 倍（p.15–16, 27）；④ Williams & Herrup (1988) 神經元數量：小腦 ~700 億 > 皮層 ~120–150 億 > 脊髓 ~10 億（p.21）；⑤ 動作電位精確數值（靜止 -70 mV → 閾值 -55 mV → 峰值 +40 mV, p.25）與傳導速度 1–120 m/s（p.33）；⑥ 高錕教授（CUHK）阿茲海默症案例（p.31）；⑦ 全腦第 1 興奮性 Glutamate（過量致興奮毒性 excitotoxicity）與第 1 抑制性 GABA（p.37, 42–43）、箭毒 Curare（阻斷 ACh 受體）與肉毒桿菌 Botox（阻斷 ACh 釋放, p.38）；⑧ 腺苷 Adenosine 與咖啡因拮抗／耐受／戒斷（p.44）、聰明藥 Nootropics / Choline / Ritalin（p.46）；⑨ Broca 病人「Tan」（p.50）、基底核與梭狀回臉孔區 FFA（p.55–56）、Phineas Gage 智利康復修正（p.60）與 fMRI 測謊（左前額葉＋前扣帶迴 ACC 活化, p.61）。",
+            "神經元最多不在大腦皮層而在「小腦（700 億）」！Curare＝阻斷突觸後 ACh 受體、Botox＝阻斷突觸前 ACh 釋放；咖啡因＝腺苷拮抗劑！"
+          ]
+        },
+        {
+          "id": "le-07",
+          "chapters": ["ch07"],
+          "cells": [
+            "Topic 07 · L07\nCh.07 思維與智力",
+            "★ Topics 7–12\n(60–65% 重點)",
+            "① Exemplar 範例理論 vs Prototype 原型理論（p.5）；② Kahneman (2002 諾貝爾獎) System 1（快、自動、易偏誤）vs System 2（慢、費力、分析, p.6–7, 27）；③ 乒乓球水管與九點連成四線（p.10, 12）；④ 講義獨家捷思與偏誤：Recognition Heuristic 辨識捷思、Conjunction Fallacy 合取謬誤（Tversky & Kahneman 1983 Linda 銀行員＋女權主義者問題）、Affect Heuristic 情感捷思（1964 Daisy 核武廣告）、Framing Effect 框架效應（600 人炭疽案：救 200 人 72% 選確定 vs 死 400 人 78% 選賭博）與 GPA 過度自信（p.13–26）；⑤ Duncan et al. (2000, Science) 外側額葉皮質（Lateral frontal gyrus）與一般智力 g 高度相關（p.35）；⑥ 流體智力（早年達峰後漸降）vs 晶體智力（隨年齡維持或上升, p.37）與 EI 情緒智力 2×2 矩陣（p.41）；⑦ 比率智商公式 Ratio IQ = (MA/CA) × 100（p.47）；⑧ Duckworth & Seligman (2005) 自律（Self-discipline）對學業成績的預測力超越 IQ（p.54）；⑨ 性別／族群分數差異、雞–草–牛三元組文化分類（西方歸類牛與雞＝分類學；東亞歸類牛與草＝關係學）與 Stereotype Threat 刻板印象威脅（p.56–59）；⑩ Giftedness 資優 vs Genius 天才（p.60）。",
+            "合取謬誤核心：P(A∩B) 永遠 ≤ P(A)，說「銀行員兼女權」比單純「銀行員」更可能必違反機率公理！框架效應：獲益框架→避險、損失框架→冒險！"
+          ]
+        },
+        {
+          "id": "le-08",
+          "chapters": ["ch09"],
+          "cells": [
+            "Topic 08 · L08\nCh.09 畢生發展",
+            "★ Topics 7–12\n(60–65% 重點)",
+            "① 產前腦發展：第 7 週皮層神經元遷移、第 6 個月髓鞘化展開、唐氏症 Trisomy 21（p.4–5）；② 新生兒反射（Gag, Babinski, Stepping 等）與每日睡 16–18 小時（p.6）；③ Genie 語言剝奪與 3 歲嚴重受忽視兒童大腦 CT（腦體積顯著縮小, p.9）；④ 腦重 350g → 4 歲 1250g、出生前 3 個月暴增 +64%、幼兒期突觸達成人 2 倍並依「Use it or lose it 用進廢退」修剪（p.10–12）；⑤ 先天論 Nativists / 行為論 Behaviorists / 建構論 Constructivists（p.13）；⑥ Piaget 細節補充：集中化 Centration、萬物有靈論 Animism（Julia 說風把樹吹搖是風生氣）、Maxi 錯誤信念任務、守恆習得順序（數→質→面積→液體→固體體積）、第三隻眼問題（形式運思才想出放手心/腦後）與青少年自我中心（假想觀眾 Imaginary Audience＋個人神話 Personal Fable, p.16–28）；⑦ 嬰兒能力三大實證反駁 Piaget 低估：Eimas et al. (1971) 嬰兒分辨 /ba/–/pa/、Saffran et al. (1996) 8 個月統計學習分詞、Karen Wynn (1992) 5 個月嬰兒基本加減計數（p.31–34）；⑧ 青少年失配模型 Adolescent Mismatch Model（邊緣獎勵系統早熟 vs 前額葉控制晚熟, p.41）、後形式思維＝批判思考（p.42）、大腦 25 歲成熟且 80 歲縮減約 5%（p.44）。",
+            "三個名字配三個嬰兒神技：Eimas＝語音 /ba/-/pa/、Saffran＝統計學習、Wynn＝1+1=2 計數！青少年冒險高發＝Mismatch Model（油門早熟、煞車 25 歲才熟）。"
+          ]
+        },
+        {
+          "id": "le-09",
+          "chapters": ["ch11"],
+          "cells": [
+            "Topic 09 · L09\nCh.11 人格心理學",
+            "★ Topics 7–12\n(60–65% 重點)",
+            "① 2D:4D 食指無名指比例與產前睪固酮（Manning & Taylor 2001；Coates et al. 2009 SCMP 報導倫敦金融交易員低 2D:4D 年賺 £679k vs 高者 £61k, p.3）；② MBTI 科學批判：重測 >50% 變類型、缺乏預測效度、Barnum Effect 巴納姆效應（p.4）；③ Traits 特質（像氣候）vs States 狀態（像天氣, p.10）；④ 詞彙假說 Lexical hypothesis（Baumgarten 1933；Allport & Odbert 1936 ~18,000 個字, p.12）；⑤ TIPI 10 題精簡量表與反向題計分（8 − 分數, p.16）；⑥ Big Five 非完全正交、HEXACO 第六維度 Honesty-Humility 與中大張妙清教授 CPAI（新增 Interpersonal Relatedness 人際關係維度, p.17–18, 43）；⑦ Eysenck 網狀活化系統（RAS）基線喚醒理論與檸檬汁測試（內向者基線喚醒高→唾液分泌較多, p.21）；⑧ Phineas Gage（p.22）與 Zald et al. (2002) 腹內側前額葉 vmPFC 血流（rCBF）與負面情緒相關（p.23）；⑨ Mischel「若…則… if–then」人格特徵（p.25）與 Williams & Bargh (2008) 拿熱/冷咖啡啟動效應及其後續可複製性爭議（p.28–29）；⑩ 自我意識（聚光燈效應 Spotlight Effect）vs 自我覺察（p.33）、自尊防禦（Self-enhancement, Self-handicapping, Sandbagging, BIRGing, p.35）；⑪ 雙生子研究兩大限制（等環境假設 Equal Environments Assumption 與選擇性配對 Assortative Mating, p.38）、Magnus et al. (1993) 人格–環境雙向互動（p.40）與 Niche-picking 生態位挑選（p.41）。",
+            "Eysenck 方向必防反轉：內向者（Introverts）基線皮層喚醒「較高」而非較低，所以檸檬汁測試分泌「較多」唾液、平時反而避開強刺激！"
+          ]
+        },
+        {
+          "id": "le-10",
+          "chapters": ["ch12"],
+          "cells": [
+            "Topic 10 · L10\nCh.12 社會心理學",
+            "★ Topics 7–12\n(60–65% 重點)",
+            "① 第一印象兩大維度：Warmth 溫暖度 & Dominance 支配度，以及零接觸準確推斷（Norman & Goldberg 1966；Gosling et al. 2002 看房間/辦公室猜 Big Five, p.4–5）；② 首因效應 Primacy effect（p.6）；③ 虛假相關 Illusory correlations 與次分類 Subtyping（將不符合刻板印象的例外單獨歸類以維持原偏見, p.10）；④ 完整 IAT 內隱聯想測驗模組（Greenwald/Banaji/Nosek、5 階段作業流程表、反應時差測量內隱態度、精神病態殺人犯／Ted Bundy 的 Violent-IAT, p.11–15）；⑤ Heider 歸因理論與對應偏誤 Correspondence Bias（p.16–17）；⑥ 自我設障 Self-handicapping 與 2004 日本伊拉克人質回國遭責難案例（Just-World / FAE, p.19–20）；⑦ Festinger & Carlsmith (1959) $1 vs $20 認知失調（拿 $1 者理由不足，反而真心地覺得無聊任務較有趣！p.26–27）；⑧ Cialdini 順從策略補充：Contrast Principle 對比原則、Low-ball 拋低球、That's-Not-All 還有更多、恐懼訴求 Fear appeals（p.28–29）；⑨ Asch 從眾在 3–5 名同謀達高原（p.32）、史丹福監獄實驗 SPE 僅 ~4% 畫面屬敵意且日薪 $15（p.34）、Milgram 違抗同伴（服從率驟降至 ~10%）vs 服從同伴（升至 ~93%, p.37）與社會助長 Social Facilitation（p.39）。",
+            "認知失調 $1 vs $20 別選反：拿 $1 才最失調→最會改變態度說服自己「其實很好玩」；拿 $20 有足夠外在酬賞，無須改變內在態度！"
+          ]
+        },
+        {
+          "id": "le-11",
+          "chapters": ["ch15", "ch16"],
+          "cells": [
+            "Topic 11 · L11\nCh.15 心理障礙\n(含少量 Ch.16)",
+            "★ Topics 7–12\n(60–65% 重點)",
+            "①「Insanity 精神錯亂」是法律術語而非臨床診斷（p.8）；② Rosenhan (1973) 偽病人實驗＋2019 Nature 檔案追蹤披露其研究數據存疑（p.11）；③ 臨床實務者 vs 研究者分工（p.14）；④ Kraepelin 醫學分類起源、DSM-5-TR (2022) 取消五軸改為「非軸線制 non-axial」（對照 DSM-IV Axes I–V）與 WHO ICD-11（p.17–19）；⑤ NIMH RDoC 研究領域標準與分類式 Categorical vs 維度式 Dimensional 模型（p.33, 55）；⑥ 重度憂鬱症 MDD 須 ≥5 項症狀持續 ≥2 週（含情緒低落或失樂），治療涵蓋 SSRIs/SNRIs（需 2–4 週透過神經可塑性起效）＋CBT＋合併治療療效最佳（p.30–31）；⑦ 急性壓力障礙（<1 個月）vs PTSD（>1 個月）與二次媒體暴露 Secondary Media Exposure（p.37）；⑧ 自戀型人格障礙 NPD 分為浮誇型 Grandiose vs 脆弱型 Vulnerable（p.42）；⑨ 思覺失調症與青少年期「突觸修剪過度／異常」（p.45）；⑩ 自閉症 ASD：香港盛行率（確診 ~0.16% vs 推估 ~1.4%）、心智理論 Theory of Mind、嬰幼兒早期腦部過度生長、皮層微柱過密、產前 Valproate 暴露與早期介入（p.47–51）；⑪ ADHD 三種表現型與皮層延遲成熟（p.52–53）。",
+            "DSM-5/5-TR 已廢除五軸系統！SSRI 雖幾小時內阻斷再回收，但臨床抗鬱需 2–4 週（反映下游神經可塑性）；急性壓力 <1 月、PTSD >1 月！"
+          ]
+        },
+        {
+          "id": "le-12",
+          "chapters": ["ch14"],
+          "cells": [
+            "Topic 12 · L12\nCh.14 壓力與健康",
+            "★ Topics 7–12\n(60–65% 重點)",
+            "① 香港壓力統計（SCMP / Posties, p.3）；② 兩大壓力軸精確對比：SAM 軸（交感–腎上腺髓質，秒級快速反應，腎上腺素）vs HPA 軸（下視丘–腦垂腺–腎上腺皮質，持續釋放皮質醇，長期損傷海馬體記憶神經元, p.7–8）；③ 表觀遺傳學 Epigenetics 與早年壓力對基因表現的長期影響（p.9）；④ Shelley Taylor「照顧與結盟 Tend-and-Befriend」（女性較顯著，催產素 Oxytocin 驅動, p.10）與主觀社經地位／結構性暴露（p.10, 24）；⑤ 關係導向因應 Relationship-focused coping、適應性 vs 非適應性情緒因應（p.16）、高神經質者的領域特定因應（p.17）與 Kobasa 心理韌性「3 Cs」：Commitment 投入、Control 掌控、Challenge 挑戰（p.18）；⑥ 香港／中國煙酒（Wang et al., 2020）、營養與 WHO 亞洲 BMI 標準（過重 ≥23、肥胖 ≥27.5，嚴於全球 25/30！p.20–23）；⑦ 享樂幸福 Hedonic vs 實現幸福 Eudaimonic、幸福感 ~50% 遺傳率（p.25–26）；⑧ Easterlin 悖論／Layard (2005)（人均 GDP 過門檻後幸福感趨平＋香港高 GDP 低幸福離群值, p.27–28）與 Dunn & Norton「體驗／利他消費」更增幸福（p.29）；⑨ Seligman PERMA 模型（2011: Positive emotion, Engagement, Relationships, Meaning, Accomplishment, p.32）；⑩ 情感預測與影響偏差 Affective Forecasting / Impact Bias（Wilson & Gilbert 2003；Wilson et al. 2005, p.35）、Lieberman et al. (2001) 失憶症患者選擇後仍改變偏好（無須外顯記憶即可產生失調合理化, p.36）、Flow 心流（ESM 取樣、自得其樂 autotelic、孔子《論語》, p.37）與哈佛成人發展研究（1938 至今追蹤 724 名男性，溫暖人際關係是健康長壽最強預測因子, p.41）。",
+            "WHO 亞洲 BMI 是 ≥23 / ≥27.5（別套全球 25/30）！Kobasa 3Cs＝Commitment, Control, Challenge；PERMA 五字首背熟；快軸＝SAM、慢軸＝HPA！"
+          ]
+        }
+      ]
+    },
     {
       "id": "brain_endocrine",
       "titleEn": "Brain Regions & Endocrine Systems Across Chapters",

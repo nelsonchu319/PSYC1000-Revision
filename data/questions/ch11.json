@@ -10,7 +10,18 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.2 Freud and the Psychodynamic Perspective",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "hard",
       "stem": "Consider three CUHK students coping unconsciously with threatening urges: (1) After being harshly criticized by his lab supervisor, Ethan stays quiet in the lab but goes home and snaps furiously at his younger brother; (2) Secretly resenting her teammate's high grades, Chloe becomes convinced that her teammate despises her and is trying to sabotage her project; (3) Struggling with intense hostile impulses after a bitter breakup, Marcus pours his aggression into rigorous varsity boxing training. Which sequence of Freudian ego defense mechanisms best matches (1), (2), and (3), respectively?",
       "options": [
@@ -43,7 +54,9 @@
           "explanationZh": "(1) 和 (3) 錯置：退化（regression）是退回更幼稚的行為狀態（如 4 歲小孩重新用奶瓶）；且把攻擊衝動導入受社會讚許的拳擊競賽是「昇華（sublimation）」，與單純找替代對象發洩的「轉移（displacement）」不同。"
         }
       ],
-      "correctAnswers": ["B"],
+      "correctAnswers": [
+        "B"
+      ],
       "takeawayZh": "防衛機制黃金速辨：找出氣筒＝Displacement；把自己的念頭怪到別人頭上＝Projection；做出完全相反的行為＝Reaction formation；導入社會認可的建設性活動＝Sublimation。"
     },
     {
@@ -52,7 +65,19 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.2 Freud and the Psychodynamic Perspective",
-      "trapTypes": ["one_word_poison", "direction_reversal", "concept_swap"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "one_word_poison",
+        "direction_reversal",
+        "concept_swap"
+      ],
       "difficulty": "hard",
       "stem": "Which of the following statements about Sigmund Freud's psychodynamic theory and psychosexual development is most accurate?",
       "options": [
@@ -85,7 +110,9 @@
           "explanationZh": "史實混毒陷阱！治療 Anna O.（Bertha Pappenheim）長達兩年的是維也納醫師 Josef Breuer，且「talking cure」是 Anna O. 自己稱呼的名稱；課本明確指出 Freud 本人從未見過 Anna O.！"
         }
       ],
-      "correctAnswers": ["B"],
+      "correctAnswers": [
+        "B"
+      ],
       "takeawayZh": "Freud 三大易錯細部考點：(1) 嚴苛訓練＝Anal-retentive、放任＝Anal-expulsive；(2) Electra complex 是 Jung 提出且 Freud 後來否決；(3) 潛伏期無性感帶無固著；(4) Freud 從未見過 Anna O.。"
     },
     {
@@ -94,7 +121,17 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.3 Neo-Freudians: Adler, Erikson, Jung, and Horney",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.8",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "hard",
       "stem": "In a personality psychology seminar, students compare four major neo-Freudian theorists. Which pairing of theorist, key framework, and theoretical stance is most accurate?",
       "options": [
@@ -127,7 +164,9 @@
           "explanationZh": "半對半錯陷阱！後半句（強調社會關係而非性）正確，但前半句完全反轉——Erikson 與 Freud 最核心的分歧之一，正是主張人格「終生（throughout the lifespan）」經歷八階段持續發展，絕非在童年即固定！"
         }
       ],
-      "correctAnswers": ["C"],
+      "correctAnswers": [
+        "C"
+      ],
       "takeawayZh": "新佛洛伊德四家速配：Adler＝Individual psychology＋自卑情結＋出生序；Jung＝Analytical psychology＋集體潛意識/原型＋內外向；Erikson＝畢生八階段 Psychosocial；Horney＝文化性別觀＋基本焦慮三因應風格。"
     },
     {
@@ -136,7 +175,17 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.4 Learning Approaches",
-      "trapTypes": ["concept_swap"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "hard",
       "stem": "Wing Yan firmly believes that her GPA depends on her own study habits rather than luck or unfair grading. Yet despite holding this belief, she feels highly confident in her ability to write psychology essays while doubting her ability to solve calculus proofs—so she avoids enrolling in advanced math courses. Which pair of social-cognitive concepts best explains (1) her belief that her own effort determines her grades and (2) her subject-specific confidence gap between psychology and calculus, respectively?",
       "options": [
@@ -169,7 +218,9 @@
           "explanationZh": "(2) 錯置：Response tendency 是嚴格行為主義者 Skinner 的概念（僅談外部增強塑造的習慣反應，不納入認知信心評估），無法解釋對寫作與微積分的自我能力信念差異。"
         }
       ],
-      "correctAnswers": ["B"],
+      "correctAnswers": [
+        "B"
+      ],
       "takeawayZh": "Ch. 11 最具殺傷力的相似詞辨析：相信「結果由自己努力決定」＝Internal locus of control（Rotter）；「覺得自己擅不擅長某項任務」＝Self-efficacy（Bandura）——一個人可以同時是內控者，但在特定領域具低自我效能！"
     },
     {
@@ -178,7 +229,18 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.4 Learning Approaches",
-      "trapTypes": ["direction_reversal", "one_word_poison", "absolute_wording"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.25",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison",
+        "absolute_wording"
+      ],
       "difficulty": "hard",
       "stem": "Which statement best captures Walter Mischel's position in the person-situation debate and the findings of the larger 2018 marshmallow test replication (Watts, Duncan, & Quan, 2018)?",
       "options": [
@@ -211,7 +273,9 @@
           "explanationZh": "理論歸屬錯誤！Mischel 強調人們是「situation processors」，兒童會運用認知歷程主動詮釋獎賞結構再決定行為，與 Skinner 排除內在認知的嚴格行為主義截然不同。"
         }
       ],
-      "correctAnswers": ["B"],
+      "correctAnswers": [
+        "B"
+      ],
       "takeawayZh": "精準區分「跨不同情境（across different situations，不一致）」vs「同類情境跨時間（within equivalent situations across time，一致）」，並牢記 Watts et al. (2018) 對棉花糖實驗的現代修正！"
     },
     {
@@ -220,16 +284,62 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.7 Trait Theorists",
-      "trapTypes": ["direction_reversal", "concept_swap", "absolute_wording"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.15, 17",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap",
+        "absolute_wording"
+      ],
       "difficulty": "medium",
       "stem": "Four university students completed a Big Five (OCEAN) personality inventory, yielding the percentile scores shown below. Based on empirical trait research discussed in Chapter 11, which prediction is best supported?",
       "table": {
-        "headers": ["Student", "Openness", "Conscientiousness", "Extroversion", "Agreeableness", "Neuroticism"],
+        "headers": [
+          "Student",
+          "Openness",
+          "Conscientiousness",
+          "Extroversion",
+          "Agreeableness",
+          "Neuroticism"
+        ],
         "rows": [
-          ["Jason", "90th", "45th", "88th", "50th", "35th"],
-          ["Grace", "55th", "94th", "40th", "85th", "20th"],
-          ["Derek", "40th", "60th", "55th", "15th", "85th"],
-          ["Fiona", "82nd", "78th", "22nd", "70th", "25th"]
+          [
+            "Jason",
+            "90th",
+            "45th",
+            "88th",
+            "50th",
+            "35th"
+          ],
+          [
+            "Grace",
+            "55th",
+            "94th",
+            "40th",
+            "85th",
+            "20th"
+          ],
+          [
+            "Derek",
+            "40th",
+            "60th",
+            "55th",
+            "15th",
+            "85th"
+          ],
+          [
+            "Fiona",
+            "82nd",
+            "78th",
+            "22nd",
+            "70th",
+            "25th"
+          ]
         ]
       },
       "options": [
@@ -262,7 +372,9 @@
           "explanationZh": "畢生變化趨勢完全寫反！研究顯示隨年齡增長，Conscientiousness（C）與 Agreeableness（A，於 50–70 歲達峰）會微幅「上升」，而 Neuroticism（N）與 Extroversion（E）則會隨年齡微幅「下降」。"
         }
       ],
-      "correctAnswers": ["A"],
+      "correctAnswers": [
+        "A"
+      ],
       "takeawayZh": "大五人格實證與年齡趨勢必背：高 O+E → 冒險運動；高 C → 學業成功；低 A 男性 → 收入較高；隨年齡 C/A 升、N/E 降；高 N ＝ 交感神經「過度活躍」。"
     },
     {
@@ -271,7 +383,17 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.8 Cultural Understandings of Personality",
-      "trapTypes": ["double_negative", "concept_swap"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.18",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "double_negative",
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "Which of the following research practices does NOT represent the cultural-comparative approach to studying personality in a cultural context?",
       "options": [
@@ -304,7 +426,9 @@
           "explanationZh": "此項「屬於」文化比較取向——以西方 Big Five 架構進行跨國比較，不符合 NOT 的要求。"
         }
       ],
-      "correctAnswers": ["C"],
+      "correctAnswers": [
+        "C"
+      ],
       "takeawayZh": "文化研究三取向速分：拿西方理論測他國＝Cultural-comparative；從在地文化自建新量表＝Indigenous；兩者兼採搭橋＝Combined（Cheung et al., 2011）。"
     },
     {
@@ -313,7 +437,18 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.9 Personality Assessment",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "A clinical psychologist needs (1) an objective self-report inventory that can flag a police applicant who is deliberately 'faking good,' and (2) a culturally relevant projective storytelling test specifically designed for Hispanic youths to reduce test bias. Which pairing of instruments and psychometric facts is most accurate?",
       "options": [
@@ -346,7 +481,9 @@
           "explanationZh": "雙重反轉！投射測驗比自陳量表「更耗時（more time consuming）」；且研究顯示非裔受試者在傳統 TAT 寫出的故事較「短（shorter）」、文化認同較低，改用 C-TCB 才增長故事長度。"
         }
       ],
-      "correctAnswers": ["A"],
+      "correctAnswers": [
+        "A"
+      ],
       "takeawayZh": "人格測驗四大陷阱必防：MMPI-2 仍比 RF 更常用；L Scale 抓 faking good；C-TCB（20 張彩圖，非裔）vs TEMAS（西語裔青少年）vs RISB（40 題造句，Rotter 編製）切勿張冠李戴！"
     },
     {
@@ -355,16 +492,47 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.1 What Is Personality? (Historical Perspectives)",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "A student prepares a summary table of early historical approaches to personality from Section 11.1, shown below. Which row is completely accurate?",
       "table": {
-        "headers": ["Row", "Historical Thinker", "Core Proposal or Classification"],
+        "headers": [
+          "Row",
+          "Historical Thinker",
+          "Core Proposal or Classification"
+        ],
         "rows": [
-          ["Row 1", "Hippocrates & Galen", "Proposed the first comprehensive modern scientific theory of personality using four brain lobes"],
-          ["Row 2", "Franz Gall (1780)", "Developed phrenology, which modern neuroscience validates for predicting personality from skull bumps"],
-          ["Row 3", "Immanuel Kant", "Organized temperaments along two continuous overlapping axes: emotional/nonemotional and changeable/unchangeable"],
-          ["Row 4", "Wilhelm Wundt", "Replaced Kant's four non-overlapping categories with two major axes (emotional/nonemotional and changeable/unchangeable)"]
+          [
+            "Row 1",
+            "Hippocrates & Galen",
+            "Proposed the first comprehensive modern scientific theory of personality using four brain lobes"
+          ],
+          [
+            "Row 2",
+            "Franz Gall (1780)",
+            "Developed phrenology, which modern neuroscience validates for predicting personality from skull bumps"
+          ],
+          [
+            "Row 3",
+            "Immanuel Kant",
+            "Organized temperaments along two continuous overlapping axes: emotional/nonemotional and changeable/unchangeable"
+          ],
+          [
+            "Row 4",
+            "Wilhelm Wundt",
+            "Replaced Kant's four non-overlapping categories with two major axes (emotional/nonemotional and changeable/unchangeable)"
+          ]
         ]
       },
       "options": [
@@ -397,7 +565,9 @@
           "explanationZh": "正確！11.1 明確指出：Kant 同意 Galen 四氣質且認為彼此不重疊，但心理學之父 Wundt 改以兩大維度軸（emotional/nonemotional 與 changeable/unchangeable）加以區分（如膽汁質＝強情緒＋可變；黏液質＝弱情緒＋不可變）。"
         }
       ],
-      "correctAnswers": ["D"],
+      "correctAnswers": [
+        "D"
+      ],
       "takeawayZh": "11.1 歷史四人物速記：Hippocrates/Galen（四體液）→ Gall（顱相學偽科學）→ Kant（四氣質互不重疊）→ Wundt（情緒×可變兩大維度軸）；第一個全面人格理論＝Freud！"
     },
     {
@@ -406,7 +576,17 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.2 Freud (Id/Ego/Superego & Defense Mechanisms)",
-      "trapTypes": ["concept_swap"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap"
+      ],
       "difficulty": "medium",
       "stem": "Consider three clinical vignettes through a Freudian lens: (1) After being rejected from his dream university, Kevin insists, 'Their dorms are awful anyway—I didn't even want to go there'; (2) After his baby sister is born, a 5-year-old boy who was previously toilet-trained begins wetting the bed and asking for a baby bottle; (3) Deeply anxious about feeling attracted to someone he considers taboo, an adult aggressively campaigns against that group and loudly expresses disgust toward them. Which sequence of defense mechanisms best fits (1), (2), and (3)?",
       "options": [
@@ -439,7 +619,9 @@
           "explanationZh": "(2) 與 (3) 互換！退回喝奶瓶尿床是 Regression，表現與內在衝動完全相反的激烈反對才是 Reaction formation；且防衛機制貫穿一生而非僅限潛伏期。"
         }
       ],
-      "correctAnswers": ["A"],
+      "correctAnswers": [
+        "A"
+      ],
       "takeawayZh": "補齊其餘三大防衛機制：找藉口開脫＝Rationalization；退回幼稚行為＝Regression；表現出完全相反的態度行為＝Reaction formation；且所有防衛機制均由 Ego 於「潛意識」啟動！"
     },
     {
@@ -448,7 +630,18 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.3 Neo-Freudians (Jung's Persona/Introversion & Horney's Coping)",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "medium",
       "stem": "A student enjoys spending quiet evenings alone reading to recharge her mental energy yet presents an upbeat, polished image during club presentations; meanwhile, her friend copes with chronic childhood insecurity by compulsively dominating, manipulating, and attacking classmates. Based on Section 11.3, how would Carl Jung and Karen Horney classify these two patterns?",
       "options": [
@@ -481,7 +674,9 @@
           "explanationZh": "雙重錯誤！Jung 認為多數人兼具內外向傾向且致力平衡；Horney 正是「反對」把性別與心理差異歸因於生物陰莖嫉妒（主張文化與特權成因）！"
         }
       ],
-      "correctAnswers": ["C"],
+      "correctAnswers": [
+        "C"
+      ],
       "takeawayZh": "Jung 與 Horney 細膩考點：Introversion＝從獨處內在回充能量（非害羞）；Persona＝公眾社會面具；Horney 三風格＝Moving toward（依賴）/ against（攻擊）/ away（疏離），僵化強迫即變神經質！"
     },
     {
@@ -490,7 +685,17 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.4–11.5 Social-Cognitive & Humanistic Perspectives",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.9, 27",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "medium",
       "stem": "Compare two scenarios: (1) A teenager who believes she is socially awkward avoids school dances, which causes peers to view her as aloof and invite her less often, further reinforcing her belief that she does not fit in; (2) A young adult who is naturally introverted and artistic feels deeply distressed because his parents only showed affection when he chased corporate prestige, creating a wide gap between who he actually is and who he thinks he should be. Which pair of theorists and concepts best explains (1) and (2)?",
       "options": [
@@ -523,7 +728,9 @@
           "explanationZh": "正確！(1) 覺得自己不合群（認知）↔ 逃避舞會（行為）↔ 同儕更少邀請（情境）三向同時互塑 ＝ Bandura 的交互決定論（Reciprocal determinism）；(2) 實際內向具藝術氣質（Real self）與父母有條件期待下的高管形象（Ideal self）落差過大 ＝ Rogers 的不一致（Incongruence）。"
         }
       ],
-      "correctAnswers": ["D"],
+      "correctAnswers": [
+        "D"
+      ],
       "takeawayZh": "情境配對秒辨：認知↔行為↔環境三向互塑＝Bandura（Reciprocal determinism）；真實自我與理想自我落差過大＝Rogers（Incongruence，解方是 Unconditional positive regard）。"
     },
     {
@@ -532,7 +739,17 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.6 Biological Approaches (Temperament & Evolution)",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.20",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "medium",
       "stem": "A developmental clinician observes that an infant adapts slowly to new daycare rooms and initially withdraws from unfamiliar caregivers before warming up gradually. As an adult, the same person still experiences an intense initial startle when plans change unexpectedly, yet uses calm breathing to keep her composure. Which biological frameworks from Section 11.6 best describe her infant classification and adult dimensions?",
       "options": [
@@ -565,7 +782,9 @@
           "explanationZh": "跨節概念混搭！本題測的是 11.6 具生物基礎的嬰兒與成人氣質分類（Thomas & Chess / Rothbart），與精神質或行為主義反應傾向無關。"
         }
       ],
-      "correctAnswers": ["A"],
+      "correctAnswers": [
+        "A"
+      ],
       "takeawayZh": "11.6 氣質兩代模型：Thomas & Chess（嬰兒：Easy / Difficult / Slow to warm up）→ Rothbart（成人二維度：Reactivity 反應強度 ＋ Self-regulation 控制能力）。"
     },
     {
@@ -574,16 +793,47 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.7 & 11.9 Trait Models & Assessment Tools Comparison",
-      "trapTypes": ["concept_swap", "one_word_poison"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "Review the four comparisons of personality trait models and assessment instruments below. Which row is completely accurate according to Sections 11.7 and 11.9?",
       "table": {
-        "headers": ["Row", "Model / Instrument", "Key Structure or Psychometric Property"],
+        "headers": [
+          "Row",
+          "Model / Instrument",
+          "Key Structure or Psychometric Property"
+        ],
         "rows": [
-          ["Row 1", "Gordon Allport's Trait Hierarchy", "Most everyday personalities are built from 5–10 cardinal traits, while central traits appear only in rare situations"],
-          ["Row 2", "Thematic Apperception Test (TAT)", "Uses 20 color lifestyle images designed specifically for African American adults and shows high courtroom validity"],
-          ["Row 3", "Rorschach Inkblot Test (Exner System) vs. RISB", "Rorschach scored via the Exner system is considered valid and reliable; RISB is a 40-item projective sentence-completion test taking ~20 minutes"],
-          ["Row 4", "HEXACO vs. Eysenck Three-Factor Model", "HEXACO drops Openness in favor of Psychoticism; Eysenck's third factor is Honesty-Humility"]
+          [
+            "Row 1",
+            "Gordon Allport's Trait Hierarchy",
+            "Most everyday personalities are built from 5–10 cardinal traits, while central traits appear only in rare situations"
+          ],
+          [
+            "Row 2",
+            "Thematic Apperception Test (TAT)",
+            "Uses 20 color lifestyle images designed specifically for African American adults and shows high courtroom validity"
+          ],
+          [
+            "Row 3",
+            "Rorschach Inkblot Test (Exner System) vs. RISB",
+            "Rorschach scored via the Exner system is considered valid and reliable; RISB is a 40-item projective sentence-completion test taking ~20 minutes"
+          ],
+          [
+            "Row 4",
+            "HEXACO vs. Eysenck Three-Factor Model",
+            "HEXACO drops Openness in favor of Psychoticism; Eysenck's third factor is Honesty-Humility"
+          ]
         ]
       },
       "options": [
@@ -616,7 +866,9 @@
           "explanationZh": "新增向度完全互換！HEXACO 在大五之外新增的是「誠實—謙遜（Honesty-Humility）」；Eysenck 夫婦於 1985 年新增的第三維度則是「精神質 vs 超我控制（Psychoticism vs. Superego control）」。"
         }
       ],
-      "correctAnswers": ["C"],
+      "correctAnswers": [
+        "C"
+      ],
       "takeawayZh": "11.7 & 11.9 精準對照：Allport 日常＝Central；Rorschach＋Exner＝具信效度；RISB＝40 句／20 分鐘投射測驗；HEXACO 新增 Honesty-Humility；Eysenck 第 3 維＝Psychoticism。"
     },
     {
@@ -625,7 +877,18 @@
       "part": "I",
       "type": "single",
       "sectionRef": "11.8 Cultural Understandings of Personality",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "medium",
       "stem": "Analyzing data from over 1.5 million U.S. residents, Rentfrow et al. (2013) identified three regional personality clusters—such as higher openness and relaxed creativity in the West versus higher stress and irritability in the Northeast. Meanwhile, Cheung et al. (2011) advocate integrating Western Big Five dimensions with locally developed cultural constructs rather than choosing only one framework. Which pair of concepts explains Rentfrow's geographical pattern and Cheung's methodology?",
       "options": [
@@ -658,7 +921,9 @@
           "explanationZh": "正確！(1) Rentfrow et al. (2013) 以「選擇性遷徙（selective migration）」解釋為何美國西部、中西部／深南、東北部形成不同人格群聚；(2) Cheung et al. (2011) 主張「結合取向（combined approach）」，同時採納西方模型與本土構念，以兼顧跨文化普適性與文化特異性。"
         }
       ],
-      "correctAnswers": ["D"],
+      "correctAnswers": [
+        "D"
+      ],
       "takeawayZh": "11.8 兩大高頻詞：Selective migration＝主動搬去契合自己人格的地方（Rentfrow et al., 2013）；Combined approach＝整合西方＋本土構念以兼顧普適與文化差異（Cheung et al., 2011）。"
     },
     {
@@ -667,7 +932,18 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "11.5–11.6 Humanistic & Biological Approaches",
-      "trapTypes": ["direction_reversal", "one_word_poison", "absolute_wording"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.9, 20, 36–37",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison",
+        "absolute_wording"
+      ],
       "difficulty": "medium",
       "stem": "Which of the following statements accurately reflect humanistic and biological perspectives on personality? (Select all that apply; there may be more than one or no correct answers.)",
       "options": [
@@ -707,7 +983,11 @@
           "explanationZh": "正確！Rothbart, Ahadi, & Evans (2000) 提出反應性（reactivity）與自我調節（self-regulation）為構成成人氣質的兩大核心維度。"
         }
       ],
-      "correctAnswers": ["A", "C", "E"],
+      "correctAnswers": [
+        "A",
+        "C",
+        "E"
+      ],
       "takeawayZh": "留意「半對半錯」混毒句（選項 D 前半句數據 0.50 完全正確，但後半句偷換成 single gene unaffected by epigenetics 立刻整句變錯！）。"
     },
     {
@@ -716,7 +996,17 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "11.7 Trait Theorists",
-      "trapTypes": ["concept_swap", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.12–14, 18",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "hard",
       "stem": "A psychology tutor is summarizing major trait theories of personality before the final exam. Which of the following statements are correct? (Select all that apply.)",
       "options": [
@@ -756,7 +1046,11 @@
           "explanationZh": "錯誤（違反直覺的實證反轉）！Judge, Livingston, & Hurst (2012) 的研究結果剛好相反：在親和性（agreeableness）得分「較低」的男性，實際上賺得比高親和性男性「更多」錢！"
         }
       ],
-      "correctAnswers": ["B", "C", "D"],
+      "correctAnswers": [
+        "B",
+        "C",
+        "D"
+      ],
       "takeawayZh": "特質論 Part II 兩大高頻暗箭：(1) Allport 三層級定義對調；(2) 反直覺實證——低 Agreeableness 男性反而薪資較高（Judge et al., 2012）！"
     },
     {
@@ -765,7 +1059,19 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "11.2–11.4 Psychodynamic, Neo-Freudian & Learning Perspectives",
-      "trapTypes": ["direction_reversal", "concept_swap", "one_word_poison"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap",
+        "one_word_poison"
+      ],
       "difficulty": "hard",
       "stem": "Which of the following statements accurately compare or evaluate the psychodynamic, neo-Freudian, and learning perspectives on personality? (Select all that apply.)",
       "options": [
@@ -805,7 +1111,11 @@
           "explanationZh": "正確！11.3 明確指出儘管出生序理論廣受大眾關注，但實證研究至今「尚未定論證實（has not conclusively confirmed）」Adler 的假設。"
         }
       ],
-      "correctAnswers": ["A", "D", "E"],
+      "correctAnswers": [
+        "A",
+        "D",
+        "E"
+      ],
       "takeawayZh": "遇到心理學家的理論考題，務必區分「理論家本人主張什麼」vs「現代實證研究是否支持」（如 Jung 原型基因說被反駁、Adler 出生序未獲定論證實、Mischel 2018 複製效果減弱）。"
     },
     {
@@ -814,7 +1124,20 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "11.8–11.9 Cultural Personality & Assessment",
-      "trapTypes": ["none_true_trap", "direction_reversal", "absolute_wording", "concept_swap"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "none_true_trap",
+        "direction_reversal",
+        "absolute_wording",
+        "concept_swap"
+      ],
       "difficulty": "hard",
       "stem": "Which of the following statement(s) is true regarding cultural understandings of personality and personality assessment? (Note: There may be more than one correct answer, or NO correct answers.)",
       "options": [
@@ -863,7 +1186,18 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "11.2 Freud's Psychodynamic Theory & Critiques",
-      "trapTypes": ["one_word_poison", "direction_reversal", "absolute_wording"],
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.6–7",
+        "isExclusive": false
+      },
+      "trapTypes": [
+        "one_word_poison",
+        "direction_reversal",
+        "absolute_wording"
+      ],
       "difficulty": "medium",
       "stem": "Which of the following statements accurately reflect Section 11.2 on Sigmund Freud's psychodynamic theory and modern evaluations of it? (Select all that apply; there may be more than one or no correct answers.)",
       "options": [
@@ -903,7 +1237,10 @@
           "explanationZh": "錯誤（兩原則對調）！本我（id）依「享樂原則（pleasure principle）」追求即時滿足；自我（ego）才依「現實原則（reality principle）」在現實限制中協調衝突。"
         }
       ],
-      "correctAnswers": ["A", "D"],
+      "correctAnswers": [
+        "A",
+        "D"
+      ],
       "takeawayZh": "Freud 精確 2 正解：A（防衛機制潛意識扭曲現實降焦慮）與 D（潛伏期無性感帶、無衝突、無固著）；B/C/E 分別踩中 Anna O. 史實、現代口誤評估與享樂／現實原則對調！"
     },
     {
@@ -912,7 +1249,19 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "11.7–11.9 High-Precision Traits, Culture & Assessment",
-      "trapTypes": ["one_word_poison", "concept_swap", "direction_reversal"],
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
+      "trapTypes": [
+        "one_word_poison",
+        "concept_swap",
+        "direction_reversal"
+      ],
       "difficulty": "hard",
       "stem": "Inspect each of the five statements below carefully. Which statement(s) accurately reflect Sections 11.7 through 11.9? (Select all that apply; there may be only one, several, or no correct answers.)",
       "options": [
@@ -952,8 +1301,410 @@
           "explanationZh": "錯誤（信效度評價反轉）！11.9 指出 TAT「幾乎沒有標準化（virtually non-existent standardization）」且信效度中低，常面臨法庭採信爭議；具標準化信效度的投射測驗是採 Exner 系統的 Rorschach。"
         }
       ],
-      "correctAnswers": ["B"],
+      "correctAnswers": [
+        "B"
+      ],
       "takeawayZh": "精準單選型 Part II（僅 1 項正確）：A 錯在 MMPI-2 仍較常用；C 互換 C-TCB 與 TEMAS；D 雙重反轉神經質生理與年齡趨勢；E 反轉 TAT 標準化——唯有 B 完全精確！"
+    },
+    {
+      "id": "ch11-ln-p1-01",
+      "chapterId": "ch11",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L09 p.3–4",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.3–4",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "At the start of Lecture 9, two surprising real-world personality topics are evaluated: the 2D:4D finger-length ratio among London financial traders (Coates et al., 2009 / SCMP) and corporate reliance on the Myers-Briggs Type Indicator (MBTI). Which statement is completely accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A higher 2D:4D ratio (shorter ring finger relative to index finger) reflects higher prenatal testosterone and higher trading profits, whereas the MBTI achieves over 90% test-retest stability across Fortune 100 firms.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重方向反轉！(1) 無名指（4D）相對食指（2D）越長，分母越大，代表的是「較低（lower）」的 2D:4D 比值（反映較高產前睪固酮與較高交易獲利，L09 p.3）；(2) MBTI 重測信度極低，超過 50% 的人重測會得到不同類型（p.4）。"
+        },
+        {
+          "id": "B",
+          "text": "A lower 2D:4D ratio (longer ring finger relative to index finger) reflects higher prenatal testosterone and links to risk-taking and higher trading profits (£679,680 vs. £61,320); meanwhile, MBTI misreads Jung's continuums as binary types, shows >50% test-retest instability, and feels accurate largely via the Barnum effect.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全精準！L09 p.3 指出較低 2D:4D 比值（無名指相對較長）反映較高產前睪固酮，與自信、冒險與競爭力相關（Manning & Taylor 2001 運動；Coates et al. 2009 / SCMP 倫敦交易員 £679,680 vs £61,320）；L09 p.4 批判 MBTI 誤將 Jung 的特質連續光譜轉為二分法、逾 50% 重測換類型、無法預測工作績效，其「準確感」源於巴納姆效應（Barnum effect）、奉承與確認偏誤。"
+        },
+        {
+          "id": "C",
+          "text": "A lower 2D:4D ratio reflects lower prenatal testosterone and lower competitiveness, whereas the MBTI accurately operationalizes Carl Jung's continuous trait spectrum and strongly predicts job performance.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "兩部分全反：較低 2D:4D 反映「較高」產前睪固酮與競爭力（p.3）；MBTI 錯誤扭曲 Jung 的連續光譜為僵硬二分法，且對工作績效與滿意度「預測效度低」（p.4）。"
+        },
+        {
+          "id": "D",
+          "text": "Because 89 of Fortune 100 companies use the MBTI (~2.5 million Americans/year), Lecture 9 concludes its predictive validity surpasses the Big Five while dismissing 2D:4D as a Barnum effect.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "顛倒課堂立場！L09 p.4 舉出 89 家財星百大企業與每年 250 萬人的數據，正是為了凸顯 MBTI「雖極度流行卻缺乏實證支持」，並指出是 MBTI（非 2D:4D）受巴納姆效應影響。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L09 開場必背雙考點：2D:4D 越低（無名指越長）＝產前睪固酮越高（倫敦交易員 £679,680 vs £61,320）；MBTI 誤讀 Jung 連續譜、>50% 重測換型、預測效度低、靠 Barnum effect 顯得準！"
+    },
+    {
+      "id": "ch11-ln-p1-02",
+      "chapterId": "ch11",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L09 p.10, 12, 16–18",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.10, 12, 16–18",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "A CUHK student completes the 7-point Ten-Item Personality Inventory (TIPI) from Lecture 9 and rates Item 1 ('Extraverted, enthusiastic') = 6 and Item 6 ('Reserved, quiet') = 2; she also compares traits vs. states and reviews cross-cultural limits of the Big Five. Which statement is completely accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Using the TIPI formula Extraversion = 1 + 6R (where 6R = 8 − 2 = 6), her Extraversion sum is 12 (high); moreover, traits are analogous to 'climate' (vs. states as 'weather'), and indigenous Chinese research (CPAI) identified culturally specific factors such as Interpersonal Relatedness / Social Potency.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全正確！(1) 依 L09 p.16 TIPI 計分公式 `Extraversion = 1 + 6R`，在 1–7 點量尺上第 6 題反向計分為 8 − 2 = 6，總和為 6 + 6 = 12（高外向）；(2) L09 p.10 將 Trait 類比為「氣候（climate）」、State 類比為「天氣（weather）」；(3) L09 p.18（與 p.43 中大張妙清團隊文獻）指出中國本土詞彙研究 CPAI 識別出「Interpersonal Relatedness / Social Potency」等文化特定因素。"
+        },
+        {
+          "id": "B",
+          "text": "Using the TIPI formula Extraversion = 1R + 6, her Extraversion sum is 4 (low); moreover, traits are analogous to 'weather' while temporary states are analogous to 'climate.'",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "公式與比喻全反！(1) TIPI 外向性公式為 `1 + 6R`（第 1 題正向、第 6 題 Reserved/quiet 反向，p.16）；(2) 長期穩定的 Trait 才是「氣候（climate）」，短暫的 State 才是「天氣（weather）」（p.10）。"
+        },
+        {
+          "id": "C",
+          "text": "The Big Five dimensions are strictly orthogonal (zero correlation between Openness and Extraversion), stabilize by age 15, and already capture religiosity and honesty-humility without needing HEXACO or CPAI.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "三項皆反！L09 p.17–18 明確指出：大五在「30 歲後（after age 30）」顯著穩定；因素「並非完全正交（not fully orthogonal，如 O 與 E 呈正相關）」；且遺漏了誠實—謙遜（HEXACO）、宗教性（religiosity）與 CPAI 的人際關係性。"
+        },
+        {
+          "id": "D",
+          "text": "Following the lexical hypothesis, Allport and Odbert (1936) identified exactly 16 English trait words, which Raymond Cattell later expanded into ~18,000 factors using factor analysis.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "數量縮減方向完全寫反！L09 p.12 指出 Allport & Odbert (1936)（繼 Baumgarten 1933 之後）是從日常語言找出約「18,000 個」英文特質詞，再由 Raymond Cattell 以因素分析「精簡（narrow）」為 16 個人格因素（16PF）。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "L09 特質論必考四點：Trait＝氣候 / State＝天氣；TIPI 公式（E=1+6R, A=2R+7, C=3+8R, N=4+9R, O=5+10R）；大五非完全正交且 30 歲後更穩；中大 CPAI 本土構念＝Interpersonal Relatedness / Social Potency！"
+    },
+    {
+      "id": "ch11-ln-p1-03",
+      "chapterId": "ch11",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L09 p.20–23",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.20–23",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "In a biological personality lab based on Lecture 9, Researcher A administers Eysenck's Lemon Juice Test to compare introverts and extraverts, while Researcher B replicates David Zald et al.'s (2002) neuroimaging study of dispositional negative affect. Which pattern of biological findings accurately matches Lecture 9?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Extraverts salivate more to lemon juice because they have higher baseline Reticular Activating System (RAS) arousal, while Zald et al. (2002) linked higher negative affect to lower resting rCBF in the occipital lobe.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "兩項實驗方向與腦區全錯！L09 p.21 指出是「內向者（Introverts）」基準 RAS 喚起較高、對檸檬汁分泌「更多唾液」；L09 p.23 指出 Zald et al. (2002) 發現穩定負向情感與「腹內側前額葉皮質（vmPFC）」的靜息局部腦血流量（rCBF）呈「正相關」。"
+        },
+        {
+          "id": "B",
+          "text": "Introverts have higher baseline RAS cortical arousal and therefore salivate MORE to lemon juice (becoming easily overstimulated socially), whereas Zald et al. (2002) found that higher resting regional cerebral blood flow (rCBF) in the ventromedial prefrontal cortex (vmPFC) correlates positively with stable negative affect.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全精準！L09 p.21（Eysenck 喚起理論與檸檬汁測驗）：內向者基準 RAS 喚起較高 → 對微小刺激反應更強（滴檸檬汁分泌較多唾液）→ 易在強烈社交中過度刺激；外向者基準 RAS 喚起較低 → 分泌較少唾液 → 主動尋求外部刺激。L09 p.23（Zald et al., 2002）：Study 1 與 Study 2 皆顯示 vmPFC 靜息 rCBF 與穩定負向情感呈正相關。"
+        },
+        {
+          "id": "C",
+          "text": "Introverts have lower baseline RAS arousal and salivate less to lemon juice so they avoid overstimulation, whereas Phineas Gage's vmPFC lesion made him calmer, more polite, and better at long-term planning.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "雙重反轉！(1) 內向者基準 RAS 喚起「較高」且分泌「較多」唾液（p.21）；(2) Phineas Gage 在左側／雙側前額葉（含腹內側區）受損後變得「衝動、易怒、粗俗、社交去抑制且規劃受損」（p.22）。"
+        },
+        {
+          "id": "D",
+          "text": "High infant reactivity links primarily to later Extraversion and Conscientiousness, whereas Eysenck's arousal theory attributes extraversion solely to differences in cerebellar motor coordination.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "連結錯置！L09 p.20 明確指出高反應性（Reactivity）連結日後「內向性（introversion）與神經質（neuroticism）」，「自我調節（self-regulation）」才連結盡責性；Eysenck 喚起論核心神經系統為「網狀激活系統（RAS）」（p.21），非小腦。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L09 生物基礎頭號反直覺考點：內向者＝高基準 RAS 喚起＝檸檬汁分泌「更多」唾液；外向者＝低基準喚起＝分泌較少、主動找刺激；Zald (2002)＝vmPFC 靜息 rCBF 與負向情感正相關！"
+    },
+    {
+      "id": "ch11-ln-p1-04",
+      "chapterId": "ch11",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L09 p.33, 35",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.33, 35",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Consider four CUHK students before and after campus events: (1) The night before a difficult statistics midterm, Leo deliberately stays up playing video games so that if he gets a low score he can blame lack of sleep rather than his ability; (2) Despite studying thoroughly for weeks, Ivy tells everyone in her study group, 'I'm terrible at this course—I'll probably fail,' to lower others' expectations; (3) After CUHK's basketball team wins the inter-university championship, Ben proudly wears his CUHK jersey all week telling friends, 'We crushed them!'; (4) Walking into the lecture hall with a small coffee stain on her shirt, Chloe overestimates how many classmates notice it. Which sequence best identifies (1), (2), (3), and (4)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Sandbagging; (2) Self-handicapping; (3) Self-enhancement; (4) Internal self-awareness",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "前兩項最易混淆且剛好寫反！(1) 事前主動製造障礙／藉口以防失敗傷及自尊是「自我設限（Self-handicapping）」；(2) 公開貶低自己能力以降低他人期待才是「刻意示弱（Sandbagging）」（L09 p.35）；(3) 穿冠軍隊球衣沾光是 BIRGing；(4) 高估別人注意自己汙漬是 Spotlight effect（屬公眾自我覺察／自我意識）。"
+        },
+        {
+          "id": "B",
+          "text": "(1) Self-handicapping; (2) Sandbagging; (3) Basking in reflected glory (BIRGing); (4) Spotlight effect (public self-awareness / self-consciousness)",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "四項全中！(1) 考前故意熬夜打電動預留失敗藉口＝Self-handicapping（p.35）；(2) 事前公開貶低自己實力以壓低他人期待＝Sandbagging（p.35）；(3) 靠連結獲勝校隊提升自尊＝Basking in reflected glory（BIRGing，p.35）；(4) 高估同學對自己衣領咖啡漬的注意程度＝Spotlight effect（p.33，屬於公眾自我覺察／Self-consciousness）。"
+        },
+        {
+          "id": "C",
+          "text": "(1) Self-handicapping; (2) BIRGing; (3) Sandbagging; (4) Autobiographical self-awareness",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(2)、(3)、(4) 錯置：公開壓低他人期待是 Sandbagging，沾成功團體的光是 BIRGing；高估他人注視自己是「聚光燈效應（Spotlight effect）」，屬於 Self-consciousness（Public self-awareness），而非以自傳體記憶為基礎的內部 Self-awareness（p.33）。"
+        },
+        {
+          "id": "D",
+          "text": "(1) Self-enhancement; (2) Sandbagging; (3) Upward social comparison; (4) Spotlight effect",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "(1) 與 (3) 錯誤：Self-enhancement 指誇大正向自我評價（尤在表現不佳後，p.35），並非考前自設障礙；穿冠軍球衣沾光屬於 BIRGing，而非讓人自尊下降的向上社會比較（upward comparison，p.34）。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L09 p.33 & 35 情境秒殺口訣：事前設障礙留藉口＝Self-handicapping；公開自貶拉低期待＝Sandbagging；蹭成功團體的光＝BIRGing；高估大家盯著我看＝Spotlight effect（Self-consciousness）！"
+    },
+    {
+      "id": "ch11-ln-p1-05",
+      "chapterId": "ch11",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L09 p.38, 40–41",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.38, 40–41",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "A behavioral genetics seminar examines methodological caveats in classic twin studies alongside Magnus et al.'s (1993) 4-year longitudinal study of 130 college students and schema/niche-picking biases. Which statement is completely accurate according to Lecture 9?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Violating the Equal Environments Assumption (MZ twins experiencing more similar prenatal and social treatment than DZ twins) can INFLATE heritability estimates, while Assortative Mating causes DZ twins to share >50% of segregating genes (an effect stronger for IQ than for personality traits).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "完全精準！L09 p.38 明確列出雙胞胎研究兩大方法學限制：(1) 等環境假設（Equal Environments Assumption）：同卵雙胞胎比異卵雙胞胎經歷更相似的產前與社會環境對待，進而「膨脹（inflate）遺傳度估計值」；(2) 選型交配（Assortative Mating）：父母傾向選擇相似伴侶，使異卵雙胞胎共享「超過 50%（>50%）」的分離基因，且此效應在「IQ 上強於人格特質」。"
+        },
+        {
+          "id": "B",
+          "text": "Violating the Equal Environments Assumption systematically underestimates heritability, while Assortative Mating causes DZ twins to share fewer than 25% of segregating genes (primarily for personality rather than IQ).",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "三重方向全反！(1) MZ 環境更相似會「高估／膨脹（inflate）」而非低估遺傳度；(2) 父母相似的選型交配會讓 DZ 共享「超過 50%（>50%）」基因，非低於 25%；(3) 該效應對「IQ」強於「人格特質」（L09 p.38）。"
+        },
+        {
+          "id": "C",
+          "text": "In Magnus et al. (1993), high Extraversion predicted more negative life events over 4 years while high Neuroticism predicted more positive life events, disproving evocative gene–environment correlations.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "研究結果完全寫反！L09 p.40 指出 Magnus et al. (1993) 證實了喚起／主動基因—環境相關：高外向性（High E）預測更多「正向生活事件」，高神經質（High N）預測更多「負向與引發焦慮的生活事件」。"
+        },
+        {
+          "id": "D",
+          "text": "In schema confirmation-bias studies, participants recalled more extroverted behaviors when evaluating a librarian candidate and more introverted behaviors for a real estate salesperson, while optimists gazed longer at unpleasant images than pessimists.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "兩個實證方向全反！L09 p.41 明確指出：評估「圖書館員（librarian）」時回想更多「內向」行為，評估「房地產業務（real estate sales）」時回想更多「外向」行為；且樂觀者（optimists）凝視不愉快圖片的時間比悲觀者「更短（less time）」。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "L09 p.38 & 40–41 進階高頻點：違反 EEA → 膨脹遺傳度；Assortative Mating → DZ 共享 >50% 基因且 IQ 強於人格；Magnus (1993) → 高 E 招正向事件、高 N 招負向焦慮事件；樂觀者看負面圖時間較短！"
+    },
+    {
+      "id": "ch11-ln-p2-01",
+      "chapterId": "ch11",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L09 p.4, 17–18, 24–25, 28–29",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.4, 17–18, 24–25, 28–29",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Which of the following statements accurately reflect Lecture 9 on personality assessment, Big Five validity, and situational influences? (Select all that apply; there may be more than one or no correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Despite being used by ~2.5 million Americans annually and 89 of Fortune 100 companies, the MBTI has low test-retest reliability (over 50% receive a different type upon retaking) and low predictive validity for job performance.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全吻合 L09 p.4 對 MBTI 的數據與批判（~2.5M/年、89 家 Fortune 100 採用，但逾 50% 重測換型且低預測效度）。"
+        },
+        {
+          "id": "B",
+          "text": "The Big Five shows high multi-decade test-retest reliability (r = .50–.70, stabilizing notably after age 30), with high Conscientiousness predicting marital fidelity and longevity alongside academic/job performance.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準對應 L09 p.17：數十年重測信度 r = .50–.70、30 歲後顯著趨穩，且高 Conscientiousness 預測較佳學業／職場表現、婚姻忠誠度（marital fidelity）與長壽（longevity）。"
+        },
+        {
+          "id": "C",
+          "text": "In Williams and Bargh (2008), participants holding a cold pad were far more likely (~75%) to choose a gift for a friend than warm-pad holders, and subsequent labs have consistently replicated the coffee-priming effect without controversy.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（數據與複製性雙重反轉）！L09 p.29 顯示：(1) 拿冷墊者是「~75% 留給自己（僅 ~25% 送朋友）」，反而是拿「溫墊者」較多選送朋友（~54%）；(2) 教授以醒目紅章標示「Mixed replicability in subsequent research（後續研究複製性參差不齊）」，絕非無爭議穩定複製。"
+        },
+        {
+          "id": "D",
+          "text": "Self-report personality and self-esteem inventories are vulnerable to social desirability bias and item ambiguity, and lower self-worth scores may reflect high personal standards or cultural modesty rather than genuinely low self-esteem.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全對應 L09 p.24 自陳測驗限制與文化謙遜（cultural modesty）／高個人標準（high personal standards）的精準說明。"
+        },
+        {
+          "id": "E",
+          "text": "Walter Mischel proposed that while broad traits weakly predict behavior across dissimilar contexts, individuals display stable 'if–then behavioral signatures' within similar situations (e.g., anxious during public speaking yet calm on a risky hike).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準對應 L09 p.25 Mischel 的人—情境之爭與「if–then behavioral signatures」及其公開演講 vs 冒險爬山例證。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "takeawayZh": "本題 4 個正確選項涵蓋 L09 核心實證，唯一地雷 C 故意將 Williams & Bargh (2008) 溫／冷墊贈禮比例寫反，並抹去教授強調的「Mixed replicability」紅章警示！"
+    },
+    {
+      "id": "ch11-ln-p2-02",
+      "chapterId": "ch11",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L09 p.3, 21, 33, 38, 40–41",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 9,
+        "lecture": "L09",
+        "pages": "p.3, 21, 33, 38, 40–41",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "one_word_poison",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "Evaluate each of the five statements below against Lecture 9 on biological correlates, the self, and gene–environment interplay. Which statement(s) is/are TRUE? (Select all that apply; there may be more than one or no correct answers.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In Coates, Gurnell, and Rustichini (2009), London financial traders with higher 2D:4D ratios (shorter ring fingers relative to index fingers) earned roughly eleven times more (£679,680 vs. £61,320) due to higher prenatal testosterone.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（比值方向寫反）！L09 p.3 指出賺取 £679,680 的交易員擁有「相對較長的無名指（long ring fingers）」，即「較低（lower）」的 2D:4D 比值，而非較高比值。"
+        },
+        {
+          "id": "B",
+          "text": "Self-consciousness (public self-awareness) involves viewing oneself as a social object—generating the spotlight effect and potentially encouraging norm-compliant, ethical behavior—whereas internal self-awareness anchors self-knowledge in autobiographical and episodic memory.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全吻合 L09 p.33 兩欄對比：Self-consciousness（公眾自我覺察）關注他人評價、引發聚光燈效應與社交焦慮，卻也促進合乎規範與道德的行為；Self-awareness（內部自我覺察）則扎根於自傳體與情節記憶（autobiographical and episodic memory）。"
+        },
+        {
+          "id": "C",
+          "text": "According to Eysenck's arousal theory and the lemon juice test, extraverts have higher baseline RAS cortical arousal than introverts and therefore salivate substantially more when lemon juice is placed on their tongue.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（內外向喚起完全顛倒）！L09 p.21 指出是「內向者（Introverts）」基準 RAS 喚起較高、對檸檬汁分泌更多唾液；外向者基準喚起較低、分泌較少唾液。"
+        },
+        {
+          "id": "D",
+          "text": "In Magnus et al.'s (1993) 4-year study, higher Extraversion predicted more positive life events while higher Neuroticism predicted more negative, anxiety-provoking events; additionally, attentional bias research shows optimists spend less time gazing at unpleasant images than pessimists.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！精準對應 L09 p.40（Magnus et al., 1993：高 E → 更多正向生活事件，高 N → 更多負向焦慮事件）與 L09 p.41（注意力偏誤：樂觀者凝視不愉快圖片的時間少於悲觀者）。"
+        },
+        {
+          "id": "E",
+          "text": "Assortative mating affects personality traits much more strongly than IQ and causes dizygotic (DZ) twins to share fewer than 50% of their segregating genes.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（兩處方向皆反）！L09 p.38 明確指出選型交配使異卵雙胞胎共享「超過 50%（>50%）」的分離基因，且對「IQ」的效應強於「人格特質」。"
+        }
+      ],
+      "correctAnswers": [
+        "B",
+        "D"
+      ],
+      "takeawayZh": "高難度方向辨識防雷：低 2D:4D＝長無名指；內向者＝高 RAS 喚起＋多唾液；選型交配＝DZ 共享 >50% 且 IQ > 人格；唯有 B（自我意識 vs 自我覺察）與 D（Magnus 1993 ＋ 樂觀注意力偏誤）為真！"
     }
   ]
 }

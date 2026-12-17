@@ -10,6 +10,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.1",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.4",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -56,6 +63,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.1",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.23, p.57",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -102,6 +116,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.1",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -148,6 +170,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.1",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.54–56",
+        "isExclusive": false
+      },
       "trapTypes": [
         "direction_reversal",
         "concept_swap"
@@ -195,6 +224,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -270,6 +307,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.9–11, p.14–15",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -317,6 +361,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.18, p.21–23",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -364,6 +415,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.44, p.47, p.52",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -411,6 +469,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.4",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.63–64",
+        "isExclusive": false
+      },
       "trapTypes": [
         "direction_reversal",
         "one_word_poison"
@@ -458,6 +523,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -505,6 +578,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -552,6 +633,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.5",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -622,6 +711,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.5",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -669,6 +766,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.5",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "double_negative",
         "direction_reversal"
@@ -716,6 +821,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "5.6",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.37",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -786,6 +898,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "5.1–5.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "one_word_poison",
         "direction_reversal"
@@ -842,6 +962,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "5.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -898,6 +1026,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "5.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -953,6 +1089,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "5.5",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "concept_swap",
@@ -1008,6 +1152,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "5.1 & 5.6",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "absolute_wording"
@@ -1064,6 +1216,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "5.1–5.6",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "none_true_trap",
         "concept_swap",
@@ -1111,6 +1271,317 @@
       ],
       "correctAnswers": [],
       "takeawayZh": "本題為仿 Midterm Q30「全不選（None are true）」高階陷阱題！五個選項各自暗藏一處核心顛倒（Sensation/Perception、紅紫波長、大猩猩漏看近半、助聽器/電子耳、Closure/Similarity）。"
+    },
+    {
+      "id": "ch05-ln-p1-01",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L03 p.6, p.10, p.17",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.6, p.10, p.17",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "After a localized stroke, Patient A can accurately reach out and catch a ball tossed toward her hand, yet cannot recognize the faces of family members or identify common objects by sight. Separately, a vision researcher notes that foveal cones provide far sharper spatial acuity than peripheral rods. Based on Lecture 3, which cortical visual stream is likely damaged in Patient A, and what retinal wiring explains cones' superior acuity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dorsal stream ('Where/How' pathway) in the temporal lobe; many cones converge onto a single bipolar cell to sharpen spatial resolution.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（路徑、腦葉與匯聚機制全錯）。Dorsal stream 通往頂葉（不是顳葉）且掌管動作定位；高空間解析度源於視錐近乎「1-to-1」連結雙極細胞，而非多對一匯聚。"
+        },
+        {
+          "id": "B",
+          "text": "Ventral stream ('What' pathway) traveling to the temporal lobe; cones have roughly 1-to-1 connections to bipolar cells, whereas many rods converge onto fewer bipolar cells.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L03 p.6 與 p.17 明確標示：**Ventral Stream（'What' 路徑）**通往**顳葉（temporal lobe）**，掌管物體辨識、人臉辨識與形狀色彩（Patient A 無法認人與物體但仍能伸手接球，代表背側頂葉路徑完好、腹側顳葉路徑受損）；而 L03 p.10 展示 **Cones 約呈 1-to-1 連結雙極細胞**造就高解析度，**Rods 則是多對少高度匯聚**以換取暗光敏感度！"
+        },
+        {
+          "id": "C",
+          "text": "Ventral stream ('What' pathway) traveling to the parietal lobe; rods have 1-to-1 connections to bipolar cells while cones heavily converge.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（腦葉與視錐/視桿連線全反）。Ventral stream 通往「顳葉（temporal lobe）」（頂葉是 Dorsal stream）；且 1-to-1 連結的是 Cones，高度匯聚的是 Rods！"
+        },
+        {
+          "id": "D",
+          "text": "Dorsal stream ('Where/How' pathway) traveling to the parietal lobe; cones bypass bipolar and ganglion cells entirely to enter the lateral geniculate nucleus directly.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（路徑錯判＋解剖錯誤）。能準確伸手接球表示 Dorsal/Parietal 路徑正常；且所有光受體訊號皆須經雙極細胞與神經節細胞再由視神經傳往丘腦 LGN（L03 p.10, p.16）。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L03 p.10 & p.17 雙重解剖必考：Cones ≈ 1:1 連雙極細胞（高解析）vs. Rods 多對少匯聚（暗光敏感）；Ventral ('What') → Temporal lobe（物體/人臉辨識），Dorsal ('Where/How') → Parietal lobe（空間定位與動作導引）！"
+    },
+    {
+      "id": "ch05-ln-p1-02",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L03 p.5, p.24–28",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.5, p.24–28",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "In Beau Lotto's Rubik's cube demonstration and Edward H. Adelson's checker-shadow illusion shown in Lecture 3, two tiles with the exact same physical RGB pixel values appear vividly different in color or lightness depending on the surrounding illumination and shadow context. Which color-vision theory specifically accounts for this constancy phenomenon, and how does it work?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Young–Helmholtz trichromatic theory, because each retinal cone independently measures exact absolute RGB pixel values without considering surrounding light.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（理論侷限）。講義 L03 p.26 明確指出：三色論與拮抗歷程論「均無法解釋色彩恆常性（do not account for color constancy）」，正是因為相同物理光譜在不同情境下會被知覺為不同顏色。"
+        },
+        {
+          "id": "B",
+          "text": "Hering's opponent-process theory, because fatiguing yellow-responding bipolar neurons in the retina produces permanent color constancy under changing lights.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（機制錯置）。雙極細胞疲勞解釋的是「負後像（afterimages，p.23）」，而非不同照明條件下的色彩恆常性。"
+        },
+        {
+          "id": "C",
+          "text": "Edwin Land's Retinex theory, which proposes that cortical neurons compare light patterns across different areas of the retina to construct color perception.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L03 p.24–27 系統引導出 Edwin Land 的 **Retinex Theory**（p.26）：透過大腦皮質神經元比較來自視網膜不同區域的光線模式，主動建構各處的色彩與明度恆常性（Color/Lightness constancy），進而解釋 Lotto 魔術方塊、Adelson 棋盤陰影錯覺與爆紅洋裝「The Dress」（p.5）。"
+        },
+        {
+          "id": "D",
+          "text": "Sensory adaptation theory, because photoreceptors stop firing completely whenever an object enters a cast shadow.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。感覺適應指長期不變刺激導致受體敏感度下降（p.23），並非瞬間依周圍照明情境補償並建構色彩／明度恆常的皮質比較機制。"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "takeawayZh": "L03 p.24–27 必考教授獨家理論：三色論與拮抗論皆無法解釋 Color constancy，唯有 **Edwin Land 的 Retinex Theory** 指出大腦皮質跨視網膜區域比較光模式來主動建構色彩！"
+    },
+    {
+      "id": "ch05-ln-p1-03",
+      "chapterId": "ch05",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L03 p.44–53",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.44–53",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "Lecture 3 categorizes depth perception cues beyond basic linear perspective and retinal disparity. Which option correctly identifies Depth Cues W, X, Y, and Z in the table below?",
+      "table": {
+        "headers": [
+          "Depth Cue",
+          "Mechanism / Lecture 3 Illustration"
+        ],
+        "rows": [
+          [
+            "Cue W",
+            "Monocular cue: diffraction of light by dust and moisture creates a hazy 'bluing of distance' (Magritte's The Glass Key, 1959)"
+          ],
+          [
+            "Cue X",
+            "Monocular cue: surface elements like beach pebbles or stadium crowds appear packed closer together as distance increases"
+          ],
+          [
+            "Cue Y",
+            "Binocular cue: both eyes rotate inward toward each other when fixating on a nearby object"
+          ],
+          [
+            "Cue Z",
+            "Active sampling cue: moving one's head or body reveals relative depth from how fast objects shift across the visual field"
+          ]
+        ]
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "W = Aerial perspective; X = Texture gradients; Y = Convergence; Z = Motion parallax.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！四項精準對應講義 L03 p.48–53：W＝空氣透視（Aerial perspective，塵埃水氣繞射造成遠景發藍，Magritte《The Glass Key》p.48）；X＝紋理梯度（Texture gradients，海灘鵝卵石與觀眾席越遠越密，p.50）；Y＝雙眼會聚（Convergence，看近物時雙眼向內轉，p.51）；Z＝運動視差（Motion parallax，藉主動行動獲取深度資訊，p.53）。"
+        },
+        {
+          "id": "B",
+          "text": "W = Linear perspective; X = Superposition; Y = Accommodation; Z = Retinal disparity.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（四項全錯）。空氣繞射發藍是 Aerial perspective（非線性透視）；鵝卵石變密是 Texture gradients；雙眼向內旋轉是 Convergence（Accommodation 是單眼水晶體變形）；移動身體取得深度是 Motion parallax。"
+        },
+        {
+          "id": "C",
+          "text": "W = Aerial perspective; X = Shadows; Y = Divergence; Z = Motion parallax.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（X 與 Y 錯置）。海灘鵝卵石與觀眾席對應 Texture gradients（p.50）；看近物時雙眼「向內」轉是 Convergence，看遠物「向外」轉才是 Divergence（p.51）！"
+        },
+        {
+          "id": "D",
+          "text": "W = Elevation; X = Texture gradients; Y = Convergence; Z = Stereopsis.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（W 與 Z 錯置）。塵埃水氣繞射發藍是 Aerial perspective（p.48）；Stereopsis 是由雙眼視網膜視差（Retinal disparity）融合產生的 3D 立體感（p.52），移動取樣才是 Motion parallax（p.53）。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "L03 p.48–53 進階深度線索四大獨家考點：遠景發藍＝Aerial perspective、鵝卵石變密＝Texture gradients、看近雙眼內轉＝Convergence、移動取樣＝Motion parallax！"
+    },
+    {
+      "id": "ch05-ln-p2-01",
+      "chapterId": "ch05",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L03 p.28, p.31–34, p.39–43",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.28, p.31–34, p.39–43",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "concept_swap"
+      ],
+      "difficulty": "hard",
+      "stem": "Based on Lecture 3's analysis of constructed reality, the inverse problem of perception, and Gestalt grouping (p.28–43), which of the following statements are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "As formulated by Dale Purves, any single 2D retinal projection could theoretically be produced by an infinite variety of different 3D structures.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L03 p.31–33 引述 Dale Purves 點出「知覺的核心難題（the problem of perception）」：視網膜僅得 2D 投影，任一影像背後皆對應無窮多種可能的 3D 結構（如三種不同 3D 黃色 V 形結構投出完全相同的 2D 影子）。"
+        },
+        {
+          "id": "B",
+          "text": "Because human sensation and perception operate as a strictly passive, one-way pipeline from eyes to cortex, bodily movement never helps resolve perceptual ambiguities like the Penrose triangle.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（核心結論反轉）。講義 L03 p.34、p.57–58 反覆強調知覺「絕非（not）」被動單向管線；「透過行動改善資訊取樣（action to improve sampling）」正是知覺三大解方之一，移動視角即可揭開木製 Penrose 不可能三角其實斷開的真相！"
+        },
+        {
+          "id": "C",
+          "text": "Mach bands and the Ebbinghaus illusion are cited in Lecture 3 as demonstrations that early sensory/perceptual processing exaggerates contrasts to build a 'constructed reality.'",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L03 p.28 明確將拮抗色覺、Ebbinghaus 錯覺與灰階邊界強化效應（Mach bands）歸為「誇張對比（exaggeration of contrasts）」，證明即便在早期階段大腦也在建構現實。"
+        },
+        {
+          "id": "D",
+          "text": "Reading the exact same ambiguous glyph as 'H' in 'THE' and 'A' in 'CAT'—or reading scrambled 'Cmabrigde Uinervtisy' text smoothly—proves that purely bottom-up processing overrides contextual expectations.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（處理方向互換）。講義 L03 p.41–43 明確將「THE CAT」、「A B C / 12 13 14」與「Cmabrigde Uinervtisy」列為**由上而下處理（Top-down processing）**的三大經典實例，證明語境與先備知識會主導對模糊感官輸入的解讀！"
+        },
+        {
+          "id": "E",
+          "text": "The Gestalt principle of Common Fate explains why a camouflaged bird hidden among random dots instantly pops out as a unified figure once its constituent dots move together in the same direction.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L03 p.39 以 Michael Bach「Hidden Bird」錯覺示範共同命運律（Common Fate）：朝同一方向共同運動的元素會被知覺系統自動歸組為同一個整體。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "E"
+      ],
+      "takeawayZh": "三真題（A、C、E）：記緊 L03 三大核心思想——Purves 2D-to-3D 多義難題、知覺靠主動行動取樣（非被動單向）、「THE CAT」屬 Top-down 處理，以及 Mach bands 與 Common Fate！"
+    },
+    {
+      "id": "ch05-ln-p2-02",
+      "chapterId": "ch05",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L03 p.61–65",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 3,
+        "lecture": "L03",
+        "pages": "p.61–65",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal"
+      ],
+      "difficulty": "hard",
+      "stem": "In Lecture 3's extension section on audition and multimodal sensory systems (p.60–65), which of the following statements are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mechanical vibrations enter the fluid-filled cochlea via the oval window, generating standing waves that are transduced into neural signals by the Organ of Corti resting on the basilar membrane.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L03 p.61 詳述耳蝸轉換流程：聽小骨振動卵圓窗（oval window）在耳蝸液體中產生駐波（standing waves），再由位於基底膜上的柯蒂氏器（Organ of Corti）轉換為神經訊號。"
+        },
+        {
+          "id": "B",
+          "text": "ISO 226 equal-loudness contours show that human perceived loudness is uniformly proportional to physical intensity across all audible frequencies, so 30 Hz and 3,000 Hz require identical dB SPL to sound equally loud.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（核心結論反轉）。講義 L03 p.63 開宗明義指出：主觀響度「並非（not）」在所有頻率下都與物理強度均勻等比！在 ISO 226 等響度曲線上，中頻段（2,000–5,000 Hz）所需聲壓級（dB SPL）最低，而極低頻（如 30 Hz）則需高出許多的分貝才能聽起來同樣大聲。"
+        },
+        {
+          "id": "C",
+          "text": "Within the human hearing range of 20 Hz to 20,000 Hz, auditory sensitivity peaks around 2,000 to 5,000 Hz—requiring the lowest sound pressure levels (dB SPL) to achieve equal perceived loudness.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L03 p.63 明確標示人耳聽覺範圍為 20–20,000 Hz，其中在 **2,000–5,000 Hz** 敏感度最佳（所需 dB SPL 最低），並以演化心理學解釋此選擇性敏感度對應生存關鍵聲音。"
+        },
+        {
+          "id": "D",
+          "text": "Beyond basilar-membrane place and temporal coding, human pitch perception involves integrated cortical processes such as pitch memory, pitch comparison, and absolute pitch.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L03 p.64 除了位置論與時間論外，特別列出高階整合皮質歷程：pitch memory、pitch comparison 與絕對音感（Absolute pitch：準確命名或重現音高）。"
+        },
+        {
+          "id": "E",
+          "text": "In Ager et al.'s (2020) multimodal sensory taxonomy presented on p.65, proprioception under the somatosensory ('sixth sense') system encompasses Joint Position Sense, Kinesthesia, Sense of Force, and Sense of Change in Velocity (SCV).",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L03 p.65 引用 Ager et al.（2020）多模態分類樹狀圖，將體感（Somatosensory）下的本體覺（Proprioception）細分為關節位置覺（主動/被動）、動覺（Kinesthesia）、力量覺（effort/tension/heaviness）與速度變化覺（SCV）。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "takeawayZh": "本題 4 項皆真（A、C、D、E），唯一陷阱在 B：ISO 226 等響度曲線證明響度「不」隨物理強度均勻等比，人耳對 2,000–5,000 Hz 最敏感（所需 dB SPL 最低）！"
     }
   ]
 }

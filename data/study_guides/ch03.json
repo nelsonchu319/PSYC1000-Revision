@@ -137,6 +137,71 @@
       "example": "病人出現躁動、眼球突出與體重驟降，檢驗顯示甲狀腺素過高，符合自體免疫引起的 Graves' disease（甲狀腺機能亢進）。",
       "examTip": "必背對比：荷爾蒙（血流、廣泛、慢起效、長持續）vs. 神經傳導物質（突觸間隙、局部、快起效、短持續）；Insulin 降血糖 vs. Glucagon 升血糖；Graves' disease 是甲狀腺「亢進（hyperthyroidism）」！",
       "pageRef": "pp. 109–111"
+    },
+    {
+      "id": "c03-ln-01",
+      "section": "Notes L06",
+      "isLectureExclusive": true,
+      "lectureRef": "L06 p.2–3, p.5–7, p.10–13",
+      "termEn": "Four Brain Myths, Brain–Body Mass Ratio, Dualism vs. Monism & Neuroscience Pioneers",
+      "termZh": "四大腦迷思、腦體質量比、二元論 vs. 一元論與神經科學先驅",
+      "definitionZh": "L06 開場先破除**四大腦迷思（全皆為假 False！p.2）**：(1) 人類只用了 10% 的大腦；(2) 人分為「左腦型」或「右腦型」；(3) 腦損傷永遠不可逆；(4) 人腦比任何其他動物的腦都大——其實**大象（~5,000 g）與藍鯨（~7,000–10,000 g）**的絕對腦重遠勝人類，人類真正突出的是相對於體重的**腦體質量比（brain–body mass ratio，遠高於高等脊椎動物迴歸線 E = .07P^(2/3)，p.3）**。哲學與架構層面（p.5–7）：行為科學分三大雙向分析層次（Sociocultural ↔ Psychological ↔ Biophysical）與七大空間尺度（1 m CNS 至 1 Å 分子）；心身關係區分**二元論（Dualism / Cartesian 'twoness'**：心智與肉體為分離實體，科學上不可證偽）與**一元論（Monism / 'oneness'**：心智即大腦之運作，猶如大腦「硬體 hardware」上運行的「軟體 software」）。歷史先驅（p.10–13）：**顱相學（Phrenology）**憑頭骨凹凸測性格純屬偽科學；西方醫學之父**希波克拉底（Hippocrates）**最早指出喜怒智慧與瘋狂皆源於大腦；**Vesalius（1543）**繪製《人體的構造》腦解剖版畫；**Golgi 與 Ramón y Cajal** 因神經細胞染色與神經元學說共獲 **1906 年諾貝爾獎**。",
+      "definitionEn": "L06 debunks four brain myths (all false: 10% usage, left-/right-brained people, always-permanent damage, and humans having the largest absolute brain—elephants ~5,000 g and blue whales ~7,000–10,000 g are larger, though humans excel in brain-to-body mass ratio). Mind–body philosophy contrasts Cartesian Dualism ('twoness', unfalsifiable) with Monism ('oneness', mind as 'software' on brain 'hardware'). Pioneers include Hippocrates, Vesalius (1543), and 1906 Nobel laureates Golgi & Ramón y Cajal, while Phrenology is pseudoscience.",
+      "example": "藍鯨大腦重達 7–10 公斤遠超人類，但考量龐大體重後，現代人類遠位於腦體質量比迴歸線上方。",
+      "examTip": "必背兩處極易考反轉：(1) 人腦「不是」絕對體積最大的動物腦，勝出的是**腦體質量比**；(2) **Dualism**＝心身分離（不可證偽），**Monism**＝心智即大腦功能（硬體與軟體比喻）！",
+      "pageRef": "Notes L06 p.2–3, p.5–7, p.10–13"
+    },
+    {
+      "id": "c03-ln-02",
+      "section": "Notes L06",
+      "isLectureExclusive": true,
+      "lectureRef": "L06 p.14–18, p.21, p.27, p.52, p.58",
+      "termEn": "Neuroscience Methods (MEG vs. EEG, ERP, Single-Cell, Histology) & CNS Neuron Counts (Williams & Herrup)",
+      "termZh": "神經科學方法（MEG vs. EEG、ERP、單細胞記錄）與中樞神經元分布",
+      "definitionZh": "L06 大幅擴充課本未提的神經科學技術：(1) **腦磁圖（MEG，p.16）**：記錄大腦極微弱磁場輸出，空間解析度（**2–3 mm**）顯著優於 **EEG（7–10 mm）**，但成本昂貴 **10–100 倍**且需龐大設備與特殊磁屏蔽室（shielded room）；(2) **事件相關電位（ERP，p.15）**：將重複呈現刺激（如光線／聲音）誘發的 EEG 波形平均，呈現 0–500 ms 內的 **P1, N1, P2, N2, P3** 波峰；(3) **單細胞記錄（Single-cell recording，p.15, p.27）**：以外科植入微電極記錄單一神經元放電（如 **Hubel & Wiesel 貓視覺實驗**）；(4) **組織學（Histology，p.14, p.23）**顯微檢視染色神經元、**病變法（Lesions，p.18）**與開顱清醒**直接腦刺激（Brain stimulation，p.58）**。神經元數量分布依 **Williams & Herrup（1988）（p.21）**：**小腦（Cerebellum）高達 700 億個**、**大腦皮質及相關區僅 120–150 億個**、**脊髓約 10 億個**；而胎兒發育期神經新生速率平均超過**每分鐘 25 萬個神經元（>250,000 neurons/min，p.52）**！",
+      "definitionEn": "L06 adds key methods beyond OpenStax: MEG measures tiny magnetic fields with sharper spatial resolution (2–3 mm) than EEG (7–10 mm) but costs 10–100× more and requires a magnetically shielded room; ERP averages stimulus-locked EEG into P1/N1/P2/N2/P3 waves; Single-cell recording uses implanted electrodes (Hubel & Wiesel's cat experiment); plus Histology, Lesions, and direct Brain Stimulation. Per Williams & Herrup (1988), adult CNS neuron counts are ~70B in cerebellum, 12–15B in cerebral cortex, and ~1B in spinal cord (with prenatal neurogenesis >250,000 neurons/min).",
+      "example": "許多學生直覺以為大腦皮質神經元最多，其實依 Williams & Herrup（1988），小腦的 700 億個神經元遠超過大腦皮質的 120–150 億個！",
+      "examTip": "必背兩組數字對比：(1) **MEG 2–3 mm vs. EEG 7–10 mm**（MEG 貴 10–100×）；(2) **Cerebellum 70B >> Cerebral cortex 12–15B >> Spinal cord 1B**（超高頻反直覺考點！）",
+      "pageRef": "Notes L06 p.14–18, p.21, p.27, p.52, p.58"
+    },
+    {
+      "id": "c03-ln-03",
+      "section": "Notes L06",
+      "isLectureExclusive": true,
+      "lectureRef": "L06 p.25, p.28–34",
+      "termEn": "Exact Action Potential Voltages (-70 / -55 / +40 mV), Conduction Speed (1–120 m/s) & Sir Charles Kao (AD)",
+      "termZh": "動作電位精確電位（-70/-55/+40 mV）、傳導速度與高錕阿茲海默症案例",
+      "definitionZh": "L06 p.25 給出精確動作電位曲線數值：**靜止電位（Resting potential）≈ -70 mV**；刺激須跨越**興奮閾值（Threshold of excitation）＝ -55 mV**（未達閾值即為失敗觸發 failed initiations）；離子通道開啟迅速**去極化（Depolarization）**衝至峰值 **+40 mV** → **再極化（Repolarization）** → 跌破 -70 mV 進入**不應期（Refractory period）**後回復靜止（全程約 5 毫秒）。髓鞘由中樞的**寡突膠細胞（oligodendrocytes）**包覆絕緣（p.28），大腦冠狀切面區分灰質、白質、胼胝體與腦室（p.29）。神經傳導速度介於**每秒 1 至 120 公尺（1–120 m/s，p.33）**，取決於三大因素：**軸突直徑（axon diameter）、溫度（temperature）與有無髓鞘（presence of myelin）**，可透過正中／尺神經傳導速度檢測或簡易**掉尺反應時間測試（ruler-drop test，p.34）**量測。另以中大前校長、諾貝爾物理學獎得主**高錕爵士（Sir Charles Kuen Kao）**與中大**「高錕中大『腦智同護』服務」**介紹阿茲海默症（p.31–32），呈現晚期患者嚴重皮質萎縮與腦室擴大。",
+      "definitionEn": "L06 specifies exact action potential voltages: resting potential ≈ -70 mV, threshold of excitation = -55 mV (below which initiations fail), depolarization peak = +40 mV, repolarization, and refractory undershoot below -70 mV (~5 ms total). Oligodendrocytes wrap myelin around axons. Conduction speed ranges from 1 to 120 m/s depending on axon diameter, temperature, and myelin (measured via nerve conduction velocity or ruler-drop behavioral tests). L06 also highlights former CUHK Vice-Chancellor Sir Charles Kao to illustrate Alzheimer's cortical atrophy and enlarged ventricles.",
+      "example": "若神經元受刺激後膜電位僅由 -70 mV 升至 -60 mV（未達 -55 mV 閾值），便只會成為失敗觸發（failed initiation），絕不會衝向 +40 mV。",
+      "examTip": "必背四組精確數字：**-70 mV（靜止）、-55 mV（閾值）、+40 mV（峰值）、1–120 m/s（傳導速）**；加速三因素：**直徑粗、溫度、有髓鞘**！",
+      "pageRef": "Notes L06 p.25, p.28–34"
+    },
+    {
+      "id": "c03-ln-04",
+      "section": "Notes L06",
+      "isLectureExclusive": true,
+      "lectureRef": "L06 p.37–46",
+      "termEn": "Glutamate (#1) & GABA (#2), Curare vs. Botox, Adenosine–Caffeine Tolerance/Withdrawal & Nootropics",
+      "termZh": "麩胺酸與 GABA 排序毒性、箭毒 vs. 肉毒桿菌、咖啡因耐受戒斷與益智藥",
+      "definitionZh": "L06 p.37–46 深入課本未及的神經傳導物質藥理：(1) 全腦出現頻率最高為**麩胺酸（Glutamate，#1，主要興奮性）**，過量會引發**過度興奮與神經元死亡（excitotoxicity**，關聯帕金森氏症、亨丁頓舞蹈症、MS 與阿茲海默症，p.42），缺乏則致疲憊失眠；第二常見為**GABA（#2，主要抑制性）**，缺乏關聯焦慮、思覺失調症、自閉症（ASD）與憂鬱，過量則致嗜睡（p.43）；(2) **ACh 毒素對比（p.38）**：南美箭毒 **Curare 阻斷 ACh 受體**致麻痺窒息，**肉毒桿菌素（Botox）阻斷 ACh 釋放**以麻痺皺紋肌肉；(3) **腎上腺素／正腎上腺素**同時身兼神經傳導物質與荷爾蒙（p.39），**血清素**不足導致衝動與強迫（OCD-like）症狀（p.45）；(4) **腺苷（Adenosine）與咖啡因（p.44）**：腺苷原本抑制腦活動促眠，咖啡因模擬其結構**競爭結合腺苷受體**→解除抑制＝興奮；長期喝咖啡促使大腦**增加腺苷受體密度與敏感度（耐受性 tolerance）**；突然停喝時，暴增的受體大量結合體內腺苷→導致極度疲憊與頭痛（**戒斷 withdrawal**）；(5) **益智藥／聰明藥（Nootropics，p.46）**：透過四大機制（促合成、抑分解、增受體密度、促釋放）試圖增進認知，如 **Choline（↑ACh）** 與 **Ritalin（↑DA & NE）**，但濫用會破壞精細神經化學平衡！",
+      "definitionEn": "Glutamate (#1 most frequent, primary excitatory) causes neuronal overexcitation/death when overproduced (linked to Parkinson's, Huntington's, MS, AD), whereas GABA (#2, primary inhibitory) causes anxiety/ASD/schizophrenia/depression when deficient and drowsiness when excessive. Curare blocks ACh receptors whereas Botox blocks ACh release. Caffeine competes for sleep-promoting adenosine receptors; chronic intake increases receptor density and sensitivity (tolerance), and abrupt cessation floods those extra receptors with adenosine causing exhaustion and headaches (withdrawal). Nootropics (e.g., Choline ↑ACh, Ritalin ↑DA/NE) act via four NT mechanisms but risk disrupting neurochemical balance.",
+      "example": "長期每天喝三杯美式的學生考前突然停喝咖啡，因腦中已增生大量高敏感度腺苷受體，體內腺苷全數接上後立刻引發劇烈疲倦與戒斷性頭痛。",
+      "examTip": "四大超高頻對比：(1) **#1 Glutamate（興奮／過量殺死神經元）vs. #2 GABA（抑制）**；(2) **Curare 擋受體 vs. Botox 擋釋放**；(3) **咖啡因耐受＝受體變多變敏感，戒斷＝驟停後腺苷灌滿多餘受體**；(4) **Nootropics：Choline→ACh，Ritalin→DA & NE**！",
+      "pageRef": "Notes L06 p.37–46"
+    },
+    {
+      "id": "c03-ln-05",
+      "section": "Notes L06",
+      "isLectureExclusive": true,
+      "lectureRef": "L06 p.50, p.55–56, p.59–61",
+      "termEn": "fMRI Lying Study (Left PFC & ACC), Basal Ganglia, Fusiform Face Area & Phineas Gage's Chile Caveat",
+      "termZh": "fMRI 說謊實驗（左前額葉與前扣帶皮質）、基底核、梭狀回臉孔區與 Gage 史料修正",
+      "definitionZh": "L06 宏觀腦區補充五大專屬重點：(1) **fMRI 說謊研究（p.61）**：受試者針對手中所持撲克牌（梅花 5）說謊時，fMRI 偵測到**左側前額葉皮質（Left prefrontal cortex）**與**前扣帶皮質（Anterior cingulate cortex, ACC）**血氧活動顯著升高（對應抑制真實答案與監控認知衝突）；(2) **皮質下與皮質專責新增結構（p.55–56）**：**基底核（Basal ganglia）**負責動作與獎賞（movement, reward），**梭狀回臉孔區（Fusiform face area, FFA）**專司臉孔辨識；(3) **Paul Broca 經典病人「Tan」（p.50）**：語言理解完好卻只能發出「tan」單音，死後解剖發現左額葉損傷而命名布洛卡區（留意 L06 僅教 Broca 區、未教 Wernicke 區）；(4) **演化先後順序（p.59）**：**後腦（Hindbrain）演化最古老、前腦（Forebrain）演化最新**；(5) **Phineas Gage 現代史料修正（p.60）**：除 1848 年鐵棍穿過左額葉後 10 週返家外，講義紅字特別註明其他歷史紀錄顯示他後來前往**智利（Chile）擔任驛馬車夫（stagecoach driver）**，其性格劇變並不如許多傳說所誇大的那麼極端！",
+      "definitionEn": "In L06's fMRI deception study, lying about a playing card (5 of clubs) elevated activity in the Left prefrontal cortex and Anterior cingulate cortex (ACC). L06 also adds the Basal ganglia (movement, reward), Fusiform face area (FFA), Paul Broca's patient 'Tan', the evolutionary ordering (Hindbrain oldest, Forebrain newest), and the modern historical caveat that Phineas Gage later worked as a stagecoach driver in Chile with less drastic personality change than folklore claims.",
+      "example": "說謊需要刻意壓抑腦中真實資訊並處理衝突，因此在 fMRI 中點亮了左側前額葉皮質與前扣帶皮質（ACC）。",
+      "examTip": "必背三大 L06 專屬細節：(1) 說謊 fMRI 雙腦區＝**Left prefrontal cortex ＋ Anterior cingulate cortex (ACC)**；(2) **Basal ganglia**＝動作＋獎賞；(3) **Phineas Gage** 後赴**智利（Chile）當馬車夫**，性格改變不如傳說極端！",
+      "pageRef": "Notes L06 p.50, p.55–56, p.59–61"
     }
   ],
   "confusablePairs": [

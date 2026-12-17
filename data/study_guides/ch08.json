@@ -137,6 +137,71 @@
       "example": "考前一週每天讀 40 分鐘並用錯題字卡自我測驗、晚上睡足 8 小時，遠勝考前通宵猛畫螢光筆。",
       "examTip": "留意生理輔助兩大連結：Aerobic exercise → 海馬迴 **Neurogenesis**（van Praag, 2008）；Adequate sleep → **Consolidation** into LTM（Abel & Bäuml, 2013）；Highlighting 效率低、應換 Index cards！",
       "pageRef": "pp. 281–284"
+    },
+    {
+      "id": "c08-ln-01",
+      "section": "Notes L05",
+      "isLectureExclusive": true,
+      "lectureRef": "L05 p.7–10, p.15–17",
+      "termEn": "Franco Magnani's Eidetic Memory & Sensory Memory (Partial vs. Whole Report, Iconic ~1s & Echoic ~4s)",
+      "termZh": "Franco Magnani 遺覺記憶與感覺記憶（部分報告 vs. 整體報告、圖像與回聲記憶）",
+      "definitionZh": "記憶是照相機嗎？L05 p.7–10 以義大利畫家 **Franco Magnani** 憑記憶繪製家鄉小鎮 Pontito 的畫作與真實照片對照，顯示即使號稱遺覺記憶（eidetic memory）仍伴隨細微扭曲與重構。在感覺記憶（Sensory memory）機制上，L05 p.15 引入 Sperling 典範（螢幕閃現 3×4 共 12 個字母）：「整體報告（Whole report）」要求報出全部字母時受試者僅能報出約 8–9 個（講義數據）；但「部分報告（Partial report）」在字母消失後才以箭頭指定其中一列，受試者幾乎能報出該列全部 4 個（~4/4）！這證明所有 12 個字母其實最初都完整存入了感覺記憶，只是**衰退極快（decays rapidly）**，來不及在整體報告中全部說完。L05 p.16–17 明確標示兩類感覺記憶時長：**圖像記憶（Iconic，視覺）約 1 秒**、**回聲記憶（Echoic，聽覺）約 4 秒**，並列出四大功能：保留資訊供進一步處理、爭取時間選擇注意目標、維持足夠時間以察覺資訊、提供環境連續感。",
+      "definitionEn": "Comparing Franco Magnani's memory paintings of Pontito against photographs reveals rich detail alongside subtle reconstructive distortions. In sensory memory (Sperling paradigm), participants report ~8–9/12 letters under whole report but nearly 4/4 on any cued row under partial report, proving all 12 letters are briefly stored before rapid decay. Iconic (visual) sensory memory lasts ~1 s, whereas Echoic (auditory) lasts ~4 s, serving four functions including attentional selection and environmental continuity.",
+      "example": "老師講完一句話你原本在分神，但 2–3 秒內腦中仍殘留剛剛語音而答得出「你剛剛說了什麼」＝靠持續約 4 秒的 Echoic memory。",
+      "examTip": "必背兩組數字＋一個推論：**Iconic（視覺）≈ 1 秒**、**Echoic（聽覺）≈ 4 秒**（聽覺比視覺長！）；Partial report 近乎滿分證明感覺記憶「容量很大但極快衰退」！",
+      "pageRef": "Notes L05 p.7–10, p.15–17"
+    },
+    {
+      "id": "c08-ln-02",
+      "section": "Notes L05",
+      "isLectureExclusive": true,
+      "lectureRef": "L05 p.19–21, p.23, p.26–28",
+      "termEn": "Working Memory Evidence: Conrad (1964) Acoustic Confusions, Todd & Marois (2004) VSTM fMRI & Droodles",
+      "termZh": "工作記憶關鍵實證：Conrad 聽覺混淆、Todd & Marois 頂葉容量極限與 Droodles",
+      "definitionZh": "L05 以多項 OpenStax 未收錄的經典實證支撐工作記憶與編碼理論：(1) **Conrad（1964）語音迴路聽覺混淆（p.26）**：即使字母以「視覺」呈現，回憶發音相近字表（`J P D C Z P V B G`）的錯誤矩陣竟與「聽覺聆聽混淆」高度一致，遠比發音迥異字表（`K E O L X Z W F I`）容易出錯，證明語音迴路（Phonological loop）以**聽覺／語音碼**處理視覺文字；(2) **視覺空間畫板容量極限與 Todd & Marois（2004, *Nature*）（p.27–28）**：呈現 1–8 個彩色圓點測試視覺短期記憶（VSTM），行為表現與 fMRI 掃描中**人類後頂葉皮質（posterior parietal cortex）**的訊號變化皆在 **3–4 個物體**處觸頂形成平台期（plateau），確立 VSTM 的神經容量上限；(3) **序位效應（Serial position effect，p.19）**：自由回憶呈 U 型曲線，字表開頭靠**初始效應（Primacy）**、結尾靠**時近效應（Recency）**表現最佳；(4) **Bower et al.（1975）Droodles 塗鴉研究（p.23）**：為抽象線條圖賦予語意標題（如「電話亭裡吹長號的矮人」）大幅提升回憶率，驗證深度語意編碼之威力。",
+      "definitionEn": "Conrad (1964) showed that visually presented rhyming letters (e.g., B/C/D/G/P/V) produce acoustic recall confusions matching listening errors, confirming phonological encoding in the Phonological Loop. Todd and Marois (2004, Nature) demonstrated via fMRI that human posterior parietal cortex VSTM activity plateaus at 3–4 items, matching behavioral visuospatial sketchpad limits. L05 also highlights the U-shaped serial position curve (primacy & recency) and Bower et al.'s (1975) 'droodles' semantic-labeling study.",
+      "example": "看螢幕閃過字母 B 卻誤記成發音相似的 V（而非外型相似的 R）＝Conrad（1964）聽覺混淆；同時記 6 個色塊時後頂葉皮質活性不再高於記 4 個＝Todd & Marois（2004）3–4 項上限。",
+      "examTip": "高頻神經與實證配對：**Conrad (1964)** → 視覺字表產生**聽覺混淆**（Phonological loop）；**Todd & Marois (2004)** → **Posterior parietal cortex** fMRI 在 **3–4 items** 觸頂（Visuospatial sketchpad）！",
+      "pageRef": "Notes L05 p.19–21, p.23, p.26–28"
+    },
+    {
+      "id": "c08-ln-03",
+      "section": "Notes L05",
+      "isLectureExclusive": true,
+      "lectureRef": "L05 p.35, p.37–40",
+      "termEn": "Hyde & Jenkins (1973) Incidental vs. Intentional Learning & Encoding Specificity (Martin & Aggleton, 1993)",
+      "termZh": "Hyde & Jenkins 非刻意學習實驗與編碼特定性原則（潛水員實驗）",
+      "definitionZh": "兩大 L05 專屬實驗徹底改寫讀書觀念：(1) **Hyde & Jenkins（1973）2×2 實驗（p.37）**：比較「刻意背誦（Intentional）」vs.「未告知要考試（Incidental）」搭配「評估詞彙愉悅度（深度語意）」vs.「檢查字母（淺層）」之回憶率——結果**評估愉悅度：非刻意 68% vs. 刻意 69%**；**檢查字母：非刻意 39% vs. 刻意 43%**！證明決定記憶好壞的是**處理深度（語意精緻化）**，而非單純「想背的意圖或苦幹努力」；(2) **編碼特定性原則／編碼—提取匹配（Encoding Specificity Principle，p.35, p.38–39）**：測驗情境與學習情境一致時記憶最佳。講義引述 **Martin & Aggleton（1993）潛水員實驗**（岸上學／水下學 × 岸上考／水下考 2×2 交叉交互作用）：岸上學習者在岸上考（~6.2）遠勝水下考（~3.1）；水下學習者在水下考（~5.0）則反超岸上考（~3.8）！實務推論（p.40）：依考試題型準備——申論題練習主動回憶答案、填充題練由定義回想術語、選擇題就多做選擇題！",
+      "definitionEn": "Hyde and Jenkins's (1973) 2×2 table showed deep semantic pleasantness rating yielded 68% (incidental) vs. 69% (intentional) recall, vastly beating shallow letter-checking (39% incidental vs. 43% intentional)—proving processing depth matters far more than sheer intent to memorize. Under the Encoding Specificity Principle, Martin and Aggleton's (1993) scuba-diver study demonstrated a crossover interaction (shore/shore ~6.2 > shore/underwater ~3.1; underwater/underwater ~5.0 > underwater/shore ~3.8), implying exam study format should match test format.",
+      "example": "A 同學抱著強烈背書意圖卻只是死盯單字拼法（43%），反而大輸沒打算考試卻仔細體會詞義情感的 B 同學（68%）！",
+      "examTip": "記牢 **Hyde & Jenkins (1973)** 核心結論：Incidental + Deep (68%) ≈ Intentional + Deep (69%) >> Intentional + Shallow (43%)！以及潛水員實驗圖形是經典「交叉交互作用（crossover interaction）」！",
+      "pageRef": "Notes L05 p.35, p.37–40"
+    },
+    {
+      "id": "c08-ln-04",
+      "section": "Notes L05",
+      "isLectureExclusive": true,
+      "lectureRef": "L05 p.35, p.41, p.43–44",
+      "termEn": "Testing Effect, Distributed Practice (British Postmen 55h vs. 80h) & Misconception Interference",
+      "termZh": "測試效應、分散練習（英國郵差 55 vs. 80 小時）與迷思干擾",
+      "definitionZh": "L05 p.35 與 p.41 特別強調兩項極具實證威力的記憶強化策略：(1) **測試效應（Testing Effect，p.35）**：主動進行提取測驗練習（active retrieval practice）遠比被動反覆重讀筆記（passive rereading）更能鞏固長期記憶；(2) **分散練習 vs. 集中練習——英國郵差打字研究（British postmen study，p.41）**：將郵差訓練分為三組——密集組（intensive：每天兩次各 2 小時＝4 hr/day）、中等組（intermediate：每天 2 小時）、漸進組（gradual：每天 1 小時）。結果**每天只練 1 小時的漸進組僅花 55 小時就達到密集組花 80 小時才達到的熟練度**，且數個月後的長期保留率更高！另在干擾理論（p.43–44）中，講義將「先入為主的迷思（misconceptions）」視為**順向干擾（Proactive interference）**典例——例如過去被灌輸「只要努力就會學更好」，反而阻礙學會「單靠盲目努力並無效果」；而剛上完的 GenPsy 新課干擾上一節課內容則是**逆向干擾（Retroactive interference）**。",
+      "definitionEn": "The Testing Effect shows that active retrieval practice beats passive rereading. In the British postmen study comparing massed vs. distributed practice (two 2-hr daily sessions vs. 2 hr/day vs. 1 hr/day), the gradual 1-hr/day group learned as much in 55 hours as the intensive group did in 80 hours, with stronger retention months later. L05 also frames prior 'misconceptions' blocking new learning as Proactive Interference, whereas GenPsy disrupting a previous class exemplifies Retroactive Interference.",
+      "example": "每天練 1 小時打字共 55 天，竟與每天練 4 小時共 20 天（80 小時）學得一樣好，且幾個月後更不容易忘記！",
+      "examTip": "必背英國郵差數據：**Gradual (1 hr/day) 55 hours ＝ Intensive (two 2-hr sessions/day) 80 hours**，且數月後保留更佳！小心「先入為主的錯誤觀念阻礙新知」屬 Proactive interference！",
+      "pageRef": "Notes L05 p.35, p.41, p.43–44"
+    },
+    {
+      "id": "c08-ln-05",
+      "section": "Notes L05",
+      "isLectureExclusive": true,
+      "lectureRef": "L05 p.45–48",
+      "termEn": "DRM False Memory Paradigm (Roediger & McDermott, 1995) & Cross-Race Eyewitness Effects",
+      "termZh": "DRM 虛假記憶典範（Needle 關鍵誘餌）與跨族裔目擊證人誤差",
+      "definitionZh": "講義以「記憶是關於過去的『信念（beliefs）』」總結記憶的重構本質（p.46），並補充兩大高頻考點：(1) **DRM 虛假記憶典範（Roediger & McDermott, 1995，承襲 Deese, 1959；p.45, p.48）**：讓受試者研讀 15 個圍繞同一核心概念的聯想詞（如 `Thread, Pin, Eye, Sewing, Sharp, Point, Prick, Thimble, Haystack, Thorn, Hurt, Injection, Syringe, Cloth, Knitting`），但刻意**從未呈現**核心詞——**關鍵誘餌（Critical Lure：「Needle」）**。再認測驗結果驚人：學過的舊詞（Old）再認率約 **0.86**，從未出現的關鍵誘餌（Critical）誤認率竟高達 **~0.84**（幾乎與真實舊詞無異！），而無關新詞（New）僅約 **0.02**；(2) **跨族裔目擊證人效應與提問動詞（p.46–47）**：講義明確指出目擊證詞的準確度會受**指控者與被告的族裔（ethnicity）影響——當雙方族裔不同時特別容易發生誤認**；同時展示 Loftus & Palmer（1974）五種動詞估速圖（km/hr）：*smashed into*（~65）> *collided with*（~62）> *bumped into*（~60）> *hit*（~54）> *contacted*（~50）。",
+      "definitionEn": "Framing memories as 'beliefs about the past,' L05 highlights two core error findings: (1) In the DRM paradigm (Roediger & McDermott, 1995, after Deese, 1959), studying 15 semantic associates (Thread, Pin, Eye, Sewing, etc.) produces false recognition of the unpresented Critical Lure ('Needle') at ~0.84—nearly matching Old items (~0.86) vs. unrelated New items (~0.02); (2) Eyewitness accuracy drops especially when accuser and accused differ in ethnicity, alongside wording bias (Loftus & Palmer, 1974: ~65 km/hr for 'smashed into' down to ~50 km/hr for 'contacted').",
+      "example": "背完 Thread、Pin、Sewing、Sharp、Thimble 等 15 個詞後，超過八成受試者信誓旦旦認為詞表裡出現過從未出現的「Needle」（Critical Lure）。",
+      "examTip": "DRM 典範三個數字一眼秒殺：**Old ~0.86、Critical Lure ('Needle') ~0.84、New ~0.02**！切記目擊證詞在**跨族裔（differing ethnicity）**辨識時誤差顯著升高！",
+      "pageRef": "Notes L05 p.45–48"
     }
   ],
   "confusablePairs": [

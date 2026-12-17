@@ -10,6 +10,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.1",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.15, p.22–23",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -56,6 +63,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.33",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -103,6 +117,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -150,6 +172,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -197,6 +227,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.33–35, p.37",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -272,6 +309,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.2",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.57–58",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -318,6 +362,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.39–42",
+        "isExclusive": false
+      },
       "trapTypes": [
         "direction_reversal",
         "concept_swap"
@@ -394,6 +445,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -440,6 +499,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.21, p.44, p.47–48",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -486,6 +552,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.54, p.56",
+        "isExclusive": false
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -533,6 +606,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -579,6 +660,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.3",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.29, p.62",
+        "isExclusive": false
+      },
       "trapTypes": [
         "one_word_poison",
         "direction_reversal"
@@ -626,6 +714,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -696,6 +792,13 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.4",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.64–65",
+        "isExclusive": false
+      },
       "trapTypes": [
         "double_negative",
         "direction_reversal"
@@ -743,6 +846,14 @@
       "part": "I",
       "type": "single",
       "sectionRef": "2.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "one_word_poison"
@@ -790,6 +901,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "2.1",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap",
         "direction_reversal"
@@ -846,6 +965,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "2.2",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "concept_swap"
       ],
@@ -902,6 +1029,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "2.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "one_word_poison"
@@ -957,6 +1092,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "2.3",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "direction_reversal",
         "absolute_wording",
@@ -1012,6 +1155,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "2.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "one_word_poison",
         "concept_swap"
@@ -1068,6 +1219,14 @@
       "part": "II",
       "type": "multi",
       "sectionRef": "2.1–2.4",
+      "lectureRef": {
+        "inNotes": false,
+        "topic": null,
+        "lecture": null,
+        "pages": null,
+        "isExclusive": false,
+        "label": "課本補充（Notes 未收錄）"
+      },
       "trapTypes": [
         "none_true_trap",
         "concept_swap",
@@ -1115,6 +1274,292 @@
       ],
       "correctAnswers": [],
       "takeawayZh": "本題為仿 Midterm Q30「全不選（None are true）」高階陷阱題！五個選項各自顛倒了一條研究方法核心原則（可證偽範例、效度必具信度、IV/DV、r 強度看絕對值、準實驗不可推因果）。"
+    },
+    {
+      "id": "ch02-ln-p1-01",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L02 p.4, p.8, p.12",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.4, p.8, p.12",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "medium",
+      "stem": "A municipal education board cites the 'Mozart Effect' to justify mailing classical music CDs to every newborn baby, arguing that Mozart permanently boosts children's IQ. According to Lecture 2's classification of questions and empirical evaluation of the Mozart Effect, which assessment is accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The board is asking a subjective value judgment that cannot be studied scientifically, because music preferences belong solely to aesthetics.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（問題類型誤判）。「聽莫札特是否提高認知測驗表現」屬於可透過觀察實驗檢驗的實證問題（empirical question，L02 p.4），而非不可驗證的純價值判斷。"
+        },
+        {
+          "id": "B",
+          "text": "The claim is an empirical question, and actual studies showed only a brief (~10–15 minute) boost on a paper-folding task in college students—equally achievable with jazz or any relaxing activity.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L02 p.4 與 p.12 明確指出：是否提升認知能力屬實證問題；喬治亞州雖曾寄送古典音樂 CD 給新生兒，但實際科學證據僅顯示大學生聽後在「摺紙任務（paper-folding task）」短暫改善約 10–15 分鐘，且爵士樂或任何放鬆活動效果相同，長期 IQ 提升罕見重現。"
+        },
+        {
+          "id": "C",
+          "text": "The claim is a logical analytical question like 'P or not-P,' and longitudinal replications confirmed that newborns who listen to Mozart gain 15 IQ points permanently.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（雙重錯誤）。「P 或非 P」屬於邏輯分析題（L02 p.4），且莫札特效應並無長期永久提升嬰兒 15 分 IQ 的可重現證據。"
+        },
+        {
+          "id": "D",
+          "text": "The board's policy is fully justified by intuition and trust in authority, which Lecture 2 lists as the most reliable sources for answering empirical questions.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（立場反轉）。講義 L02 p.8 明確警告：單靠前五種來源（直覺、同儕、權威、脅迫、信仰）無法可靠回答實證問題，因直覺常彼此矛盾且受捷思陷阱影響。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L02 p.4 & p.12 教授重點：心理學處理 Empirical questions；Mozart Effect 實證僅限大學生 10–15 分鐘摺紙任務，無長期奇效，聽爵士或放鬆活動同樣有效。"
+    },
+    {
+      "id": "ch02-ln-p1-02",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L02 p.22, p.26–28",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.22, p.26–28",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal",
+        "absolute_wording"
+      ],
+      "difficulty": "hard",
+      "stem": "In a memory study, participants recall short nouns better than long nouns. Theory A explains this by word length affecting memory load, whereas Theory B proposes that invisible lunar-phase fluctuations selectively alter neurons processing multi-syllable words. Both theories fit the single dataset. Applying the criterion of parsimony (Occam's Razor) as clarified in Lecture 2, which conclusion is MOST accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Theory A is preferred because it relies on fewer unsupported assumptions, though parsimony does not guarantee that a more complex explanation can never turn out to be true.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！完全精準呼應講義 L02 p.22、p.27（月相 vs. 字詞長度原例）與 p.28 的關鍵補充：奧卡姆剃刀優先選擇「最少未經證實假設」的 Theory A（word length），但同時澄清「這並不代表複雜解釋永遠不可能為真」，而是在缺乏充分證據證明其必要性前不引入多餘假設。"
+        },
+        {
+          "id": "B",
+          "text": "Theory A is mathematically guaranteed to be 100% true because Occam's Razor states that complex scientific explanations are always false.",
+          "isCorrect": false,
+          "trapType": "absolute_wording",
+          "explanationZh": "錯誤（絕對化誤解）。講義 L02 p.28 特別澄清：簡約原則「絕不意味」複雜解釋不能為真，只是在所有條件相同時（all other things being equal），較簡潔的假說為真機率較高。"
+        },
+        {
+          "id": "C",
+          "text": "Theory B is preferred because introducing extra invisible entities increases a theory's generalizability from laboratory recall tasks to everyday life.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（原則反轉）。引入缺乏證據支持的額外假設正好違反 Parsimony（Occam's Razor），也無法提升實驗室到真實世界的類推力（generalizability）。"
+        },
+        {
+          "id": "D",
+          "text": "Neither theory can be evaluated by parsimony because William of Occam's principle applies only to unfalsifiable philosophical statements like invisible angels.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。Parsimony 正是講義 L02 p.22 列出的「科學好理論三大標準」之一（與 Falsifiability、Generalizability 並列），直接用於比較兩個皆符合現有實證資料的科學理論。"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "takeawayZh": "L02 p.22 & p.26–28 簡約原則（Occam's Razor）雙重考點：(1) 同等解釋資料時選假設較少者（字詞長度勝於月相）；(2) 簡約「不等於」複雜解釋必然為錯！"
+    },
+    {
+      "id": "ch02-ln-p1-03",
+      "chapterId": "ch02",
+      "part": "I",
+      "type": "single",
+      "sectionRef": "Notes L02 p.61–62",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.61–62",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "concept_swap",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Wechsler IQ scores follow a normal distribution with a mean (M) of 100 and a standard deviation (SD) of 15, as illustrated in Lecture 2. Approximately what percentage of the population scores between IQ 70 and IQ 130, and which branch of statistics is used to summarize this bell-curve spread versus to decide whether a group difference is unlikely under the null hypothesis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Approximately 68% (within ±1 SD); inferential statistics summarizes the bell curve, whereas descriptive statistics tests the null hypothesis.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（數值與統計分類全錯）。70 至 130 距離平均數 100 各差 30 分，等於 ±2 SD（約 95%，不是 68%）；且整理常態分佈散佈度屬描述統計（descriptive），檢驗虛無假設才屬推論統計（inferential）。"
+        },
+        {
+          "id": "B",
+          "text": "Approximately 95% (within ±2 SD); descriptive statistics summarizes the mean and spread, whereas inferential statistics tests statistical significance against the null hypothesis.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！依講義 L02 p.61–62：Wechsler IQ 的 M = 100, SD = 15，故 70 = 100 − 2(15)、130 = 100 + 2(15)，落在 ±2 SD 區間約涵蓋 **95%** 人口；整理平均數、變異數、標準差與常態分佈屬描述統計（Descriptive statistics），透過虛無假設與顯著性將結論推廣至母群屬推論統計（Inferential statistics）。"
+        },
+        {
+          "id": "C",
+          "text": "Approximately 99% (within ±3 SD); descriptive statistics summarizes the mean and spread, whereas inferential statistics tests the null hypothesis.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（標準差倍數算錯）。±3 SD 涵蓋約 99% 對應的是 100 ± 45，即 **55 至 145**；題目問的 70 至 130 是 ±2 SD（約 95%）。"
+        },
+        {
+          "id": "D",
+          "text": "Approximately 50% (within ±2 SD); both summarizing spread and testing the null hypothesis are forms of meta-analysis.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（比例與概念皆錯）。±2 SD 涵蓋約 95%（不是 50%），且統合分析（meta-analysis，p.59）指統計整合多項既有實驗，並非單一研究的描述與推論統計名稱。"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "takeawayZh": "L02 p.61–62 必會計算（考試可帶計算機！）：Wechsler IQ（M=100, SD=15）→ 85–115（±1 SD ≈ 68%）、70–130（±2 SD ≈ 95%）、55–145（±3 SD ≈ 99%）；整理散佈＝Descriptive，檢驗 Null hypothesis＝Inferential。"
+    },
+    {
+      "id": "ch02-ln-p2-01",
+      "chapterId": "ch02",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L02 p.42, p.49–55",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.42, p.49–55",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "direction_reversal"
+      ],
+      "difficulty": "medium",
+      "stem": "Lecture 2 walks through several concrete research examples to illustrate correlation, experimental manipulation, and bias control. Which of the following statements accurately match Lecture 2's examples? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "In the Facebook-and-depression example, 'having no friends' illustrates a potential third variable that could simultaneously increase Facebook usage and trigger depression.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L02 p.42 以三條因果路徑分析 Facebook 與憂鬱的相關，其中「No Friends（沒有朋友）」正是可能同時導致兩者的第三變項（third variable）。"
+        },
+        {
+          "id": "B",
+          "text": "In the Suika Game (Watermelon Game) video-game training critique, comparing a 10-day training group to a no-intervention control group leaves results vulnerable to both the placebo effect and experimenter demand.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L02 p.54 指出，若僅讓實驗組每天玩 1 小時西瓜遊戲持續 10 天、對照組無介入，無法排除安慰劑效應（placebo effect）與實驗者需求（experimenter demand），須搭配雙盲設計與適當控制。"
+        },
+        {
+          "id": "C",
+          "text": "In the facial-feedback cartoon experiment inspired by William James, holding a pen between the lips activates smiling muscles and is hypothesized to make cartoons seem funnier than holding a pen between the teeth.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（條件方向反轉）。講義 L02 p.51 清楚標示：**雙唇夾筆（between lips）會「抑制」微笑**，而**牙齒咬筆（between teeth）才會啟動微笑肌**並預測讓漫畫感覺更好笑！"
+        },
+        {
+          "id": "D",
+          "text": "Infant cognition laboratories use preferential looking (measuring which visual stimulus an infant looks at longer) as a non-verbal way to operationalize perception and cognition.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L02 p.55 展示經典條紋對比面板與現代嬰兒認知實驗室的偏好注視法（Preferential looking），示範如何在無口語受試者身上建立可量測的操作性定義。"
+        },
+        {
+          "id": "E",
+          "text": "Tom Tam's (2001) Collective Unconscious Therapy—hitting a small plastic human model to clear 'chi energy' blockages—is presented as a claim requiring rigorous controlled experimentation rather than anecdotal attendance numbers.",
+          "isCorrect": true,
+          "trapType": null,
+          "explanationZh": "正確！講義 L02 p.49 舉 Tom Tam（2001）的集體潛意識療法（2005 年前逾 2,200 人參與）為例，引導學生思考如何設計嚴謹對照實驗檢驗看似受歡迎的療癒宣稱。"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "takeawayZh": "本題 4 項皆真（A、B、D、E），唯一陷阱在 C：咬筆實驗是「牙齒咬筆（between teeth）」啟動微笑肌、「雙唇夾筆（between lips）」抑制微笑！"
+    },
+    {
+      "id": "ch02-ln-p2-02",
+      "chapterId": "ch02",
+      "part": "II",
+      "type": "multi",
+      "sectionRef": "Notes L02 p.58–62",
+      "lectureRef": {
+        "inNotes": true,
+        "topic": 2,
+        "lecture": "L02",
+        "pages": "p.58–62",
+        "isExclusive": true
+      },
+      "trapTypes": [
+        "none_true_trap",
+        "concept_swap",
+        "direction_reversal",
+        "one_word_poison"
+      ],
+      "difficulty": "hard",
+      "stem": "Based on Lecture 2's coverage of longitudinal attrition, meta-analysis, publication bias, and basic statistics (p.58–62), which of the following statements are TRUE? (Select all that apply.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Attrition bias occurs only when participants drop out uniformly across every demographic group, so it never threatens generalizability and is best prevented by under-sampling at baseline.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（多重反轉）。講義 L02 p.58 指出：當「特定次族群（specific sub-demographic）」流失較快時就會造成 attrition bias 並嚴重損及類推力；緩解策略是基線「過度抽樣（over-sampling）」、主動維繫互動與追蹤，絕非 under-sampling！"
+        },
+        {
+          "id": "B",
+          "text": "Publication bias refers to the tendency for scientific journals to preferentially publish null, non-significant findings while rejecting studies that report statistically significant effects.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（方向反轉）。發表偏誤（Publication bias，p.59）指已發表研究不能代表所有進行過的工作，實務上往往是「顯著／陽性結果」更容易發表而無顯著結果被埋沒，並非偏好刊登無顯著結果。"
+        },
+        {
+          "id": "C",
+          "text": "A meta-analysis avoids statistical calculations by replacing multiple prior experiments with a single in-depth clinical case study of one representative individual.",
+          "isCorrect": false,
+          "trapType": "concept_swap",
+          "explanationZh": "錯誤（概念混淆）。講義 L02 p.59 明確定義：Meta-analysis 正是針對同一主題的「多項既有實驗進行統計整合分析（statistical analysis of many previous experiments）」，以獲得比單一研究更清晰的圖像。"
+        },
+        {
+          "id": "D",
+          "text": "In inferential statistics, the null hypothesis is the default position claiming that the independent variable produces a large, guaranteed real difference between groups.",
+          "isCorrect": false,
+          "trapType": "direction_reversal",
+          "explanationZh": "錯誤（定義反轉）。講義 L02 p.62 明確定義：虛無假設（Null hypothesis）是預設兩項測量之間「沒有真實差異（no real difference）」的基準立場。"
+        },
+        {
+          "id": "E",
+          "text": "On the Wechsler IQ normal distribution (M = 100, SD = 15), approximately 99% of the population scores between IQ 85 and IQ 115.",
+          "isCorrect": false,
+          "trapType": "one_word_poison",
+          "explanationZh": "錯誤（比例錯誤）。IQ 85 至 115 屬 ±1 SD，依常態分佈約涵蓋 **68%** 人口（L02 p.61）；約 99% 對應的是 ±3 SD（IQ 55 至 145）！"
+        }
+      ],
+      "correctAnswers": [],
+      "takeawayZh": "本題為 L02 教授獨家內容「全不選（None are true）」高階挑戰題！五項分別暗藏：Attrition bias 損及類推力（須 over-sampling）、Publication bias 非偏好 null、Meta-analysis 是統計整合多實驗、Null hypothesis 預設無差異、IQ 85–115 是 68% 而非 99%。"
     }
   ]
 }

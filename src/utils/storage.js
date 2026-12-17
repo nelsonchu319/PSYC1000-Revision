@@ -4,12 +4,13 @@ export const DEFAULT_UI_STATE = {
   activeTab: 'dashboard', // 'dashboard' | 'study' | 'drill' | 'traps' | 'compare' | 'mock' | 'mistakes'
   selectedChapterId: 'ch12',
   studySubTab: 'concepts', // 'concepts' | 'pairs' | 'studies' | 'map' | 'depth'
-  compareTableId: 'brain_endocrine',
+  compareTableId: 'lecture_exclusives',
 };
 
 export const DEFAULT_DRILL_STATE = {
   partFilter: 'ALL', // 'ALL' | 'I' | 'II'
   statusFilter: 'ALL', // 'ALL' | 'UNANSWERED' | 'WRONG'
+  notesFilter: 'ALL', // 'ALL' | 'IN_NOTES' | 'EXCLUSIVE'
   viewMode: 'focus', // 'focus' | 'list'
   focusIndexByChapter: {}, // { [chapterId]: number }
   draftSelections: {}, // { [questionId]: string[] }
@@ -19,8 +20,9 @@ export const DEFAULT_DRILL_STATE = {
 
 export const DEFAULT_TRAP_STATE = {
   preset: 'part2_only',
-  scopeChoice: 'all',
+  scopeChoice: 'official_final',
   statusFilter: 'ALL',
+  notesFilter: 'ALL', // 'ALL' | 'IN_NOTES' | 'EXCLUSIVE'
   customPart: 'ALL',
   customTraps: ['absolute_wording', 'direction_reversal'],
   viewMode: 'focus',
@@ -32,11 +34,13 @@ export const DEFAULT_TRAP_STATE = {
 };
 
 export const DEFAULT_MOCK_SETUP = {
-  selectedChapters: null, // null means default to all ready chapters
-  targetPart1: 24,
-  targetPart2: 6,
-  durationMinutes: 25,
+  selectedChapters: null, // null means default to official 12 syllabus chapters (Topics 1-12)
+  targetPart1: 60,
+  targetPart2: 12,
+  durationMinutes: 120,
   samplingMode: 'smart',
+  notesFilter: 'ALL', // 'ALL' | 'IN_NOTES' | 'EXCLUSIVE'
+  weightedBySyllabus: true, // 38% Topics 1-6 + 62% Topics 7-12
 };
 
 export const DEFAULT_MISTAKE_STATE = {
@@ -47,7 +51,7 @@ export const DEFAULT_MISTAKE_STATE = {
 
 export const DEFAULT_STATE = {
   theme: 'dark',
-  scopeMode: 'post_midterm', // 'post_midterm' | 'cumulative'
+  scopeMode: 'official_final', // 'post_midterm' | 'official_final' | 'all_book'
   completedConcepts: {}, // { [conceptId]: true }
   questionStats: {}, // { [questionId]: { attempts, correctCount, consecutiveCorrect, everWrong, lastWrong, lastOptionAccuracy, lastAttemptAt, lastSelected } }
   bookmarks: {}, // { [questionId]: true }
@@ -65,6 +69,7 @@ const VALID_TABS = new Set(['dashboard', 'study', 'drill', 'traps', 'compare', '
 const VALID_STUDY_SUBTABS = new Set(['concepts', 'pairs', 'studies', 'map', 'depth']);
 const VALID_PART_FILTERS = new Set(['ALL', 'I', 'II']);
 const VALID_STATUS_FILTERS = new Set(['ALL', 'UNANSWERED', 'WRONG']);
+const VALID_NOTES_FILTERS = new Set(['ALL', 'IN_NOTES', 'EXCLUSIVE']);
 const VALID_VIEW_MODES = new Set(['focus', 'list']);
 const VALID_TRAP_PRESETS = new Set([
   'part2_only',
@@ -159,6 +164,9 @@ function sanitizeDrillState(raw) {
     statusFilter: VALID_STATUS_FILTERS.has(obj.statusFilter)
       ? obj.statusFilter
       : DEFAULT_DRILL_STATE.statusFilter,
+    notesFilter: VALID_NOTES_FILTERS.has(obj.notesFilter)
+      ? obj.notesFilter
+      : DEFAULT_DRILL_STATE.notesFilter,
     viewMode: VALID_VIEW_MODES.has(obj.viewMode) ? obj.viewMode : DEFAULT_DRILL_STATE.viewMode,
     focusIndexByChapter: sanitizeIndexMap(obj.focusIndexByChapter),
     draftSelections: sanitizeStringArrayMap(obj.draftSelections),
@@ -180,6 +188,9 @@ function sanitizeTrapState(raw) {
     statusFilter: VALID_STATUS_FILTERS.has(obj.statusFilter)
       ? obj.statusFilter
       : DEFAULT_TRAP_STATE.statusFilter,
+    notesFilter: VALID_NOTES_FILTERS.has(obj.notesFilter)
+      ? obj.notesFilter
+      : DEFAULT_TRAP_STATE.notesFilter,
     customPart: VALID_PART_FILTERS.has(obj.customPart)
       ? obj.customPart
       : DEFAULT_TRAP_STATE.customPart,
@@ -212,6 +223,13 @@ function sanitizeMockSetup(raw) {
     samplingMode: VALID_SAMPLING_MODES.has(obj.samplingMode)
       ? obj.samplingMode
       : DEFAULT_MOCK_SETUP.samplingMode,
+    notesFilter: VALID_NOTES_FILTERS.has(obj.notesFilter)
+      ? obj.notesFilter
+      : DEFAULT_MOCK_SETUP.notesFilter,
+    weightedBySyllabus:
+      typeof obj.weightedBySyllabus === 'boolean'
+        ? obj.weightedBySyllabus
+        : DEFAULT_MOCK_SETUP.weightedBySyllabus,
   };
 }
 
@@ -291,11 +309,18 @@ function sanitizeMockHistory(arr) {
   return out;
 }
 
+function sanitizeScopeMode(rawScope) {
+  if (rawScope === 'post_midterm') return 'post_midterm';
+  if (rawScope === 'official_final' || rawScope === 'cumulative') return 'official_final';
+  if (rawScope === 'all_book') return 'all_book';
+  return 'official_final';
+}
+
 export function normalizeState(raw) {
   const parsed = raw && typeof raw === 'object' ? raw : {};
   return {
     theme: parsed.theme === 'light' ? 'light' : 'dark',
-    scopeMode: parsed.scopeMode === 'cumulative' ? 'cumulative' : 'post_midterm',
+    scopeMode: sanitizeScopeMode(parsed.scopeMode),
     completedConcepts: sanitizeBoolMap(parsed.completedConcepts),
     questionStats: sanitizeQuestionStats(parsed.questionStats),
     bookmarks: sanitizeBoolMap(parsed.bookmarks),
