@@ -58,7 +58,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.1 Motivation (Overjustification \u0026 Classroom Motivation)",
+                                          "pages":  "pp. 334–339",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-02",
@@ -135,7 +141,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.1 Motivation (Arousal Theory \u0026 Yerkes-Dodson Law)",
+                                          "pages":  "pp. 334–339",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-03",
@@ -189,7 +201,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.1 Motivation (Self-Efficacy, Social Motives \u0026 Maslow)",
+                                          "pages":  "pp. 334–339",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-04",
@@ -245,7 +263,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.2 Hunger and Eating (Physiology \u0026 Set-Point Theory)",
+                                          "pages":  "pp. 340–345",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-05",
@@ -301,7 +325,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.2 Hunger and Eating (BMI, Bariatric Surgery \u0026 Prader-Willi Syndrome)",
+                                          "pages":  "pp. 340–345",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-06",
@@ -355,7 +385,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.2 Hunger and Eating (Eating Disorders)",
+                                          "pages":  "pp. 340–345",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-07",
@@ -429,7 +465,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.3 Sexual Behavior, Sexuality, and Gender Identity (Neural Mechanisms)",
+                                          "pages":  "pp. 346–353",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-08",
@@ -484,7 +526,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.3 Sexual Behavior, Sexuality, and Gender Identity (Kinsey \u0026 Masters and Johnson)",
+                                          "pages":  "pp. 346–353",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-09",
@@ -540,7 +588,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.3 Sexual Behavior, Sexuality, and Gender Identity (Gender Identity \u0026 David Reimer)",
+                                          "pages":  "pp. 346–353",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-10",
@@ -595,7 +649,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.4 Emotion (Emotion vs. Mood, James-Lange, Cannon-Bard \u0026 Polygraph)",
+                                          "pages":  "pp. 354–364",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-11",
@@ -669,7 +729,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.4 Emotion (Schachter-Singer Two-Factor Theory)",
+                                          "pages":  "pp. 354–364",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-12",
@@ -723,7 +789,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.4 Emotion (Facial Feedback, Lazarus, Barrett \u0026 Zajonc/LeDoux)",
+                                          "pages":  "pp. 354–364",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-13",
@@ -778,7 +850,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.4 Emotion (Limbic System, Amygdala Subnuclei \u0026 Hippocampus)",
+                                          "pages":  "pp. 354–364",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-14",
@@ -833,7 +911,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.4 Emotion (Display Rules, Universal Expressions \u0026 Emotion Regulation)",
+                                          "pages":  "pp. 354–364",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p1-15",
@@ -888,7 +972,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.3–10.4 Comprehensive Research Check",
+                                          "pages":  "pp. 346–364",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p2-01",
@@ -952,7 +1042,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.1 Motivation",
+                                          "pages":  "pp. 334–339",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p2-02",
@@ -1016,7 +1112,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.2 Hunger and Eating",
+                                          "pages":  "pp. 340–345",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p2-03",
@@ -1080,7 +1182,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.3 Sexual Behavior, Sexuality, and Gender Identity",
+                                          "pages":  "pp. 346–353",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p2-04",
@@ -1143,7 +1251,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.4 Emotion (Theories of Emotion \u0026 Polygraph)",
+                                          "pages":  "pp. 354–364",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p2-05",
@@ -1206,7 +1320,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.4 Emotion (Limbic Biology, Expressions \u0026 Regulation)",
+                                          "pages":  "pp. 354–364",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch10-p2-06",
@@ -1271,7 +1391,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§10.1–10.4 Cross-Section High-Precision Review",
+                                          "pages":  "pp. 334–364",
+                                          "note":  null
+                                      }
                       }
                   ]
 }

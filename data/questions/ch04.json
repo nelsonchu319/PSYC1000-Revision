@@ -56,7 +56,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.1–4.2 Circadian Rhythms, Brain Areas \u0026 Sleep Hormones",
+                                          "pages":  "pp. 122–128",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-02",
@@ -145,7 +151,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.3 Stages of Sleep",
+                                          "pages":  "pp. 129–132",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-03",
@@ -199,7 +211,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.3 Stages of Sleep (Dreams)",
+                                          "pages":  "pp. 129–132",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-04",
@@ -253,7 +271,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.4 Sleep Problems and Disorders",
+                                          "pages":  "pp. 133–137",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-05",
@@ -309,7 +333,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.4 Sleep Problems and Disorders",
+                                          "pages":  "pp. 133–137",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-06",
@@ -364,7 +394,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.5 Substance Use and Abuse",
+                                          "pages":  "pp. 138–145",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-07",
@@ -419,7 +455,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.5 Substance Use and Abuse",
+                                          "pages":  "pp. 138–145",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-08",
@@ -474,7 +516,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.6 Other States of Consciousness",
+                                          "pages":  "pp. 146–148",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-09",
@@ -529,7 +577,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.1 What Is Consciousness? (Circadian Alignment \u0026 Chronotypes)",
+                                          "pages":  "pp. 122–125",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-10",
@@ -613,7 +667,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.2–4.3 Sleep Theories \u0026 EEG Quality Evidence",
+                                          "pages":  "pp. 126–132",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-11",
@@ -668,7 +728,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.3 Stages of Sleep (REM Rebound \u0026 Lucid Dreaming)",
+                                          "pages":  "pp. 129–132",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-12",
@@ -723,7 +789,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.4 Sleep Problems and Disorders (Insomnia)",
+                                          "pages":  "pp. 133–137",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-13",
@@ -812,7 +884,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.5 Substance Use and Abuse (Drug Profiles \u0026 Treatments)",
+                                          "pages":  "pp. 138–145",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-14",
@@ -867,7 +945,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.4 Sleep Problems and Disorders (SIDS, RLS \u0026 Narcolepsy)",
+                                          "pages":  "pp. 133–137",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p1-15",
@@ -922,7 +1006,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.6 Other States of Consciousness (Meditation \u0026 Mindfulness)",
+                                          "pages":  "pp. 146–148",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p2-01",
@@ -986,7 +1076,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.1–4.2 Circadian Rhythms, Sleep Debt \u0026 Sleep Theories",
+                                          "pages":  "pp. 122–128",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p2-02",
@@ -1050,7 +1146,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.3–4.4 Sleep Stages, EEG \u0026 Insomnia Treatment",
+                                          "pages":  "pp. 129–137",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p2-03",
@@ -1115,7 +1217,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.4–4.5 Sleep Disorders, SIDS \u0026 Substance Categories",
+                                          "pages":  "pp. 133–145",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p2-04",
@@ -1179,7 +1287,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.1, 4.4–4.6 Comprehensive High-Vigilance Review",
+                                          "pages":  "pp. 122–125, pp. 133–148",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p2-05",
@@ -1243,7 +1357,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.5 Substance Use and Abuse (Opioids, Stimulants \u0026 Dependence)",
+                                          "pages":  "pp. 138–145",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch04-p2-06",
@@ -1306,7 +1426,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§4.1–4.6 High-Precision Cross-Section Discrimination",
+                                          "pages":  "pp. 122–148",
+                                          "note":  null
+                                      }
                       }
                   ]
 }

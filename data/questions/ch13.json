@@ -56,7 +56,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.1 What Is I-O Psychology?",
+                                          "pages":  "pp. 458–465",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-02",
@@ -110,7 +116,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.1 What Is I-O Psychology?",
+                                          "pages":  "pp. 458–465",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-03",
@@ -165,7 +177,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.2 Industrial Psychology",
+                                          "pages":  "pp. 466–476",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-04",
@@ -242,7 +260,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.2 Industrial Psychology",
+                                          "pages":  "pp. 466–476",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-05",
@@ -296,7 +320,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.2 Industrial Psychology",
+                                          "pages":  "pp. 466–476",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-06",
@@ -351,7 +381,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.2 Industrial Psychology",
+                                          "pages":  "pp. 466–476",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-07",
@@ -406,7 +442,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.3 Organizational Psychology",
+                                          "pages":  "pp. 477–486",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-08",
@@ -461,7 +503,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.3 Organizational Psychology",
+                                          "pages":  "pp. 477–486",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-09",
@@ -515,7 +563,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.3 Organizational Psychology",
+                                          "pages":  "pp. 477–486",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-10",
@@ -570,7 +624,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.3 Organizational Psychology",
+                                          "pages":  "pp. 477–486",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-11",
@@ -624,7 +684,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.3 Organizational Psychology",
+                                          "pages":  "pp. 477–486",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-12",
@@ -678,7 +744,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.3 Organizational Psychology",
+                                          "pages":  "pp. 477–486",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-13",
@@ -733,7 +805,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.3 Organizational Psychology",
+                                          "pages":  "pp. 477–486",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-14",
@@ -807,7 +885,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.3 Organizational Psychology",
+                                          "pages":  "pp. 477–486",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p1-15",
@@ -886,7 +970,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.4 Human Factors Psychology",
+                                          "pages":  "pp. 487–489",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p2-01",
@@ -950,7 +1040,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.1 What Is I-O Psychology?",
+                                          "pages":  "pp. 458–465",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p2-02",
@@ -1014,7 +1110,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.2 Industrial Psychology",
+                                          "pages":  "pp. 466–476",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p2-03",
@@ -1076,7 +1178,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.2 Industrial Psychology",
+                                          "pages":  "pp. 466–476",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p2-04",
@@ -1139,7 +1247,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.3 Organizational Psychology",
+                                          "pages":  "pp. 477–486",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p2-05",
@@ -1203,7 +1317,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.3 Organizational Psychology",
+                                          "pages":  "pp. 477–486",
+                                          "note":  null
+                                      }
                       },
                       {
                           "id":  "ch13-p2-06",
@@ -1267,7 +1387,13 @@
                                              "pages":  null,
                                              "isExclusive":  false,
                                              "label":  "課本補充（Notes 未收錄）"
-                                         }
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§13.1–13.4",
+                                          "pages":  "pp. 458–489",
+                                          "note":  null
+                                      }
                       }
                   ]
 }

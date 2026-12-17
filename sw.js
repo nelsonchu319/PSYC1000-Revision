@@ -1,4 +1,4 @@
-const CACHE_NAME = 'psychrevision-offline-v3';
+const CACHE_NAME = 'psychrevision-offline-v4';
 
 const CORE_ASSETS = [
   './',

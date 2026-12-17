@@ -10,6 +10,7 @@ import {
   RotateCcw,
   ShieldAlert,
   Ban,
+  BookOpen,
 } from 'lucide-react';
 import { gradeQuestion, getTrapBadgeStyle } from '../utils/scoring.js';
 
@@ -119,12 +120,16 @@ export function QuestionCard({
   const selectedSet = new Set(activeSelected);
   const isNoneCorrect = isPartII && correctSet.size === 0;
   const lecRef = question.lectureRef || null;
+  const bookRef = question.bookRef || null;
   const lecPagesText =
     lecRef && lecRef.inNotes
       ? lecRef.pages && /^L\d{2}/.test(lecRef.pages)
         ? lecRef.pages
         : `${lecRef.lecture || ''}${lecRef.pages ? ` · ${lecRef.pages}` : ''}`.trim()
       : '';
+  const bookDisplayText = bookRef && bookRef.inBook
+    ? `${bookRef.section || ''}${bookRef.pages ? ` · ${bookRef.pages}` : ''}`.trim()
+    : question.sectionRef || '';
 
   return html`
     <div className="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm overflow-hidden transition-all">
@@ -144,9 +149,11 @@ export function QuestionCard({
           >
             ${isPartII ? 'Part II · 多選 (5 選 0–5)' : 'Part I · 單選 (4 選 1)'}
           </span>
-          <span className="text-xs text-slate-500 dark:text-slate-400">
+          ${isGraded &&
+          question.sectionRef &&
+          html`<span className="text-xs text-slate-500 dark:text-slate-400">
             ${question.sectionRef}
-          </span>
+          </span>`}
           ${lecRef &&
           (lecRef.inNotes
             ? lecRef.isExclusive
@@ -154,7 +161,7 @@ export function QuestionCard({
                   ★ Notes ${lecRef.lecture} 獨家／深化${lecRef.pages ? ` · ${lecRef.pages}` : ''}
                 </span>`
               : html`<span className="inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-800 border border-teal-200 dark:bg-teal-950/70 dark:text-teal-300 dark:border-teal-800/70">
-                  Notes ${lecPagesText}
+                  Notes ${lecPagesText}${bookRef && bookRef.inBook ? ' · 課本同步' : ''}
                 </span>`
             : html`<span className="inline-flex items-center gap-1 text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-500 border border-slate-200 dark:bg-slate-800/90 dark:text-slate-400 dark:border-slate-700">
                 ${lecRef.label || '課本補充（Notes 未收錄）'}
@@ -528,6 +535,58 @@ export function QuestionCard({
                 <div>
                   <span className="font-bold">考點速記：</span>
                   ${question.takeawayZh}
+                </div>
+              </div>
+            `}
+
+            <!-- Dual Source Reference Box (Post-Answer Lecture Notes + OpenStax Textbook) -->
+            ${(lecRef || bookRef) &&
+            html`
+              <div className="p-3.5 rounded-xl bg-slate-50/90 dark:bg-slate-950/60 border border-slate-200/90 dark:border-slate-800 text-xs sm:text-[13px] space-y-2">
+                <div className="flex items-center gap-1.5 font-bold text-slate-700 dark:text-slate-200">
+                  <${BookOpen} className="w-4 h-4 text-sky-600 dark:text-sky-400 shrink-0" />
+                  教材出處定位（講義 × OpenStax 課本對照）
+                </div>
+                <div className="space-y-1.5 pl-0.5">
+                  <div className="flex flex-wrap items-baseline gap-2">
+                    <span
+                      className=${`inline-flex items-center px-2 py-0.5 rounded font-semibold text-[11px] shrink-0 ${
+                        lecRef && lecRef.inNotes
+                          ? lecRef.isExclusive
+                            ? 'bg-amber-100 text-amber-900 dark:bg-amber-950/80 dark:text-amber-200'
+                            : 'bg-teal-100 text-teal-800 dark:bg-teal-950/80 dark:text-teal-300'
+                          : 'bg-slate-200/80 text-slate-600 dark:bg-slate-800 dark:text-slate-400'
+                      }`}
+                    >
+                      ${lecRef && lecRef.inNotes
+                        ? lecRef.isExclusive
+                          ? '上堂講義（獨家／深化）'
+                          : '上堂講義（優先）'
+                        : '上堂講義'}
+                    </span>
+                    <span className="text-slate-700 dark:text-slate-300 font-medium">
+                      ${lecRef && lecRef.inNotes
+                        ? lecRef.isExclusive
+                          ? `★ Notes ${lecRef.lecture} 獨家／深化${lecRef.pages ? ` · ${lecRef.pages}` : ''}`
+                          : `Notes ${lecPagesText}`
+                        : (lecRef && lecRef.label) || '12 份課堂 Notes 未收錄'}
+                    </span>
+                  </div>
+
+                  <div className="flex flex-wrap items-baseline gap-2">
+                    <span className="inline-flex items-center px-2 py-0.5 rounded font-semibold text-[11px] shrink-0 bg-sky-100 text-sky-800 dark:bg-sky-950/80 dark:text-sky-300">
+                      ${lecRef && lecRef.inNotes && bookRef && bookRef.inBook
+                        ? '對照課本（延伸）'
+                        : bookRef && bookRef.inBook
+                        ? '課本出處（OpenStax 2e）'
+                        : '課本狀態'}
+                    </span>
+                    <span className="text-slate-700 dark:text-slate-300">
+                      ${bookRef && bookRef.inBook
+                        ? html`<span className="font-medium">OpenStax Psychology 2e · </span><span className="font-mono text-sky-700 dark:text-sky-300 font-semibold">${bookDisplayText}</span>`
+                        : (bookRef && bookRef.note) || 'OpenStax 課本未收錄或未展開此考點（以課堂講義為準）'}
+                    </span>
+                  </div>
                 </div>
               </div>
             `}
