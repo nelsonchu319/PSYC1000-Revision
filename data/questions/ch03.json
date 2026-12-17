@@ -1731,6 +1731,198 @@
                                           "pages":  null,
                                           "note":  "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
                                       }
+                      },
+                      {
+                          "id":  "ch03-ln-p1-04",
+                          "chapterId":  "ch03",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "Notes L06 p.50 (Neuropsychology \u0026 Broca\u0027s Patient \u0027Tan\u0027)",
+                          "lectureRef":  {
+                                             "inNotes":  true,
+                                             "topic":  6,
+                                             "lecture":  "L06",
+                                             "pages":  "p.50",
+                                             "isExclusive":  true
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§3.4 The Brain and Spinal Cord",
+                                          "pages":  "pp. 98–108",
+                                          "note":  null
+                                      },
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "direction_reversal"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "In Lecture 6\u0027s landmark example of neuropsychology and localization of brain functions, Dr. Paul Broca studied a famous patient nicknamed \u0027Tan\u0027 and performed a post-mortem examination after his death. Which clinical profile and anatomical finding did Broca document?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "The patient spoke rapidly and fluently in nonsensical sentences while unable to understand spoken instructions, revealing damage to the right occipital cortex.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "症狀與腦區全錯！流利但語無倫次且聽不懂屬於 Wernicke 失語（且並非右枕葉），而 Broca 的病人「Tan」是幾乎說不出話但理解力完好。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "The patient could repeat complex sentences accurately but could not recognize human faces, leading Broca to localize the fusiform face area in the temporal lobe.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "概念錯置！梭狀回臉孔區（FFA, L06 p.56）負責臉孔辨識，與 Broca 研究病人「Tan」確立語言產出區無關。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "The patient could only utter the syllable \u0027tan\u0027 despite intact language comprehension, and post-mortem autopsy revealed damage in the front-left hemisphere (now known as Broca\u0027s area for speech production).",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "完全正確！L06 p.50 標註「Neuropsychology」經典案例：Paul Broca 的病人幾乎只能說出「tan」一個音節，但聽覺理解完好；死後解剖發現左額葉前部受損，從而確立 Broca\u0027s area 專責語言產出與腦功能局部化（localization）。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "The patient lost all procedural motor memories such as walking, proving that speech production and balance are jointly localized in the right cerebellum.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "腦區錯置！小腦負責平衡與動作協調，並非 Broca 病人「Tan」受損的左額葉語言產出區。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "C"
+                                             ],
+                          "takeawayZh":  "L06 p.50 必記經典個案：Neuropsychology（臨床個案＋死後解剖）→ Paul Broca 病人「Tan」→ 聽得懂但只會說「tan」→ 左額葉（front-left）Broca\u0027s area 負責語言產出！"
+                      },
+                      {
+                          "id":  "ch03-ln-p1-05",
+                          "chapterId":  "ch03",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "Notes L06 p.30–32, p.38, p.42 (Multiple Sclerosis vs. Alzheimer\u0027s Disease \u0026 Sir Charles Kao)",
+                          "lectureRef":  {
+                                             "inNotes":  true,
+                                             "topic":  6,
+                                             "lecture":  "L06",
+                                             "pages":  "p.30–32, p.38, p.42",
+                                             "isExclusive":  true
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§3.2 Cells of the Nervous System",
+                                          "pages":  "pp. 90–95",
+                                          "note":  null
+                                      },
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "direction_reversal",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "Lecture 6 illustrates \u0027when neural signaling goes wrong\u0027 using two major neurological conditions: Multiple Sclerosis (MS) and Alzheimer\u0027s Disease (highlighted via former CUHK Vice-Chancellor and Nobel laureate Sir Charles Kuen Kao and the CUHK mobile dementia outreach service). Which comparison of their neural mechanisms and neuroimaging features is MOST accurate according to Lecture 6?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Multiple Sclerosis is caused by excessive dopamine production in the basal ganglia, whereas advanced Alzheimer\u0027s Disease shows cortical expansion and abnormally tiny ventricles on coronal brain scans.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "雙重顛倒！L06 p.30 指出 MS 是「自體免疫攻擊髓鞘造成廣泛脫髓鞘（demyelination）」；L06 p.32 Gladstone Institutes 切面圖顯示晚期阿茲海默症是「大腦皮層嚴重萎縮（cortical shrinkage）」且「腦室異常擴大（enlarged ventricles）」，方向完全相反。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Multiple Sclerosis involves autoimmune demyelination of axons (disrupting conduction and causing fatigue, visual/motor/sensory deficits), whereas Alzheimer\u0027s Disease features severe cortical shrinkage and enlarged ventricles, acetylcholine (ACh) deficiency, and links to glutamate overexcitation/neuronal death.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "完全正確！一次串聯 L06 p.30–32、p.38 與 p.42：(1) MS＝自體免疫脫髓鞘（疲勞、視神經炎、肌無力、共濟失調等）；(2) 高錕教授案例所對應之阿茲海默症＝晚期皮層嚴重萎縮＋腦室擴大（p.32）、乙醯膽鹼 ACh 不足導致記憶與認知退化（p.38），並與麩胺酸 Glutamate 過度興奮致神經元死亡（p.42）相關。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Both Multiple Sclerosis and Alzheimer\u0027s Disease result exclusively from Curare blocking presynaptic acetylcholine release at the neuromuscular junction.",
+                                              "isCorrect":  false,
+                                              "trapType":  "one_word_poison",
+                                              "explanationZh":  "多重混毒陷阱！MS 與 AD 皆非箭毒所致，而且 L06 p.38 明確區分：Curare 是阻斷突觸後 ACh「受體（receptors）」，阻斷突觸前 ACh「釋放（release）」的則是 Botox！"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Alzheimer\u0027s Disease is an autoimmune demyelinating disease that spares memory and cortical volume, whereas Multiple Sclerosis primarily shrinks the ventricles via GABA deficiency.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "疾病機制完全張冠李戴！自體免疫脫髓鞘是 MS（p.30），皮層萎縮與嚴重記憶退化才是 AD（p.31–32, p.38）。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "B"
+                                             ],
+                          "takeawayZh":  "L06 p.30–32, 38, 42 必考病變對照：MS＝自體免疫脫髓鞘（demyelination）；高錕教授 CUHK 案例 AD＝皮層萎縮＋腦室擴大＋ACh 不足＋Glutamate 興奮毒性！"
+                      },
+                      {
+                          "id":  "ch03-ln-p2-03",
+                          "chapterId":  "ch03",
+                          "part":  "II",
+                          "type":  "multi",
+                          "sectionRef":  "Notes L06 p.30–32, p.50–52 (MS, AD Atrophy, Broca\u0027s \u0027Tan\u0027, Evolution \u0026 Fetal Neurogenesis)",
+                          "lectureRef":  {
+                                             "inNotes":  true,
+                                             "topic":  6,
+                                             "lecture":  "L06",
+                                             "pages":  "p.30–32, p.50–52",
+                                             "isExclusive":  true
+                                         },
+                          "bookRef":  {
+                                          "inBook":  false,
+                                          "section":  null,
+                                          "pages":  null,
+                                          "note":  "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                                      },
+                          "trapTypes":  [
+                                            "direction_reversal",
+                                            "concept_swap",
+                                            "absolute_wording"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "Reviewing Lecture 6\u0027s slides on neural disorders, brain localization, vertebrate evolution, and prenatal brain development (pp. 30–32, 50–52), which of the following statements are TRUE? (Select ALL that apply; 0 to 5 options may be correct.)",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Multiple Sclerosis (MS) is an autoimmune disorder that causes widespread demyelination of axons, producing symptoms across central, visual, speech, musculoskeletal, and sensory systems.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！完全對應 L06 p.30 的 MS MRI 與多系統症狀圖表（中樞疲勞、視覺、語言、吞嚥、肌肉無力與感覺異常等）。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Dr. Paul Broca\u0027s patient \u0027Tan\u0027 lost all ability to understand spoken French while retaining completely fluent grammatical speech.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "理解與產出方向寫反！L06 p.50 指出病人「Tan」是理解力完好（intact comprehension），但語言產出嚴重受損、幾乎只能發出「tan」。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Coronal brain comparisons in Lecture 6 show that advanced Alzheimer\u0027s Disease involves marked cortical shrinkage and visibly enlarged ventricles compared to a normal brain.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！對應 L06 p.32（緊接 p.31 高錕教授 CUHK 案例之後）的正常腦 vs 晚期阿茲海默症腦部冠狀切面比較。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Comparative scale drawings of vertebrate brains (from fish, frogs, and snakes to cats, monkeys, chimpanzees, and humans) illustrate a progressive increase in cerebral size and structural complexity across evolution.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！L06 p.51 透過多種脊椎動物大腦比例圖展示大腦皮層體積與複雜度隨演化（尤其食肉目與靈長類）逐步提升。"
+                                          },
+                                          {
+                                              "id":  "E",
+                                              "text":  "During human prenatal brain development (25 days to 9 months), forebrain, midbrain, and hindbrain arise from the neural tube, cortical convolutions emerge mid-pregnancy, and neurogenesis averages over 250,000 neurons per minute.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！L06 p.52 明確列出胚胎 25 天至 9 個月發育：神經管分化出前中後腦、孕期中段出現腦回皺摺，且推估平均神經元生成速率超過每分鐘 25 萬個（\u003e250,000 neurons/min）。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "A",
+                                                 "C",
+                                                 "D",
+                                                 "E"
+                                             ],
+                          "takeawayZh":  "L06 補漏四合一：MS＝脫髓鞘、AD＝皮層萎縮＋腦室擴大、Broca「Tan」＝懂話說不出（左額葉）、脊椎演化＝皮層漸大漸複雜、胎兒神經生成＝每分鐘 \u003e250,000 個！"
                       }
                   ]
 }

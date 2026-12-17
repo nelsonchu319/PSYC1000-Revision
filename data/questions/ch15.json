@@ -1840,6 +1840,258 @@
                                           "pages":  null,
                                           "note":  "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
                                       }
+                      },
+                      {
+                          "id":  "ch15-ln-p1-06",
+                          "chapterId":  "ch15",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "Notes L11 p.22–24 (Bipolar Disorder \u0026 Mania)",
+                          "lectureRef":  {
+                                             "inNotes":  true,
+                                             "topic":  11,
+                                             "lecture":  "L11",
+                                             "pages":  "p.22–24",
+                                             "isExclusive":  true
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§15.7 Mood Disorders",
+                                          "pages":  "pp. 570–579",
+                                          "note":  null
+                                      },
+                          "trapTypes":  [
+                                            "one_word_poison",
+                                            "concept_swap",
+                                            "absolute_wording"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "A 25-year-old graduate student arrives at a Hong Kong psychiatric clinic after 9 consecutive days of sleeping only 2 hours per night yet feeling unstoppable. He talks rapidly without pausing (pressured speech), jumps erratically from one business scheme to another (flight of ideas), insists he has discovered a Nobel-worthy algorithm, and maxed out three credit cards on speculative options. Based on Lecture 11\u0027s clinical profile of Bipolar Disorder and Mania, which statement is MOST accurate?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "He cannot meet criteria for a manic episode because mania requires at least 2 consecutive weeks of elevated mood and occurs roughly twice as often in women as in men.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "把重度憂鬱症（MDD）的標準跟躁期搞混了！L11 p.23–24 明確指出：躁期（Mania）只需持續「至少 1 週（≥1 week）」，且雙相障礙男女盛行率「大致相等」（不是女性 2 倍——女性 2 倍是 MDD 的特徵）。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "His presentation matches a manic episode (≥1 week of abnormally elevated mood/energy with decreased need for sleep, pressured speech, flight of ideas, grandiosity, and impulsive risk-taking), and Bipolar Disorder shows ~1% lifetime prevalence, roughly equal sex rates, median onset around age 25, and high heritability (~70–80%).",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "完全正確！L11 p.23–24 列出躁期五大典型表現（睡眠需求下降、語速急迫、思緒奔逸、誇大妄想、衝動冒險）且須持續 ≥1 週；流行病學與病因方面：終身盛行率約 1%、男女比例大致均等、發病中位年齡約 25 歲、遺傳率高達 ~70–80% 並伴隨神經傳導物質與晝夜節律失調。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Bipolar Disorder has lower heritability (~20%) than Major Depressive Disorder and typically first appears only after age 60 following retirement stressors.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "遺傳率與發病年齡完全顛倒！雙相障礙具極高遺傳率（~70–80%，遠高於一般環境歸因），且多於青少年晚期至成年早期發病（中位年齡約 25 歲），絕非 60 歲後才首次發病。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Because he is experiencing grandiosity and energy surges rather than anhedonia, his condition is classified under Cluster B personality disorders rather than mood disorders.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "診斷大類錯置！雙相障礙（Bipolar Disorder）屬於情緒障礙（Depressive \u0026 Bipolar Disorders），患者常在躁期（極度亢奮誇大）與鬱期（情緒低落／失樂 anhedonia）之間擺盪，並非 Cluster B 人格障礙。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "B"
+                                             ],
+                          "takeawayZh":  "L11 p.22–24 必背數字對比：Mania ≥1 週（MDD 才 ≥2 週）、Bipolar 終身盛行率 ~1%、男女均等（MDD 才女 2 倍）、發病中位年齡 ~25 歲、高遺傳率 ~70–80%！"
+                      },
+                      {
+                          "id":  "ch15-ln-p1-07",
+                          "chapterId":  "ch15",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "Notes L11 p.25–26 (MDD Global Impact, Prevalence \u0026 Learned Helplessness)",
+                          "lectureRef":  {
+                                             "inNotes":  true,
+                                             "topic":  11,
+                                             "lecture":  "L11",
+                                             "pages":  "p.25–26",
+                                             "isExclusive":  true
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§15.7 Mood Disorders",
+                                          "pages":  "pp. 570–579",
+                                          "note":  null
+                                      },
+                          "trapTypes":  [
+                                            "direction_reversal",
+                                            "concept_swap",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "A public health team reviews WHO and U.S. epidemiological data alongside Martin Seligman\u0027s cognitive-behavioral model to design a university mental health campaign for Major Depressive Disorder (MDD). According to Lecture 11, which conclusion accurately matches the lecture statistics and psychological mechanism?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Adults aged 60 and older show roughly 3 times higher annual MDD prevalence than young adults aged 18–29, because age-related bereavement inevitably triggers learned helplessness.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "年齡比例完全寫反！L11 p.26 明確指出美國成人年盛行率約 7%，其中「18–29 歲年輕成人最高（約為 60 歲以上族群的 3 倍）」，而非 60 歲以上較高。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "MDD affects men roughly twice as often as women globally, and Seligman\u0027s learned helplessness describes how rewarding passive avoidance with social praise maintains depression.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "性別比例與機制皆錯！L11 p.25–26 指出女性 MDD 盛行率約為男性的 2 倍（非男性 2 倍）；Seligman 的習得性無助源自個體反覆經歷「不可控的負面事件」後認定努力無效而放棄行動，並非因社會讚美增強。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Globally, WHO estimates ~280 million people live with depression—making it a leading cause of disability—with ~2× higher prevalence in women, U.S. annual prevalence ~7% (highest in ages 18–29, ~3× that of 60+), and Seligman\u0027s learned helplessness linking perceived lack of control over negative events to passivity and hopelessness.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "全部精準符合 L11 p.25–26！重點包括：WHO 估計全球約 2.8 億人罹患憂鬱症（全球失能首要原因之一）、女性約為男性 2 倍、美國成人年盛行率約 7% 且 18–29 歲約為 60+ 族群的 3 倍、發作呈陣發性並伴隨自殺意念風險，以及 Seligman 習得性無助（Learned Helplessness）。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Because MDD is a single-episode condition that almost never recurs once mood improves, suicide risk disappears immediately after the first depressive episode resolves.",
+                                              "isCorrect":  false,
+                                              "trapType":  "absolute_wording",
+                                              "explanationZh":  "絕對化字眼錯誤！L11 p.26 指出 MDD 常具陣發性／復發性（episodic）且伴隨自殺意念與風險，絕非永不復發的單次發作疾病。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "C"
+                                             ],
+                          "takeawayZh":  "L11 p.25–26 MDD 關鍵數據：WHO ~2.8 億人（全球失能主因）、女 ≈ 男 2 倍、美國年盛行率 ~7%、18–29 歲 ≈ 60+ 歲 3 倍，加上 Seligman Learned Helplessness！"
+                      },
+                      {
+                          "id":  "ch15-ln-p1-08",
+                          "chapterId":  "ch15",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "Notes L11 p.39–41 (DSM-5 Personality Disorder Clusters, APD \u0026 BPD)",
+                          "lectureRef":  {
+                                             "inNotes":  true,
+                                             "topic":  11,
+                                             "lecture":  "L11",
+                                             "pages":  "p.39–41",
+                                             "isExclusive":  true
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§15.11 Personality Disorders",
+                                          "pages":  "pp. 592–598",
+                                          "note":  null
+                                      },
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "Two clients are assessed under the DSM-5 personality disorder clusters covered in Lecture 11. Client X has a chronic history of scamming elderly neighbors, impulsively violating laws, and feeling zero remorse; neuroimaging studies of this disorder implicate reduced volume/reactivity in the prefrontal cortex and amygdala interacting with childhood abuse/neglect. Client Y alternates between idolizing and furiously rejecting her partner within hours, suffers intense fear of abandonment, engages in recurrent self-harm, and—like roughly 70% of people with this disorder—endured childhood abuse or neglect. How should Client X and Client Y be classified?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Both fall under Cluster B (Dramatic/Erratic): Client X matches Antisocial Personality Disorder (APD), and Client Y matches Borderline Personality Disorder (BPD).",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "完全正確！L11 p.39–41 清楚劃分 DSM-5 人格障礙三群組：Cluster A（古怪／偏執，如 Paranoid）、Cluster B（戲劇化／不穩定：Antisocial、Borderline、Narcissistic）、Cluster C（焦慮／畏懼，如 OCPD）。Client X（漠視他人權益、欺騙、毫無悔意、PFC 與杏仁核體積／活性下降＋童年虐待 G×E）為 APD；Client Y（人際與情緒劇烈不穩、害怕被遺棄、自傷、約 70% 童年創傷／忽視史）為 BPD，兩者皆屬 Cluster B！"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Client X falls under Cluster A (Odd/Eccentric) as Antisocial Personality Disorder, whereas Client Y falls under Cluster C (Anxious/Fearful) as Borderline Personality Disorder due to her fear of abandonment.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "群組錯置陷阱！別因為看到「害怕被遺棄（fear of abandonment）」就把 BPD 放進 Cluster C（焦慮群）——APD、BPD 與 NPD 三者全部歸屬 Cluster B（Dramatic/Erratic）！"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Client X matches Borderline Personality Disorder because impulsivity is unique to BPD, whereas Client Y matches Obsessive-Compulsive Personality Disorder (OCPD) in Cluster B.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "雙重概念錯置！APD 與 BPD 皆有衝動性（impulsivity），但缺乏悔意與長期欺騙違法是 APD 核心；且 OCPD 屬於 Cluster C（Anxious/Fearful），並非 Cluster B。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Both fall under Cluster C because enduring, inflexible personality patterns are caused solely by genetic mutations with negligible contribution from childhood trauma or neglect.",
+                                              "isCorrect":  false,
+                                              "trapType":  "one_word_poison",
+                                              "explanationZh":  "群組與病因雙錯！APD 與 BPD 皆屬 Cluster B，且 L11 p.40–41 強調兩者皆涉及基因與童年創傷／虐待／忽視的交互作用（BPD 更高達約 70% 有童年虐待／忽視／遺棄史）。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "A"
+                                             ],
+                          "takeawayZh":  "L11 p.39–41 秒殺對照：Cluster A（古怪，如 Paranoid）、Cluster B（戲劇不穩：APD＋BPD＋NPD）、Cluster C（焦慮畏懼，如 OCPD）；APD＝無悔意＋PFC/杏仁核低下；BPD＝怕被遺棄＋自傷＋~70% 童年創傷！"
+                      },
+                      {
+                          "id":  "ch15-ln-p2-03",
+                          "chapterId":  "ch15",
+                          "part":  "II",
+                          "type":  "multi",
+                          "sectionRef":  "Notes L11 p.22–26, p.39–41 (Mood \u0026 Personality Disorders Synthesis)",
+                          "lectureRef":  {
+                                             "inNotes":  true,
+                                             "topic":  11,
+                                             "lecture":  "L11",
+                                             "pages":  "p.22–26, p.39–41",
+                                             "isExclusive":  true
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§15.7 \u0026 §15.11 Mood \u0026 Personality Disorders",
+                                          "pages":  "pp. 570–579, pp. 592–598",
+                                          "note":  null
+                                      },
+                          "trapTypes":  [
+                                            "direction_reversal",
+                                            "concept_swap",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "According to Lecture 11 on Depressive/Bipolar Disorders and Personality Disorders, which of the following statements are TRUE? (Select ALL that apply; 0 to 5 options may be correct.)",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "Unlike Major Depressive Disorder—which is roughly twice as prevalent in women—Bipolar Disorder has roughly equal prevalence across sexes (~1% lifetime) and a high heritability estimate of ~70–80%.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！L11 p.24–26 清楚對比：MDD 女性約為男性 2 倍，而 Bipolar Disorder 終身盛行率約 1%、男女大致相等且遺傳率高達 ~70–80%。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "In DSM-5, Obsessive-Compulsive Personality Disorder (OCPD) is grouped in Cluster A (Odd/Eccentric), whereas Paranoid Personality Disorder is grouped in Cluster C (Anxious/Fearful).",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "Cluster A 與 Cluster C 剛好顛倒！L11 p.39 指出 Paranoid 屬於 Cluster A（Odd/Eccentric），而 OCPD 屬於 Cluster C（Anxious/Fearful）。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Neurobiological findings in Antisocial Personality Disorder (APD) point to reduced volume and reactivity in the prefrontal cortex and amygdala interacting with early environmental adversity such as childhood abuse or neglect.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！L11 p.40 明確列出 APD 的基因–環境互動病因：前額葉皮質（PFC）與杏仁核（amygdala）體積與活性降低，加上童年虐待／忽視。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "A manic episode is defined solely by brief 24-hour bursts of cheerfulness and never involves irritable mood or impulsive risk-taking.",
+                                              "isCorrect":  false,
+                                              "trapType":  "absolute_wording",
+                                              "explanationZh":  "時長與症狀皆錯！L11 p.23 定義躁期須持續「≥1 週」異常高昂、膨脹或「易怒（irritable）」的情緒與精力，且衝動冒險正是五大核心症狀之一。"
+                                          },
+                                          {
+                                              "id":  "E",
+                                              "text":  "Borderline Personality Disorder (BPD) is characterized by pervasive instability in relationships, self-image, and mood, intense fear of abandonment, high comorbidity with mood/substance/eating disorders, and a ~70% rate of childhood abuse, neglect, or abandonment.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！完整對應 L11 p.41 的 BPD 臨床輪廓、高共病（情緒、物質使用、飲食障礙）與 ~70% 童年創傷／遺棄比率。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "A",
+                                                 "C",
+                                                 "E"
+                                             ],
+                          "takeawayZh":  "L11 情緒×人格雙核心總檢：Bipolar 男女均等 (~1%, 70–80% 遺傳) vs MDD 女 2 倍；Cluster A＝Paranoid、B＝APD/BPD/NPD、C＝OCPD；APD 看 PFC/杏仁核、BPD 看怕遺棄與 ~70% 童年創傷！"
                       }
                   ]
 }

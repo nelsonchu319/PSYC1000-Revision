@@ -23,6 +23,7 @@ export function MistakeNotebook({
   const chapterFilter = mState.chapterFilter || 'ALL';
   const trapFilter = mState.trapFilter || 'ALL';
   const statusFilter = mState.statusFilter || 'ACTIVE';
+  const notesFilter = mState.notesFilter || 'ALL';
   const setChapterFilter = (val) => {
     setRedoSessions({});
     onUpdateMistakeState && onUpdateMistakeState({ chapterFilter: val });
@@ -34,6 +35,10 @@ export function MistakeNotebook({
   const setStatusFilter = (val) => {
     setRedoSessions({});
     onUpdateMistakeState && onUpdateMistakeState({ statusFilter: val });
+  };
+  const setNotesFilter = (val) => {
+    setRedoSessions({});
+    onUpdateMistakeState && onUpdateMistakeState({ notesFilter: val });
   };
   const [redoSessions, setRedoSessions] = useState({});
 
@@ -57,6 +62,12 @@ export function MistakeNotebook({
     return notebookItems.filter((item) => {
       if (chapterFilter !== 'ALL' && item.q.chapterId !== chapterFilter) return false;
       if (trapFilter !== 'ALL' && !(item.q.trapTypes || []).includes(trapFilter)) return false;
+      if (notesFilter === 'IN_NOTES' && !(item.q.lectureRef && item.q.lectureRef.inNotes)) {
+        return false;
+      }
+      if (notesFilter === 'EXCLUSIVE' && !(item.q.lectureRef && item.q.lectureRef.isExclusive)) {
+        return false;
+      }
       // Keep items just redone in this session visible so user can always read feedback/explanation
       if (redoSessions[item.q.id]) return true;
       if (statusFilter === 'ACTIVE' && item.mastered) return false;
@@ -64,11 +75,17 @@ export function MistakeNotebook({
       if (statusFilter === 'MASTERED' && !item.mastered) return false;
       return true;
     });
-  }, [notebookItems, chapterFilter, trapFilter, statusFilter, redoSessions]);
+  }, [notebookItems, chapterFilter, trapFilter, notesFilter, statusFilter, redoSessions]);
 
   const activeCount = notebookItems.filter((i) => !i.mastered).length;
   const masteredCount = notebookItems.filter((i) => i.mastered).length;
   const bookmarkedCount = notebookItems.filter((i) => i.bookmarked).length;
+  const inNotesNotebookCount = notebookItems.filter(
+    (i) => i.q.lectureRef && i.q.lectureRef.inNotes
+  ).length;
+  const exclusiveNotebookCount = notebookItems.filter(
+    (i) => i.q.lectureRef && i.q.lectureRef.isExclusive
+  ).length;
 
   return html`
     <div className="space-y-6">
@@ -155,6 +172,38 @@ export function MistakeNotebook({
               )}
             </select>
           </div>
+        </div>
+
+        <!-- Notes Source Filter Row -->
+        <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800/80 text-xs">
+          <span className="font-bold text-slate-500 dark:text-slate-400">Notes 篩選：</span>
+          ${[
+            { id: 'ALL', label: `全部錯題 (${notebookItems.length})`, style: 'indigo' },
+            { id: 'IN_NOTES', label: `僅 Notes 涵蓋題 (${inNotesNotebookCount})`, style: 'teal' },
+            { id: 'EXCLUSIVE', label: `只刷教授獨家／深化題 (${exclusiveNotebookCount})`, style: 'amber' },
+          ].map((nf) => {
+            const active = notesFilter === nf.id;
+            const activeCls =
+              nf.style === 'amber'
+                ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
+                : nf.style === 'teal'
+                ? 'bg-teal-600 text-white border-teal-600 shadow-sm'
+                : 'bg-indigo-600 text-white border-indigo-600 shadow-sm';
+            return html`
+              <button
+                key=${nf.id}
+                type="button"
+                onClick=${() => setNotesFilter(nf.id)}
+                className=${`px-3 py-1.5 rounded-lg font-semibold border transition ${
+                  active
+                    ? activeCls
+                    : 'bg-white dark:bg-slate-950 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-indigo-400'
+                }`}
+              >
+                ${nf.label}
+              </button>
+            `;
+          })}
         </div>
       </div>
 

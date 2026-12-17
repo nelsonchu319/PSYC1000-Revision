@@ -47,6 +47,7 @@ export const DEFAULT_MISTAKE_STATE = {
   chapterFilter: 'ALL',
   trapFilter: 'ALL',
   statusFilter: 'ACTIVE',
+  notesFilter: 'ALL', // 'ALL' | 'IN_NOTES' | 'EXCLUSIVE'
 };
 
 export const DEFAULT_STATE = {
@@ -275,6 +276,9 @@ function sanitizeMistakeState(raw) {
     statusFilter: VALID_MISTAKE_STATUS.has(obj.statusFilter)
       ? obj.statusFilter
       : DEFAULT_MISTAKE_STATE.statusFilter,
+    notesFilter: VALID_NOTES_FILTERS.has(obj.notesFilter)
+      ? obj.notesFilter
+      : DEFAULT_MISTAKE_STATE.notesFilter,
   };
 }
 

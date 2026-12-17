@@ -1740,6 +1740,197 @@
                                           "pages":  null,
                                           "note":  "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
                                       }
+                      },
+                      {
+                          "id":  "ch08-ln-p1-04",
+                          "chapterId":  "ch08",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "Notes L05 p.17–20 (Sensory Memory Functions, STM Duration/Interference, Serial Position \u0026 Miller 7±2)",
+                          "lectureRef":  {
+                                             "inNotes":  true,
+                                             "topic":  5,
+                                             "lecture":  "L05",
+                                             "pages":  "p.17–20",
+                                             "isExclusive":  true
+                                         },
+                          "bookRef":  {
+                                          "inBook":  false,
+                                          "section":  null,
+                                          "pages":  null,
+                                          "note":  "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                                      },
+                          "trapTypes":  [
+                                            "direction_reversal",
+                                            "concept_swap",
+                                            "one_word_poison"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "In a Lecture 5 memory demonstration, students hear a 12-word list (e.g., pigeon, animal, table, ... flower, pizza) and immediately free-recall as many words as possible, producing a classic U-shaped curve. Later, they try to remember the 15-digit string \u0027816449362516941\u0027 and also look up a phone number only to forget it when the doorbell rings. Which analysis BEST aligns with Lecture 5 (pp. 17–20)?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "The U-shaped serial position curve occurs because middle items receive the most rehearsal, whereas first and last items suffer the strongest decay.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "曲線形狀完全說反！序列位置效應（Serial position effect, L05 p.19）呈 U 型：最前面（Primacy，已轉入長時記憶）與最後面（Recency，仍在短期記憶）回憶率最高，中間項目反而最差。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "Short-term memory holds unrehearsed information for 15–30 minutes without decay, so forgetting a phone number after a doorbell rings proves a deficit in sensory memory.",
+                                              "isCorrect":  false,
+                                              "trapType":  "one_word_poison",
+                                              "explanationZh":  "單位偷換陷阱！L05 p.18 明確標示未經覆誦的短期記憶只維持「15–30 秒（seconds）」（不是分鐘），且門鈴打斷而忘記剛查的電話號碼是短期記憶「干擾（interference）」的經典例子。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Sensory memory serves exclusively to store permanent semantic facts, while Miller\u0027s \u0027magic number\u0027 states that short-term memory can hold exactly 15 unrelated digits without chunking.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "兩者皆錯！L05 p.17 指出感覺記憶提供環境連續感、爭取選擇注意與額外處理的時間（絕非永久儲存）；L05 p.20 Miller 神奇數字是「7 ± 2」個單位，15 位數字須靠 chunking（如平方數 81-64-49-36-25-16-9-4-1）才記住。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Sensory memory briefly preserves input to give time for attention and perceptual continuity; unrehearsed STM lasts only ~15–30 seconds and is vulnerable to interference (like the doorbell); the U-shaped serial position curve reflects superior recall for primacy and recency items; and Miller\u0027s capacity limit of 7 ± 2 chunks explains why the 15-digit string must be grouped.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "全部精準命中 L05 p.17–20！逐點核對：感覺記憶四大功能（維持處理時間、選擇注意、察覺訊息、環境連續感）、STM 15–30 秒與干擾（門鈴範例）、U 型序列位置效應（首因＋近因優勢）、Miller 7 ± 2 容量上限與組塊（chunking）。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "D"
+                                             ],
+                          "takeawayZh":  "L05 p.17–20 四連發：感覺記憶＝維持連續感與注意緩衝；STM＝15–30 秒、怕門鈴干擾；Serial Position＝U 型（首尾高、中間低）；Miller＝7 ± 2 靠 Chunking 突破 15 位數！"
+                      },
+                      {
+                          "id":  "ch08-ln-p1-05",
+                          "chapterId":  "ch08",
+                          "part":  "I",
+                          "type":  "single",
+                          "sectionRef":  "Notes L05 p.29, p.31–34 (Modal Model vs. Baddeley-Hitch \u0026 HK LTM Examples)",
+                          "lectureRef":  {
+                                             "inNotes":  true,
+                                             "topic":  5,
+                                             "lecture":  "L05",
+                                             "pages":  "p.29, p.31–34",
+                                             "isExclusive":  true
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§8.1 How Memory Functions",
+                                          "pages":  "pp. 260–266",
+                                          "note":  null
+                                      },
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "direction_reversal"
+                                        ],
+                          "difficulty":  "medium",
+                          "stem":  "In Lecture 5, Professor Ngan contrasts the Atkinson–Shiffrin \u0027Modal\u0027 model with Baddeley \u0026 Hitch\u0027s working memory model, and then asks students to classify three everyday Hong Kong memory examples: (1) knowing the name of the current Chief Executive of the HKSAR, (2) remembering your first childhood trip to Ocean Park (\u0027mental time travel\u0027), and (3) knowing how to brush your teeth or ride a bike. Which classification and model comparison is MOST accurate?",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "(1) Episodic, (2) Semantic, (3) Declarative; and Baddeley \u0026 Hitch proposed a single passive linear buffer replacing Atkinson–Shiffrin\u0027s multi-component system.",
+                                              "isCorrect":  false,
+                                              "trapType":  "direction_reversal",
+                                              "explanationZh":  "分類與模型對比全反！香港特首名字是事實知識＝Semantic（語意）、第一次去海洋公園是個人經歷＝Episodic（情節）、刷牙騎車是「知道怎麼做」＝Procedural（非陳述／內隱）；且 Baddeley \u0026 Hitch 才是「多元件主動處理的工作記憶」，用來取代 Atkinson–Shiffrin 的單一被動短期儲存。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "(1) Semantic memory (explicit/declarative factual knowledge), (2) Episodic memory (explicit/declarative personal recollection involving \u0027mental time travel\u0027), and (3) Procedural memory (implicit/non-declarative \u0027knowing how\u0027); and Baddeley \u0026 Hitch replaced Atkinson–Shiffrin\u0027s passive STM box with a multi-component active processor.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "完全正確！完美對應 L05 p.29 與 p.32–34：Atkinson–Shiffrin 採線性流程（Sensory → STM → LTM），Baddeley \u0026 Hitch 改為多元件主動工作記憶；長時記憶分為外顯／陳述性（Semantic 特首名字、Episodic 海洋公園初體驗＝mental time travel）與內隱／非陳述性（Procedural 刷牙、騎單車＝knowing how）。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "(1) Procedural, (2) Implicit, (3) Semantic; and long-term memory has a strict capacity cap of roughly 7 ± 2 consolidated schemas.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "完全錯置！L05 p.32 明確寫明長時記憶（LTM）容量「幾乎無上限（almost unlimited capacity）」，7 ± 2 是短期記憶（STM）的容量限制。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Both (1) and (3) are implicit non-declarative memories because both can be recalled quickly without effort, whereas only (2) requires the Atkinson–Shiffrin rehearsal loop.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "概念混淆！知道香港特首的名字即使脫口而出，依然屬於有意識可陳述的事實知識（Explicit / Declarative → Semantic），並不是內隱（Implicit）記憶。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "B"
+                                             ],
+                          "takeawayZh":  "L05 p.29, 32–34 香港在地必考題：香港特首＝Semantic、海洋公園第一次＝Episodic（mental time travel）、刷牙／騎車＝Procedural（Implicit / knowing how）；Baddeley \u0026 Hitch＝多元件主動 WM！"
+                      },
+                      {
+                          "id":  "ch08-ln-p2-03",
+                          "chapterId":  "ch08",
+                          "part":  "II",
+                          "type":  "multi",
+                          "sectionRef":  "Notes L05 p.17–20, p.29, p.32–34 (Memory Architecture \u0026 LTM Subtypes)",
+                          "lectureRef":  {
+                                             "inNotes":  true,
+                                             "topic":  5,
+                                             "lecture":  "L05",
+                                             "pages":  "p.17–20, p.29, p.32–34",
+                                             "isExclusive":  true
+                                         },
+                          "bookRef":  {
+                                          "inBook":  true,
+                                          "section":  "§8.1 How Memory Functions",
+                                          "pages":  "pp. 260–266",
+                                          "note":  null
+                                      },
+                          "trapTypes":  [
+                                            "concept_swap",
+                                            "one_word_poison",
+                                            "absolute_wording"
+                                        ],
+                          "difficulty":  "hard",
+                          "stem":  "Based on Lecture 5\u0027s coverage of the Modal Model, Working Memory, and Long-Term Memory (pp. 17–20, 29, 32–34), which of the following statements are TRUE? (Select ALL that apply; 0 to 5 options may be correct.)",
+                          "options":  [
+                                          {
+                                              "id":  "A",
+                                              "text":  "One of the four functions of sensory memory listed in Lecture 5 is providing a sense of continuity of the environment while giving the brain brief time to choose what to attend to.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！L05 p.17 明確列出感覺記憶四大功能：維持額外處理時間、提供選擇注意的緩衝、留存夠久以便察覺、以及提供環境連續感（sense of continuity）。"
+                                          },
+                                          {
+                                              "id":  "B",
+                                              "text":  "In the serial position effect, items near the beginning (primacy) and end (recency) of a list are recalled significantly better than items in the middle.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！L05 p.19 展示的 U 型序列位置曲線明確呈現首因（Primacy）與近因（Recency）的回憶優勢。"
+                                          },
+                                          {
+                                              "id":  "C",
+                                              "text":  "Without rehearsal, information in short-term memory remains completely immune to interference from new stimuli such as a ringing doorbell.",
+                                              "isCorrect":  false,
+                                              "trapType":  "absolute_wording",
+                                              "explanationZh":  "與講義直接相反！L05 p.18 明確指出未覆誦的 STM 只維持 15–30 秒、容易衰減（decay），且極易受門鈴等新刺激干擾（interference）。"
+                                          },
+                                          {
+                                              "id":  "D",
+                                              "text":  "Episodic memory—often described as \u0027mental time travel\u0027 for personally experienced events like your first visit to Ocean Park—and semantic memory are both subdivisions of explicit (declarative) long-term memory.",
+                                              "isCorrect":  true,
+                                              "trapType":  null,
+                                              "explanationZh":  "正確！L05 p.32–34 明確將 Episodic（心智時光旅行／海洋公園初體驗）與 Semantic（一般知識／特首名字）同歸於外顯／陳述性長時記憶（Explicit / Declarative LTM）。"
+                                          },
+                                          {
+                                              "id":  "E",
+                                              "text":  "Procedural memory (\u0027knowing how\u0027, such as riding a bicycle) is categorized under declarative memory because motor habits require continuous conscious verbal narration to execute.",
+                                              "isCorrect":  false,
+                                              "trapType":  "concept_swap",
+                                              "explanationZh":  "分類顛倒！L05 p.32–33 指出程序性記憶（Procedural memory，「knowing how」）屬於「非陳述性／內隱記憶（Implicit / Non-Declarative）」，執行時無須意識口語敘述。"
+                                          }
+                                      ],
+                          "correctAnswers":  [
+                                                 "A",
+                                                 "B",
+                                                 "D"
+                                             ],
+                          "takeawayZh":  "L05 記憶架構速檢：感覺記憶＝環境連續感與注意時間；STM＝15–30 秒怕干擾；Serial Position＝U 型；Explicit＝Episodic（心智時光旅行）＋Semantic；Implicit＝Procedural！"
                       }
                   ]
 }
