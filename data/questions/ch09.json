@@ -1868,6 +1868,658 @@
                                           "pages":  null,
                                           "note":  "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
                                       }
-                      }
+                      },
+                      {
+                          "id": "ch09-ln-p1-06",
+                          "chapterId": "ch09",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L08 p.6",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 8,
+                            "lecture": "L08",
+                            "pages": "p.6",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "During a newborn checkup at Prince of Wales Hospital in Sha Tin, a pediatric resident tests three automatic reflexes in a healthy 3-day-old infant who sleeps 17 hours per day: Case 1: Held upright with her bare soles lightly touching the exam table, she lifts one foot after the other in alternating strides; Case 2: Startled by a sudden loud bang on the tray, she flings her arms outward and rapidly draws them back in; Case 3: When the sole of her foot is stroked, her big toe extends upward and her other toes fan outward. Which classification best matches Case 1, Case 2, and Case 3?",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Case 1: Grasping reflex; Case 2: Rooting reflex; Case 3: Stepping reflex",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "三項反射全部錯配！抓握反射（Grasp reflex）是手指握緊碰觸掌心的物體；尋乳反射（Rooting reflex）是輕碰臉頰時轉頭張嘴；腳掌觸桌交替邁步是 Stepping reflex。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Case 1: Stepping reflex; Case 2: Moro reflex; Case 3: Babinski reflex",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "三項全中！完全對應 L08 p.6 所列七大新生兒反射與每天 16–18 小時睡眠特徵：Case 1 腳底觸平面交替跨步＝Stepping reflex；Case 2 受驚張臂收回＝Moro（Startle）reflex；Case 3 劃足底腳趾上翹扇張＝Babinski reflex（伸展蹠反射）。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "Case 1: Stepping reflex; Case 2: Gag reflex; Case 3: Rooting reflex",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "Case 2 與 Case 3 錯誤：作嘔反射（Gag reflex）保護喉嚨避免嗆噎，受驚張開雙臂是 Moro/Startle reflex；腳底受刺激腳趾扇形上翹是 Babinski reflex。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Case 1: Babinski reflex; Case 2: Moro reflex; Case 3: Grasping reflex",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "Case 1 與 Case 3 錯置：腳底碰桌面交替踏步是 Stepping reflex，而劃腳底腳趾上翹張開才是 Babinski reflex。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "B"
+                          ],
+                          "takeawayZh": "L08 p.6 新生兒七大反射必背（較課本多出 Gag、Babinski、Stepping）：交替跨步＝Stepping；受驚張臂收回＝Moro；劃足底腳趾扇形上翹＝Babinski；新生兒每日睡眠約 16–18 小時！",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        },
+                        {
+                          "id": "ch09-ln-p1-07",
+                          "chapterId": "ch09",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L08 p.4–5, 8",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 8,
+                            "lecture": "L08",
+                            "pages": "p.4–5, 8",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "direction_reversal",
+                            "one_word_poison"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "At a Hong Kong prenatal clinic, an obstetrician counsels three expectant mothers: Mother A faces threatened labor at 33 weeks of gestation; Mother B experiences severe chronic stress throughout pregnancy; Mother C asks how recreational drugs such as alcohol compare with viruses like rubella as prenatal hazards. Based on Lecture 8, which clinical summary is most accurate?",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Delivery at 33 weeks fits the typical 37–42 week range; chronic stress raises birth weight; only biological viruses act as teratogens.",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "三重錯誤！(1) 33 週明顯低於典型懷孕期 37–42 週，屬於早產（Premature, L08 p.4）；(2) 高濃度壓力荷爾蒙導致「低出生體重（low birth weight, p.8）」而非增重；(3) 致畸原涵蓋生物、化學與環境危害（p.5）。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Premature birth risks lung and vision disorders; prenatal stress affects only postnatal mood; Fetal Alcohol Syndrome is mildest in FASD.",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "後兩句全反！L08 p.8 指出高濃度壓力荷爾蒙會直接造成低出生體重與負向認知、身體發展結果；且 Fetal Alcohol Syndrome（FAS）是 FASD 譜系中「最嚴重（most severe）」的表現。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "Typical pregnancy lasts 30–36 weeks; stress hormones cannot alter fetal growth; alcohol and tobacco are inherited chromosomal anomalies.",
+                              "isCorrect": false,
+                              "trapType": "one_word_poison",
+                              "explanationZh": "三處錯誤！典型孕期為約 40 週（37–42 週，p.4）；壓力荷爾蒙會干擾正常發育（p.8）；酒精與菸草屬「最常見可預防的致畸原（teratogens, p.5）」，非染色體遺傳異常（如唐氏症）。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Premature birth risks lung, vision, and brain disorders; high stress lowers birth weight; recreational drugs are top preventable teratogens.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "三點全中！L08 p.4 指出典型孕期為 37–42 週，早產兒面臨終身肺部、視力與腦部發展疾病高風險；L08 p.8 指出高壓力荷爾蒙導致低出生體重與負向認知／身體結果；L08 p.5 指出娛樂性藥物（酒精、菸草、尼古丁、鴉片類）是最常見的「可預防（preventable）」致畸原。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "D"
+                          ],
+                          "takeawayZh": "L08 產前風險三重點：典型孕期 37–42 週（早產危及肺、視力、腦）；孕期高壓力荷爾蒙＝低體重＋負向認知身體影響；酒精等娛樂性藥物為最常見「可預防」致畸原（FAS 為 FASD 最嚴重型）。",
+                          "bookRef": {
+                            "inBook": true,
+                            "section": "§9.3 Stages of Development (Prenatal & Teratogens)",
+                            "pages": "pp. 304–324",
+                            "note": null
+                          }
+                        },
+                        {
+                          "id": "ch09-ln-p1-08",
+                          "chapterId": "ch09",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L08 p.11, 30–31",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 8,
+                            "lecture": "L08",
+                            "pages": "p.11, 30–31",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap",
+                            "direction_reversal"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "Developmental researchers replicate the infant speech-perception study from Lecture 8 (Eimas et al., 1971), tracking a 1-month-old infant's high-amplitude sucking rate across four sequential phases, summarized below. Which interpretation best explains the drop in Phase 3 and the sharp rebound in Phase 4?",
+                          "table": {
+                            "headers": [
+                              "Experimental Phase",
+                              "Contingent Sound",
+                              "Sucking Rate (sucks/min)"
+                            ],
+                            "rows": [
+                              [
+                                "Phase 1: Baseline",
+                                "None (silent)",
+                                "26"
+                              ],
+                              [
+                                "Phase 2: Novel stimulus",
+                                "/ba/",
+                                "51"
+                              ],
+                              [
+                                "Phase 3: After 5 minutes",
+                                "/ba/ (repeated)",
+                                "32"
+                              ],
+                              [
+                                "Phase 4: Stimulus switch",
+                                "/pa/",
+                                "50"
+                              ]
+                            ]
+                          },
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Phase 3 reflects habituation to repeated /ba/, and Phase 4 reflects dishabituation, proving infants categorically discriminate /ba/ from /pa/.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "完全精準！完整還原 L08 p.11 & p.31（Eimas, Siqueland, Jusczyk, & Vigorito, 1971）長條圖數據：基準 ~26 → 初聽 /ba/ 暴增至 ~51 → 5 分鐘後因「習慣化（habituation）」降至 ~32 → 改播 /pa/ 時吸吮率回彈至 ~50（「去習慣化 dishabituation」），證實極年幼嬰兒即可區辨 /ba/ 與 /pa/ 語音類別！"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Phase 3 reflects physical exhaustion from sucking, and Phase 4 reflects the rooting reflex triggered automatically by any louder noise.",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "錯誤！若 Phase 3 是肌肉疲勞，切換成 /pa/ 時不可能瞬間回彈至 50 次／分；且尋乳反射（Rooting reflex）是由輕碰臉頰引發，與語音類別辨識無關。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "Phase 3 reflects dishabituation to familiar /ba/, and Phase 4 reflects statistical word segmentation using syllable transitional probabilities.",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "雙重錯誤！(1) 對重複刺激反應下降是「習慣化（habituation）」而非去習慣化；(2) 用音節轉移機率斷詞是 Saffran et al. (1996, L08 p.32) 的統計學習研究，非本表 Eimas (1971) 單音素辨識實驗。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Phase 3 reflects assimilation into a speech schema, and Phase 4 confirms Piaget's claim that young infants lack perceptual discrimination.",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "結論方向完全反轉！Eimas et al. (1971) 正是 L08 p.30–31 用來「反駁 Piaget 低估嬰兒早期能力（underestimating babies' abilities）」的代表性證據！"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "A"
+                          ],
+                          "takeawayZh": "L08 p.31 經典數據圖表（Eimas et al., 1971）：26 → 51 (/ba/) → 32（5 分鐘 Habituation）→ 50 (/pa/ Dishabituation) ＝ 嬰兒早期即能精準區辨 /ba/ 與 /pa/，直接挑戰 Piaget 低估嬰兒！",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        },
+                        {
+                          "id": "ch09-ln-p1-09",
+                          "chapterId": "ch09",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L08 p.19–20, 24",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 8,
+                            "lecture": "L08",
+                            "pages": "p.19–20, 24",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "At a Sha Tin kindergarten, a teacher observes 4-year-old Ho Him during three brief tasks: (1) Handed a realistic sponge painted to look like a rock, he squeezes it, confirms it is soft, yet insists it 'is really a rock' because of how it looks; (2) Asked whether he has a brother, he answers 'Yes, Jim,' yet when asked 'Does Jim have a brother?' he replies 'No'; (3) Watching juice poured from a short wide cup into a tall thin glass, he insists there is now more juice because he attends solely to liquid height. Which set of preoperational concepts from Lecture 8 best explains (1), (2), and (3)?",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "(1) Object permanence failure; (2) Animism; (3) Reversibility",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "三項全錯！物體恆存屬 0–2 歲感覺動作期；泛靈論（Animism）是賦予無生命物體生命意圖（如樹揮手造風）；前運思期兒童「尚未」具備可逆性（Reversibility），而是因集中化失敗。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "(1) Appearance-focused thinking; (2) Centration; (3) Stranger anxiety",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "(2) 與 (3) 錯置：無法從哥哥 Jim 的視角理解「Jim 也有一個弟弟」屬自我中心（Egocentrism, p.24）；只看杯子高度而忽略寬度導致守恆失敗才是集中化（Centration, p.19–20）。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "(1) Appearance-focused thinking; (2) Egocentrism; (3) Centration",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "三項全中！全部對應 L08 前運思期原生案例：(1) p.19「長得像石頭的海綿（sponge that looks like a rock）」展現前運思期過度依賴外表（focus on how objects appear to be）；(2) p.24 經典 Jim 兄弟對話展現自我中心（Egocentrism）；(3) p.19–20 倒水守恆失敗的根源是只盯單一特徵的集中化（Centration）。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "(1) Conservation failure; (2) Personal fable; (3) Assimilation",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "全數錯配：海綿石頭是外觀—真實區辨問題；個人神話（Personal fable, p.27）屬形式運思期的青少年自我中心，非 4 歲兒童的兄弟對話；只盯液面高度屬 Centration 而非 Assimilation。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "C"
+                          ],
+                          "takeawayZh": "L08 前運思期（2–6/7 歲）三大原生情境錨點：石頭海綿＝外觀導向（p.19）；「我有哥哥 Jim，但 Jim 沒有兄弟」＝Egocentrism（p.24）；倒水只看高度＝Centration（p.19–20）！",
+                          "bookRef": {
+                            "inBook": true,
+                            "section": "§9.2 Lifespan Theories (Piaget)",
+                            "pages": "pp. 296–303",
+                            "note": null
+                          }
+                        },
+                        {
+                          "id": "ch09-ln-p1-10",
+                          "chapterId": "ch09",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L08 p.30, 32",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 8,
+                            "lecture": "L08",
+                            "pages": "p.30, 32",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "While babysitting her 8-month-old nephew in Tai Po, a CUHK psychology student marvels at how infants figure out word boundaries inside continuous speech—even in a nonsense stream like 'pa bi koo'—by tracking high vs. low syllable transitional probabilities (such as 'prih→tee' vs. 'tee→bay'). Her study partner adds that, challenging Piaget, one major theorist stressed that children gain knowledge through collaborative social interaction initiated by language, while another framework emphasizes that information-processing speed increases with age. Which trio from Lecture 8 is described?",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Statistical learning (Saffran et al., 1996); Lev Vygotsky's social view; Information-processing approach",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "三項全中！精準對應 L08 p.30 與 p.32：(1) Saffran, Aslin, & Newport (1996) 證實 7–8 個月嬰兒可透過音節轉移機率（「prih→tee」高 vs「tee→bay」低）在人造無意義語流（如 \"pa bi koo\"）中進行「統計學習（Statistical learning）」斷詞；(2) Lev Vygotsky 強調透過語言啟動社會協作互動獲取知識；(3) Information processing 取向指出處理資訊的速度隨年齡增長而提升。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "High-amplitude sucking (Eimas et al., 1971); Jean Piaget's constructivism; Adolescent mismatch model",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "三項皆誤：Eimas et al. (1971) 測的是 /ba/ vs /pa/ 單音素區辨而非 \"pa bi koo\" 斷詞；強調語言與社會協作互動挑戰 Piaget 的是 Vygotsky；Mismatch model 解釋青春期冒險行為（p.41）。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "Violation-of-expectation (Renée Baillargeon); Diana Baumrind's parenting model; Naïve physics theories",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "概念張冠李戴：Baillargeon 研究斜坡小車物理規律（p.33）；Baumrind 研究四種教養風格（p.40）；強調隨年齡加快資訊處理速率的是 Information-processing 取向（p.30）。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Infant arithmetic paradigm (Karen Wynn, 1992); Erik Erikson's psychosocial stages; Postformal thinking",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "三項全數誤配：Karen Wynn (1992) 研究嬰兒加減計數（p.34）；Erikson 談社會心理危機；Postformal thinking 屬青年期整合邏輯與情緒的批判思維（p.42）。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "A"
+                          ],
+                          "takeawayZh": "挑戰 Piaget 的三大現代支柱（L08 p.30, 32）：Saffran et al. (1996) 7–8 個月統計學習斷詞（\"pretty baby\" / \"pa bi koo\"）、Vygotsky 語言與社會協作、Information processing 隨年齡增速！",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        },
+                        {
+                          "id": "ch09-ln-p1-11",
+                          "chapterId": "ch09",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L08 p.10–11, 39–40",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 8,
+                            "lecture": "L08",
+                            "pages": "p.10–11, 39–40",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "double_negative",
+                            "concept_swap"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "A CUHK student drafting exam flashcards on early neurological growth, infant senses, attachment styles, and parenting from Lecture 8 writes four statements. Which statement is NOT supported by Lecture 8?",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "During early infancy, a blooming period of rapid neural connection growth precedes synaptic pruning, in which only used connections survive.",
+                              "isCorrect": false,
+                              "trapType": "double_negative",
+                              "explanationZh": "此敘述「正確」（L08 p.10：蓬勃期 Blooming period 快速建立神經連結後進入突觸修剪 Synaptic pruning，僅保留實際使用的連結），不符合題幹 NOT supported 的要求。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Young infants show an innate preference for faces, and refusing eye contact often predicts later impairments in social and language skills.",
+                              "isCorrect": false,
+                              "trapType": "double_negative",
+                              "explanationZh": "此敘述「正確」（L08 p.11：嬰兒天生偏好人臉，拒絕眼神接觸常預測日後社交與語言發展障礙），不符合 NOT 的要求。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "In Ainsworth's framework, resistant infants stay indifferent to caregiver departure and return, whereas avoidant infants cling yet reject comfort.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！本題選「不受支持（NOT supported）」的錯誤陳述——L08 p.39 剛好相反：對照顧者離開與返回表現冷漠無動於衷的是「逃避型（Avoidant）」，而緊黏卻在重逢時推拒安撫的才是「反抗型（Resistant）」！"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Among Baumrind's four parenting styles, authoritative parenting—combining high warmth, clear rules, and open communication—yields the best outcomes.",
+                              "isCorrect": false,
+                              "trapType": "double_negative",
+                              "explanationZh": "此敘述「正確」（L08 p.40：權威民主型 Authoritative 兼具高溫暖、明確規則、合理要求與開放溝通，帶來最佳發展結果），不符合 NOT 的要求。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "C"
+                          ],
+                          "takeawayZh": "高頻 NOT 題防陷阱：Avoidant＝冷漠無感、不以照顧者為安全基地；Resistant＝黏人卻拒絕重逢安撫——兩者絕不可對調（L08 p.39）！",
+                          "bookRef": {
+                            "inBook": true,
+                            "section": "§9.3 Stages of Development (Attachment & Parenting)",
+                            "pages": "pp. 304–324",
+                            "note": null
+                          }
+                        },
+                        {
+                          "id": "ch09-ln-p1-12",
+                          "chapterId": "ch09",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L08 p.42–45",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 8,
+                            "lecture": "L08",
+                            "pages": "p.42–45",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap",
+                            "direction_reversal"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "Three members of a Hong Kong family illustrate adult developmental concepts from Lecture 8: (1) 24-year-old Wing resolves a workplace dilemma by integrating logic with colleagues' emotions, concluding that the best course 'depends on the situation'; (2) 52-year-old Uncle Wai feels disconnected, unproductive, and dissatisfied because he has contributed little to guiding younger people; (3) 78-year-old Grandma Fung takes longer to master a new smartphone app than before, yet effortlessly recalls historical idioms and reflects on her life with deep satisfaction and accomplishment. Which combination best describes Wing, Uncle Wai, and Grandma Fung?",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Wing: Formal operations; Uncle Wai: Despair; Grandma Fung: Declining crystallized intelligence paired with Erikson's generativity",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "三項皆誤！整合邏輯與情緒且視情境而定（\"it depends\"）屬第 5 階段後形式思維；中年無生產力與疏離是停滯（Stagnation）；老年下降的是流動智力（Fluid），且老年期對生命滿意是自我統整（Integrity）。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Wing: Postformal critical thinking; Uncle Wai: Stagnation; Grandma Fung: Declining fluid, steady crystallized intelligence with integrity",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "三代完全精準！(1) L08 p.42：後形式階段（Postformal / critical thinking）整合邏輯與情緒並採情境依賴思考（\"it depends\"）；(2) L08 p.43：Erikson 中年危機中感到疏離、缺乏生產力與不滿屬於 Stagnation；(3) L08 p.44–45：老年期流動智力下降（學新 App 變慢）、晶體智力穩定或上升（成語詞彙），滿意回顧一生為 Integrity。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "Wing: Postformal critical thinking; Uncle Wai: Generativity; Grandma Fung: Steady fluid, declining crystallized intelligence with despair",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "後兩位完全反轉！Uncle Wai 缺乏貢獻與疏離是「Stagnation」而非 Generativity；Grandma Fung 是流動智力下降、晶體智力穩定，且對一生滿意屬「Integrity」而非 Despair。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Wing: Concrete operations; Uncle Wai: Stagnation; Grandma Fung: Declining fluid, steady crystallized intelligence paired with despair",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "首尾皆誤：Wing 24 歲展現的是整合邏輯與情緒的後形式批判思維（p.42）；Grandma Fung 懷抱成就與滿意回顧一生是 Integrity，而非充滿遺憾苦澀的 Despair（p.45）。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "B"
+                          ],
+                          "takeawayZh": "L08 成年三階段速記：青年期＝Postformal（整合邏輯情緒＋「it depends」＋critical thinking，p.42）；中年＝Generativity vs Stagnation（p.43）；老年＝Fluid 降 / Crystallized 穩＋Integrity vs Despair（p.44–45）！",
+                          "bookRef": {
+                            "inBook": true,
+                            "section": "§9.2–9.3 Lifespan Theories & Adulthood",
+                            "pages": "pp. 296–324",
+                            "note": null
+                          }
+                        },
+                        {
+                          "id": "ch09-ln-p2-03",
+                          "chapterId": "ch09",
+                          "part": "II",
+                          "type": "multi",
+                          "sectionRef": "Notes L08 p.4–6, 8–12",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 8,
+                            "lecture": "L08",
+                            "pages": "p.4–6, 8–12",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "direction_reversal",
+                            "one_word_poison"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "A Hong Kong maternal-and-child health clinic reviews early physical, sensory, and neurological development from Lecture 8. Which of the following statements are accurate? (Select all that apply; there may be more than one or no correct answers.)",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Typical human pregnancy spans 37 to 42 weeks (about 40 weeks), progressing from the zygote stage (weeks 1–2) to the embryo stage (weeks 3–8) and the fetus stage (week 9 until birth).",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！完全吻合 L08 p.4：典型孕期約 40 週（37–42 週屬正常），三階段為 Zygote（第 1–2 週，快速有絲分裂）、Embryo（第 3–8 週）、Fetus（第 9 週至出生）。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Healthy neonates sleep roughly 16 to 18 hours per day and display survival reflexes including rooting, sucking, gag, Moro, Babinski, grasping, and stepping reflexes.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！L08 p.6 完整列出此七項新生兒先天生存反射及每天 16–18 小時睡眠活動特徵。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "Newborns are insensitive to odors until 6 months of age, cannot hear until after delivery, and strongly prefer lower-frequency sounds over higher-frequency sounds.",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "錯誤（三項感官事實全反）！L08 p.11 明言新生兒嗅覺高度敏銳並能以氣味辨認母親、胎兒自「孕期第 7 個月」即聽覺良好，且嬰兒偏好「較高頻（higher-frequency）」聲音。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "In Lecture 8's brain CT comparison of 3-year-olds, extreme neglect is associated with markedly smaller brain volume and enlarged ventricles, illustrating the 'use it or lose it' pruning principle.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！L08 p.9（《Psychological Science》Fig. 9.7）對照正常與極端忽視 3 歲兒童腦部 CT（明顯腦萎縮與腦室擴大），呼應 L08 p.12「用進廢退（use it or lose it）」突觸修剪原則。"
+                            },
+                            {
+                              "id": "E",
+                              "text": "Although alcohol can cause Fetal Alcohol Spectrum Disorders (FASD), viruses such as HIV, herpes, and rubella are excluded from teratogens because they are biological rather than chemical agents.",
+                              "isCorrect": false,
+                              "trapType": "one_word_poison",
+                              "explanationZh": "錯誤（排除條款為假）！L08 p.5 明確定義 Teratogen 包含「生物、化學或環境危害」，並點名病毒（HIV、herpes、rubella）與藥物、輻射皆屬於致畸原。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "A",
+                            "B",
+                            "D"
+                          ],
+                          "takeawayZh": "L08 p.4–12 早期發展檢核：37–42 週＋三階段；睡 16–18 小時＋七反射；嗅覺靈敏／孕期第 7 個月聽覺佳／愛高頻聲；3 歲極端忽視腦萎縮（use it or lose it）；病毒 HIV/herpes/rubella 均屬致畸原！",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        },
+                        {
+                          "id": "ch09-ln-p2-04",
+                          "chapterId": "ch09",
+                          "part": "II",
+                          "type": "multi",
+                          "sectionRef": "Notes L08 p.17–18, 26, 28, 30, 33–34, 40",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 8,
+                            "lecture": "L08",
+                            "pages": "p.17–18, 26, 28, 30, 33–34, 40",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "A CUHK developmental psychology seminar compares Piaget's cognitive stages with modern infant studies and parenting frameworks from Lecture 8. Which of the following statements are accurate? (Select all that apply; there may be more than one or no correct answers.)",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "In Piaget's sensorimotor stage (birth to 2 years), infants explore through senses and motor actions, develop object permanence, and show stranger anxiety when unable to assimilate an unfamiliar face into an existing schema.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！L08 p.17–18 明確列出感覺動作期特徵：透過感官與動作探索、發展物體恆存，並因無法將陌生人臉孔同化（assimilate）至既有基模而產生陌生人焦慮（Stranger anxiety）。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Concrete operational children (ages 7–11) can arrange toys in height order (seriation), classify objects, and grasp reversibility, yet still struggle with abstract hypothetical prompts like the Third-Eye Question.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！完全吻合 L08 p.26 & p.28：具體運思期（7–11 歲）已掌握按身高排序（seriation）、分類、守恆與可逆性，但在抽象假設題（如第三隻眼問題）仍受限於具體思維。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "In Renée Baillargeon's violation-of-expectation car-and-ramp study, infants react to an impossible event in which a toy car appears to roll straight through a solid block placed directly on the track.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！L08 p.33 呈現 Renée Baillargeon 斜坡小車實驗：當實心方塊放在軌道「上」而小車看似穿過方塊（Impossible event）時，嬰兒表現出違背預期反應，證明其理解基本物理規律。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Among Diana Baumrind's four parenting styles, permissive parents combine low warmth with rigid, strict discipline, whereas authoritarian parents combine high warmth with few rules and let 'children run the show.'",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "錯誤（兩教養風格完全對調）！L08 p.40 指出：低溫暖、高服從、僵硬嚴厲管教是「專制型（Authoritarian）」；高溫暖、低要求、讓孩子主導（\"children run the show\"）才是「放任溺愛型（Permissive）」。"
+                            },
+                            {
+                              "id": "E",
+                              "text": "Modern research challenges Piaget by showing object permanence within the first few months, early infant counting in Karen Wynn's (1992) toy paradigm, and naïve theories before extensive interactive experience.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！L08 p.30 與 p.34 指出物體恆存早於出生頭幾個月即出現（非 8–9 個月）、Karen Wynn (1992) 玩偶實驗證實嬰兒具早期計數能力，且 Naïve theories 主張幼兒在互動經驗前即對核心領域具初步理解。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "A",
+                            "B",
+                            "C",
+                            "E"
+                          ],
+                          "takeawayZh": "L08 認知與教養必考辨析：Stranger anxiety＝無法同化陌生臉孔；具體運思＝排序／分類／可逆但卡關第三隻眼；Baillargeon 斜坡小車＋Wynn 計數＋Naïve theories 挑戰 Piaget；Authoritarian（低暖嚴管）≠ Permissive（高暖少規）！",
+                          "bookRef": {
+                            "inBook": true,
+                            "section": "§9.2–9.3 Cognitive & Social Development",
+                            "pages": "pp. 296–324",
+                            "note": null
+                          }
+                        },
+                        {
+                          "id": "ch09-ln-p2-05",
+                          "chapterId": "ch09",
+                          "part": "II",
+                          "type": "multi",
+                          "sectionRef": "Notes L08 p.13, 41–45",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 8,
+                            "lecture": "L08",
+                            "pages": "p.13, 41–45",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap",
+                            "absolute_wording",
+                            "direction_reversal"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "Evaluate all five statements below carefully against Lecture 8. Which statement(s) is/are TRUE? (Select all that apply; note that there may be more than one correct answer, or NO correct answers.)",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Among educational perspectives on nature and nurture, Nativists argue that children begin as blank slates (tabula rasa) whose abilities are shaped strictly by external stimulation rather than innate capacities.",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "錯誤（學派對調）！L08 p.13 指出「Behaviorists（行為論者）」才主張白板論（blank slate / tabula rasa）；「Nativists（天賦論者）」主張兒童生來即具先天能力（常見於語言發展理論）。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Postformal thought—the fifth cognitive stage in emerging and young adulthood—trains adults to separate logic completely from emotion and conclude that complex questions always have one absolute answer.",
+                              "isCorrect": false,
+                              "trapType": "absolute_wording",
+                              "explanationZh": "錯誤（完全相反＋絕對化字眼）！L08 p.42 明示後形式思維「整合邏輯與情緒（integrates logic with emotion）」，採情境依賴（\"it depends\"），並體認複雜問題的答案「極少是絕對的（rarely absolute）」。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "During adolescence, substantial gray matter growth peaks between ages 11 and 12, and the Mismatch model attributes elevated teen risk-taking to a brain that responds more vigorously to pleasure and reward than an adult brain.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！完全吻合 L08 p.41：青春期灰質大幅增長於 11–12 歲達高峰，且 Mismatch model 指出青少年大腦對愉悅與獎賞的反應較成人更劇烈，使冒險行為常壓過較佳的理性判斷。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "During midlife, men typically show a steep decline in testosterone alongside rising sperm quantity, while Erikson's midlife psychosocial crisis of Integrity vs. Despair centers on mentoring younger generations.",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "錯誤（雙重反轉與錯置）！L08 p.43 指出中年男性「精子量減少（reduced sperm quantity）」，但「睪固酮幾乎沒有下降（little to no decrease in testosterone）」；且中年期 Erikson 危機是「Generativity vs. Stagnation」（Integrity vs. Despair 屬老年期，p.45）。"
+                            },
+                            {
+                              "id": "E",
+                              "text": "In late adulthood, the human brain reaches full maturity around age 18 and loses roughly 35% of its weight by age 80, causing crystallized intelligence to decline sharply while fluid intelligence improves.",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "錯誤（數字與智力趨勢全反）！L08 p.44 明確標出大腦約於「25 歲」成熟、至 80 歲約減重「5%」（非 35%），且老年下降的是「流動智力（Fluid）」，「晶體智力（Crystallized）」維持穩定或持續提升。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "C"
+                          ],
+                          "takeawayZh": "高難度單一正確項 Part II 檢核（僅 C 為真）：Nativists＝先天能力（非白板）；Postformal＝整合邏輯情緒且 rarely absolute；灰質峰＝11–12 歲＋Mismatch model；中年男少精但睪固酮幾無降＋Generativity；腦 25 歲成熟、80 歲少 5%、Fluid 降而 Crystallized 穩！",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        }
                   ]
 }

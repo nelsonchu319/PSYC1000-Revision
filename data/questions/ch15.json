@@ -2092,6 +2092,670 @@
                                                  "E"
                                              ],
                           "takeawayZh":  "L11 情緒×人格雙核心總檢：Bipolar 男女均等 (~1%, 70–80% 遺傳) vs MDD 女 2 倍；Cluster A＝Paranoid、B＝APD/BPD/NPD、C＝OCPD；APD 看 PFC/杏仁核、BPD 看怕遺棄與 ~70% 童年創傷！"
+                      },
+                  {
+                          "id": "ch15-ln-p1-09",
+                          "chapterId": "ch15",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L11 p.23, p.30, p.35, p.37 (Clinical Duration Thresholds & Differential Diagnosis)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 11,
+                              "lecture": "L11",
+                              "pages": "p.23, p.30, p.35, p.37",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": true,
+                              "section": "§15.4, §15.6 & §15.7 Anxiety, PTSD & Mood Disorders",
+                              "pages": "pp. 558–579",
+                              "note": null
+                          },
+                          "trapTypes": [
+                              "concept_swap",
+                              "direction_reversal"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "A Shatin outpatient psychiatric triage clinic summarizes four newly evaluated Hong Kong adults in the table below. Applying Lecture 11's DSM-5-TR duration thresholds and core symptom criteria, which row-by-row classification best matches Patients W, X, Y, and Z?",
+                          "table": {
+                              "headers": [
+                                  "Patient",
+                                  "Symptom Duration",
+                                  "Core Clinical Features",
+                                  "Contextual / Biological Note"
+                              ],
+                              "rows": [
+                                  [
+                                      "Patient W",
+                                      "12 days",
+                                      "Nightmares, intrusive memories, hypervigilance",
+                                      "Follows Tai Po highway crash; rewatches crash clips online"
+                                  ],
+                                  [
+                                      "Patient X",
+                                      "10 days",
+                                      "2-hr sleep need, pressured speech, flight of ideas",
+                                      "Grandiose investment spree; impulsive financial risk-taking"
+                                  ],
+                                  [
+                                      "Patient Y",
+                                      "3 weeks",
+                                      "Depressed mood, anhedonia, fatigue, worthlessness",
+                                      "Meets 5+ symptoms; disrupted REM sleep architecture"
+                                  ],
+                                  [
+                                      "Patient Z",
+                                      "8 months",
+                                      "Excessive, disproportionate worry across daily life",
+                                      "Persistent future apprehension impairing coursework"
+                                  ]
+                              ]
+                          },
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "W: PTSD; X: Bipolar Mania; Y: Major Depressive Episode; Z: Acute Stress Disorder.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "時間切點反轉！L11 p.37 明確規定創傷症狀少於 1 個月（12 天）屬 Acute Stress 而非 PTSD（需 >1 個月）；且持續 8 個月的過度日常擔憂符合焦慮障礙（≥6 個月，p.35），而非急性壓力。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "W: Acute Stress; X: Bipolar Mania; Y: Major Depressive Episode; Z: Anxiety Disorder (GAD).",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "完全正確！四項時間門檻全數精準吻合 L11：W 創傷後 12 天（<1 個月）＋反覆看車禍片（Secondary Media Exposure）＝Acute Stress（p.37）；X 持續 10 天（≥1 週）睡眠需求降＋語速急迫＋思緒奔逸＋誇大衝動＝Bipolar Mania（p.23）；Y 持續 3 週（≥2 週）且 ≥5 症狀含憂鬱／失樂＝Major Depressive Episode（p.28, 30）；Z 持續 8 個月（≥6 個月）過度未來擔憂＝Anxiety Disorder / GAD（p.34–35）。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "W: Acute Stress; X: Major Depressive Episode; Y: Bipolar Mania; Z: Anxiety Disorder (GAD).",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "X 與 Y 的躁期與鬱期剛好對調！X 展現睡眠需求下降、語速急迫與誇大衝動（持續 10 天 ≥1 週）是 Bipolar Mania（p.23）；Y 持續 3 週憂鬱、失樂與 REM 睡眠失調才是 Major Depressive Episode（p.28, 30）。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "W: PTSD; X: Anxiety Disorder (GAD); Y: Major Depressive Episode; Z: Bipolar Mania.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "三項錯配！W 僅 12 天（未滿 1 個月）不構成 PTSD；X 為 ≥1 週的躁期發作非 GAD；Z 持續 8 個月對未來瑣事的過度擔憂屬焦慮障礙（≥6 個月）而非躁期。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "B"
+                          ],
+                          "takeawayZh": "L11 四大必背時間門檻速查表：Mania ≥1 週（p.23）、MDD ≥2 週且 ≥5 症狀（p.30）、Acute Stress <1 個月 vs PTSD >1 個月（p.36–37）、Anxiety Disorders ≥6 個月（p.35）！"
+                      },
+                      {
+                          "id": "ch15-ln-p1-10",
+                          "chapterId": "ch15",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L11 p.7–8, p.15 (Public Stigma, Legal Term 'Insanity' & Biopsychosocial Model)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 11,
+                              "lecture": "L11",
+                              "pages": "p.7–8, p.15",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": false,
+                              "section": null,
+                              "pages": null,
+                              "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          },
+                          "trapTypes": [
+                              "concept_swap",
+                              "one_word_poison"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "Three episodes unfold during a Hong Kong mental health seminar at CUHK. Case 1: After seeing sensational news clips about the Hollywood Plaza incident, a resident insists that anyone with a psychiatric diagnosis must be violent and dangerous. Case 2: In a High Court trial, a defense barrister argues the accused acted under 'insanity,' prompting a psychiatrist to clarify that the term addresses legal responsibility rather than a clinical diagnosis. Case 3: A clinical team evaluates a patient's depression by integrating neurobiological impairment, illness behaviors, and societal sickness roles. Which classification best matches Cases 1, 2, and 3?",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Case 1: Diagnostic inflation; Case 2: Clinical syndrome (Kraepelin); Case 3: Supernatural perspective.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "三項皆錯置！將所有精神疾病患者污名化為暴力危險份子屬公共污名（Public stigma，p.7）；insanity 是法律術語而非 Kraepelin 臨床症候群；整合生物—心理—社會三層面的是 Engel 生物心理社會模型，非超自然觀點。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Case 1: Public stigma; Case 2: DSM-5-TR psychotic diagnosis; Case 3: Purely biological perspective.",
+                                  "isCorrect": false,
+                                  "trapType": "one_word_poison",
+                                  "explanationZh": "Case 2 與 Case 3 皆錯！L11 p.8 明確提醒「Insanity」是法律名詞而非 DSM-5-TR 臨床診斷；Case 3 同時考量生物受損、心理疾病行為與社會角色，屬於生物心理社會模型而非純生物觀點。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Case 1: Public stigma; Case 2: Legal term (not clinical diagnosis); Case 3: Biopsychosocial model (Engel).",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "完全正確！Case 1 直接對應 L11 p.7 香港荷里活廣場新聞與社區污名（Public stigma vs. clinical reality）；Case 2 對應 L11 p.8「Insanity 是法律術語而非臨床診斷」；Case 3 對應 L11 p.15 Engel (1977) 生物心理社會模型（生物受損、心理疾病行為、社會病患角色）。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Case 1: Social deviance criterion; Case 2: Legal term (not clinical diagnosis); Case 3: Dimensional RDoC model.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "Case 1 與 Case 3 混淆！Case 1 呈現的是媒體報導加劇的公眾污名（Public stigma，p.7），而非單純違反社會規範；Case 3 明確描述 Engel (1977) 的 Biopsychosocial Model 三要素（p.15），而非 NIMH RDoC。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "C"
+                          ],
+                          "takeawayZh": "L11 開篇三大必考辨析：荷里活廣場案例＝Public stigma（p.7）；Insanity＝法律術語絕非臨床診斷（p.8）；生物受損＋心理疾病行為＋社會角色＝Engel Biopsychosocial Model（p.15）。"
+                      },
+                      {
+                          "id": "ch15-ln-p1-11",
+                          "chapterId": "ch15",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L11 p.14, p.16–17, p.32–33, p.54–55 (Assessment, Classification & DSM Controversies)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 11,
+                              "lecture": "L11",
+                              "pages": "p.14, p.16–17, p.32–33, p.54–55",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": true,
+                              "section": "§15.2 Diagnosing and Classifying Psychological Disorders",
+                              "pages": "pp. 552–554",
+                              "note": null
+                          },
+                          "trapTypes": [
+                              "double_negative",
+                              "direction_reversal",
+                              "one_word_poison"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "A CUHK clinical psychology postgraduate prepares a briefing sheet summarizing Lecture 11's sections on clinical assessment, historical classification, and critical perspectives on the DSM. Which of the following statements is NOT consistent with Lecture 11?",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Clinical assessment integrates self-reports, behavioral observations, and interviews to inform diagnosis, treatment planning, and ongoing re-evaluation.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "此句正確（故非本題 NOT 答案）！完全符合 L11 p.16 實務框架：Self-reports ＋ Observations ＋ Interviews → Assessment → Diagnosis → Treatment ↔ Ongoing assessment。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Emil Kraepelin advanced modern psychiatric classification in the 1800s by grouping co-occurring symptoms into distinct clinical syndromes.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "此句正確（故非本題 NOT 答案）！L11 p.17 明確介紹 Emil Kraepelin（1800 年代）將共同出現的症狀歸納為症候群（syndromes），奠定現代醫學分類基礎。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Removing the bereavement exclusion in DSM-5 sparked debate over medicalizing normal grief and increasing false-positive depression diagnoses.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "此句正確（故非本題 NOT 答案）！L11 p.32 明確指出 DSM-5 移除喪親排除條款（Bereavement Exclusion Removal）引發過度醫療化正常悲傷、增加偽陽性與診斷通膨的爭議。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Because DSM-5-TR categories rely on objective biological lab tests, researchers agree arbitrary cutoffs never miss subthreshold distress.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確（本句最不符合 L11，為 NOT 題正答）！L11 p.14、p.33 與 p.54–55 明確指出：研究者承認完全客觀標準的困難，且 DSM 屬於基於症狀檢核表的類別式分類，其任意切分點（arbitrary cutoffs）容易漏掉次閾值困擾（subthreshold distress），因此才提出 RDoC 等維度式替代框架。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "D"
+                          ],
+                          "takeawayZh": "遇到 NOT 題先逐項標註 T/F！L11 對 DSM 的核心批判正是「缺乏客觀生物檢驗＋類別切分點任意且易漏掉次閾值困擾（subthreshold distress）」（p.14, 33, 54–55）。"
+                      },
+                      {
+                          "id": "ch15-ln-p1-12",
+                          "chapterId": "ch15",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L11 p.34–35 (Adaptive Fear vs. Anxiety & Anxiety Disorders)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 11,
+                              "lecture": "L11",
+                              "pages": "p.34–35",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": true,
+                              "section": "§15.4 Anxiety Disorders",
+                              "pages": "pp. 558–563",
+                              "note": null
+                          },
+                          "trapTypes": [
+                              "concept_swap",
+                              "direction_reversal",
+                              "one_word_poison"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "Walking near CUHK's Chung Chi pond at dusk, Siu Hei freezes and leaps backward when a venomous snake slithers directly across his path. That same week, his roommate Ka Wing feels moderate tension about an upcoming internship interview next month, prompting him to prepare thoroughly. Meanwhile, their classmate Tiffany has endured excessive, disproportionate worry across everyday situations for nine months, severely disrupting her sleep and coursework. Which distinction from Lecture 11 best differentiates Siu Hei, Ka Wing, and Tiffany?",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Siu Hei shows fear of an immediate threat; Ka Wing shows adaptive moderate anxiety; Tiffany meets the ≥6-month anxiety-disorder threshold.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "完全正確！L11 p.34–35 明確區分：(1) Fear＝面對當下真實威脅的即時戰逃反應（毒蛇）；(2) Anxiety＝對潛在未來威脅的擔憂，且「適度焦慮具適應價值（警覺、準備、安全）」；(3) Anxiety Disorders＝過度、不成比例且持續 ≥6 個月（Tiffany 達 9 個月且功能受損）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Siu Hei shows adaptive moderate anxiety; Ka Wing shows fear of an immediate threat; Tiffany meets the ≥6-month anxiety-disorder threshold.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "Fear 與 Anxiety 剛好對調！面對眼前毒蛇的瞬間反應是 Fear（immediate real threat）；面對下個月面試的未來擔憂並促使充分準備才是適度 Anxiety（potential future threats，p.34）。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Siu Hei shows an acute stress disorder; Ka Wing shows maladaptive panic; Tiffany fails anxiety-disorder criteria because worry lasted under one year.",
+                                  "isCorrect": false,
+                                  "trapType": "one_word_poison",
+                                  "explanationZh": "三項皆錯！遇到毒蛇瞬間跳開屬正常的 Fear 戰逃反應；Ka Wing 的適度擔憂促使準備屬具適應價值的焦慮；且焦慮障礙的時間門檻為「≥6 個月」（p.35），Tiffany 已達 9 個月完全符合標準。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Siu Hei shows fear of a future threat; Ka Wing shows clinical GAD; Tiffany shows normal apprehension because anxiety disorders require ≥2 years.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "定義與門檻全錯！Fear 針對「當下立即威脅」而非未來威脅；適度焦慮具正向適應價值並非臨床 GAD；焦慮障礙門檻是「≥6 個月」而非 ≥2 年（p.34–35）。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "A"
+                          ],
+                          "takeawayZh": "L11 p.34–35 恐懼與焦慮三層區分：Fear＝當下真實威脅；Moderate Anxiety＝未來潛在威脅＋具適應價值（助準備與警覺）；Anxiety Disorders＝過度不成比例且持續 ≥6 個月（最常見類別，終身 ~25–30%）。"
+                      },
+                      {
+                          "id": "ch15-ln-p1-13",
+                          "chapterId": "ch15",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L11 p.27–28, p.31 (MDD Cognitive/Biological Etiology & SSRI Neuroplasticity)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 11,
+                              "lecture": "L11",
+                              "pages": "p.27–28, p.31",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": true,
+                              "section": "§15.7 Mood Disorders",
+                              "pages": "pp. 570–579",
+                              "note": null
+                          },
+                          "trapTypes": [
+                              "concept_swap",
+                              "direction_reversal",
+                              "one_word_poison"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "Wing Yan, a Year-3 CUHK student diagnosed with Major Depressive Disorder, repetitively dwells every night on her flaws and past academic mistakes, views herself, the world, and her future negatively, and shows elevated cortisol alongside disrupted REM sleep architecture. Five days after starting an SSRI alongside CBT, she worries the medication has failed because her mood has not lifted yet. Which explanation from Lecture 11 best accounts for Wing Yan's profile?",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Her dwelling reflects compulsive rituals, elevated cortisol lowers REM disruption, and SSRIs normally deliver full depressive relief within 48 hours of dosing.",
+                                  "isCorrect": false,
+                                  "trapType": "one_word_poison",
+                                  "explanationZh": "機制與藥理時間皆錯！反覆沉溺於缺點與過錯是反芻思考（Rumination，非 OCD 儀式）；皮質醇升高與 REM 睡眠失調同為 MDD 生物指標；且 SSRI 臨床見效需 2–4 週，絕非 48 小時（p.27–28, 31）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Her dwelling reflects rumination and Beck's cognitive triad, HPA/REM dysregulation marks MDD biology, and SSRIs need 2–4 weeks for neuroplasticity-linked relief.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "完全正確！精準整合 L11 p.27–28 與 p.31：反覆咀嚼負面念頭＝Rumination（女性較常見）；對自我／世界／未來皆負面＝Beck's Cognitive Triad；皮質醇升高（HPA 軸）與 REM 睡眠結構受擾＝MDD 生物指標；SSRI 雖很快提高突觸血清素，但臨床症狀緩解需 2–4 週（與神經可塑性 neuroplasticity 有關），故第 5 天尚未見效屬正常現象。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Her dwelling reflects grandiose mania, suppressed cortisol drives MDD sleep changes, and SSRI monotherapy reliably outperforms combined medication plus CBT.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "三項全反！Wing Yan 呈現的是負面反芻非誇大躁期；MDD 伴隨的是皮質醇「升高（elevated）」而非抑制；且中重度 MDD 以藥物＋CBT 合併療法（Combined Approach）緩解率最高（p.28, 31）。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Her dwelling reflects external unstable attributions, MDD carries ~80% heritability like bipolar disorder, and SSRIs relieve mood only after six months.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "歸因、遺傳率與見效期皆錯！絕望理論（Hopelessness Theory）指向「內在、穩定、全面（internal, stable, global）」歸因（p.27）；MDD 遺傳率屬中度 ~35–40%（~70–80% 是雙相障礙，p.24, 28）；SSRI 臨床緩解約需 2–4 週非 6 個月。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "B"
+                          ],
+                          "takeawayZh": "MDD 講義核心鏈（L11 p.27–28, 31）：Rumination（女性常見）＋ Beck 三元組（自我／世界／未來）＋ 絕望歸因（內在／穩定／全面）＋ 中度遺傳（~35–40%）＋ 高皮質醇與 REM 睡眠失調 ＋ SSRI 2–4 週神經可塑性見效！"
+                      },
+                      {
+                          "id": "ch15-ln-p1-14",
+                          "chapterId": "ch15",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L11 p.44–46 (Schizophrenia Symptoms, Dopamine Pathways, Pruning & Cannabis)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 11,
+                              "lecture": "L11",
+                              "pages": "p.44–46",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": true,
+                              "section": "§15.8 Schizophrenia",
+                              "pages": "pp. 580–585",
+                              "note": null
+                          },
+                          "trapTypes": [
+                              "concept_swap",
+                              "direction_reversal",
+                              "absolute_wording"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "Raised in a densely populated urban district and using cannabis heavily since age 15, 20-year-old Alex begins hearing critical voices commenting on his actions and insists classmates are beaming commands into his phone. Over the next six months, he also stops initiating daily routines, speaks only in terse one-word replies, and shows minimal facial expression. Applying Lecture 11's model of schizophrenia, which interpretation is most accurate?",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Voices and delusions are negative symptoms from prefrontal dopamine excess, whereas avolition and alogia are positive symptoms linked to limbic underactivity.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "正負症狀與腦區多巴胺方向全面反轉！聽幻覺與妄想屬「正性症狀（excesses）」，與邊緣系統（limbic）多巴胺過度活躍有關；無動機（avolition）、貧語（alogia）與情感平淡屬「負性症狀（deficits）」，與前額葉皮質（PFC）多巴胺活性不足有關（p.44–45）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "All of Alex's symptoms are positive excesses caused solely by genetics (~100% identical-twin concordance), with urban stress and cannabis playing negligible roles.",
+                                  "isCorrect": false,
+                                  "trapType": "absolute_wording",
+                                  "explanationZh": "基因決定論錯誤！L11 p.45–46 指出同卵雙胞胎一致率僅約「~50%」（非 100%），證明環境與素質—壓力因子（含都市成長、少數群體壓力、青少年重度使用大麻）具關鍵影響，且 avolition/alogia/flat affect 屬負性症狀。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Voices and delusions are positive symptoms (limbic dopamine overactivity), avolition/alogia/flat affect are negative symptoms (prefrontal underactivity), and heavy adolescent cannabis roughly doubles risk.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "完全正確！完整吻合 L11 p.44–46：聽幻覺（最常見幻覺類型）與妄想＝Positive symptoms（邊緣系統多巴胺過度活躍）；無動機（avolition）、貧語（alogia）與情感平淡（flat affect）＝Negative symptoms（PFC 多巴胺不足）；且青少年重度使用大麻會使脆弱個體的精神病風險約「加倍（doubles）」，並與都市成長等環境壓力互動。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Voices reflect excessive adolescent synaptic growth rather than disrupted pruning, while heavy adolescent cannabis use halves psychosis risk in vulnerable young adults.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "神經發育與大麻效應雙重反轉！L11 p.45 明確指出思覺失調症涉及「青春期突觸修剪異常（disrupted synaptic pruning during adolescence）」；L11 p.46 指出青少年重度使用大麻會使高風險族群的精神病風險「加倍（doubles）」而非減半。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "C"
+                          ],
+                          "takeawayZh": "思覺失調症黃金三條（L11 p.44–46）：正性（幻聽／妄想）＝Limbic DA↑；負性（無動機／貧語／情感平淡）＝PFC DA↓；MZ ~50% ＋ 青春期突觸修剪異常 ＋ 青少年重度大麻使風險加倍＋都市壓力！"
+                      },
+                      {
+                          "id": "ch15-ln-p1-15",
+                          "chapterId": "ch15",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L11 p.47–53 (ASD vs. ADHD Neurobiology & Clinical Presentations)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 11,
+                              "lecture": "L11",
+                              "pages": "p.47–53",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": true,
+                              "section": "§15.10 Disorders in Childhood",
+                              "pages": "pp. 587–592",
+                              "note": null
+                          },
+                          "trapTypes": [
+                              "concept_swap",
+                              "one_word_poison"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "Two primary-school children are evaluated at a Hong Kong child assessment center. Case 1 (6-year-old boy): Avoids eye contact, struggles to infer peers' false beliefs (Theory of Mind), insists on identical MTR train lineups, and showed unusually rapid early infant brain growth. Case 2 (8-year-old girl): Chronically loses worksheets, daydreams during math lessons, and struggles to sustain focus on multi-step instructions without physical restlessness or impulsivity. Which pairing from Lecture 11 best distinguishes Case 1 and Case 2?",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Case 1: ASD (early brain overgrowth, altered cortical minicolumns); Case 2: ADHD Predominantly Inattentive (delayed cortical maturation, prefrontal-striatal dopamine reduction).",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "完全正確！Case 1 具備 ASD 兩大核心（社交溝通／心智理論延遲＋侷限重複行為）與早期大腦過度生長、皮質微柱組織改變（L11 p.47–49）；Case 2 僅顯著專注力不足而無過動衝動，精準符合 ADHD 三大表現型中的「Predominantly Inattentive」，其神經機制為皮質成熟延遲與前額葉—紋狀體多巴胺訊號降低（L11 p.52–53）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Case 1: ASD (delayed cortical maturation, prefrontal-striatal dopamine reduction); Case 2: ADHD Predominantly Hyperactive-Impulsive (early brain overgrowth, altered cortical minicolumns).",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "神經生物特徵與 ADHD 亞型全部對調！早期大腦過度生長與皮質微柱改變是 ASD（p.49）；皮質成熟延遲與前額葉—紋狀體多巴胺降低是 ADHD（p.53）；且 Case 2 無過動衝動，屬 Predominantly Inattentive 非 Hyperactive-Impulsive。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Case 1: Childhood schizophrenia (disrupted adolescent pruning, enlarged ventricles); Case 2: Normal daydreaming because ADHD requires both inattention and overt physical hyperactivity.",
+                                  "isCorrect": false,
+                                  "trapType": "one_word_poison",
+                                  "explanationZh": "雙重錯誤！Case 1 是典型自閉症類群障礙（ASD，非思覺失調）；Case 2 踩了常見迷思——L11 p.52 明確列出 ADHD 有三大表現型，即使沒有外顯過動衝動，仍可診斷為 Predominantly Inattentive！"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Case 1: ASD (vaccine-triggered neuroinflammation cured by stimulants); Case 2: ADHD Combined presentation (low ~20% heritability, normal prefrontal and basal ganglia volume).",
+                                  "isCorrect": false,
+                                  "trapType": "one_word_poison",
+                                  "explanationZh": "多重錯誤！科學共識證實疫苗與 ASD 無關且 ASD 無藥物治癒（p.50–51）；ADHD 具高遺傳率（~70–80%）且伴隨前額葉、基底核與杏仁核體積較小（p.53），且 Case 2 非 Combined 表現型。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "A"
+                          ],
+                          "takeawayZh": "神經發育雙雄對比（L11 p.47–53）：ASD＝Theory of Mind 延遲＋早期大腦過度生長＋皮質微柱改變；ADHD＝三大表現型（可純不專注！）＋70–80% 遺傳＋皮質成熟延遲＋前額葉—紋狀體多巴胺降低！"
+                      },
+                      {
+                          "id": "ch15-ln-p2-04",
+                          "chapterId": "ch15",
+                          "part": "II",
+                          "type": "multi",
+                          "sectionRef": "Notes L11 p.36–37, p.39–43 (PTSD Clusters, Secondary Media, OCD vs. OCPD & Personality Disorders)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 11,
+                              "lecture": "L11",
+                              "pages": "p.36–37, p.39–43",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": true,
+                              "section": "§15.5, §15.6 & §15.11 OCD, PTSD & Personality Disorders",
+                              "pages": "pp. 564–570, pp. 592–598",
+                              "note": null
+                          },
+                          "trapTypes": [
+                              "concept_swap",
+                              "direction_reversal"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "A Hong Kong clinical workshop reviews Lecture 11's coverage of PTSD, OCD, and Personality Disorders. Which of the following statement(s) is/are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "DSM-5-TR PTSD requires symptoms persisting beyond one month across four clusters: intrusion, avoidance, negative cognitions/mood, and arousal/reactivity.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！完全對應 L11 p.36：PTSD 症狀須持續超過 1 個月（>1 month），涵蓋四大症狀群（Intrusion、Avoidance、Negative Cognitions/Mood、Arousal/Reactivity）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "In DSM-5, Obsessive-Compulsive Disorder is classified within Cluster C Personality Disorders alongside OCPD because both reflect everyday neatness and perfectionism.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "經典錯置！L11 p.43 明確強調 OCD 在 DSM-5 歸屬獨立的「OCD & Related Disorders」，與人格障礙（OCPD 屬 Cluster C）分開，且 OCD 絕非日常愛整潔或完美主義。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Repeatedly watching graphic disaster clips on news or social media constitutes secondary media exposure that can intensify post-traumatic distress.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！L11 p.37 明確指出反覆觀看血腥新聞或社群災害片段屬「Secondary Media Exposure」，會加劇創傷後困擾，故限制接觸血腥媒體是重要保護措施。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Narcissistic Personality Disorder peaks in young adulthood, correlates with social media use, and encompasses both grandiose and vulnerable clinical subtypes.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！完全對應 L11 p.42：NPD 分為 Grandiose 與 Vulnerable 兩大亞型，於成年早期達高峰且與社群媒體使用相關。"
+                              },
+                              {
+                                  "id": "E",
+                                  "text": "Antisocial Personality Disorder involves enlarged prefrontal volume and hyper-reactive amygdala, while Borderline Personality Disorder rarely co-occurs with mood or substance disorders.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "神經與共病雙雙反轉！L11 p.40 指出 APD 涉及前額葉（PFC）與杏仁核體積與活性「降低（reduced）」；L11 p.41 指出 BPD 與情緒、物質使用及飲食障礙呈「高度共病（high comorbidity）」。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "A",
+                              "C",
+                              "D"
+                          ],
+                          "takeawayZh": "本題選 A、C、D！務必牢記兩大陷阱：OCD 獨立於人格障礙且不同於 OCPD（p.43）；APD 是 PFC/杏仁核體積與活性「下降」且 BPD 具「高共病」（p.40–41）。"
+                      },
+                      {
+                          "id": "ch15-ln-p2-05",
+                          "chapterId": "ch15",
+                          "part": "II",
+                          "type": "multi",
+                          "sectionRef": "Notes L11 p.11, p.17–19, p.24, p.28, p.33, p.55 (Rosenhan, Classification, Heritability & RDoC)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 11,
+                              "lecture": "L11",
+                              "pages": "p.11, p.17–19, p.24, p.28, p.33, p.55",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": false,
+                              "section": null,
+                              "pages": null,
+                              "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          },
+                          "trapTypes": [
+                              "one_word_poison",
+                              "direction_reversal",
+                              "absolute_wording"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "Evaluate the following five statements regarding diagnostic labeling, classification manuals, mood-disorder heritability, and dimensional frameworks in Lecture 11. Which statement(s) is/are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "In Rosenhan's (1973) Part I study, all eight pseudopatients were discharged within 48 hours once hospital staff spotted their simulated hallucinations.",
+                                  "isCorrect": false,
+                                  "trapType": "one_word_poison",
+                                  "explanationZh": "史實全錯！L11 p.11 指出 Rosenhan (1973) Part I 的 8 名偽病人中有 7 名被診斷為思覺失調症，住院長達 7–52 天（從未被醫護識破為偽裝）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Although Rosenhan (1973) illustrated how diagnostic labels bias clinical perception, 2019 Nature archival reviews challenged the study's factual accuracy.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！L11 p.11 特別補充 Caveat：儘管 Rosenhan 研究凸顯診斷標籤會影響臨床知覺，但 2019 年《Nature》檔案審查對該研究的事實準確性提出了質疑。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Biological etiology studies show Major Depressive Disorder carries ~70–80% heritability, far higher than Bipolar Disorder's moderate ~35–40% heritability.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "遺傳率剛好對調！L11 p.24 與 p.28 指出 Bipolar Disorder 遺傳率高達 ~70–80%，而 MDD 則屬中度遺傳率（~35–40%）。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "WHO's ICD-11 is used exclusively by U.S. experimental researchers, whereas APA's DSM-5-TR strictly mandates the five-axis multiaxial format.",
+                                  "isCorrect": false,
+                                  "trapType": "absolute_wording",
+                                  "explanationZh": "雙重錯誤！WHO 的 ICD-11 是全球臨床與流行病學標準（p.17）；且 DSM-5-TR (2022) 已「廢除」DSM-IV 的五軸系統改採非多軸架構（non-axial approach，p.18–19）。"
+                              },
+                              {
+                                  "id": "E",
+                                  "text": "NIMH's Research Domain Criteria (RDoC) advances a dimensional framework integrating genetics, neural circuits, and behavior rather than relying solely on categorical cutoffs.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！完全符合 L11 p.33 與 p.55：NIMH RDoC 是整合基因、神經迴路與行為機制的維度式替代框架，以彌補類別式症狀檢核表的侷限。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "B",
+                              "E"
+                          ],
+                          "takeawayZh": "只有 B（Rosenhan 2019 Nature 檔案質疑）與 E（NIMH RDoC 維度框架）正確！高頻陷阱：Bipolar ~70–80% 遺傳率 > MDD ~35–40%；DSM-5-TR 為非多軸！"
+                      },
+                      {
+                          "id": "ch15-ln-p2-06",
+                          "chapterId": "ch15",
+                          "part": "II",
+                          "type": "multi",
+                          "sectionRef": "Notes L11 p.31, p.45–53 (High-Precision Neurodevelopmental, Schizophrenia & MDD Audit)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 11,
+                              "lecture": "L11",
+                              "pages": "p.31, p.45–53",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": true,
+                              "section": "§15.7, §15.8 & §15.10 Mood, Schizophrenia & Childhood Disorders",
+                              "pages": "pp. 570–592",
+                              "note": null
+                          },
+                          "trapTypes": [
+                              "direction_reversal",
+                              "absolute_wording",
+                              "concept_swap"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "Carefully verify each clinical and epidemiological claim below against Lecture 11 (Psychological Disorders). Which statement(s) is/are TRUE? (Select all that apply; note that 0 to 5 options may be correct.)",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "In Hong Kong, diagnosed ASD prevalence among children under 15 is ~1.4%, whereas epidemiological estimates place true prevalence at ~0.16%.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "兩個香港數字剛好寫反！L11 p.47 指出香港 15 歲以下「確診（diagnosed）」率僅約 ~0.16%，而「推估（estimated）」真實盛行率約 ~1.4%（顯示大量未確診個案）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Because identical-twin concordance for schizophrenia reaches 100%, prenatal maternal influenza, birth complications, and urban upbringing play negligible etiological roles.",
+                                  "isCorrect": false,
+                                  "trapType": "absolute_wording",
+                                  "explanationZh": "誇大基因決定論！L11 p.45–46 指出思覺失調症同卵雙胞胎一致率約「~50%」（絕非 100%），產前流感、營養不良、產科併發症與都市成長皆為重要環境因子。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Correlational environmental risk modifiers for ASD include advanced parental age, prenatal infections, and valproate exposure, with scientific consensus confirming no vaccine link.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！完全吻合 L11 p.50：ASD 相關環境風險修飾因子包含高齡父母、產前母體感染、污染物／農藥與特定藥物（如 valproate），且科學共識確認兒童疫苗與 ASD 毫無關聯。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "ADHD carries ~35% heritability, never persists past childhood into adulthood, and is characterized neurobiologically by early brain overgrowth and altered minicolumns.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "三重錯誤＋混淆 ASD！L11 p.52–53 指出 ADHD 遺傳率高達 ~70–80%、常持續至成年期，且腦部特徵為「皮質成熟延遲」；早期大腦過度生長與皮質微柱改變是 ASD 特徵（p.49）。"
+                              },
+                              {
+                                  "id": "E",
+                                  "text": "Because SSRIs immediately boost synaptic serotonin, antidepressant monotherapy yields higher remission rates than combined medication plus CBT for moderate-to-severe MDD.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "療效比較反轉！L11 p.31 指出 SSRI 緩解需 2–4 週（neuroplasticity），且中至重度 MDD 以「藥物＋CBT 合併療法（Combined Approach）」緩解率最高，而非單用藥物勝出。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "C"
+                          ],
+                          "takeawayZh": "高戒心單對多選題（僅 C 正確）！香港 ASD 確診 ~0.16% < 推估 ~1.4%、思覺失調 MZ ~50%、ADHD 遺傳 ~70–80% 且皮質成熟延遲、中重度 MDD 合併療法最優！"
                       }
                   ]
 }

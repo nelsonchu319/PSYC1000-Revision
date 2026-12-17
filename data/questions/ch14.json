@@ -1845,6 +1845,666 @@
                                           "pages":  null,
                                           "note":  "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
                                       }
+                      },
+                  {
+                          "id": "ch14-ln-p1-06",
+                          "chapterId": "ch14",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L12 p.23 (WHO 2004 Asian BMI Cutoffs & HK Weight Trends)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 12,
+                              "lecture": "L12",
+                              "pages": "p.23",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": false,
+                              "section": null,
+                              "pages": null,
+                              "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          },
+                          "trapTypes": [
+                              "one_word_poison",
+                              "concept_swap"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "A CUHK community health screening records the BMI (kg/m²) of four Hong Kong adults aged 26–33 in the table below. Applying the WHO (2004) Asian BMI cutoffs presented in Lecture 12, how should Residents 1–4 be classified?",
+                          "table": {
+                              "headers": [
+                                  "Participant",
+                                  "Age / Sex",
+                                  "BMI (kg/m²)",
+                                  "Daily Lifestyle Note"
+                              ],
+                              "rows": [
+                                  [
+                                      "Resident 1 (Wing)",
+                                      "27 / F",
+                                      "21.8",
+                                      "Walks 40 min daily; balanced meals"
+                                  ],
+                                  [
+                                      "Resident 2 (Jason)",
+                                      "30 / M",
+                                      "24.2",
+                                      "Desk job; frequent sugary beverages"
+                                  ],
+                                  [
+                                      "Resident 3 (Mandy)",
+                                      "29 / F",
+                                      "28.1",
+                                      "Sedentary routine; chronic sleep loss"
+                                  ],
+                                  [
+                                      "Resident 4 (Kelvin)",
+                                      "32 / M",
+                                      "26.4",
+                                      "Ultra-processed late-night meals"
+                                  ]
+                              ]
+                          },
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "1: Normal; 2: Normal; 3: Overweight; 4: Overweight.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "套錯歐美標準陷阱！此選項誤用了西方 WHO 標準（≥25 過重、≥30 肥胖），把 24.2 判成正常、28.1 僅判過重；L12 p.23 明確要求亞洲人採 WHO (2004) 亞洲切點：≥23 過重、≥27.5 肥胖！"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "1: Normal; 2: Overweight; 3: Obese; 4: Overweight.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "完全正確！依 L12 p.23 WHO (2004) 亞洲 BMI 標準（≥23 kg/m² 過重、≥27.5 kg/m² 肥胖）：Resident 1（21.8 < 23）＝Normal；Resident 2（24.2 ≥ 23）＝Overweight；Resident 3（28.1 ≥ 27.5）＝Obese；Resident 4（26.4 介於 23–27.4）＝Overweight。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "1: Overweight; 2: Overweight; 3: Obese; 4: Obese.",
+                                  "isCorrect": false,
+                                  "trapType": "one_word_poison",
+                                  "explanationZh": "切點判斷過嚴！21.8 低於 23 屬正常體重，26.4 低於 27.5 屬過重而非肥胖（L12 p.23：亞洲標準為 ≥23 過重、≥27.5 肥胖）。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "1: Normal; 2: Overweight; 3: Overweight; 4: Obese.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "將 Resident 3 與 Resident 4 對調了！28.1 已達 ≥27.5 肥胖門檻（Obese），而 26.4 介於 23–27.4 之間屬過重（Overweight）。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "B"
+                          ],
+                          "takeawayZh": "L12 p.23 實戰切點必背：WHO (2004) 亞洲 BMI 標準為「≥23 kg/m² 過重、≥27.5 kg/m² 肥胖」（比歐美 25/30 更嚴格），且香港 25–34 歲青年族群過重／肥胖率自 1995 年起顯著攀升！"
+                      },
+                      {
+                          "id": "ch14-ln-p1-07",
+                          "chapterId": "ch14",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L12 p.7–8 (Neural Threat Circuitry & SAM vs. HPA Stress Axes)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 12,
+                              "lecture": "L12",
+                              "pages": "p.7–8",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": true,
+                              "section": "§14.1 What Is Stress?",
+                              "pages": "pp. 496–505",
+                              "note": null
+                          },
+                          "trapTypes": [
+                              "concept_swap",
+                              "direction_reversal"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "Walking outside University Station at night, Hoi Yan hears a sudden metallic screech behind her. Sensory signals first reach her thalamus, initiating both rapid threat detection and slower conscious evaluation, while fast adrenaline surges make her heart race. Months later, during prolonged family caregiving, sustained stress hormones gradually impair her everyday memory. Which neuroendocrine sequence from Lecture 12 best explains Hoi Yan's reactions?",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Thalamus signals amygdala and cortex, amygdala triggers hypothalamus; fast SAM releases epinephrine/norepinephrine, while sustained HPA cortisol damages hippocampal neurons.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "完全正確！完整吻合 L12 p.7–8 雙頁路徑：(1) 威脅迴路：視丘（Thalamus）→ 杏仁核（快速偵測威脅）與皮質（意識評估），杏仁核再啟動下視丘（Hypothalamus）；(2) 快速系統 SAM：下視丘→腎上腺髓質→腎上腺素／正腎上腺素；(3) 持續系統 HPA：下視丘→腦垂體（ACTH）→腎上腺皮質→皮質醇（長期損害海馬迴神經元、傷害記憶）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Hypothalamus signals thalamus and cortex, cortex triggers amygdala; fast HPA releases epinephrine/norepinephrine, while sustained SAM cortisol damages hippocampal neurons.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "神經流向與 SAM/HPA 系統雙重反轉！感覺訊號先到視丘（Thalamus）再往杏仁核與皮質，並由杏仁核啟動下視丘；快速釋放腎上腺素的是 SAM、持續釋放皮質醇的是 HPA。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Thalamus signals hippocampus and amygdala, amygdala suppresses hypothalamus; fast SAM releases pituitary ACTH, while sustained HPA epinephrine enlarges hippocampal volume.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "激素與海馬迴效應全錯！杏仁核會「啟動」下視丘；ACTH 屬 HPA 軸腦垂體分泌；長期 HPA 皮質醇會「損傷」並縮小海馬迴而非擴大。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Amygdala signals thalamus and medulla, thalamus triggers pituitary; fast HPA releases adrenal-cortex cortisol, while sustained SAM epinephrine repairs hippocampal neurons.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "順序與系統速度顛倒！威脅訊號由視丘傳至杏仁核與皮質；HPA 是持續較慢的系統（皮質醇），SAM 才是快速系統（腎上腺素／正腎上腺素），且壓力激素不會修復海馬迴。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "A"
+                          ],
+                          "takeawayZh": "L12 p.7–8 雙圖連動口訣：Thalamus → Amygdala（快）& Cortex（意識）→ Hypothalamus；快＝SAM（髓質→腎上腺素）；慢而久＝HPA（ACTH→皮質→Cortisol→傷海馬迴記憶）！"
+                      },
+                      {
+                          "id": "ch14-ln-p1-08",
+                          "chapterId": "ch14",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L12 p.14–17 (Locus of Control, Coping Styles & High Neuroticism)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 12,
+                              "lecture": "L12",
+                              "pages": "p.14–17",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": false,
+                              "section": null,
+                              "pages": null,
+                              "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          },
+                          "trapTypes": [
+                              "concept_swap",
+                              "one_word_poison"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "Three CUHK graduates respond differently to stressful demands during their first year of work. Case 1: Facing a fixed, unchangeable one-week audit deadline, Tsz Hin uses cognitive reappraisal and talks with a close friend for comfort rather than turning to alcohol. Case 2: Scoring high in Neuroticism, Vivian escapes office stress through avoidance, argues confrontationally with her partner during conflict, yet shows surprising empathy toward a distant acquaintance. Case 3: Believing his own actions shape outcomes, Marcus schedules regular aerobic runs and mindfulness meditation to lower stress reactivity. Which classification from Lecture 12 best matches Cases 1, 2, and 3?",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Case 1: Problem-focused coping; Case 2: Relationship-focused coping; Case 3: External locus of control.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "三項皆錯置！面對不可控截止日期採認知重評與尋求安慰是情緒導向（適應性）因應；Case 2 是高神經質在不同情境的特定因應模式；相信自身行動主導結果是內控信念（Internal locus of control）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Case 1: Maladaptive emotion-focused coping; Case 2: Kobasa hardiness (3 Cs); Case 3: Internal locus of control.",
+                                  "isCorrect": false,
+                                  "trapType": "one_word_poison",
+                                  "explanationZh": "Case 1 與 Case 2 皆誤！認知重評（reappraisal）與尋求情感安慰屬於「適應性（adaptive）」情緒導向因應（逃避或濫用酒精才是 maladaptive，p.16）；Case 2 描述的是高神經質因應模式（p.17），而非 Kobasa 強韌性 3 Cs。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Case 1: Adaptive emotion-focused coping; Case 2: High-neuroticism domain-specific coping; Case 3: Internal locus of control.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "完全正確！Case 1 面對不可控情境以重評與傾訴調節情緒＝Adaptive emotion-focused coping（L12 p.16）；Case 2 完整呈現高神經質的三重場域差異——工作採逃避、親密關係採對抗、疏遠關係反較用同理心（L12 p.17）；Case 3 相信結果由自身行動塑造並配合有氧運動與正念冥想＝Internal locus of control（L12 p.14–15）。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Case 1: Relationship-focused coping; Case 2: High-neuroticism uniform avoidance; Case 3: Tend-and-befriend coping.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "三項概念皆偏差！Case 1 核心在調節自身情緒（非保護共同壓力下的伴侶紐帶）；高神經質並非一律逃避（親密關係傾向對抗、疏遠關係較常用同理）；Case 3 強調內控信念與運動正念（p.14–15）。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "C"
+                          ],
+                          "takeawayZh": "L12 p.14–17 因應精細對照：不可控＋重評／傾訴＝Adaptive emotion-focused coping；高神經質三場域＝工作逃避、親密對抗、疏遠反具同理；信己可塑結果＝Internal locus of control！"
+                      },
+                      {
+                          "id": "ch14-ln-p1-09",
+                          "chapterId": "ch14",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L12 p.3, p.10, p.13, p.21–22 (HK Stress Infographics, SES & Health Behaviors)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 12,
+                              "lecture": "L12",
+                              "pages": "p.3, p.10, p.13, p.21–22",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": false,
+                              "section": null,
+                              "pages": null,
+                              "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          },
+                          "trapTypes": [
+                              "double_negative",
+                              "one_word_poison",
+                              "direction_reversal"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "A CUHK public health student prepares a campus poster summarizing Lecture 12's Hong Kong stress infographics, socioeconomic determinants, and regional health-behavior data. Which of the following claims should NOT be included because it contradicts Lecture 12?",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Hong Kong infographics report 60% of workers experiencing high job stress and 71.9% of secondary students citing heavy homework workload.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "此句正確（故非 NOT 題答案）！精準對應 L12 p.3 兩份香港資訊圖表：SCMP 職場數據（60% 高工作壓力、25% 憂鬱焦慮）與 Posties 中學生數據（71.9% 功課繁重、68% 家長壓力）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Subjective social status predicts health outcomes beyond objective income, alongside structural exposures like neighborhood noise, pollution, toxins, and crime.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "此句正確（故非 NOT 題答案）！完全對應 L12 p.10「SES & Health」：主觀社會地位在客觀收入之外獨立預測健康，並伴隨噪音、污染、毒素與犯罪等結構性暴露。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Hong Kong's 2021 daily smoking rate (~9.5%) sits below Mainland China's (~25.6% overall; ~50.7% men), causing >1 million deaths yearly.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "此句正確（故非 NOT 題答案）！完整對應 L12 p.21 菸草盛行率數據：香港 2021 每日吸菸率約 9.5%（目標 7.8%）；中國內地整體約 25.6%（男性約 50.7%），每年造成逾百萬死亡。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Because health is defined strictly as the absence of physical disease, alcohol misuse shows no bidirectional relationship with depression or anxiety.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確（此句與 L12 矛盾，為 NOT 題正答）！L12 p.13 明確指出健康是生理、心理與社會福祉的動態整體（不僅是沒有疾病）；且 L12 p.22 引用 Wang et al. (2020) 指出飲酒與憂鬱、焦慮、慢性壓力之間存在明確的「雙向關聯（bidirectional link）」。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "D"
+                          ],
+                          "takeawayZh": "L12 p.3, 10, 13, 21–22 速記：香港職場 60% 高壓／中學生 71.9% 功課壓；主觀社經超越客觀收入預測健康；健康＝身心社全人福祉；酒精與憂鬱焦慮具雙向關聯（Wang et al., 2020）！"
+                      },
+                      {
+                          "id": "ch14-ln-p1-10",
+                          "chapterId": "ch14",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L12 p.25–26, p.30 (Hedonic vs. Eudaimonic, Perceived Partner Regard & Broaden-and-Build)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 12,
+                              "lecture": "L12",
+                              "pages": "p.25–26, p.30",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": true,
+                              "section": "§14.5 The Pursuit of Happiness",
+                              "pages": "pp. 531–538",
+                              "note": null
+                          },
+                          "trapTypes": [
+                              "concept_swap",
+                              "direction_reversal"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "Ten years after graduating from CUHK, two alumni compare what sustains their well-being. Janice prioritizes maximizing daily sensory pleasures and minimizing discomfort, whereas Bosco invests in community mentorship aligned with his core purpose and enjoys a supportive marriage where he feels deeply valued by his spouse. Positive psychology research also notes that Janice's moments of gratitude and curiosity expand her creative problem-solving options. Which set of Lecture 12 constructs maps onto Janice's tradition, Bosco's tradition, Bosco's marital factor, and positive emotions' cognitive effect?",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Eudaimonic tradition; Hedonic tradition; Hedonic adaptation; Narrowing thought-action repertoires under stress.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "兩大哲學傳統與正向情緒效應雙重反轉！享樂主義（Hedonic）是追求快樂最大化、痛苦最小化；實現主義（Eudaimonic）才是意義與自我實現；正向情緒是「拓寬（broaden）」而非窄化思維行動庫（p.25）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Hedonic tradition; Eudaimonic tradition; Perceived partner regard; Broadening thought-action repertoires.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "完全正確！四項全數精準對應 L12 p.25–26：Janice 追求感官愉悅減痛＝Hedonic well-being；Bosco 投身有意義的社群導師自我實現＝Eudaimonic well-being；婚姻滿意度極度仰賴「感知到的伴侶重視（Perceived partner regard）」；感恩與好奇等正向情緒能「拓寬思維—行動庫（broaden thought-action repertoires）」。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Hedonic tradition; Eudaimonic tradition; Impact bias; Suppressing autonomic arousal during social conflict.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "後兩項錯置！L12 p.26 明確點出婚姻滿意度關鍵為「Perceived partner regard」（非 Impact bias）；L12 p.25 指出正向情緒的作用是拓寬思維行動庫（broaden thought-action repertoires）。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Pleasant life; Meaningful life; Subjective social status; Replacing intrinsic motivation with rewards.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "後兩項錯誤！Bosco 感受到配偶深度珍視對應「Perceived partner regard」（p.26，非主觀社經地位）；且正向情緒是拓寬思維與行動選項，而非以外在獎賞取代內在動機。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "B"
+                          ],
+                          "takeawayZh": "L12 p.25–26 正向心理學四大關鍵詞：Hedonic（快樂減痛）vs Eudaimonic（意義實現）；正向情緒＝Broaden thought-action repertoires；婚姻滿意核心＝Perceived partner regard！"
+                      },
+                      {
+                          "id": "ch14-ln-p1-11",
+                          "chapterId": "ch14",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L12 p.33–35, p.37–38 (Affective Forecasting, Impact Bias & Flow / ESM)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 12,
+                              "lecture": "L12",
+                              "pages": "p.33–35, p.37–38",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": true,
+                              "section": "§14.5 The Pursuit of Happiness",
+                              "pages": "pp. 531–538",
+                              "note": null
+                          },
+                          "trapTypes": [
+                              "direction_reversal",
+                              "concept_swap"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "While deciding whether to major in Psychology or BBA at CUHK, Hin Yeung convinces himself that winning Hong Kong's Mark Six lottery would make him permanently ecstatic, whereas a severe mobility injury would ruin his happiness forever. Later that evening at a calligraphy club, he becomes deeply absorbed in a demanding yet skill-matched brushwork piece—purely for its own sake—forgetting dinner, echoing Confucius's Analects quote (「發憤忘食，樂以忘憂」). Which pair of Lecture 12 concepts best accounts for his predictions and calligraphy state?",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Impact bias in affective forecasting (overestimating emotional intensity/duration), paired with autotelic Flow (studied via the Experience Sampling Method).",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "完全正確！L12 p.33–35 以選科（Psychology vs. BBA）及香港六合彩（Mark Six）與輪椅思想實驗引出情感預測中的衝擊偏誤（Impact Bias：高估未來情緒強度與持續時間）；L12 p.37 以《論語》「發憤忘食，樂以忘憂」闡釋 Csikszentmihalyi 心流（Flow：高挑戰與技能平衡、自發目的 autotelic，常以經驗取樣法 ESM 測量）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Impact bias in affective forecasting (underestimating emotional intensity/duration), paired with extrinsically motivated Flow (studied solely via retrospective surveys).",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "兩處關鍵反轉！Impact Bias 是「高估（overestimate）」而非低估未來情緒強度與持久度（p.35）；Flow 必屬「內在自發動機（intrinsically motivated / autotelic）」，並常用即時追蹤的經驗取樣法（ESM，p.37）研究。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Easterlin paradox in personal decision-making (overestimating income adaptation), paired with hedonic relaxation during low-challenge, effortless leisure tasks.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "概念錯置！高估六合彩或輪椅的長期情緒衝擊屬 Affective Forecasting / Impact Bias（非國家層級的 Easterlin Paradox）；心流需要「高挑戰與個人技能平衡」，絕非低挑戰的輕鬆放空（p.37）。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Choice-induced cognitive dissonance (underestimating preferred options), paired with problem-focused coping driven by strict external deadlines and prizes.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "完全錯配！Choice-induced preference change（Lieberman 2001）是選擇「之後」高評已選、低評未選；而忘我練書法並符合《論語》境界的是自發目的的 Flow，非受外在獎品驅動的問題因應。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "A"
+                          ],
+                          "takeawayZh": "L12 p.33–38 香港在地情境必考連結：Psychology vs BBA / 六合彩 vs 輪椅＝Affective Forecasting & Impact Bias（高估強度與時長）；《論語》發憤忘食＝Autotelic Flow（高挑戰×高技能＋ESM 即時取樣）！"
+                      },
+                      {
+                          "id": "ch14-ln-p1-12",
+                          "chapterId": "ch14",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L12 p.39–41 (Character Strengths, Executive Self-Regulation & Harvard Study)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 12,
+                              "lecture": "L12",
+                              "pages": "p.39–41",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": false,
+                              "section": null,
+                              "pages": null,
+                              "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          },
+                          "trapTypes": [
+                              "concept_swap",
+                              "one_word_poison"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "A Hong Kong healthy-aging initiative integrates Lecture 12's research on self-regulation, character strengths, and the Harvard Study of Adult Development (1938–present, tracking 724 original participants for over 85 years). Program designers summarize (1) the brain region supporting executive impulse control and Mischel's delayed gratification, (2) positive psychology's two components of 'hope,' and (3) the single strongest predictor of healthy aging and longevity in the Harvard cohort. Which combination is most accurate?",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "(1) Amygdala; (2) Positive affect and hedonic pleasure; (3) High lifetime income and prestigious occupational titles.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "三項全錯！衝動控制與延遲滿足仰賴前額葉皮質（PFC），非杏仁核；希望（Hope）由 agency 與 pathways 思考組成；哈佛研究最強預測因子是溫暖支持的社會關係，非財富頭銜。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "(1) Hippocampus; (2) Optimism and external locus of control; (3) Strict avoidance of all stressful life transitions.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "三項錯置！執行控制與自我調節由前額葉皮質（PFC）主導（p.40）；Hope 定義為朝向未來目標的能動性（agency）與路徑思考（pathways thinking，p.39）；哈佛研究最強預測因子是溫暖人際關係（p.41）。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "(1) Prefrontal cortex; (2) Agency and pathways thinking toward goals; (3) Warm, supportive social relationships.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "完全正確！三項精準對應 L12 p.39–41：(1) 前額葉皮質（Prefrontal cortex）支持衝動控制、計畫、情緒調節與 Mischel 延遲滿足（p.40）；(2) Hope＝朝向目標的 agency（能動性）與 pathways thinking（路徑思考）（p.39）；(3) 哈佛成人發展研究（1938–至今、724 人、>85 年）發現健康老化與長壽的最強預測因子是「溫暖支持的社會關係」（p.41）。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "(1) Prefrontal cortex; (2) Passive acceptance and emotional suppression; (3) Early-life IQ scores and solitary work habits.",
+                                  "isCorrect": false,
+                                  "trapType": "one_word_poison",
+                                  "explanationZh": "後兩項錯誤！(1) 雖正確為前額葉皮質，但 Hope 指積極目標導向的 agency 與 pathways 思考（非消極壓抑）；哈佛研究最強預測因子為溫暖支持的社會關係（非早年智商或獨處工作）。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "C"
+                          ],
+                          "takeawayZh": "L12 p.39–41 壓軸三考點：Hope＝Agency + Pathways thinking；自我調節與 Mischel 棉花糖延遲滿足＝Prefrontal cortex（連結 Maslow 自我實現）；哈佛研究（724 人 >85 年）#1 預測因子＝溫暖支持的社會關係！"
+                      },
+                      {
+                          "id": "ch14-ln-p2-03",
+                          "chapterId": "ch14",
+                          "part": "II",
+                          "type": "multi",
+                          "sectionRef": "Notes L12 p.6, p.10–12, p.15 (Immunity, Type A Hostility, Tend-and-Befriend & Stress Buffers)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 12,
+                              "lecture": "L12",
+                              "pages": "p.6, p.10–12, p.15",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": true,
+                              "section": "§14.2–14.4 Stressors, Illness & Stress Regulation",
+                              "pages": "pp. 506–530",
+                              "note": null
+                          },
+                          "trapTypes": [
+                              "concept_swap",
+                              "one_word_poison"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "A CUHK health psychology tutorial evaluates five statements about stress physiology, personality risk, and evidence-based stress management from Lecture 12. Which statement(s) is/are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Prolonged cortisol exposure suppresses lymphocytes targeting viruses and tumors, raising susceptibility to upper respiratory infections and slowing wound healing.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！完全對應 L12 p.11「Stress and the Immune System」：長期皮質醇抑制對抗病毒與腫瘤的淋巴球（lymphocytes），提高上呼吸道感染易感性並減緩傷口癒合。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "In Friedman and Rosenman's Type A research, competitive ambition alone—rather than chronic anger or interpersonal hostility—predicts cardiovascular disease.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "關鍵毒性成分完全寫反！L12 p.12 明確指出 Type A 真正有害心血管的毒性核心是「慢性憤怒與人際敵意（chronic anger & interpersonal hostility）」，而非單純的野心競爭（not ambition alone）。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Shelley Taylor's tend-and-befriend response describes nurturing others and seeking social support under stress and is biologically linked to oxytocin.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！完全對應 L12 p.10：Taylor 提出的照顧與結盟反應（Tend-and-befriend）作為戰逃之外的行為因應，以照顧他人及尋求社會連結為特徵，並與催產素（oxytocin）有關。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Holmes and Rahe's life-changes framework states that only negative tragedies create stress, whereas positive transitions like marriage require zero adaptation.",
+                                  "isCorrect": false,
+                                  "trapType": "one_word_poison",
+                                  "explanationZh": "忽略正向生活變動！L12 p.6 明確指出 Holmes & Rahe 生活改變模型強調「即使是正向轉變（如結婚、新工作、搬家）同樣需要適應並構成壓力源」。"
+                              },
+                              {
+                                  "id": "E",
+                                  "text": "Evidence-based stress buffers in Lecture 12 include aerobic exercise, mindfulness meditation, support from loved ones or companion animals, and meaning-based frameworks.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！完整對應 L12 p.15「Evidence-Based Stress Reduction」：規律有氧運動、正念冥想與放鬆反應、來自親友社群或伴侶動物（companion animals）的支持，以及提供意義感的靈性／哲學框架。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "A",
+                              "C",
+                              "E"
+                          ],
+                          "takeawayZh": "本題選 A、C、E！避開兩大經典雷區：Type A 傷心毒藥是「慢性憤怒與敵意」而非單純野心（p.12）；Holmes & Rahe 連結婚／新工作等正向變動都需要適應（p.6）！"
+                      },
+                      {
+                          "id": "ch14-ln-p2-04",
+                          "chapterId": "ch14",
+                          "part": "II",
+                          "type": "multi",
+                          "sectionRef": "Notes L12 p.20–21, p.23, p.29, p.41 (Biopsychosocial Model, Smoking, HK Obesity, Money & Harvard Study)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 12,
+                              "lecture": "L12",
+                              "pages": "p.20–21, p.23, p.29, p.41",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": false,
+                              "section": null,
+                              "pages": null,
+                              "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          },
+                          "trapTypes": [
+                              "direction_reversal"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "Review the five claims below regarding health psychology, lifestyle risk factors, wealth, and healthy aging in Lecture 12. Which statement(s) is/are TRUE? (Select all that apply; 0 to 5 options may be correct.)",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "Engel's biopsychosocial model integrates biological impairment, psychological illness behaviors, and sociological sickness roles/environmental restrictions to explain health outcomes.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！完全對應 L12 p.20 Engel 生物心理社會模型三圓交集：生物（Impairment）、心理（Illness behaviors）、社會（Sickness in society / Environmental restriction）。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Quitting smoking lowers heart rate within minutes and brings stroke risk close to nonsmoker levels after roughly five years of cessation.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！完全符合 L12 p.21「Recovery Upon Quitting」：戒菸數分鐘內心率即下降，約 5 年後中風風險趨近非吸菸者水準。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "Between 1995 and 2019–2022, Hong Kong overweight and obesity rates declined sharply among young adults aged 25–34 across both men and women.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "趨勢方向完全反轉！L12 p.23 SCMP 圖表（Karen Lam）明確指出雖然整體由 68% 降至 59%，但「25–34 歲香港青年族群大幅上升」（男性 54%→68%、女性 38%→48%）！"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Reverse causality in money-and-happiness research suggests that happier individuals tend to earn higher future incomes and build stronger social networks.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！完全對應 L12 p.29「Reverse Causality」：不僅是金錢影響幸福，更快樂的人往往也能賺取更高未來收入並建立更強社會人脈。"
+                              },
+                              {
+                                  "id": "E",
+                                  "text": "Alongside warm relationships, the Harvard Study of Adult Development highlights adaptive coping, lifelong play/hobbies, and generativity/volunteering as key predictors of healthy aging.",
+                                  "isCorrect": true,
+                                  "trapType": null,
+                                  "explanationZh": "正確！完整還原 L12 p.41 哈佛研究四大預測因子：(1) 溫暖人際關係、(2) 適應性因應（懂得放手）、(3) 持續玩樂／好奇心／終身嗜好、(4) 傳承感與志願服務（generativity & volunteering）。"
+                              }
+                          ],
+                          "correctAnswers": [
+                              "A",
+                              "B",
+                              "D",
+                              "E"
+                          ],
+                          "takeawayZh": "除選項 C 把香港 25–34 歲青年過重／肥胖率「急升（男 54%→68%、女 38%→48%）」寫反成下降外，A、B、D、E 全數精準吻合 L12 講義！"
+                      },
+                      {
+                          "id": "ch14-ln-p2-05",
+                          "chapterId": "ch14",
+                          "part": "II",
+                          "type": "multi",
+                          "sectionRef": "Notes L12 p.8, p.23, p.28, p.32, p.35 (High-Precision None-True Trap Review)",
+                          "lectureRef": {
+                              "inNotes": true,
+                              "topic": 12,
+                              "lecture": "L12",
+                              "pages": "p.8, p.23, p.28, p.32, p.35",
+                              "isExclusive": true
+                          },
+                          "bookRef": {
+                              "inBook": false,
+                              "section": null,
+                              "pages": null,
+                              "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          },
+                          "trapTypes": [
+                              "none_true_trap",
+                              "concept_swap",
+                              "one_word_poison",
+                              "direction_reversal"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "Carefully verify each physiological, epidemiological, and positive-psychology claim below against Lecture 12. Which statement(s) is/are TRUE? (Select all that apply; note that 0 to 5 options may be correct.)",
+                          "options": [
+                              {
+                                  "id": "A",
+                                  "text": "The fast SAM system signals the adrenal cortex to secrete cortisol, whereas the sustained HPA axis releases epinephrine from the adrenal medulla.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "兩大內分泌系統完全對調！L12 p.8 指出快速 SAM 系統刺激「腎上腺髓質」分泌腎上腺素／正腎上腺素，而持續 HPA 軸刺激「腎上腺皮質」分泌皮質醇。"
+                              },
+                              {
+                                  "id": "B",
+                                  "text": "Under WHO (2004) Asian BMI cutoffs, adults are classified as overweight starting at ≥25 kg/m² and obese starting at ≥30 kg/m².",
+                                  "isCorrect": false,
+                                  "trapType": "one_word_poison",
+                                  "explanationZh": "切點錯用西方標準！L12 p.23 明確列出 WHO (2004) 亞洲 BMI 標準為「≥23 kg/m² 過重、≥27.5 kg/m² 肥胖」（而非 25 / 30）。"
+                              },
+                              {
+                                  "id": "C",
+                                  "text": "In Layard's (2005) Easterlin Paradox data, doubling U.S. GDP from 1946 to 1996 doubled 'very happy' Americans to 60%.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "違背悖論核心結果！L12 p.28 指出美國 1946–1996 人均 GDP 翻倍，但「非常快樂」的比例完全停滯在約 30%（未曾翻倍至 60%）。"
+                              },
+                              {
+                                  "id": "D",
+                                  "text": "Seligman's PERMA (2011) flourishing framework stands for Pleasure, Extraversion, Resilience, Materialism, and Autonomy across five independent well-being pillars.",
+                                  "isCorrect": false,
+                                  "trapType": "concept_swap",
+                                  "explanationZh": "五個縮寫全被調包！L12 p.32 定義 PERMA (2011) 為 Positive Emotions（正向情緒）、Engagement（投入心流）、Relationships（人際關係）、Meaning（意義）、Accomplishment（成就）。"
+                              },
+                              {
+                                  "id": "E",
+                                  "text": "In Wilson et al.'s (2005) dormitory study, students assigned to undesirable dorms remained far unhappier (~3.4) than desirable-dorm peers (~6.0) afterward.",
+                                  "isCorrect": false,
+                                  "trapType": "direction_reversal",
+                                  "explanationZh": "把預測值當成實際值！L12 p.35 指出 ~6.0 vs. ~3.4 是學生「事前預測（predicted）」的落差，而入住後的「實際快樂度」幾乎完全相同（~5.5 vs. ~5.4），正是 Impact Bias 的經典證據！"
+                              }
+                          ],
+                          "correctAnswers": [],
+                          "takeawayZh": "經典全錯陷阱題（None True Trap，0 個正確）！CUHK Type-II 多選題明確允許全不選（0 項），逐一拆穿 SAM/HPA 對調、亞洲 BMI 23/27.5、Easterlin 停在 ~30%、PERMA 正解、與宿舍實測無差距即可完美拿分！"
                       }
                   ]
 }

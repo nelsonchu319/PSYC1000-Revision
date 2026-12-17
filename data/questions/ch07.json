@@ -1865,6 +1865,663 @@
                                           "pages":  null,
                                           "note":  "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
                                       }
-                      }
+                      },
+                      {
+                          "id": "ch07-ln-p1-06",
+                          "chapterId": "ch07",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L07 p.4–5",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 7,
+                            "lecture": "L07",
+                            "pages": "p.4–5",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "After watching a CUHK campus walking video, Year-1 student Lok Yan mentally pictures the uphill route from Chung Chi College to University Mall to find her lecture hall. Later, seeing an unusual hairless Sphynx cat outside a Sha Tin cafe, she decides it is a cat by comparing it against specific remembered cats (her aunt's Persian, a street tabby, and an online Sphynx photo) rather than an average typical cat. Which pair of constructs from Lecture 7 best describes her campus visualization and her categorization strategy?",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Artificial concept (defined by rigid rules) and prototype model (comparing against a category average)",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "雙重概念錯置！(1) 腦中提取先前感官經驗（如中大校園路線視覺表徵）屬於「心像（Mental image）」，非由固定特徵定義的人造概念（Artificial concept，如幾何圖形）；(2) 比對個別記憶過的貓咪實例屬於「範例模型（Exemplar）」，而非類別平均的原型（Prototype）。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Natural concept (formed via indirect experience) and prototype model (comparing against a category average)",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "兩項皆不精確：L07 p.4 明確以中大行路影片與校園地圖說明儲存在記憶中並於日後提取的感官表徵即「Mental images」；且題幹明言她比對的是「具體記憶過的幾隻貓」而非典型平均，應為 Exemplar 而非 Prototype（p.5）。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "Mental image (retrieved sensory representation) and exemplar model (comparing against specific stored members)",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "完全正確！L07 p.4 定義 Mental images 為儲存在記憶中、日後提取的任何感官經驗表徵（講義並舉《中大行路》影片與中大校園地圖為例）；L07 p.5 則指出 Exemplar 以「具體的類別成員（specific category members）」代表類別，比 Prototype 更能捕捉無毛貓這類高變異性（variability）的成員。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Mental image (retrieved sensory representation) and algorithm (testing every possible animal hypothesis)",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "後半概念錯誤！演算法（Algorithm, p.7）是指明確逐步計算或檢驗每一個假設的程序，並非依相似度比對具體記憶貓咪個例的分類歷程（Exemplar model, p.5）。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "C"
+                          ],
+                          "takeawayZh": "L07 p.4–5 核心辨析：在腦中重現中大校園路線感官經驗＝Mental image；比對腦中多個「具體個例」以容納高度變異＝Exemplar model（相對類別平均的 Prototype）。",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        },
+                        {
+                          "id": "ch07-ln-p1-07",
+                          "chapterId": "ch07",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L07 p.7, 9–10, 12",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 7,
+                            "lecture": "L07",
+                            "pages": "p.7, 9–10, 12",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "Three CUHK engineering freshmen tackle unfamiliar puzzles during an orientation night: Case 1: Stuck in a sealed room with a ping-pong ball wedged inside a narrow concrete pipe and no tools, Wing fails to realize liquid could be used to float the ball out; Case 2: Asked to connect a 3×3 grid of dots using at most four straight lines without lifting his pen, Anson restricts every line strictly inside the square formed by the outer dots; Case 3: Trying to open a forgotten 4-digit padlock, Hoi systematically tests every combination from 0000 to 9999 until it clicks open. Which classification best matches Case 1, Case 2, and Case 3?",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Case 1: Functional fixedness; Case 2: Self-imposed boundary; Case 3: Algorithm",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "三案全中！Case 1 為 L07 p.10 經典「水泥管乒乓球」難題，因功能固著（Functional fixedness）沒想到用液體浮起乒乓球；Case 2 為 L07 p.12「九點問題（Nine-Dot Problem）」，受試者自行設下隱形正方形邊界（Self-imposed boundary）；Case 3 逐一測試 0000–9999 所有可能組合屬於「演算法（Algorithm, p.7）」。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Case 1: Mental set; Case 2: Functional fixedness; Case 3: Availability heuristic",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "三重錯置！Case 1 屬功能固著（看不出物體／液體的非典型用途）；Case 2 九點問題核心障礙是自我設限邊界（非單一物體的功能固著）；Case 3 窮舉全部密碼保證解開是演算法而非可得性捷思。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "Case 1: Framing effect; Case 2: Emotional intrusion; Case 3: System 1 heuristic",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "全數誤配：本題未涉及語句包裝（Framing effect）或情緒干擾（Emotional intrusion）；逐步試遍所有 10,000 組密碼屬於緩慢但明確的演算法（Algorithm），而非快速猜測的 System 1 捷思。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Case 1: Functional fixedness; Case 2: Mental set; Case 3: Recognition heuristic",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "Case 3 錯誤：再認捷思（Recognition heuristic, p.13）指單純偏好較熟悉／認得的選項，與系統性窮舉每一組密碼的演算法（Algorithm, p.7）截然不同。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "A"
+                          ],
+                          "takeawayZh": "L07 問題解決三大經典配對：水泥管乒乓球（p.10）＝Functional fixedness；九點問題不敢畫出框外（p.12）＝Self-imposed boundary；窮舉每個密碼（p.7）＝Algorithm。",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        },
+                        {
+                          "id": "ch07-ln-p1-08",
+                          "chapterId": "ch07",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L07 p.47, 51, 60",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 7,
+                            "lecture": "L07",
+                            "pages": "p.47, 51, 60",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "direction_reversal",
+                            "one_word_poison"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "A Sha Tin educational psychologist reviews historical Binet–Simon test records for four primary-school pupils, summarized below. Applying Binet and Simon's (1905) Ratio IQ formula [IQ = (Mental Age / Chronological Age) × 100] alongside Lecture 7's IQ distribution benchmarks (Mean = 100, SD = 15), which conclusion is most accurate?",
+                          "table": {
+                            "headers": [
+                              "Student",
+                              "Chronological Age (CA)",
+                              "Mental Age (MA)",
+                              "Classroom Note"
+                            ],
+                            "rows": [
+                              [
+                                "Tsz Yan",
+                                "8",
+                                "10",
+                                "Top mathematics scorer in Primary 3"
+                              ],
+                              [
+                                "Ho Yin",
+                                "10",
+                                "8",
+                                "Receives extra support in reading"
+                              ],
+                              [
+                                "Sze Wing",
+                                "6",
+                                "8",
+                                "Excels on visual pattern reasoning"
+                              ],
+                              [
+                                "Ka Chun",
+                                "12",
+                                "12",
+                                "Performs steadily at grade level"
+                              ]
+                            ]
+                          },
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Tsz Yan and Sze Wing earn identical Ratio IQs of 120 because both have mental ages two years above chronological age.",
+                              "isCorrect": false,
+                              "trapType": "one_word_poison",
+                              "explanationZh": "計算陷阱！雖然兩人皆為 MA − CA = +2 歲，但比率智商採「相除」而非相減：Tsz Yan = (10/8)×100 = 125，Sze Wing = (8/6)×100 ≈ 133.3，兩者並不相等（也不等於 120）！"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Ho Yin's Ratio IQ is 125 (above average), whereas Tsz Yan's Ratio IQ is 80 (below average) after dividing CA by MA.",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "分子分母完全倒反！L07 p.47 公式為 (MA / CA) × 100，而非 CA / MA：Ho Yin = (8/10)×100 = 80（低於平均），Tsz Yan = (10/8)×100 = 125（高於平均）。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "Ka Chun's Ratio IQ is 100 (at the mean), whereas Sze Wing's Ratio IQ is 75 because her CA is smaller than her MA.",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "後半倒反！Ka Chun = (12/12)×100 = 100 沒錯，但 Sze Wing 的心智年齡大於實足年齡（MA=8 > CA=6），依 (8/6)×100 算得約 133.3，絕非倒除得到的 75！"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Sze Wing earns the highest Ratio IQ (~133, exceeding the 130 gifted cutoff), whereas Ka Chun earns a Ratio IQ of 100.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "完全精準！逐一計算 L07 p.47 公式：Tsz Yan = (10/8)×100 = 125；Ho Yin = (8/10)×100 = 80；Sze Wing = (8/6)×100 ≈ 133.3（最高且達 L07 p.51, 60 之資優門檻 IQ ≥ 130 / +2 SD）；Ka Chun = (12/12)×100 = 100（平均數）。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "D"
+                          ],
+                          "takeawayZh": "Ratio IQ 計算必防兩大坑：(1) 永遠是 (MA ÷ CA) × 100，切勿倒除；(2) 同樣「MA 多 2 歲」，年齡越小算出的 Ratio IQ 越高（8/6 = 133.3 > 10/8 = 125）！",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        },
+                        {
+                          "id": "ch07-ln-p1-09",
+                          "chapterId": "ch07",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L07 p.13–14, 19",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 7,
+                            "lecture": "L07",
+                            "pages": "p.13–14, 19",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "During a CUHK psychology tutorial, two students explain how they picked stocks on a mock investment app. Jason chose a well-known Hong Kong utility company over an unfamiliar biotech firm strictly because he recognized the utility's name, without recalling any recent news or matching a stereotype. Meanwhile, Wing chose a tech startup because its founder wore a black turtleneck and dropped out of university—closely matching her mental prototype of a billionaire innovator. Which distinction from Lecture 7 best separates Jason's and Wing's strategies?",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Jason used the availability heuristic (vivid memory recall), whereas Wing used the recognition heuristic (preferring a recognized firm).",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "概念錯置！題幹明確排除 Jason 回憶鮮明新聞（故非可得性捷思），他單純因「認得 vs 不認得」而選，屬再認捷思（Recognition heuristic, p.13）；Wing 則是比對億萬創業家原型，屬代表性捷思（p.14）。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Jason used the recognition heuristic (valuing a recognized option), whereas Wing used the representativeness heuristic (matching a prototype).",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "完全正確！直接呼應 L07 p.14 的對照方框：Recognition heuristic 是因某選項被認得／較熟悉而給予較高評價（相對於陌生選項）；Representativeness heuristic 則是依據對象與「原型（prototype）」的相似度來估計可能性。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "Jason used the affect heuristic (gut emotional reaction), whereas Wing used the availability heuristic (judging probability by ease of recall).",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "兩者皆誤：Jason 靠的是認得品牌名稱而非情緒直覺（Affect heuristic, p.20）；Wing 靠的是比對原型相似度（Representativeness, p.14），非記憶提取容易度（Availability, p.19）。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Jason used the representativeness heuristic (matching a stock prototype), whereas Wing used the conjunction fallacy (combining two categories).",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "概念互換與誤用：Jason 明確沒有比對任何原型（故非 Representativeness）；Wing 並沒有判定交集事件機率大於單一事件（故非合取謬誤 Conjunction fallacy, p.17）。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "B"
+                          ],
+                          "takeawayZh": "L07 p.14 & p.19 教授專屬對照框必考：Recognition＝認得勝過陌生；Representativeness＝符合心目中原型；Availability＝記憶中鮮明、容易浮現！",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        },
+                        {
+                          "id": "ch07-ln-p1-10",
+                          "chapterId": "ch07",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L07 p.32–38, 46",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 7,
+                            "lecture": "L07",
+                            "pages": "p.32–38, 46",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "double_negative",
+                            "concept_swap",
+                            "one_word_poison"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "While preparing a revision sheet on Lecture 7's psychometric and biological accounts of intelligence, a CUHK undergraduate writes four summary statements. Which of the following statements is NOT accurate according to Lecture 7?",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "In Spearman's correlation matrix, positive links across math, history, and French reflect general intelligence (g), while tighter within-subject clusters reflect specific abilities (s).",
+                              "isCorrect": false,
+                              "trapType": "double_negative",
+                              "explanationZh": "此陳述「正確」（L07 p.32–34：7×7 相關矩陣跨科全呈正相關支持 g，科內更高相關 .69–.91 反映 s），因此不符合題幹 NOT accurate 的要求。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Intelligence is a relatively stable trait across the lifespan that positively correlates with overall brain volume, especially implicating frontal and parietal regions and connections.",
+                              "isCorrect": false,
+                              "trapType": "double_negative",
+                              "explanationZh": "此陳述「正確」（L07 p.46：智力在畢生相對穩定、與全腦體積正相關，並特別涉及額葉與頂葉及其連結），故不符合 NOT 的要求。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "Fluid intelligence peaks in young adulthood before declining, whereas crystallized intelligence—such as knowing Budapest is Hungary's capital—remains stable across adulthood.",
+                              "isCorrect": false,
+                              "trapType": "double_negative",
+                              "explanationZh": "此陳述「正確」（L07 p.37–38：流動智力青年期達峰後下降，晶體智力如知道布達佩斯是匈牙利首都於成年期維持穩定），故不符合 NOT 的要求。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Neuroimaging work by Duncan et al. (2000) proved that general intelligence (g) resides in a single isolated brain center inside the cerebellum rather than frontal lobes.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！本題要選「不正確（NOT accurate）」的敘述——L07 p.46 明確指出大腦「沒有單一的智力中樞（no single intelligence center）」，且 Duncan et al. (2000, Science, p.35) 比較高 g 與低 g 任務所鎖定的神經基礎是「外側額葉回（lateral frontal gyrus）」，絕非小腦（cerebellum）！"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "D"
+                          ],
+                          "takeawayZh": "智力神經基礎兩大必記考點（L07 p.35, 46）：沒有單一智力中樞，全腦體積與額頂葉連結最關鍵；Duncan et al. (2000) 鎖定的是「外側額葉回（lateral frontal gyrus）」。",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        },
+                        {
+                          "id": "ch07-ln-p1-11",
+                          "chapterId": "ch07",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L07 p.41",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 7,
+                            "lecture": "L07",
+                            "pages": "p.41",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "At a Hong Kong hospital leadership workshop, three clinical trainees display distinct emotional-intelligence strengths: (1) Dr. Lau promptly recognizes when her own frustration is rising during an overnight shift while maintaining accurate self-confidence; (2) Nurse Chan inspires anxious junior staff to coordinate smoothly during a ward surge through clear leadership and teamwork; (3) Intern Ho sensitively reads unspoken family tension and understands hospital organizational dynamics. Using Lecture 7's 2×2 Emotional Intelligence matrix, which mapping matches (1), (2), and (3)?",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "(1) Self Awareness (Self × Recognition); (2) Relationship Management (Social × Regulation); (3) Social Awareness (Social × Recognition)",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "完全吻合 L07 p.41 的 2×2 情感智力矩陣！(1) 覺察自身情緒與自信（Emotions, Self-confidence）＝Self Awareness（Self × Recognition）；(2) 領導、影響與團隊合作（Leadership, Influence, Teamwork）＝Relationship Management（Social × Regulation）；(3) 同理心與組織覺察（Empathy, Organizational Awareness）＝Social Awareness（Social × Recognition）。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "(1) Self Management (Self × Regulation); (2) Social Awareness (Social × Recognition); (3) Relationship Management (Social × Regulation)",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "三象限全部錯位！Self Management（Self × Regulation）包含自我控制、適應力與主動性；領導團隊合作屬於 Relationship Management，讀懂他人情緒與組織動態屬於 Social Awareness。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "(1) Self Awareness (Self × Recognition); (2) Self Management (Self × Regulation); (3) Relationship Management (Social × Regulation)",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "(2) 與 (3) 錯置：激勵與協調團隊（Leadership, Teamwork）屬「人際調節（Relationship Management）」而非僅針對個人的自我管理；讀懂無言緊張與組織氣氛屬「社會覺察（Social Awareness）」。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "(1) Social Awareness (Social × Recognition); (2) Relationship Management (Social × Regulation); (3) Self Management (Self × Regulation)",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "(1) 與 (3) 顛倒對象維度（Self vs Social）！察覺自身挫敗感是 Self Awareness；同理家屬與看懂醫院組織氣氛是 Social Awareness。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "A"
+                          ],
+                          "takeawayZh": "L07 p.41 情感智力 2×2 矩陣秒解口訣：先分對象（Self vs Social），再分功能（覺察 Recognition＝Awareness；調節 Regulation＝Management）！",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        },
+                        {
+                          "id": "ch07-ln-p1-12",
+                          "chapterId": "ch07",
+                          "part": "I",
+                          "type": "single",
+                          "sectionRef": "Notes L07 p.48, 52, 55",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 7,
+                            "lecture": "L07",
+                            "pages": "p.48, 52, 55",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap",
+                            "one_word_poison"
+                          ],
+                          "difficulty": "medium",
+                          "stem": "An educational psychologist in Kowloon plans standardized Wechsler intelligence assessments for two clients: a 14-year-old secondary student and a 22-year-old university applicant. While reviewing historical test norms, she also notes that national cohorts scored dramatically higher across decades—for example, Britain's average score rose from 73 in 1942 to 100 in 1992. Which combination of test selection and generational phenomenon from Lecture 7 is most accurate?",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Administer the WAIS to the 14-year-old and the WISC to the 22-year-old; the generational score rise reflects stereotype threat.",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "雙重錯誤！(1) WISC 才是兒童量表（up to age 16）、WAIS 是成人量表（ages > 16），年齡完全對調（L07 p.52）；(2) 跨世代 IQ 上升是「弗林效應（Flynn effect, p.55）」，非刻板印象威脅（p.59）。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "Administer the WISC to the 14-year-old and the WAIS to the 22-year-old; the generational score rise reflects the Flynn effect.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "完全精準！L07 p.52 明確區分 WISC（Wechsler Intelligence Scale for Children，適用至 16 歲）與 WAIS（Wechsler Adult Intelligence Scale，適用 16 歲以上）；L07 p.55 以英國 1942→1992（73→100）等五國趨勢圖說明每一世代 IQ 顯著高於上一世代的「弗林效應（The Flynn effect）」。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "Administer the WISC to the 14-year-old and the WAIS to the 22-year-old; the generational score rise reflects cultural fixedness.",
+                              "isCorrect": false,
+                              "trapType": "one_word_poison",
+                              "explanationZh": "前半正確、後半混入錯詞！跨世代平均 IQ 持續攀升的現象稱為「Flynn effect（弗林效應，L07 p.55）」，並非文化固著。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "Administer the Stanford-Binet strictly verbally to both clients; the generational score rise proves fixed genetic superiority.",
+                              "isCorrect": false,
+                              "trapType": "one_word_poison",
+                              "explanationZh": "雙重錯誤！(1) L07 p.48 指出現代 Stanford-Binet 除了語文 IQ 外，亦包含可透過操作物件施測的「非語文 IQ（nonverbal IQ）」；(2) 跨世代 IQ 上升稱為 Flynn effect，且無法證明固定遺傳優越性。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "B"
+                          ],
+                          "takeawayZh": "Wechsler 年齡切點與世代現象（L07 p.52, 55）：WISC＝至 16 歲兒童，WAIS＝大於 16 歲成人；跨世代 IQ 顯著上升（如英國 1942–1992 由 73 升至 100）＝Flynn effect！",
+                          "bookRef": {
+                            "inBook": true,
+                            "section": "§7.5 Measures of Intelligence",
+                            "pages": "pp. 243–248",
+                            "note": null
+                          }
+                        },
+                        {
+                          "id": "ch07-ln-p2-03",
+                          "chapterId": "ch07",
+                          "part": "II",
+                          "type": "multi",
+                          "sectionRef": "Notes L07 p.8, 10–11, 25–26",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 7,
+                            "lecture": "L07",
+                            "pages": "p.8, 10–11, 25–26",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap",
+                            "direction_reversal"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "A CUHK cognitive psychology study group reviews problem-solving cycles, fixedness puzzles, framing, and overconfidence from Lecture 7. Which of the following statements are consistent with Lecture 7? (Select all that apply; there may be more than one or no correct answers.)",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "The 4-step problem-solving cycle moves from understanding the problem to making a plan, carrying it out, and looking back—looping back whenever the problem remains unsolved.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！L07 p.8 四步驟問題解決循環圖依序為：1. Understand problem → 2. Make a plan → 3. Carry out plan → 4. Look back: solved?（若否，則循環重來）。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "In Duncker's (1945) Candle Problem, participants overcome functional fixedness by melting matchsticks to glue the candle directly onto the wall while leaving the matchbox unused.",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "錯誤！L07 p.11（Panel B）顯示 Duncker 蠟燭問題的關鍵突破是把「火柴盒清空並用圖釘釘在牆上當作蠟燭架（candle shelf）」，克服只把盒子視為容器的功能固著。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "In the ping-pong ball in a concrete pipe puzzle, overcoming functional fixedness requires seeing that liquid (urinating into the pipe) can serve as a tool to float the ball upward.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！L07 p.10 水泥管乒乓球謎題（密閉房間、無任何工具）正是透過突破功能固著，想到利用尿液讓乒乓球浮上來取出。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "In Lecture 7's GPA overconfidence bar chart, High-GPA students displayed the largest gap between estimated and actual GPA, whereas Low-GPA students accurately predicted their actual GPA.",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "錯誤（方向反轉）！L07 p.26 長條圖顯示低、中、高三個 GPA 組別「全數高估」實際 GPA，且過度自信落差最大的是「Low GPA 組」（估計 ~3.25 vs 實際 ~2.25），並非 High GPA 組。"
+                            },
+                            {
+                              "id": "E",
+                              "text": "Describing a psychology bachelor's degree as allowing graduates to 'do anything' versus 'do nothing specialized' illustrates how positive and negative framing reshape evaluation of identical facts.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！L07 p.25 以心理學士（或非技術學位）搭配半滿／半空水杯為例，說明同一客觀事實經正向或負向框架包裝後會大幅改變觀感。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "A",
+                            "C",
+                            "E"
+                          ],
+                          "takeawayZh": "L07 問題解決與偏誤精要：四步循環遇未解須回圈；Duncker 蠟燭題＝釘火柴盒當架子；乒乓球題＝液體浮起；GPA 過度自信在 Low-GPA 組差距最大；心理學位＝框架效應生活實例。",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        },
+                        {
+                          "id": "ch07-ln-p2-04",
+                          "chapterId": "ch07",
+                          "part": "II",
+                          "type": "multi",
+                          "sectionRef": "Notes L07 p.36, 38, 40, 45, 48",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 7,
+                            "lecture": "L07",
+                            "pages": "p.36, 38, 40, 45, 48",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "concept_swap"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "A team of Hong Kong educational researchers evaluates intelligence theories and psychometric principles taught in Lecture 7. Which of the following statements are accurate? (Select all that apply; there may be more than one or no correct answers.)",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "In the Cattell–Horn–Carroll (CHC) three-stratum pyramid, Stratum III represents general intelligence (g), Stratum II holds broad abilities like Fluid and Crystallized intelligence, and Stratum I holds narrow abilities like Reaction Time.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！完全符合 L07 p.36 CHC 三層金字塔：Stratum III＝G、Stratum II＝7 項廣泛能力（含 Fluid、Crystallized、Processing Speed 等）、Stratum I＝狹窄特定能力（含 Inductive Reasoning、Reaction Time 等）。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "On Lecture 7's Fluid vs. Crystallized concept check, navigating a subway in a new city primarily taps fluid intelligence, whereas knowing Budapest is Hungary's capital or baking cookies from memory taps crystallized intelligence.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！完全吻合 L07 p.38 課堂五題測驗：在陌生城市搭地鐵（靠新環境邏輯推理）屬流動智力（Fluid）；知道布達佩斯是匈牙利首都、憑記憶烤餅乾（靠已習得知識）屬晶體智力（Crystallized）。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "In Sternberg's triarchic theory, practical intelligence reflects academic computation measured by traditional IQ tests, whereas analytical intelligence reflects street smarts and everyday real-world adaptability.",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "錯誤（概念對調）！L07 p.40 明確定義：學業解題／計算與傳統 IQ 對應「分析智力（Analytical intelligence）」，而街頭智慧、實務執行與適應力對應「實用智力（Practical intelligence）」。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "On the modern Stanford–Binet test, mean IQ is set to 100 at every age, adaptive testing adjusts item difficulty to performance, and nonverbal IQ allows testing through handling items instead of speech.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！L07 p.48 逐條列出 Stanford-Binet 現代特徵：各年齡平均 IQ 均為 100、採適性測驗（Adaptive testing）依作答表現調整題目難度，並提供總 IQ、語文 IQ 與操作物件的非語文 IQ。"
+                            },
+                            {
+                              "id": "E",
+                              "text": "A valid intelligence test must accurately represent target information, be influenced by theoretically sensible factors, and predict real-world performance—whereas head circumference is reliable yet invalid for intelligence.",
+                              "isCorrect": true,
+                              "trapType": null,
+                              "explanationZh": "正確！L07 p.45 明確列出效度（Validity）的三大內涵（準確表徵目標資訊、受理論上合理之因素影響、預測現實表現），並以測量嬰兒頭圍示範「有信度但無效度」。"
+                            }
+                          ],
+                          "correctAnswers": [
+                            "A",
+                            "B",
+                            "D",
+                            "E"
+                          ],
+                          "takeawayZh": "L07 智力理論與測評四大檢核點：CHC 三層（G → Broad → Narrow）；流動 vs 晶體實例（搭新地鐵 vs 布達佩斯／烤餅乾）；Sternberg 分析＝傳統 IQ、實用＝街頭智慧；Stanford-Binet 適性＋非語文；效度三大準則！",
+                          "bookRef": {
+                            "inBook": true,
+                            "section": "§7.4–7.5 Intelligence Theories & IQ Tests",
+                            "pages": "pp. 240–248",
+                            "note": null
+                          }
+                        },
+                        {
+                          "id": "ch07-ln-p2-05",
+                          "chapterId": "ch07",
+                          "part": "II",
+                          "type": "multi",
+                          "sectionRef": "Notes L07 p.6–7, 41, 53–54, 58–60",
+                          "lectureRef": {
+                            "inNotes": true,
+                            "topic": 7,
+                            "lecture": "L07",
+                            "pages": "p.6–7, 41, 53–54, 58–60",
+                            "isExclusive": true
+                          },
+                          "trapTypes": [
+                            "none_true_trap",
+                            "direction_reversal",
+                            "concept_swap",
+                            "absolute_wording",
+                            "one_word_poison"
+                          ],
+                          "difficulty": "hard",
+                          "stem": "Carefully evaluate each of the five statements below against Lecture 7. Which statement(s) is/are TRUE? (Select all that apply; note that there may be more than one correct answer, or NO correct answers.)",
+                          "options": [
+                            {
+                              "id": "A",
+                              "text": "Daniel Kahneman received the 2002 Nobel Prize in Economics for demonstrating that human decisions consistently obey the standard rational actor model through effortless System 2 calculation.",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "錯誤（雙重反轉）！L07 p.6–7 指出 Kahneman 是因整合心理學「放寬／挑戰」傳統理性人假設而獲獎，且 System 2 需要專注與費力計算（快速不費力的是 System 1）。"
+                            },
+                            {
+                              "id": "B",
+                              "text": "According to Lecture 7, higher traditional IQ scores strongly correlate with greater personal happiness and guarantee larger academic grade improvements than self-discipline during adolescence.",
+                              "isCorrect": false,
+                              "trapType": "absolute_wording",
+                              "explanationZh": "錯誤（雙重違背實證）！L07 p.53 明示 IQ「不與快樂相關（Does NOT correlate with happiness）」；L07 p.54（Duckworth & Seligman, 2005）證實是「自律（self-discipline）」勝過 IQ 並能預測成績進步。"
+                            },
+                            {
+                              "id": "C",
+                              "text": "In Lecture 7's 2×2 Emotional Intelligence matrix, Leadership, Influence, and Teamwork belong to Self Awareness, whereas Empathy and Organizational Awareness belong to Self Management.",
+                              "isCorrect": false,
+                              "trapType": "concept_swap",
+                              "explanationZh": "錯誤（象限錯置）！L07 p.41 顯示 Leadership、Influence、Teamwork 屬於「Relationship Management（Social × Regulation）」，Empathy 與 Organizational Awareness 屬於「Social Awareness（Social × Recognition）」。"
+                            },
+                            {
+                              "id": "D",
+                              "text": "In Lecture 7's stereotype threat math study, African American students showed a wide performance deficit when the test was labeled a neutral 'Lab task' that disappeared under an 'IQ test' label.",
+                              "isCorrect": false,
+                              "trapType": "direction_reversal",
+                              "explanationZh": "錯誤（條件方向完全顛倒）！L07 p.59 實驗顯示，在標示為「IQ test」時才因刻板印象威脅產生顯著分數落差，改標示為中性「Lab task」後落差即消失。"
+                            },
+                            {
+                              "id": "E",
+                              "text": "In Lecture 7's cultural categorization and extreme intelligence slides, Western participants typically pair Cow with Grass relationally, and Genius is strictly defined by an established cutoff of IQ ≥ 130 alone.",
+                              "isCorrect": false,
+                              "trapType": "one_word_poison",
+                              "explanationZh": "錯誤（雙重錯誤）！L07 p.58 雞草牛測驗中西方傾向「分類學配對（雞＋牛）」，東亞才傾向關係配對（牛＋草）；L07 p.60 指出 IQ ≥ 130 是「Giftedness（資優）」，而「Genius（天才）」並無既定測驗標準，需兼具高智力與非凡創造力。因此五選項全假（全不選陷阱 none_true_trap）！"
+                            }
+                          ],
+                          "correctAnswers": [],
+                          "takeawayZh": "CUHK Part II 全不選陷阱（None True Trap）高戒心複習：Kahneman 挑戰理性人（System 2 費力）；IQ 不預測快樂、自律勝 IQ；EI 領導＝Relationship Management；刻板印象威脅出現在「IQ test」標籤；西方＝雞牛分類、Genius 無固定分數門檻！",
+                          "bookRef": {
+                            "inBook": false,
+                            "section": null,
+                            "pages": null,
+                            "note": "OpenStax 課本未收錄或未展開此考點（以課堂講義為準）"
+                          }
+                        }
                   ]
 }
